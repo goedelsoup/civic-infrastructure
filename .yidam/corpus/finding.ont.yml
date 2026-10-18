@@ -34,6 +34,10 @@ edges:
     target: lifecycle-cost
     direction: out
     description: A cost line this result reports or bounds.
+  - relationship: evidences
+    target: service-level-measure
+    direction: out
+    description: A service-level measure this result reports an observed value of.
   - relationship: observed-in
     target: jurisdiction
     direction: out

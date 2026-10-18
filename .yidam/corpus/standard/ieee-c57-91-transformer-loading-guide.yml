@@ -7,10 +7,15 @@ description: |
   for 65 °C-rise insulation [inference]. It is the basis on which a distribution utility
   decides how far a transformer may be overloaded at peak [inference]. The current edition
   in force is [open] — the 2011 edition is the one recalled, and a later revision may exist.
+
+  IEEE is a US-incorporated body and C57 is an ANSI-accredited US transformer standards series, so the guide is issued in the United States, though it is applied beyond it [inference].
 properties:
   issuer: IEEE
   edition: "[open] 2011 recalled; current edition unconfirmed"
   scope: Thermal loading of mineral-oil-immersed distribution and power transformers above nameplate, and the insulation aging it costs.
 links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: issued-in
+    claim_tag: inference
   - target: ../standard.ont.yml
     relationship: instance-of

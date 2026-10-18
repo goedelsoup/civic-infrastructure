@@ -7,10 +7,15 @@ description: |
   Road Test's "fourth-power law" — so heavy vehicles dominate the total and passenger cars
   contribute almost nothing [inference]. Vehicle volumes and mix come from travel-demand and
   traffic-design; their conversion into pavement damage is owned here.
+
+  The ESAL and its load-equivalency factors are defined by the AASHTO pavement design method, so that guide defines this load [inference].
 properties:
   load_kind: traffic-loading
   magnitude: "[open] Design-period ESALs depend on truck volume and axle spectra; no representative figure is held yet."
   owned_by: travel-demand and traffic-design (volumes and vehicle mix); civic-infrastructure (conversion to ESALs)
 links:
+  - target: ../standard/aashto-1993-pavement-design-guide.yml
+    relationship: defined-by
+    claim_tag: inference
   - target: ../load-condition.ont.yml
     relationship: instance-of

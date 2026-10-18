@@ -6,10 +6,15 @@ description: |
   [inference]. It is the load that sizes many residential mains, because it exceeds peak-hour
   domestic demand by a wide margin on small mains [inference]. Domestic demand belongs to
   land-use-activity; the fire-flow requirement is a protection standard and is owned here.
+
+  The ISO needed-fire-flow method is what sets the flow and duration a main must deliver, so it defines this load [inference].
 properties:
   load_kind: water-demand
   magnitude: "[open] Set per building or area by the needed-fire-flow method; no representative figure is held here yet."
   owned_by: civic-infrastructure (fire-flow requirement); land-use-activity (the domestic demand it is added to)
 links:
+  - target: ../standard/iso-needed-fire-flow-guide.yml
+    relationship: defined-by
+    claim_tag: inference
   - target: ../load-condition.ont.yml
     relationship: instance-of

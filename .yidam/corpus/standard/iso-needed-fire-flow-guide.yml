@@ -6,10 +6,15 @@ description: |
   sustained for a duration [inference]. It enters water-distribution design because needed
   fire flow, not domestic demand, often sets the minimum diameter of residential mains
   [inference]. The edition current at genesis is [open].
+
+  ISO (the Insurance Services Office) grades US communities' fire protection, so the guide is issued in and applies to the United States [inference].
 properties:
   issuer: Insurance Services Office (ISO)
   edition: "[open] edition unconfirmed"
   scope: Needed fire flow for a building or area, as a flow rate sustained for a duration, used in community fire-protection grading.
 links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: issued-in
+    claim_tag: inference
   - target: ../standard.ont.yml
     relationship: instance-of

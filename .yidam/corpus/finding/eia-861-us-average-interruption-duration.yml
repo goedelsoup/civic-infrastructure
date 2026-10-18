@@ -6,6 +6,8 @@ description: |
   5–8 hours per customer per year including major events in 2020–2022, and about 2 hours
   excluding them — the gap being weather-driven major events [inference]. Exact yearly values
   are [open] until the EIA-861 data are catalogued.
+
+  The result is a reported national value of SAIDI, so it evidences that measure directly, with no model in between [inference].
 properties:
   result: "[inference] National average SAIDI roughly 5–8 hours per customer per year with major event days (2020–2022), about 2 hours without; exact values [open]."
   period: 2020–2022, as recalled; the series runs from 2013 [inference].
@@ -14,6 +16,9 @@ properties:
     major event days. Not all utilities report, and some use other definitions [inference].
   claim_tag: inference
 links:
+  - target: ../service-level-measure/saidi.yml
+    relationship: evidences
+    claim_tag: inference
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
     claim_tag: inference

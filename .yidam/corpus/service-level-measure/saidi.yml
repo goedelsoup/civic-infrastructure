@@ -5,9 +5,14 @@ description: |
   year, in minutes, as defined in IEEE 1366 [inference]. It is reported both including and
   excluding major event days, and the two differ greatly, so a stated SAIDI must say which
   [inference].
+
+  SAIDI counts interruptions to customers of an electric utility, most of which originate on distribution, so it measures the power distribution network [inference].
 properties:
   unit: minutes per customer per year
   definition: Sum over sustained interruptions of customer-minutes interrupted, divided by total customers served [inference].
 links:
+  - target: ../service-network/power-distribution.yml
+    relationship: measures
+    claim_tag: inference
   - target: ../service-level-measure.ont.yml
     relationship: instance-of

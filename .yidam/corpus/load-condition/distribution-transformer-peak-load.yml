@@ -6,10 +6,15 @@ description: |
   [inference]. In summer-peaking systems the peak coincides with high ambient temperature,
   which compounds the thermal stress [inference]. Customer demand belongs to
   land-use-activity; the transformer's loading against its rating is owned here.
+
+  IEEE C57.91 defines how a load above nameplate is expressed and what it costs in insulation life, so it defines this load [inference].
 properties:
   load_kind: electrical-demand
   magnitude: "[open] Peak loading as a fraction of nameplate varies by utility and feeder; no representative figure is held yet."
   owned_by: land-use-activity (customer demand); civic-infrastructure (loading against rating)
 links:
+  - target: ../standard/ieee-c57-91-transformer-loading-guide.yml
+    relationship: defined-by
+    claim_tag: inference
   - target: ../load-condition.ont.yml
     relationship: instance-of

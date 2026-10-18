@@ -7,6 +7,8 @@ description: |
   per year, up from about 11 in 2012, with cast iron and asbestos cement among the materials
   with the highest and most increased rates [inference]. Per-material figures are [open] until
   the report is catalogued.
+
+  The survey's overall result is a value of the main break rate, so it also evidences that measure directly [inference].
 properties:
   result: "[inference] Overall about 14 breaks per 100 miles per year across responding utilities, up from about 11 in the 2012 survey; per-material rates [open]."
   period: Utility-reported data for the survey's reference period; the exact years are [open].
@@ -16,6 +18,9 @@ properties:
     vary between utilities [inference].
   claim_tag: inference
 links:
+  - target: ../service-level-measure/main-break-rate.yml
+    relationship: evidences
+    claim_tag: inference
   - target: ../failure-mode/water-main-break.yml
     relationship: evidences
     claim_tag: inference

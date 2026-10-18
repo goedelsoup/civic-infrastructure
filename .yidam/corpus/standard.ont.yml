@@ -18,3 +18,8 @@ properties:
   - name: scope
     type: text
     description: What the standard governs.
+edges:
+  - relationship: issued-in
+    target: jurisdiction
+    direction: out
+    description: The jurisdiction the standard is issued or adopted in.

@@ -7,10 +7,15 @@ description: |
   single-axle loads (ESALs) and a loss of serviceability (PSI) [inference]. It has been
   succeeded for many agencies by the mechanistic-empirical method (AASHTOWare Pavement ME),
   but remains in use [inference]; which US states still design to it is [open].
+
+  AASHTO is an association of US state highway agencies, so the guide is issued in the United States [inference].
 properties:
   issuer: AASHTO
   edition: "1993"
   scope: Structural design of flexible and rigid highway pavements by structural number and ESAL design traffic.
 links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: issued-in
+    claim_tag: inference
   - target: ../standard.ont.yml
     relationship: instance-of

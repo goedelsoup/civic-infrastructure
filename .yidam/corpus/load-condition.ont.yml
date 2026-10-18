@@ -20,3 +20,8 @@ properties:
   - name: owned_by
     type: text
     description: Whether this corpus owns the load or reaches it from a sibling (travel-demand, land-use-activity), and which sibling class it aligns to.
+edges:
+  - relationship: defined-by
+    target: standard
+    direction: out
+    description: The standard that defines how this design load is set or expressed.

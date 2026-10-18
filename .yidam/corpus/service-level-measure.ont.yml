@@ -19,3 +19,7 @@ edges:
     target: standard
     direction: out
     description: The standard that defines how the measure is computed.
+  - relationship: measures
+    target: service-network
+    direction: out
+    description: The network whose service this measure describes.

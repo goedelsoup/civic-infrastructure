@@ -5,9 +5,14 @@ description: |
   of observed distresses by deduct values, standardized in ASTM D6433 for roads and parking
   lots [inference]. It is the condition scale most US municipal pavement management systems
   report [inference].
+
+  PCI rates the pavement surface of streets, so it measures the street right-of-way network [inference].
 properties:
   unit: index, 0 (failed) to 100 (new)
   definition: 100 minus the corrected sum of deduct values for each distress type, severity and density observed on a sample unit [inference].
 links:
+  - target: ../service-network/street-right-of-way.yml
+    relationship: measures
+    claim_tag: inference
   - target: ../service-level-measure.ont.yml
     relationship: instance-of

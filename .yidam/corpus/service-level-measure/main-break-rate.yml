@@ -5,9 +5,14 @@ description: |
   of a water distribution system [inference]. US practice usually reports it per 100 miles
   per year; international practice per 100 km per year, so a stated rate must carry its unit
   [inference].
+
+  Main breaks are failures of distribution and transmission mains, so the rate measures the drinking-water distribution network [inference].
 properties:
   unit: breaks per 100 miles of main per year
   definition: Count of main breaks repaired in a year divided by system main length in hundreds of miles; service-line and hydrant failures excluded [inference].
 links:
+  - target: ../service-network/water-distribution.yml
+    relationship: measures
+    claim_tag: inference
   - target: ../service-level-measure.ont.yml
     relationship: instance-of

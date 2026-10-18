@@ -20,3 +20,8 @@ properties:
   - name: currency
     type: string
     description: ISO 4217 code of the jurisdiction's currency.
+edges:
+  - relationship: within
+    target: jurisdiction
+    direction: out
+    description: The jurisdiction this one sits inside (a municipality within a state, a state within a nation).
