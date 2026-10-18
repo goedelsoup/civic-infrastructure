@@ -23,8 +23,8 @@ artifacts:
 
 *Highway Functional Classification: Concepts, Criteria and Procedures*, 2013 edition. The
 Federal Highway Administration issued it as guidance to State DOTs and metropolitan
-planning organisations for assigning federal functional classifications. It is 70 pages and
-"builds upon and updates" FHWA's March 1989 edition and the 2008 memorandum. It carries forward the 2008 memorandum that brought all
+planning organisations for assigning federal functional classifications. It is 70 pages. It
+"builds upon and updates" FHWA's March 1989 edition and a 2008 memorandum, which brought all
 categories into both urban and rural forms. This copy is the one on FHWA's own site,
 captured by Wayback in February 2017. A September 2026 capture of the same address has a
 different digest and size, and was not read.
@@ -106,5 +106,5 @@ others, such as Google Earth, keep their own terms.
 
 ## Currency
 
-The snapshot is fixed. A later revision exists at the same address, as the 2026 capture's
-different digest shows. Whether it changes the classes or the ranges is [open].
+The snapshot is fixed. The 2026 capture of the same address is a different file. Whether it
+is a revision, and whether it changes the classes or the ranges, is [open].
