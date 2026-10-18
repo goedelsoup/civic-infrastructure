@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20170224125219/https://www.fhwa.dot.gov/planning/processes/statewide/related/highway_functional_classifications/fcauab.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 88685714d73599fec5da78854146fa619f98e254540cbfe2ab32e9a9ae24751e
+    bytes: 2796191
+    media_type: application/pdf
+    retrieved: 2026-10-18
+    from: 0
 ---
 
 # wayback:20170224125219/https://www.fhwa.dot.gov/planning/processes/statewide/related/highway_functional_classifications/fcauab.pdf
