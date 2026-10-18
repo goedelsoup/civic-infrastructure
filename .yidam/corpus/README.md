@@ -24,7 +24,7 @@ Sorted by: kind, then alphabetically.
 | [ductile-iron-water-main.yml](asset/ductile-iron-water-main.yml) | asset | Ductile-Iron Water Main | 4 | 1v / 4i / 2o | 0v / 3i / 0o | 28 |
 | [flexible-asphalt-pavement.yml](asset/flexible-asphalt-pavement.yml) | asset | Flexible Asphalt Pavement | 5 | 1v / 4i / 2o | 0v / 3i / 0o | 27 |
 | [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 3 | 6v / 4i / 3o | 0v / 1i / 0o | 32 |
-| [pole-mounted-distribution-transformer.yml](asset/pole-mounted-distribution-transformer.yml) | asset | Pole-Mounted Distribution Transformer | 4 | 0v / 5i / 2o | 0v / 3i / 0o | 25 |
+| [pole-mounted-distribution-transformer.yml](asset/pole-mounted-distribution-transformer.yml) | asset | Pole-Mounted Distribution Transformer | 7 | 3v / 7i / 2o | 0v / 4i / 0o | 42 |
 | [flexible-pavement-serviceability-loss.yml](failure-mode/flexible-pavement-serviceability-loss.yml) | failure-mode | Flexible Pavement Serviceability Loss | 4 | 1v / 5i / 1o | 0v / 2i / 0o | 36 |
 | [transformer-insulation-thermal-aging.yml](failure-mode/transformer-insulation-thermal-aging.yml) | failure-mode | Transformer Insulation Thermal Aging | 4 | 2v / 4i / 1o | 0v / 2i / 0o | 36 |
 | [water-main-break.yml](failure-mode/water-main-break.yml) | failure-mode | Water Main Break | 2 | 1v / 5i / 2o | 0v / 1i / 0o | 37 |
@@ -67,6 +67,7 @@ Sorted by: kind, then alphabetically.
 | [street-right-of-way.yml](service-network/street-right-of-way.yml) | service-network | Street Right-of-Way Network | 2 | 0v / 3i / 0o | 0v / 1i / 0o | 17 |
 | [water-distribution.yml](service-network/water-distribution.yml) | service-network | Drinking-Water Distribution Network | 3 | 2v / 5i / 0o | 1v / 0i / 0o | 24 |
 | [aashto-1993-pavement-design-guide.yml](standard/aashto-1993-pavement-design-guide.yml) | standard | AASHTO Guide for Design of Pavement Structures (1993) | 3 | 2v / 2i / 1o | 0v / 1i / 0o | 25 |
+| [doe-10-cfr-431-distribution-transformer-efficiency.yml](standard/doe-10-cfr-431-distribution-transformer-efficiency.yml) | standard | DOE Energy Conservation Standards for Distribution Transformers (10 CFR 431 Subpart K) | 4 | 3v / 1i / 1o | 1v / 0i / 0o | 35 |
 | [ieee-c57-91-transformer-loading-guide.yml](standard/ieee-c57-91-transformer-loading-guide.yml) | standard | IEEE C57.91 Guide for Loading Mineral-Oil-Immersed Transformers | 3 | 2v / 3i / 1o | 0v / 1i / 0o | 29 |
 | [iso-needed-fire-flow-guide.yml](standard/iso-needed-fire-flow-guide.yml) | standard | ISO Guide for Determination of Needed Fire Flow | 4 | 3v / 1i / 1o | 0v / 1i / 0o | 33 |
 | [ten-states-recommended-standards-water-works.yml](standard/ten-states-recommended-standards-water-works.yml) | standard | Recommended Standards for Water Works (Ten States Standards) | 4 | 3v / 0i / 0o | 2v / 0i / 0o | 35 |
