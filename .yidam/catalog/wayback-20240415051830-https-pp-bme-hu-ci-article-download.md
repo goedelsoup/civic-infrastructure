@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20240415051830/https://pp.bme.hu/ci/article/download/7541/6686
     description: the identifier this entry was added by
+artifacts:
+  - sha256: dbd0ab2eb6929a17b00db6e67cd817fd3c410f0531dbe2725fe9b00ffc5f2c66
+    bytes: 1876901
+    media_type: application/pdf
+    retrieved: 2026-10-18
+    from: 0
 ---
 
 # wayback:20240415051830/https://pp.bme.hu/ci/article/download/7541/6686
