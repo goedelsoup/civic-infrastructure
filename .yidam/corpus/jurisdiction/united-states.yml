@@ -1,15 +1,22 @@
 class: jurisdiction
 label: United States
 description: |
-  The United States as a national jurisdiction. National needs surveys (EPA's Drinking Water
-  Infrastructure Needs Survey), federal reliability reporting (EIA Form 861) and US standards
-  bodies (AASHTO, IEEE, ISO the Insurance Services Office) all report or apply at this level
-  [inference]. Costs measured here are in USD and carry their own price-year; by the
+  The United States as a national jurisdiction. EPA's Drinking Water Infrastructure Needs
+  Survey reports capital need nationally
+  ([EPA 2018](../../catalog/wayback-20181024040113-https-www-epa-gov-sites-production.md)), and
+  EIA aggregates Form 861 reliability reports to a national average
+  ([EIA 2024](../../catalog/wayback-20240125131051-https-www-eia-gov-todayinenergy.md))
+  [verified]. US standards bodies (AASHTO, IEEE, ISO the Insurance Services Office) apply at
+  this level [inference]. Costs measured here are in USD and carry their own price-year; by the
   ontology decision, nothing here converts them.
 properties:
   level: national
   country: US
   currency: USD
 links:
+  - target: ../../catalog/wayback-20181024040113-https-www-epa-gov-sites-production.md
+    relationship: cites
+  - target: ../../catalog/wayback-20240125131051-https-www-eia-gov-todayinenergy.md
+    relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
