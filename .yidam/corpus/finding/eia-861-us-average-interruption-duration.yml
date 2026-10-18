@@ -1,26 +1,46 @@
 class: finding
 label: US Average Customer Interruption Duration from EIA Form 861
 description: |
-  The US Energy Information Administration's annual reporting of utilities' SAIDI from Form
-  861, aggregated to a national customer-weighted average [inference]. Recalled as roughly
-  5–8 hours per customer per year including major events in 2020–2022, and about 2 hours
-  excluding them — the gap being weather-driven major events [inference]. Exact yearly values
-  are [open] until the EIA-861 data are catalogued.
+  The US Energy Information Administration's national average SAIDI, compiled from utilities'
+  Form EIA-861 reliability reports and summarised in its own analyses
+  ([EIA 2024](../../catalog/wayback-20240125131051-https-www-eia-gov-todayinenergy.md))
+  [verified]. In 2022, customers averaged about 5.5 hours of interruption including major
+  events, almost two hours less than in 2021, with the fall attributed to fewer major events.
+  Excluding major events, the average has stayed around two hours a year since the series
+  began in 2013 [verified]. The difference between those two figures is major events, so
+  most year-to-year variation in national SAIDI is major-event variation [inference].
 
-  The result is a reported national value of SAIDI, so it evidences that measure directly, with no model in between [inference].
+  The 2022 spread between states is wide. Florida averaged 19.1 hours, after Hurricane Ian,
+  and the District of Columbia 34 minutes [verified]. Puerto Rico averaged 27 hours a year
+  without major events in 2021–2024, against about two on the mainland
+  ([EIA 2025](../../catalog/wayback-20250813131803-https-www-eia-gov-todayinenergy.md))
+  [verified]. Puerto Rico is outside the mainland average, and the corpus holds no
+  jurisdiction for it [inference].
+
+  The result is a reported national value of SAIDI, so it evidences that measure directly,
+  with no model in between [verified].
 properties:
-  result: "[inference] National average SAIDI roughly 5–8 hours per customer per year with major event days (2020–2022), about 2 hours without; exact values [open]."
-  period: 2020–2022, as recalled; the series runs from 2013 [inference].
+  result: "[verified] National average SAIDI about 5.5 h per customer in 2022 including major events (almost 2 h below 2021); about 2 h a year excluding major events, 2013–2022. EIA also states a 'U.S. average' of 5.6 h and 1.4 interruptions per customer, unreconciled with the 5.5."
+  period: "[verified] Data year 2022, with the 2013–2022 trend for the no-major-event figure. Values for 2020 and for 2023 onward are [open]."
   method: |
-    Utility self-reporting on EIA Form 861 under IEEE 1366 definitions, with and without
-    major event days. Not all utilities report, and some use other definitions [inference].
-  claim_tag: inference
+    Utility self-reporting on Form EIA-861, aggregated by EIA. It is reported with and
+    without major events, which EIA describes as weather, vegetation interference and
+    utility practices outside normal operation [verified]. EIA reports SAIDI in hours,
+    while IEEE 1366 practice uses minutes [verified]. Which utilities report, and whether
+    all of them apply the IEEE 1366 major-event-day test, are [open].
+  claim_tag: verified
 links:
   - target: ../service-level-measure/saidi.yml
     relationship: evidences
-    claim_tag: inference
+    claim_tag: verified
+    source: wayback-20240125131051-https-www-eia-gov-todayinenergy
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
-    claim_tag: inference
+    claim_tag: verified
+    source: wayback-20240125131051-https-www-eia-gov-todayinenergy
+  - target: ../../catalog/wayback-20240125131051-https-www-eia-gov-todayinenergy.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250813131803-https-www-eia-gov-todayinenergy.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

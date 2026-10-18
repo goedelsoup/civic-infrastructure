@@ -4,7 +4,10 @@ description: |
   The total duration of sustained interruptions experienced by the average customer over a
   year, in minutes, as defined in IEEE 1366 [inference]. It is reported both including and
   excluding major event days, and the two differ greatly, so a stated SAIDI must say which
-  [inference].
+  [inference]. US national values for 2022 were about 5.5 hours including major events and
+  about 2 excluding them. EIA reports SAIDI in hours, not minutes
+  ([EIA 2024](../../catalog/wayback-20240125131051-https-www-eia-gov-todayinenergy.md))
+  [verified].
 
   SAIDI counts interruptions to customers of an electric utility, most of which originate on distribution, so it measures the power distribution network [inference].
 properties:
@@ -14,5 +17,7 @@ links:
   - target: ../service-network/power-distribution.yml
     relationship: measures
     claim_tag: inference
+  - target: ../../catalog/wayback-20240125131051-https-www-eia-gov-todayinenergy.md
+    relationship: cites
   - target: ../service-level-measure.ont.yml
     relationship: instance-of
