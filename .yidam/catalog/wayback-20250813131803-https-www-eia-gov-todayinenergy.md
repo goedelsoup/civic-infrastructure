@@ -1,7 +1,9 @@
 ---
-name: wayback-20250813131803-https-www-eia-gov-todayinenergy
-type: document
-obtained: false
+name: EIA Today in Energy (2025-08-13) — Puerto Rico customers lose about 27 hours of power a year without hurricanes
+description: EIA in-brief analysis of 2021–2024 reliability data for Puerto Rico against the mainland US — SAIDI and SAIFI with and without major events.
+type: article
+obtained: true
+retrieved: 2026-10-18
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,54 @@ artifacts:
     from: 0
 ---
 
-# wayback:20250813131803/https://www.eia.gov/todayinenergy/detail.php?id=65925
+# EIA Today in Energy (2025-08-13) — Puerto Rico customers lose about 27 hours of power a year without hurricanes
 
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+A "Today in Energy" in-brief analysis by the US Energy Information Administration, dated
+August 13, 2025, by Lindsay Aramayo. It draws on the Annual Electric Power Industry Report,
+including the 2024 early-release reliability data. It was catalogued while looking for
+national 2024 SAIDI. It is not a national article, and it says national 2024 data was "not
+yet available".
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The whole article text of the 2025-08-13 13:18:03 snapshot. The charts were not read.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- **Puerto Rico, without major events.** On average 27 hours of interruption per year,
+  2021–2024.
+- **Puerto Rico, 2024.** More than 73 hours in all, 43 of them from major events. There were
+  19 interruptions: 14 not from major events and 5 from them.
+- **Puerto Rico, 2022.** "Almost 200 hours", the year Hurricane Fiona cut power to all
+  1.5 million customers.
+- **Mainland comparison.** Mainland customers "generally experience about two hours" a year
+  without major events, and 1.3 interruptions in 2023 including major event days.
+- **Series start.** EIA began reliability statistics for the US in 2013 and for Puerto Rico
+  in 2021.
+- **Causes, as stated.** Transmission and distribution issues, including vegetation, and
+  dependence on about ten fossil-fuelled generators for about half of capacity.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+Any national US SAIDI value for a specific year, or 2024 national data. It does not show
+that Puerto Rico's figures come from the same reporting coverage as the states'.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+Charts and their data; the linked 2024 Annual Electric Power Industry Report.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+None found. The artifact is uncompressed HTML.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A US federal government work, generally in the public domain. EIA's Copyright & Reuse page
+governs.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+The snapshot is fixed. It describes early-release 2024 data, which EIA said it would
+finalise in October 2025.

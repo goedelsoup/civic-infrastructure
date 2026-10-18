@@ -1,7 +1,9 @@
 ---
-name: wayback-20240125131051-https-www-eia-gov-todayinenergy
-type: document
-obtained: false
+name: EIA Today in Energy (2024-01-25) — US customers averaged 5.5 hours of power interruptions in 2022
+description: EIA in-brief analysis of 2022 Form 861 reliability data — national average SAIDI with and without major events, the 2013–2022 trend, and state extremes.
+type: article
+obtained: true
+retrieved: 2026-10-18
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,64 @@ artifacts:
     from: 0
 ---
 
-# wayback:20240125131051/https://www.eia.gov/todayinenergy/detail.php?id=61303
+# EIA Today in Energy (2024-01-25) — US customers averaged 5.5 hours of power interruptions in 2022
 
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+A "Today in Energy" in-brief analysis by the US Energy Information Administration, dated
+January 25, 2024: "U.S. electricity customers averaged five and one-half hours of power
+interruptions in 2022". It summarises the reliability section of EIA's Annual Electric Power
+Industry Report (Form EIA-861) for data year 2022. It is a secondary summary by the
+publisher of the data, not the dataset itself.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The whole article text of the 2024-01-25 13:10:51 snapshot. The charts were not read: they
+are images and scripts and carry no values in the HTML.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- **2022 national SAIDI.** Customers averaged "approximately five and one-half hours" of
+  interruptions, "almost two hours less than in 2021". The fall is attributed to fewer major
+  events.
+- **Without major events.** "Since 2013, the average duration of electricity interruptions
+  each year has remained consistently around two hours after excluding major events."
+- **A stated US average.** States are compared against "the U.S. average (5.6 hours of
+  outages and 1.4 outages per customer)". The article does not say whether that average is
+  2022's or a multi-year one. It sits beside "about five and one-half" without
+  reconciliation.
+- **Definitions.** SAIDI is total hours of non-momentary interruption for an average customer
+  in a year; SAIFI is their number. Major events include weather, vegetation interference and
+  utility practices.
+- **State spread, 2022.** Most interrupted: New Hampshire 10.3 h to Florida 19.1 h (Florida,
+  West Virginia, Maine, Vermont, New Hampshire). Least: District of Columbia 34 min to Iowa
+  85 min. Alaska had the most interruptions per customer, at 3.5.
+- **Causes, as stated.** Frequency is "associated more with non-major events"; falling
+  branches under ice and snow load are common in heavily forested states.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+Yearly values other than 2022's. 2021's is only implied, at about 7.5 h. Which utilities
+report, and how complete the reporting is. Whether all reporters apply IEEE 1366
+major-event-day rules. Distribution versus transmission causes.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+The charts and their downloadable data, the linked Annual Electric Power Industry Report, and
+the linked NOAA billion-dollar disasters source.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+The artifact is the snapshot's gzip-compressed HTML: 15,511 bytes, decompressing to 69,703.
+Decompress it before reading; the hash is of the compressed bytes. The "5.6 hours" and "five
+and one-half hours" figures are not reconciled in the text.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A US federal government work, generally in the public domain. EIA's Copyright & Reuse page
+governs.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+The snapshot is fixed. EIA revises its annual data and publishes later years; this entry
+holds only the 2022 summary.
