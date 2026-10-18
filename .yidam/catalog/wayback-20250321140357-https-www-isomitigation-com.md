@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250321140357/https://www.isomitigation.com/siteassets/downloads/guide-determinerequiredfireflow.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 48033bbe07a4dc4c63f261377901cb832f5a88a10a5546052779d097d13d5677
+    bytes: 471238
+    media_type: application/pdf
+    retrieved: 2026-10-18
+    from: 0
 ---
 
 # wayback:20250321140357/https://www.isomitigation.com/siteassets/downloads/guide-determinerequiredfireflow.pdf
