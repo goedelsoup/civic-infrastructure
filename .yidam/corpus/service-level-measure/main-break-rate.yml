@@ -1,22 +1,44 @@
 class: service-level-measure
 label: Water Main Break Rate
 description: |
-  The number of main breaks per unit length of main per year, the standard integrity measure
-  of a water distribution system [inference]. US practice usually reports it per 100 miles
-  per year; international practice per 100 km per year, so a stated rate must carry its unit
-  [inference]. Few utilities set a replacement trigger on it. In a 2018 survey only 28% of
-  respondents held a target break rate, and those averaged 11 breaks/(100 mi·yr)
-  ([Folkman 2018](../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md)) [verified].
+  The number of main failures per unit length of main per year, the standard integrity
+  measure of a water distribution system [inference]. There is no single definition. Two
+  reporting systems held here count different things and use different units:
+  - **Folkman 2018 (US and Canada).** Failures of water supply mains, per 100 miles per
+    year. Pipe under 3 in, and failures from construction damage or service-line tapping,
+    are excluded as "not indicative of pipe degradation". The rate is pooled: total
+    failures over total length
+    ([Folkman 2018](../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md))
+    [verified].
+  - **Australia's national indicator A8.** "Breaks, bursts, and leaks in all distribution
+    system mains", potable and non-potable, per 100 km. Headworks and transfer mains are
+    excluded. The national figure is a median of utility rates
+    ([BOM NPR 2013–14](../../catalog/wayback-20220330154439-http-www-bom-gov-au-water-npr-docs.md))
+    [verified].
 
-  Main breaks are failures of distribution and transmission mains, so the rate measures the drinking-water distribution network [inference].
+  So a stated rate must carry its unit, its scope (which mains, whether leaks count) and its
+  aggregation (pooled or median). Two figures that differ on any of these are not
+  comparable as they stand [inference]. Beyond Folkman's exclusions, what counts as a break
+  is each utility's own [inference].
+
+  Few utilities set a replacement trigger on it. In the 2018 survey only 28% of respondents
+  held a target break rate, and those averaged 11 breaks/(100 mi·yr) (Folkman 2018)
+  [verified].
+
+  Main breaks are failures of distribution and transmission mains, so the rate measures the
+  drinking-water distribution network [inference]. A8's exclusion of transfer mains, and its
+  inclusion of non-potable mains, show that the boundary of that network is itself a
+  definitional choice [inference].
 properties:
-  unit: breaks per 100 miles of main per year
-  definition: Count of main breaks repaired in a year divided by system main length in hundreds of miles; service-line and hydrant failures excluded [inference].
+  unit: "breaks per 100 miles of main per year in US reporting (Folkman 2018); per 100 km of main per year in Australia's national reporting (BOM A8) [verified]"
+  definition: "Count of main failures in a year divided by main length. In Folkman 2018: supply mains, pipe 3 in and over, excluding construction-damage and service-tapping failures, pooled across utilities. In BOM A8: breaks, bursts and leaks on all distribution mains, excluding headworks and transfer mains [verified]. No common definition across reporting systems is held [inference]."
 links:
   - target: ../service-network/water-distribution.yml
     relationship: measures
     claim_tag: inference
   - target: ../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md
+    relationship: cites
+  - target: ../../catalog/wayback-20220330154439-http-www-bom-gov-au-water-npr-docs.md
     relationship: cites
   - target: ../service-level-measure.ont.yml
     relationship: instance-of
