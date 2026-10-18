@@ -2,16 +2,26 @@ class: service-network
 label: Street Right-of-Way Network
 description: |
   The public street network as built infrastructure: pavement structure, intersections and
-  their geometric elements, and the devices installed in them [inference]. By the ontology decision this corpus holds
-  what those elements cost, how they wear and how they fail; how traffic behaves on them is
-  traffic-design's.
+  their geometric elements, and the devices installed in them [inference]. By the ontology
+  decision this corpus holds what those elements cost, how they wear and how they fail; how
+  traffic behaves on them is traffic-design's.
+
+  In US federal practice the network is classified by function into a hierarchy. Arterials
+  provide mostly mobility, Locals mostly land access, and Collectors strike a balance.
+  Federal legislation uses the class to decide eligibility for Federal-aid funding
+  ([FHWA 2013](../../catalog/wayback-20170224125219-https-www-fhwa-dot-gov-planning.md))
+  [verified]. Functional "Local" is not jurisdiction. Local Roads are often, but not always,
+  owned by a local government [verified]. Because funding eligibility follows the class,
+  who pays to renew a street segment depends on its class as well as its owner [inference].
 properties:
   service: street-right-of-way
-  topology: Grid or hierarchical network of links and intersections [inference].
+  topology: "A functional hierarchy: Interstate; other freeways and expressways; other principal arterial; minor arterial; major and minor collector; local, each in urban and rural forms. By FHWA's guideline ranges, Locals are about 63–75% of system mileage and Interstates 1–3%, while Interstates carry the greatest share of travel (FHWA 2013, Tables 3-5 and 3-6) [verified]. Whether a given city's streets form a grid or a branching pattern is a matter of its plan, not of the classification [inference]."
   capacity_basis: Structural capacity in cumulative ESALs per pavement section; traffic capacity is out of scope here [inference].
 links:
   - target: ../load-condition/traffic-loading-esal.yml
     relationship: serves-under
     claim_tag: inference
+  - target: ../../catalog/wayback-20170224125219-https-www-fhwa-dot-gov-planning.md
+    relationship: cites
   - target: ../service-network.ont.yml
     relationship: instance-of
