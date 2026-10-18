@@ -1,20 +1,29 @@
 class: standard
 label: ISO Guide for Determination of Needed Fire Flow
 description: |
-  The Insurance Services Office's method for the fire flow a building or area needs, from
-  construction class, occupancy, exposure and communication factors, expressed as a flow
-  sustained for a duration [inference]. It enters water-distribution design because needed
-  fire flow, not domestic demand, often sets the minimum diameter of residential mains
-  [inference]. The edition current at genesis is [open].
+  The Insurance Services Office's method for estimating the water a building needs for
+  municipal fire protection. For a non-sprinklered building, NFF = C · O · [1 + (X + P)] in
+  gpm. Here C = 18·F·√A: F runs from 1.5 for frame to 0.6 for fire-resistive construction,
+  and A is the effective area in square feet. O is an occupancy factor from 0.75 to 1.25, and
+  (X + P), capped at 0.60, covers exposure to and communication with adjacent buildings. NFF
+  is bounded at 500–12,000 gpm. One- and two-family dwellings of up to two storeys instead
+  take a fixed 500–1,500 gpm for one hour, set by the distance to the nearest building
+  ([ISO 06-2014](../../catalog/wayback-20250321140357-https-www-isomitigation-com.md)) [verified]. ISO uses NFF to grade a community's water
+  supply for its Public Protection Classification, comparing need with measured flow at
+  selected sites [verified]. NFF is an insurance grading measure. That it often sets the
+  minimum diameter of residential mains, through utility or fire-code adoption, is
+  [inference], since no utility or fire-code criterion is held.
 
   ISO (the Insurance Services Office) grades US communities' fire protection, so the guide is issued in and applies to the United States [inference].
 properties:
   issuer: Insurance Services Office (ISO)
-  edition: "[open] edition unconfirmed"
+  edition: "06-2014 (served unchanged by ISO 2020–2025); any later edition unconfirmed"
   scope: Needed fire flow for a building or area, as a flow rate sustained for a duration, used in community fire-protection grading.
 links:
   - target: ../jurisdiction/united-states.yml
     relationship: issued-in
     claim_tag: inference
+  - target: ../../catalog/wayback-20250321140357-https-www-isomitigation-com.md
+    relationship: cites
   - target: ../standard.ont.yml
     relationship: instance-of

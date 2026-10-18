@@ -3,18 +3,25 @@ label: Fire-Flow Demand on a Distribution Main
 description: |
   The flow a distribution main must deliver to hydrants during a fire, on top of maximum-day
   domestic demand, while holding a minimum residual pressure — commonly 20 psi in US practice
-  [inference]. It is the load that sizes many residential mains, because it exceeds peak-hour
-  domestic demand by a wide margin on small mains [inference]. Domestic demand belongs to
-  land-use-activity; the fire-flow requirement is a protection standard and is owned here.
+  [inference]. ISO's guide states 20 psi only for its sprinklered minima, and the general
+  residual and duration rules sit in its rating schedule, which is not held
+  ([ISO 06-2014](../../catalog/wayback-20250321140357-https-www-isomitigation-com.md)) [verified]. In a single-family area the needed flow is
+  500–1,500 gpm for one hour, depending on house spacing. For other buildings it is 500–12,000
+  gpm by construction, area, occupancy and exposure [verified]. It is the load that sizes many
+  residential mains, because it exceeds peak-hour domestic demand by a wide margin on small
+  mains [inference]. Domestic demand belongs to land-use-activity; the fire-flow requirement is
+  a protection standard and is owned here.
 
   The ISO needed-fire-flow method is what sets the flow and duration a main must deliver, so it defines this load [inference].
 properties:
   load_kind: water-demand
-  magnitude: "[open] Set per building or area by the needed-fire-flow method; no representative figure is held here yet."
+  magnitude: "500–1,500 gpm for 1 h at 1- and 2-family dwellings of up to 2 storeys (by spacing: >30 ft 500; 21–30 ft 750; 11–20 ft 1,000; 0–10 ft 1,500); 500–12,000 gpm for other buildings [verified]"
   owned_by: civic-infrastructure (fire-flow requirement); land-use-activity (the domestic demand it is added to)
 links:
   - target: ../standard/iso-needed-fire-flow-guide.yml
     relationship: defined-by
     claim_tag: inference
+  - target: ../../catalog/wayback-20250321140357-https-www-isomitigation-com.md
+    relationship: cites
   - target: ../load-condition.ont.yml
     relationship: instance-of
