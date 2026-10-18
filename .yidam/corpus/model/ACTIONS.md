@@ -1,5 +1,6 @@
 # Model — actions
 
 - `yidam query 'model -applies-to-> asset'`
-- Calculator `hydraulic-capacity-check` (declared, not built) — reads `parameters`
-- Fill `parameters` values from catalogued sources; a parameter with no source stays `[open]`
+- `yidam query 'parameter -parameter-of-> model'` — each model's published values
+- Calculator `hydraulic-capacity-check` (declared, not built) — reads the models' `parameter` nodes
+- Add a `parameter` node for each value a catalogued source states; a value with no source stays `[open]`

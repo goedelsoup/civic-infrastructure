@@ -1,0 +1,25 @@
+class: parameter
+label: "AASHTO 1993 flexible equation reference terminal serviceability (psi_terminal_ref)"
+description: |
+  The second constant of the serviceability normaliser ΔPSI / (4.2 − 1.5) in the [AASHTO 1993 flexible pavement design
+  equation](../model/aashto-1993-flexible-structural-number.yml):
+  1.5. [verified]
+  That it is a reference terminal serviceability, the pt at which the normalised loss is 1, is
+  [inference] from Eq. 3.1's (4.2 − pt)/(4.2 − 1.5). The source does not name it.
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)
+  Eq. C.2 (= Eq. 3.8); Eq. 3.1 for the Road Test form.
+properties:
+  symbol: "psi_terminal_ref"
+  value: 1.5
+  unit: "dimensionless"
+  distribution: point
+  basis: standard
+  valid_over: "the 1993 flexible equation as written, with W18 in 18-kip ESALs, SN in its inch-based units and M_R in psi; the Road Test's one climate, one subgrade and limited materials bound it"
+  standing: verified
+links:
+  - target: ../model/aashto-1993-flexible-structural-number.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

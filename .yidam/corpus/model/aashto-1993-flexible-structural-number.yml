@@ -19,35 +19,6 @@ properties:
     S_0 the overall standard deviation; ΔPSI the allowed loss of serviceability; M_R the
     subgrade resilient modulus in psi. SN = a1·D1 + a2·D2·m2 + a3·D3·m3, summing layer
     coefficient × thickness (in) × drainage coefficient over surface, base and subbase.
-  parameters:
-    - name: overall standard deviation, flexible
-      symbol: S_0
-      unit: dimensionless
-      value: 0.45
-      valid_over: "flexible pavements; typically 0.35–0.50, with 0.45 the commonly used design value"
-      claim_tag: verified
-      source: wayback-20080922204929-http-www-fhwa-dot-gov-engineering
-    - name: layer coefficient, asphalt concrete surface (AASHO Road Test)
-      symbol: a1
-      unit: per inch
-      value: 0.44
-      valid_over: the asphalt surface material of the AASHO Road Test flexible sections; other mixes need their own value
-      claim_tag: verified
-      source: wayback-20080922204929-http-www-fhwa-dot-gov-engineering
-    - name: layer coefficient, granular base (AASHO Road Test)
-      symbol: a2
-      unit: per inch
-      value: 0.14
-      valid_over: the granular base of the AASHO Road Test flexible sections; otherwise from correlation with base resilient modulus
-      claim_tag: verified
-      source: wayback-20080922204929-http-www-fhwa-dot-gov-engineering
-    - name: layer coefficient, granular subbase (AASHO Road Test)
-      symbol: a3
-      unit: per inch
-      value: 0.11
-      valid_over: the granular subbase of the AASHO Road Test flexible sections; otherwise from correlation with subbase resilient modulus
-      claim_tag: verified
-      source: wayback-20080922204929-http-www-fhwa-dot-gov-engineering
   claim_tag: inference
 links:
   - target: ../failure-mode/flexible-pavement-serviceability-loss.yml

@@ -1,0 +1,20 @@
+class: parameter
+label: "Shamir–Howard break-rate growth coefficient A"
+description: |
+  The break-rate growth coefficient A of the [Shamir–Howard exponential break-rate
+  model](../model/shamir-howard-exponential-break-model.yml). It is fit per utility, material,
+  diameter class and soil, and no published value is held here. [open]
+  No source is catalogued for it, so its unit is unstated; the formulation's t in years makes
+  it per year [inference].
+properties:
+  symbol: "A"
+  unit: "unstated"
+  distribution: point
+  basis: fitted
+  valid_over: "fit per utility, material, diameter class and soil"
+  standing: open
+links:
+  - target: ../model/shamir-howard-exponential-break-model.yml
+    relationship: parameter-of
+  - target: ../parameter.ont.yml
+    relationship: instance-of

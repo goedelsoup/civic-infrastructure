@@ -1,0 +1,26 @@
+class: parameter
+label: "AASHTO 1993 flexible equation reference initial serviceability (psi_initial_ref)"
+description: |
+  The first constant of the serviceability normaliser ΔPSI / (4.2 − 1.5) in the [AASHTO 1993 flexible pavement design
+  equation](../model/aashto-1993-flexible-structural-number.yml):
+  4.2. [verified]
+  That it is an initial serviceability is [inference]: Eq. 3.1 writes the term
+  (4.2 − pt)/(4.2 − 1.5) with pt the terminal serviceability, and the 1986 form replaces
+  4.2 − pt with ΔPSI. The source does not name it.
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)
+  Eq. C.2 (= Eq. 3.8); Eq. 3.1 for the Road Test form.
+properties:
+  symbol: "psi_initial_ref"
+  value: 4.2
+  unit: "dimensionless"
+  distribution: point
+  basis: standard
+  valid_over: "the 1993 flexible equation as written, with W18 in 18-kip ESALs, SN in its inch-based units and M_R in psi; the Road Test's one climate, one subgrade and limited materials bound it"
+  standing: verified
+links:
+  - target: ../model/aashto-1993-flexible-structural-number.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

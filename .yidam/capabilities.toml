@@ -19,13 +19,13 @@ reads  = [".yidam/corpus/asset/**", ".yidam/corpus/lifecycle-cost/**"]
 writes = [".yidam/computed/**"]
 verb   = "compute"
 
-# Computes Manning gravity-pipe capacity and rational-method peak runoff from model nodes'
-# structured parameters, using the hydrology domain's manning_velocity and rational_product.
+# Computes Manning gravity-pipe capacity and rational-method peak runoff from the parameter
+# nodes of the models, using the hydrology domain's manning_velocity and rational_product.
 # Returns the derived capacities per model and parameter set, as a check that a model's
 # stated parameter ranges give consistent outputs — evidence about the model nodes, never
 # about a city.
 [capability.hydraulic-capacity-check]
 kind   = "calculator"
-reads  = [".yidam/corpus/model/**", ".yidam/corpus/load-condition/**"]
+reads  = [".yidam/corpus/model/**", ".yidam/corpus/parameter/**", ".yidam/corpus/load-condition/**"]
 writes = [".yidam/computed/**"]
 verb   = "compute"

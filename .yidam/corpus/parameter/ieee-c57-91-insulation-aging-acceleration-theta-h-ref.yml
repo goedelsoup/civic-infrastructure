@@ -1,0 +1,24 @@
+class: parameter
+label: "IEEE C57.91 reference hottest-spot temperature θ_H,ref"
+description: |
+  The reference hottest-spot temperature of the [IEEE C57.91 insulation aging acceleration
+  model](../model/ieee-c57-91-insulation-aging-acceleration.yml), at which F_AA = 1: 110 °C. [verified]
+  It is not printed as such; it follows by arithmetic from the 383 of Eq. 6, since
+  15000/383 − 15000/(θ_H + 273) is zero at θ_H = 110.
+  Source: [Dong, Nassif and Li 2019](../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md)
+  Eq. 6, restating C57.91-2011.
+properties:
+  symbol: "θ_H,ref"
+  value: 110
+  unit: "°C"
+  distribution: point
+  basis: derived
+  valid_over: "the temperature at which F_AA = 1 in C57.91-2011 as restated; the insulation system it is defined for (65 °C-rise, thermally upgraded paper) is recalled, not stated by the source"
+  standing: verified
+links:
+  - target: ../model/ieee-c57-91-insulation-aging-acceleration.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

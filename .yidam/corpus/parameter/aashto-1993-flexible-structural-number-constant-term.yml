@@ -1,0 +1,25 @@
+class: parameter
+label: "AASHTO 1993 flexible equation constant term (constant_term)"
+description: |
+  The constant term of the [AASHTO 1993 flexible pavement design
+  equation](../model/aashto-1993-flexible-structural-number.yml), added after the log10(SN + 1)
+  term: −0.20. [verified]
+  It is a constant of the 1961 AASHO Road Test equation (Eq. 3.1), "derived from the data
+  measured at the AASHO Road Test", and carried unchanged into the 1986 and 1993 forms. [verified]
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)
+  Eq. C.2 (= Eq. 3.8); Eq. 3.1 for the Road Test form.
+properties:
+  symbol: "constant_term"
+  value: -0.2
+  unit: "dimensionless"
+  distribution: point
+  basis: fitted
+  valid_over: "the 1993 flexible equation as written, with W18 in 18-kip ESALs, SN in its inch-based units and M_R in psi; the Road Test's one climate, one subgrade and limited materials bound it"
+  standing: verified
+links:
+  - target: ../model/aashto-1993-flexible-structural-number.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

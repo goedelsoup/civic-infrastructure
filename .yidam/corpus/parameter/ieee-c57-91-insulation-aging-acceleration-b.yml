@@ -1,0 +1,25 @@
+class: parameter
+label: "IEEE C57.91 aging rate constant B"
+description: |
+  The aging rate constant B of the [IEEE C57.91 insulation aging acceleration
+  model](../model/ieee-c57-91-insulation-aging-acceleration.yml): 15000, appearing twice in
+  F_AA = exp(15000/383 − 15000/(θ_H + 273)). [verified]
+  Source: [Dong, Nassif and Li 2019](../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md)
+  Eq. 6, restating C57.91-2011.
+  The source prints 15000 with no unit. That it is in kelvin follows from its division by
+  θ_H + 273 [inference].
+properties:
+  symbol: "B"
+  value: 15000
+  unit: "unstated"
+  distribution: point
+  basis: standard
+  valid_over: "mineral-oil-immersed transformer cellulose insulation, C57.91-2011"
+  standing: verified
+links:
+  - target: ../model/ieee-c57-91-insulation-aging-acceleration.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

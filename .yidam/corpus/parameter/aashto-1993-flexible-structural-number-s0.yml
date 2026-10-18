@@ -1,0 +1,25 @@
+class: parameter
+label: "AASHTO 1993 flexible overall standard deviation S_0"
+description: |
+  The overall standard deviation S_0 of the [AASHTO 1993 flexible pavement design
+  equation](../model/aashto-1993-flexible-structural-number.yml), for flexible pavements: typically
+  0.35 to 0.50, with 0.45 commonly used for design. [verified]
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)
+  Appendix C, §C.2, on reliability; the same 0.45 is the baseline of Table 3-5.
+properties:
+  symbol: "S_0"
+  value: 0.45
+  lower: 0.35
+  upper: 0.5
+  unit: "dimensionless"
+  distribution: observed-range
+  basis: standard
+  valid_over: "flexible pavements"
+  standing: verified
+links:
+  - target: ../model/aashto-1993-flexible-structural-number.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

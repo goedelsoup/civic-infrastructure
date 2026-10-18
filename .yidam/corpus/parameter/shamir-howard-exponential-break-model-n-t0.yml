@@ -1,0 +1,20 @@
+class: parameter
+label: "Shamir–Howard base-year break rate N(t0)"
+description: |
+  The base-year break rate N(t0) of the [Shamir–Howard exponential break-rate
+  model](../model/shamir-howard-exponential-break-model.yml). It is fit to the segment or
+  cohort under study, and no published value is held here. [open]
+  No source is catalogued for it, so its unit is unstated. The formulation gives breaks per
+  unit length per year; the length unit is the fitting utility's [inference].
+properties:
+  symbol: "N(t0)"
+  unit: "unstated"
+  distribution: point
+  basis: fitted
+  valid_over: "the segment or cohort the fit was made on"
+  standing: open
+links:
+  - target: ../model/shamir-howard-exponential-break-model.yml
+    relationship: parameter-of
+  - target: ../parameter.ont.yml
+    relationship: instance-of
