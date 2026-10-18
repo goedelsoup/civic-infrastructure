@@ -23,7 +23,7 @@ Sorted by: kind, then alphabetically.
 | [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 4 | 1v / 4i / 2o | 0v / 3i / 0o | 29 |
 | [ductile-iron-water-main.yml](asset/ductile-iron-water-main.yml) | asset | Ductile-Iron Water Main | 4 | 1v / 4i / 2o | 0v / 3i / 0o | 28 |
 | [flexible-asphalt-pavement.yml](asset/flexible-asphalt-pavement.yml) | asset | Flexible Asphalt Pavement | 5 | 1v / 4i / 2o | 0v / 3i / 0o | 27 |
-| [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 2 | 0v / 1i / 5o | 0v / 1i / 0o | 23 |
+| [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 3 | 6v / 4i / 3o | 0v / 1i / 0o | 32 |
 | [pole-mounted-distribution-transformer.yml](asset/pole-mounted-distribution-transformer.yml) | asset | Pole-Mounted Distribution Transformer | 4 | 0v / 5i / 2o | 0v / 3i / 0o | 25 |
 | [flexible-pavement-serviceability-loss.yml](failure-mode/flexible-pavement-serviceability-loss.yml) | failure-mode | Flexible Pavement Serviceability Loss | 4 | 1v / 5i / 1o | 0v / 2i / 0o | 36 |
 | [transformer-insulation-thermal-aging.yml](failure-mode/transformer-insulation-thermal-aging.yml) | failure-mode | Transformer Insulation Thermal Aging | 4 | 2v / 4i / 1o | 0v / 2i / 0o | 36 |
