@@ -1,0 +1,72 @@
+class: parameter
+label: Parameter
+foundational_type:
+  ontology: bfo
+  type: generically-dependent-continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One published value of one model's parameter: a point value, a range or a distribution,
+  with its unit as the source states it and the standing of the sentence that states it. The
+  shape is shared with the sibling corpora behind city-engine, so that one engine-pack
+  generator can read them all (decision `parameter-class`). The model's `formulation` is the
+  prose of record; a parameter node that disagrees with it is the node's defect.
+edge_policy: characteristic
+properties:
+  - name: symbol
+    type: string
+    required: true
+    retrievable: true
+    description: As the formulation writes it (`S_0`, `θ_H,ref`); a short snake_case name when the source has no symbol.
+  - name: parameter_set
+    type: string
+    required: false
+    retrievable: true
+    description: Which published set of values this belongs to, when a model has more than one. Values in one set are used together.
+  - name: value
+    type: number
+    required: false
+    description: The point value, or the mean when the distribution is normal or uniform.
+  - name: lower
+    type: number
+    required: false
+    description: Low end of a uniform draw, a swept range, or a range observed across sites.
+  - name: upper
+    type: number
+    required: false
+    description: High end of the same range.
+  - name: spread
+    type: number
+    required: false
+    description: Standard deviation, when the distribution is normal.
+  - name: unit
+    type: string
+    required: true
+    retrievable: true
+    description: The unit as the source states it, never converted; `dimensionless`, or `unstated` where the source gives none.
+  - name: distribution
+    type: string
+    values: [point, normal, uniform, swept, observed-range]
+    required: true
+    description: How the value is given.
+  - name: basis
+    type: string
+    values: [fitted, chosen, standard, derived]
+    required: true
+    description: Where the value comes from — fitted to data, chosen by an author, set by a standard, or derived from other values.
+  - name: valid_over
+    type: text
+    required: false
+    description: The conditions the value holds for — material, cooling class, the data it was fitted on. Added in this corpus beyond the family's core.
+  - name: standing
+    type: claim
+    required: false
+    description: The value's standing, as its source sentence is tagged.
+edges:
+  - relationship: parameter-of
+    target: model
+    direction: out
+    description: The model this is a parameter of. Every parameter node has one.
+  - relationship: estimated-by
+    target: finding
+    direction: out
+    description: A finding in this corpus that fitted or tested the value.

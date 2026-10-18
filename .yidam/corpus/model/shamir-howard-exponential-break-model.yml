@@ -14,21 +14,6 @@ properties:
     year) in year t, t0 the base year (installation or first observation), and A the
     break-rate growth coefficient (per year). Replacement is economic when the present value
     of expected future repair costs exceeds the present value of replacement.
-  parameters:
-    - name: break-rate growth coefficient
-      symbol: A
-      unit: per year
-      value: null
-      valid_over: fit per utility, material, diameter class and soil
-      claim_tag: open
-      source: null
-    - name: base-year break rate
-      symbol: N(t0)
-      unit: breaks per 1000 ft per year
-      value: null
-      valid_over: the segment or cohort the fit was made on
-      claim_tag: open
-      source: null
   claim_tag: inference
 links:
   - target: ../failure-mode/water-main-break.yml

@@ -1,0 +1,23 @@
+class: parameter
+label: "AASHTO 1993 layer coefficient a3, granular subbase (AASHO Road Test)"
+description: |
+  The structural layer coefficient a3 of the granular subbase in the [AASHTO 1993 flexible
+  pavement design equation](../model/aashto-1993-flexible-structural-number.yml), as determined
+  for the materials of most AASHO Road Test flexible sections: a3 = 0.11. [verified]
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)
+  §3.5, the text after Eq. 3.2.
+properties:
+  symbol: "a3"
+  value: 0.11
+  unit: "per inch"
+  distribution: point
+  basis: fitted
+  valid_over: "the granular subbase of the AASHO Road Test flexible sections; otherwise from correlation with subbase resilient modulus"
+  standing: verified
+links:
+  - target: ../model/aashto-1993-flexible-structural-number.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

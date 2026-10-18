@@ -1,0 +1,25 @@
+class: parameter
+label: "IEEE C57.91 normal insulation life L_normal"
+description: |
+  The normal insulation life of the [IEEE C57.91 insulation aging acceleration
+  model](../model/ieee-c57-91-insulation-aging-acceleration.yml): 7500 days (20.55 years), at
+  constant 30 °C ambient and continuous rated load. [inference]
+  The source prints the figure but cites it to Godina et al. 2015, not to C57.91, so its
+  attribution to the standard is inferred.
+  Source: [Dong, Nassif and Li 2019](../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md)
+  §VI.D, under Eq. 15.
+properties:
+  symbol: "L_normal"
+  value: 7500
+  unit: "days"
+  distribution: point
+  basis: standard
+  valid_over: "constant 30 °C ambient, continuous rated load; cited by the source to a secondary paper, not to C57.91"
+  standing: inference
+links:
+  - target: ../model/ieee-c57-91-insulation-aging-acceleration.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

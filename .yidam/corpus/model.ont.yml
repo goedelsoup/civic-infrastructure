@@ -6,8 +6,9 @@ foundational_type:
   iri: http://purl.obolibrary.org/obo/BFO_0000031
 description: |
   An analytical model that relates an asset type's load, age or condition to its performance,
-  deterioration or failure, held as a prose formulation beside structured parameters an engine
-  can read.
+  deterioration or failure, held as a prose formulation. Its published values are `parameter`
+  nodes that point at it by `parameter-of` (decision `parameter-class`); the formulation stays
+  the prose of record.
 properties:
   - name: model_type
     type: string
@@ -18,13 +19,6 @@ properties:
     type: text
     prose: true
     description: The model's equations and assumptions, in prose.
-  - name: parameters
-    description: |
-      Structured parameters, for an engine to read. A list of maps, each with `name`, `symbol`,
-      `unit`, `value` (a point value) or `distribution` (a map with `family` and its
-      parameters), `valid_over` (the conditions the value holds for — material, age,
-      diameter range), `claim_tag` and `source` (a catalog stem). Untyped: the CLI has no
-      structured type, so its shape is held here and is not yet checked.
   - name: claim_tag
     type: claim
     description: The evidence standing of the model as applied here.

@@ -1,0 +1,23 @@
+class: parameter
+label: "IEEE C57.91 hottest-spot rise exponent m, ONAN"
+description: |
+  The hottest-spot rise exponent m of the [IEEE C57.91 insulation aging acceleration
+  model](../model/ieee-c57-91-insulation-aging-acceleration.yml) for oil-natural, air-natural
+  (ONAN) cooling: m = 0.8. [verified]
+  Source: [Dong, Nassif and Li 2019](../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md)
+  Section II, the definitions under the ultimate hottest-spot rise equation.
+properties:
+  symbol: "m"
+  value: 0.8
+  unit: "dimensionless"
+  distribution: point
+  basis: standard
+  valid_over: "oil-natural air-natural (ONAN) cooling"
+  standing: verified
+links:
+  - target: ../model/ieee-c57-91-insulation-aging-acceleration.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
