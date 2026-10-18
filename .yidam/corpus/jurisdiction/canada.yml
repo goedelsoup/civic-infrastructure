@@ -1,0 +1,20 @@
+class: jurisdiction
+label: Canada
+description: |
+  Canada as a national jurisdiction. In this corpus it enters through cross-border surveys,
+  in particular Canadian utilities among the respondents to the 2018 Utah State University
+  main break survey
+  ([Folkman 2018](../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md))
+  [verified]. Water and road infrastructure is owned and run mostly by provinces and
+  municipalities, so national figures are rarer than in the US and costs measured here will
+  mostly sit at provincial or municipal level [inference]. Costs are in CAD with their own
+  price-year; by the ontology decision, nothing here converts them.
+properties:
+  level: national
+  country: CA
+  currency: CAD
+links:
+  - target: ../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

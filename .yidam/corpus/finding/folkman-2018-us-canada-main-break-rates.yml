@@ -44,6 +44,10 @@ links:
     relationship: observed-in
     claim_tag: verified
     source: wayback-20220209115717-https-swefcapps-unm-edu-britool
+  - target: ../jurisdiction/canada.yml
+    relationship: observed-in
+    claim_tag: verified
+    source: wayback-20220209115717-https-swefcapps-unm-edu-britool
   - target: ../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md
     relationship: cites
   - target: ../finding.ont.yml
