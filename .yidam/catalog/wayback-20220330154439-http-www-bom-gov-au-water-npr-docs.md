@@ -13,6 +13,11 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-10-18
     from: 0
+  - sha256: 560ed92eb83c10a65191a3e4c19b4946b86f90c654678e53d1640dd7bf554a14
+    bytes: 1418223
+    media_type: application/pdf
+    retrieved: 2026-10-18
+    from: 0
 ---
 
 # wayback:20220330154439/http://www.bom.gov.au/water/npr/docs/2013-14/Chapter-7-Asset.pdf
