@@ -1,7 +1,7 @@
 ---
 name: EIA Today in Energy (2024-01-25) — US customers averaged 5.5 hours of power interruptions in 2022
 description: EIA in-brief analysis of 2022 Form 861 reliability data — national average SAIDI with and without major events, the 2013–2022 trend, and state extremes.
-type: article
+type: report
 obtained: true
 retrieved: 2026-10-18
 ttl_days: 3650

@@ -1,7 +1,7 @@
 ---
 name: EIA Today in Energy (2025-08-13) — Puerto Rico customers lose about 27 hours of power a year without hurricanes
 description: EIA in-brief analysis of 2021–2024 reliability data for Puerto Rico against the mainland US — SAIDI and SAIFI with and without major events.
-type: article
+type: report
 obtained: true
 retrieved: 2026-10-18
 ttl_days: 3650
