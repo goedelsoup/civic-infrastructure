@@ -16,6 +16,7 @@ Sorted by: type, then slug.
 -->
 | Entry | Type | Description | Obtained | Artifacts | Nodes | Elsewhere |
 |---|---|---|---|---|---|---|
+| [wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md](wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md) | report | FHWA/NHI reference manual (May 2006) restating the AASHTO 1972/1986/1993 pavement design equations, their Road Test basis and limits, and 1993 Guide design inputs; a public-domain secondary for the copyrighted AASHTO guide. | yes | 1 | 3 | 0 |
 | [wayback-20181024040113-https-www-epa-gov-sites-production.md](wayback-20181024040113-https-www-epa-gov-sites-production.md) | report | EPA's 2015 DWINSA (EPA 816-K-17-002, March 2018) — 20-year DWSRF-eligible capital need of US public water systems, January 2015 dollars, by project category and system size. | yes | 1 | 2 | 0 |
 | [wayback-20220209115717-https-swefcapps-unm-edu-britool.md](wayback-20220209115717-https-swefcapps-unm-edu-britool.md) | report | Utah State University Buried Structures Laboratory survey (March 2018) of 281 US and Canadian utilities' main breaks over a 12-month period mostly in 2016 — overall and per-material break rates, compared with the 2012 survey. | yes | 1 | 5 | 0 |
 | [wayback-20240125131051-https-www-eia-gov-todayinenergy.md](wayback-20240125131051-https-www-eia-gov-todayinenergy.md) | report | EIA in-brief analysis of 2022 Form 861 reliability data — national average SAIDI with and without major events, the 2013–2022 trend, and state extremes. | yes | 1 | 3 | 0 |
