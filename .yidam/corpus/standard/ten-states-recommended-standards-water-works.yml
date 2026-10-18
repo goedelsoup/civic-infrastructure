@@ -1,0 +1,35 @@
+class: standard
+label: Recommended Standards for Water Works (Ten States Standards)
+description: |
+  The design-review standards of the Great Lakes – Upper Mississippi River Board. Its members'
+  reviewing authorities apply them to plans for public water supplies: ten US states (Illinois,
+  Indiana, Iowa, Michigan, Minnesota, Missouri, New York, Ohio, Pennsylvania, Wisconsin) and
+  Ontario. For distribution they set the sizing criteria
+  ([Ten States 2022](../../catalog/wayback-20251016201720-https-files-dep-state-pa-us-water.md)) [verified]:
+  - every main is sized by hydraulic analysis to hold at least 20 psi at all points under all
+    conditions of flow;
+  - a main serving hydrants is at least 6 inches, and larger where needed to deliver the
+    required fire flow at that residual;
+  - a main without fire protection is at least 3 inches and carries no hydrants.
+
+  Fire-flow magnitudes are deferred to ISO or NFPA guidance [verified]. Statutory force varies
+  by member, and practice outside the eleven members is not established here [verified]. Its
+  issued-in edges point to the national nodes because no state or provincial node is held, so
+  they mean "in part of" the United States and Canada.
+properties:
+  issuer: Great Lakes – Upper Mississippi River Board of State and Provincial Public Health and Environmental Managers (Water Supply Committee)
+  edition: "2022 (thirteenth revision since 1953)"
+  scope: Design and plan-review criteria for public water supplies — source, treatment, pumping, storage and distribution — in the member states and Ontario.
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: issued-in
+    claim_tag: verified
+    source: wayback-20251016201720-https-files-dep-state-pa-us-water
+  - target: ../jurisdiction/canada.yml
+    relationship: issued-in
+    claim_tag: verified
+    source: wayback-20251016201720-https-files-dep-state-pa-us-water
+  - target: ../../catalog/wayback-20251016201720-https-files-dep-state-pa-us-water.md
+    relationship: cites
+  - target: ../standard.ont.yml
+    relationship: instance-of
