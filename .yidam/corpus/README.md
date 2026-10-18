@@ -29,8 +29,9 @@ Sorted by: kind, then alphabetically.
 | [transformer-insulation-thermal-aging.yml](failure-mode/transformer-insulation-thermal-aging.yml) | failure-mode | Transformer Insulation Thermal Aging | 3 | 0v / 5i / 1o | 0v / 2i / 0o | 30 |
 | [water-main-break.yml](failure-mode/water-main-break.yml) | failure-mode | Water Main Break | 2 | 1v / 5i / 2o | 0v / 1i / 0o | 37 |
 | [eia-861-us-average-interruption-duration.yml](finding/eia-861-us-average-interruption-duration.yml) | finding | US Average Customer Interruption Duration from EIA Form 861 | 5 | 9v / 2i / 2o | 2v / 0i / 0o | 46 |
-| [folkman-2018-us-canada-main-break-rates.yml](finding/folkman-2018-us-canada-main-break-rates.yml) | finding | US and Canada Water Main Break Rates, 2018 Survey (Folkman, Utah State University) | 5 | 10v / 1i / 1o | 2v / 1i / 0o | 50 |
-| [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 1 | 0v / 1i / 0o | — | 15 |
+| [folkman-2018-us-canada-main-break-rates.yml](finding/folkman-2018-us-canada-main-break-rates.yml) | finding | US and Canada Water Main Break Rates, 2018 Survey (Folkman, Utah State University) | 6 | 10v / 1i / 1o | 3v / 1i / 0o | 54 |
+| [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 1v / 1i / 0o | — | 20 |
+| [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 1v / 1i / 0o | — | 22 |
 | [us-drinking-water-transmission-distribution-need-2015.yml](lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml) | lifecycle-cost | US Drinking-Water Transmission and Distribution Capital Need, 20-Year (2015 dollars) | 3 | 6v / 0i / 1o | 1v / 0i / 0o | 38 |
 | [distribution-transformer-peak-load.yml](load-condition/distribution-transformer-peak-load.yml) | load-condition | Peak Load on a Distribution Transformer | 2 | 0v / 3i / 1o | 0v / 1i / 0o | 20 |
 | [fire-flow-demand.yml](load-condition/fire-flow-demand.yml) | load-condition | Fire-Flow Demand on a Distribution Main | 2 | 0v / 3i / 1o | 0v / 1i / 0o | 20 |
