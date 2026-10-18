@@ -1,0 +1,8 @@
+[package]
+name = "noaa-pfds"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Connector stub: NOAA Atlas 14 Precipitation Frequency Data Server (Hydrometeorological Design Studies Center)."
+
+[dependencies]

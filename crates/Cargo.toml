@@ -1,0 +1,9 @@
+[workspace]
+resolver = "2"
+members = [
+    "eia-861",
+    "census-govfin",
+    "bls-ppi",
+    "noaa-pfds",
+    "ltpp-infopave",
+]

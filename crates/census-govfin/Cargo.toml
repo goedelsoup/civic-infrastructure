@@ -1,0 +1,8 @@
+[package]
+name = "census-govfin"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Connector stub: US Census Bureau, Annual Survey of State and Local Government Finances."
+
+[dependencies]

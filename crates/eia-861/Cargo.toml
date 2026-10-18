@@ -1,0 +1,8 @@
+[package]
+name = "eia-861"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Connector stub: US Energy Information Administration, Form 861 (Annual Electric Power Industry Report) reliability tables."
+
+[dependencies]

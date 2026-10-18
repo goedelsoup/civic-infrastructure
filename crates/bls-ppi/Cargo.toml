@@ -1,0 +1,8 @@
+[package]
+name = "bls-ppi"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Connector stub: US Bureau of Labor Statistics, Producer Price Index and construction input price series (BLS Public Data API)."
+
+[dependencies]

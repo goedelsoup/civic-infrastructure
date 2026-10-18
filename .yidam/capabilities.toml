@@ -1,0 +1,31 @@
+# Capabilities declared at bootstrap. None has a `run`: each is declared and not built, and
+# `yidam run` refuses it by name until it gains one.
+
+# Moves a lifecycle-cost figure from its price-year to a target price-year by the ratio of a
+# cited catalog index series (a BLS PPI or construction cost index) between the two years.
+# Returns the converted low and high amounts, naming the index series and both years.
+[capability.price-year-conversion]
+kind   = "calculator"
+reads  = [".yidam/corpus/lifecycle-cost/**", ".yidam/catalog/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# Discounts an asset type's lifecycle-cost lines over its design life to a present value and
+# an equivalent annual cost, using the finance domain's present_value. Returns both, per asset
+# type, jurisdiction and price-year; it refuses lines whose price-years differ.
+[capability.lifecycle-present-value]
+kind   = "calculator"
+reads  = [".yidam/corpus/asset/**", ".yidam/corpus/lifecycle-cost/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# Computes Manning gravity-pipe capacity and rational-method peak runoff from model nodes'
+# structured parameters, using the hydrology domain's manning_velocity and rational_product.
+# Returns the derived capacities per model and parameter set, as a check that a model's
+# stated parameter ranges give consistent outputs — evidence about the model nodes, never
+# about a city.
+[capability.hydraulic-capacity-check]
+kind   = "calculator"
+reads  = [".yidam/corpus/model/**", ".yidam/corpus/load-condition/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
