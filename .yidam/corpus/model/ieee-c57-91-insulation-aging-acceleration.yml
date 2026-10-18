@@ -1,0 +1,71 @@
+class: model
+label: IEEE C57.91 Insulation Aging Acceleration Model
+description: |
+  The thermal model of IEEE C57.91-2011 for mineral-oil-immersed transformers. It carries
+  hourly load and ambient temperature to winding hottest-spot temperature, and hottest-spot
+  temperature to a rate of insulation aging relative to a 110 °C reference. Summed over a
+  day, the rate gives the days of normal life consumed. It is restated, and applied to 25 kVA
+  ONAN residential units at a Canadian utility, by
+  [Dong et al. 2019](../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md) [verified]. It applies to pole-mounted units because
+  they are small ONAN mineral-oil transformers of the same kind [inference]. It predicts
+  insulation life consumed, not failure. Converting aging to a failure probability needs a
+  failure-rate source not held here [open].
+properties:
+  model_type: deterioration
+  formulation: |
+    θ_H = θ_A + Δθ_TO + Δθ_H, ambient plus top-oil rise plus hottest-spot rise. Each rise
+    approaches its ultimate value exponentially over the hour, with the oil and winding time
+    constants. The ultimate top-oil rise is Δθ_TO,R·[(K²R + 1)/(R + 1)]^n, and the ultimate
+    hottest-spot rise is Δθ_H,R·K^(2m). K is load per unit of rating, R the ratio of load loss
+    to no-load loss, and the ,R values the rated rises from the manufacturer.
+    F_AA = exp(B/383 − B/(θ_H + 273)), the aging acceleration factor (1 at θ_H = 110 °C).
+    F_EQA = mean of F_AA over 24 hours, the days of normal life consumed per day.
+    The 24-hour cycle is iterated from an initial top-oil rise until it is periodic.
+  parameters:
+    - name: reference hottest-spot temperature
+      symbol: θ_H,ref
+      unit: °C
+      value: 110
+      valid_over: "the temperature at which F_AA = 1 in C57.91-2011 as restated; the insulation system it is defined for (65 °C-rise, thermally upgraded paper) is recalled, not stated by the source"
+      claim_tag: verified
+      source: wayback-20260115191652-https-arxiv-org-pdf-1805-00630
+    - name: aging rate constant
+      symbol: B
+      unit: K
+      value: 15000
+      valid_over: mineral-oil-immersed transformer cellulose insulation, C57.91-2011
+      claim_tag: verified
+      source: wayback-20260115191652-https-arxiv-org-pdf-1805-00630
+    - name: top-oil rise exponent, ONAN
+      symbol: "n"
+      unit: dimensionless
+      value: 0.8
+      valid_over: oil-natural air-natural (ONAN) cooling
+      claim_tag: verified
+      source: wayback-20260115191652-https-arxiv-org-pdf-1805-00630
+    - name: hottest-spot rise exponent, ONAN
+      symbol: m
+      unit: dimensionless
+      value: 0.8
+      valid_over: oil-natural air-natural (ONAN) cooling
+      claim_tag: verified
+      source: wayback-20260115191652-https-arxiv-org-pdf-1805-00630
+    - name: normal insulation life
+      symbol: L_normal
+      unit: days
+      value: 7500
+      valid_over: constant 30 °C ambient, continuous rated load; cited by the source to a secondary paper, not to C57.91
+      claim_tag: inference
+      source: wayback-20260115191652-https-arxiv-org-pdf-1805-00630
+  claim_tag: inference
+links:
+  - target: ../failure-mode/transformer-insulation-thermal-aging.yml
+    relationship: describes
+    claim_tag: inference
+  - target: ../asset/pole-mounted-distribution-transformer.yml
+    relationship: applies-to
+    claim_tag: inference
+  - target: ../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
