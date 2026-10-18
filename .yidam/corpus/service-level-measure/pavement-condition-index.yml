@@ -1,18 +1,32 @@
 class: service-level-measure
 label: Pavement Condition Index (PCI)
 description: |
-  A 0–100 rating of pavement surface condition computed from the type, severity and extent
-  of observed distresses by deduct values, standardized in ASTM D6433 for roads and parking
-  lots [inference]. It is the condition scale most US municipal pavement management systems
-  report [inference].
+  A 0–100 index of a pavement's "structural integrity and operational condition", developed at
+  the US Army Construction Engineering Research Laboratory. It is computed from the type,
+  severity and quantity of distress found in a condition survey
+  ([Shahin & Walther 1990](../../catalog/wayback-20240507050149-https-apps-dtic-mil-sti-pdfs.md)) [verified]. Each distress density yields a
+  deduct value. The deducts are summed and corrected for multiple distresses, and
+  PCI = 100 − corrected deduct value. A section's PCI is the mean over its surveyed sample
+  units [verified]. The rating bands run from excellent (85–100) to failed (0–10). Planning
+  uses a Critical PCI, "usually between 55 and 70" and most often 55, below which deterioration
+  and preventive-maintenance cost rise sharply. Localized preventive maintenance is applied
+  only above it [verified].
+
+  By 1990 the PCI was mandated on US Air Force airfields, described in an FAA advisory
+  circular, and implemented through APWA at over 45 municipalities [verified]. Its later
+  standardisation as ASTM D6433 for roads and parking lots, and its status as the scale most
+  US municipal pavement management systems report, are [inference]: the source predates
+  both, and nothing later is catalogued.
 
   PCI rates the pavement surface of streets, so it measures the street right-of-way network [inference].
 properties:
-  unit: index, 0 (failed) to 100 (new)
-  definition: 100 minus the corrected sum of deduct values for each distress type, severity and density observed on a sample unit [inference].
+  unit: index, 0 (failed) to 100 (excellent)
+  definition: "PCI = 100 − CDV, where CDV is the sum of deduct values for each distress type and severity, read from type-specific curves at the observed density and corrected for the number of deducts above 5 (and never less than the largest single deduct); section PCI is the mean over random sample units, weighted where additional units were surveyed [verified]."
 links:
   - target: ../service-network/street-right-of-way.yml
     relationship: measures
     claim_tag: inference
+  - target: ../../catalog/wayback-20240507050149-https-apps-dtic-mil-sti-pdfs.md
+    relationship: cites
   - target: ../service-level-measure.ont.yml
     relationship: instance-of
