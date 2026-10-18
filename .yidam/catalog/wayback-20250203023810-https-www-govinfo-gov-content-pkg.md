@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250203023810/https://www.govinfo.gov/content/pkg/CFR-2023-title10-vol3/pdf/CFR-2023-title10-vol3-sec431-196.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 062aa1f0fb158e8f7bba8ceb8ba409c91f8057a1f0b993fc8e8aaa76048d5413
+    bytes: 209155
+    media_type: application/pdf
+    retrieved: 2026-10-18
+    from: 0
 ---
 
 # wayback:20250203023810/https://www.govinfo.gov/content/pkg/CFR-2023-title10-vol3/pdf/CFR-2023-title10-vol3-sec431-196.pdf
