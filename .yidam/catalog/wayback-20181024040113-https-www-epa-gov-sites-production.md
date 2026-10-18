@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20181024040113/https://www.epa.gov/sites/production/files/2018-10/documents/corrected_sixth_drinking_water_infrastructure_needs_survey_and_assessment.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: df704de99cd0990b20c2f75f9339f56ab96926b3df8613572a114066f2293f74
+    bytes: 2578266
+    media_type: application/pdf
+    retrieved: 2026-10-18
+    from: 0
 ---
 
 # wayback:20181024040113/https://www.epa.gov/sites/production/files/2018-10/documents/corrected_sixth_drinking_water_infrastructure_needs_survey_and_assessment.pdf
