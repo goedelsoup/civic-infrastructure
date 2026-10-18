@@ -1,31 +1,50 @@
 class: finding
 label: US and Canada Water Main Break Rates, 2018 Survey (Folkman, Utah State University)
 description: |
-  Steven Folkman's 2018 survey for the Utah State University Buried Structures Laboratory of
-  main break rates reported by US and Canadian utilities, a follow-up to the 2012 survey
-  [inference]. It is recalled as reporting an overall rate of about 14 breaks per 100 miles
-  per year, up from about 11 in 2012, with cast iron and asbestos cement among the materials
-  with the highest and most increased rates [inference]. Per-material figures are [open] until
-  the report is catalogued.
+  Steven Folkman's March 2018 survey for the Utah State University Buried Structures
+  Laboratory, a follow-up to its 2012 survey ([Folkman 2018](../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md))
+  [verified]. 281 US and Canadian utilities reported 23,803 main failures over a 12-month
+  period mostly in 2016, on 170,569 miles of main. That is an overall pooled rate of
+  14.0 breaks/(100 mi·yr), up 27% from 11 in 2012 [verified].
 
-  The survey's overall result is a value of the main break rate, so it also evidences that measure directly [inference].
+  By material, in breaks/(100 mi·yr): cast iron 34.8, asbestos cement 10.4, steel 7.6,
+  ductile iron 5.5, concrete steel cylinder 3.1, PVC 2.3. Cast iron and asbestos cement rose
+  by over 40% since 2012 and account for most of the overall increase [verified]. Soil
+  corrosivity dominates for iron. Across the report's seven corrosion-index categories, cast
+  iron runs from 4.93 to 57.20 and ductile iron from 0.57 to 7.69 [verified].
+
+  The 14.0 figure pools the US and Canada. The report separates them only in a chart, and a
+  US-only rate is [open]. The survey was supported by the Uni-Bell PVC Pipe Association.
+  Its between-material ranking is credible in direction, because the gaps are large and the
+  2012 survey agreed, but the sponsor has an interest in it [inference].
+
+  The overall result is a value of the main break rate, so the survey also evidences that
+  measure directly [verified].
 properties:
-  result: "[inference] Overall about 14 breaks per 100 miles per year across responding utilities, up from about 11 in the 2012 survey; per-material rates [open]."
-  period: Utility-reported data for the survey's reference period; the exact years are [open].
+  result: "[verified] 14.0 breaks/(100 mi·yr) pooled over 281 US and Canadian utilities (2012 survey: 11). By material: CI 34.8, AC 10.4, steel 7.6, DI 5.5, CSC 3.1, PVC 2.3, other 12.4."
+  period: "[verified] A 12-month period reported in a survey conducted April–June 2017, stated to mostly coincide with calendar 2016."
   method: |
-    Questionnaire survey of utilities reporting main length by material and annual break
-    counts. Self-reported, with responding utilities not a random sample; break definitions
-    vary between utilities [inference].
-  claim_tag: inference
+    Email survey of utilities, followed up by phone; respondents self-selected [verified].
+    Each utility reported main length and failures by material. A material's rate is
+    total failures over total length across all utilities, a pooled ratio rather than a
+    mean of utility rates [verified]. Supply mains only; pipe under 3 in, and failures from
+    construction damage or service tapping, excluded [verified]. The definition of a break
+    is otherwise each utility's own, and the sample is not random [inference].
+  claim_tag: verified
 links:
   - target: ../service-level-measure/main-break-rate.yml
     relationship: evidences
-    claim_tag: inference
+    claim_tag: verified
+    source: wayback-20220209115717-https-swefcapps-unm-edu-britool
   - target: ../failure-mode/water-main-break.yml
     relationship: evidences
     claim_tag: inference
+    source: wayback-20220209115717-https-swefcapps-unm-edu-britool
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
-    claim_tag: inference
+    claim_tag: verified
+    source: wayback-20220209115717-https-swefcapps-unm-edu-britool
+  - target: ../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

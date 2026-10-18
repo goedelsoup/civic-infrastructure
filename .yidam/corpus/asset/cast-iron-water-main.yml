@@ -4,8 +4,10 @@ description: |
   A pressurized main of grey (cast) iron, laid in US systems from the nineteenth century until
   ductile iron displaced it, and still a large share of the length of older systems
   [inference]. Grey iron is brittle, so wall loss from graphitic corrosion and stresses from
-  frost and ground movement show up as circumferential breaks; it is commonly reported among
-  the highest break rates of any main material [inference].
+  frost and ground movement show up as circumferential breaks [inference]. In [Folkman 2018](../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md) it is
+  28% of surveyed main length, and its break rate of 34.8 breaks/(100 mi·yr) is the highest
+  of any material, up 43% from 2012. 82% of it is over 50 years old, and the circumferential
+  crack is its most common failure mode [verified].
 properties:
   material: grey cast iron, often unlined in older installations
   typical_capacity: Nominal diameter, commonly 100–300 mm (4–12 in) in distribution [inference].

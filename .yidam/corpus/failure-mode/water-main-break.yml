@@ -4,9 +4,10 @@ description: |
   A structural failure of a pressurized main — circumferential crack, longitudinal split,
   or corrosion pit through the wall — that releases water and takes the main out of service
   until repaired [inference]. In metallic mains the break rate tends to rise with age as
-  corrosion reduces wall thickness, and is concentrated in cold months when ground frost and
-  low water temperature add stress [inference]. Which driver dominates for a given material
-  and soil is [open].
+  corrosion reduces wall thickness, and is concentrated in cold months when ground frost and low water temperature add stress [inference]. For iron mains, soil corrosivity is a
+  driver of large measured effect. In [Folkman 2018](../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md), cast-iron break rates rise about twelvefold, and
+  ductile-iron rates about thirteenfold, from the least to the most corrosive of seven soil
+  categories [verified]. Which driver dominates for other materials is [open].
 properties:
   consequence: Loss of supply or pressure to customers on the isolated segment, flooding and road damage at the break, and repair cost; a boil-water notice where pressure loss risks contamination [inference].
   drivers: Pipe age and wall loss from external corrosion in aggressive soils; cold-weather ground frost and thermal contraction; pressure transients; traffic loading over shallow mains [inference]. Their relative weight is [open].
@@ -18,9 +19,9 @@ properties:
       source: null
     - driver: soil corrosivity (metallic pipe)
       sign: "+"
-      magnitude: null
-      claim_tag: inference
-      source: null
+      magnitude: "cast iron 4.93 → 57.20, ductile iron 0.57 → 7.69 breaks/(100 mi·yr), least to most corrosive of seven corrosion-index categories (pooled US and Canada, ~2016)"
+      claim_tag: verified
+      source: wayback-20220209115717-https-swefcapps-unm-edu-britool
     - driver: cold-weather ground temperature
       sign: "+"
       magnitude: null

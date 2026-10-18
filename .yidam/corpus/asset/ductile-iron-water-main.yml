@@ -4,8 +4,9 @@ description: |
   A pressurized distribution or transmission main of ductile iron, the dominant US material
   for new metallic mains since the 1970s, typically cement-mortar lined and, in corrosive
   soils, encased in polyethylene [inference]. It replaced grey cast iron because it is far
-  less brittle; external corrosion in aggressive soils remains its main failure driver
-  [inference].
+  less brittle [inference]. In [Folkman 2018](../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md) it breaks at 5.5 breaks/(100 mi·yr) against cast iron's
+  34.8. Corrosion is its predominant failure mode, and its rate in the most corrosive
+  soils is over ten times that in the least [verified].
 properties:
   material: ductile iron, cement-mortar lined
   typical_capacity: Nominal diameter, commonly 150–300 mm (6–12 in) for distribution and larger for transmission [inference].
