@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20220209115717/https://swefcapps.unm.edu/britool/Downloads/Water_Main_Break_Rates_In_the_USA_and_Canada_A_Comprehensive_Study_2018.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 1c6441909e5121c1df75425aba86d5c72b48f08f195018504b7a353c0fad2bcb
+    bytes: 2716904
+    media_type: application/pdf
+    retrieved: 2026-10-18
+    from: 0
 ---
 
 # wayback:20220209115717/https://swefcapps.unm.edu/britool/Downloads/Water_Main_Break_Rates_In_the_USA_and_Canada_A_Comprehensive_Study_2018.pdf
