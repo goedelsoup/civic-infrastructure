@@ -69,12 +69,21 @@ In the report's own terms:
   year, stated as a 125-year replacement cycle. Average reported age of a failing main is
   50 years, against 47 in 2012. 16% of mains were reported beyond useful life, against 8% in
   2012.
+- **US and Canada separately (Figure 25, read from the rendered page).** In breaks/(100
+  mi·yr), US / Canada: asbestos cement 10.8 / 4.9; cast iron 33.2 / 48.4; concrete steel
+  cylinder 3.1 / 2.7; ductile iron 5.0 / 12.6; PVC 2.6 / 1.1; steel 8.4 / 1.9. The report
+  attributes Canada's high iron rates to very corrosive soils, citing Edmonton's move from
+  cast iron to AC (1966) and then PVC (1977). No all-material rate is given for either
+  country alone.
+- **Target replacement rate (§5.3).** Only 28% of detailed-survey respondents had a target
+  break rate for replacement. Their average was 11 breaks/(100 mi·yr).
 
 ## What it does not establish
 
 - That US break rates are 14.0. That figure pools US and Canadian utilities. The report
-  separates the two countries only for selected materials, and only in a bar chart
-  (Figure 25), which was not read reliably from extracted text.
+  separates the two countries only by material (Figure 25), and gives no all-material rate
+  for either. Neither the US/Canada split of mileage nor the respondent counts per material
+  are given with the figure.
 - A national rate from a random sample. Respondents self-selected from an email
   campaign. The 12.9% coverage figure measures size, not representativeness.
 - A consistent definition of "break" across utilities, beyond the exclusions stated.
@@ -86,18 +95,21 @@ In the report's own terms:
 
 ## What else it holds, unread
 
-§§3–4 (materials, age and diameter, pressure and demand); §§5.2–5.5 (age effects, the
-target replacement break rate, common failure age and mode, cohorts); §6 beyond Table 7,
+§§3–4 (materials, age and diameter, pressure and demand); §5.2 and §5.5 (age effects,
+cohorts), with §§5.3–5.4 read only in their opening paragraphs; §6 beyond Table 7,
 including the regression fits; §§7–13 (construction failures, condition assessment,
 leakage, replacement plans, approved materials, installation, asset management including
 §13.1 on life-cycle cost); Table 9 (aggregate investment needs through 2035 and 2050);
-the regional and country breakdowns plotted in Figures 24–25; and the references. The
+the regional breakdown of Figure 24 (whose nine regions are defined in a map and Table 1 not
+read); and the references. The
 2023 capture of the same address has a different digest and a smaller size. It is a
 different file and was not compared.
 
 ## Defects
 
 Chart values exist only as glyphs in extracted text and cannot be relied on for figures.
+Figure 25 was therefore read from page 27 rendered as an image, where the bars carry printed
+data labels and a US/Canada legend.
 The two-column layout interleaves text when extracted; each figure above was checked
 against its own table row or sentence.
 
