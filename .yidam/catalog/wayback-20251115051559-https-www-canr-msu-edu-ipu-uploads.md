@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20251115051559/https://www.canr.msu.edu/ipu/uploads/migration/2020/06/Building-Better-Water-Rates-AWE-2014.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 5bde65f72127208a18cbf46c7c0f0bb0f2c4c49702cffe4e69ccfd8a43574066
+    bytes: 4196384
+    media_type: application/pdf
+    retrieved: 2026-10-18
+    from: 0
 ---
 
 # wayback:20251115051559/https://www.canr.msu.edu/ipu/uploads/migration/2020/06/Building-Better-Water-Rates-AWE-2014.pdf
