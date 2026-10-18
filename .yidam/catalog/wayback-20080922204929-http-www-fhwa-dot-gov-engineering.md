@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20080922204929/http://www.fhwa.dot.gov/engineering/geotech/pubs/05037/05037.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 5246c1143af08f08168c5935c035f9c967dbe72b391b0bf6853a01d3775379ec
+    bytes: 15993444
+    media_type: application/pdf
+    retrieved: 2026-10-18
+    from: 0
 ---
 
 # wayback:20080922204929/http://www.fhwa.dot.gov/engineering/geotech/pubs/05037/05037.pdf
