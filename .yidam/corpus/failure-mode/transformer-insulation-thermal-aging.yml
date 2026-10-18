@@ -3,20 +3,24 @@ label: Transformer Insulation Thermal Aging
 description: |
   The irreversible degradation of a transformer's cellulose insulation with temperature,
   accelerated when load drives the winding hottest-spot above its reference temperature,
-  until the insulation fails dielectrically and the unit is lost [inference]. Aging roughly
-  doubles for each 6–8 °C above reference on the Arrhenius relation the IEEE loading guide
-  uses [inference]. Thermal aging is one of several transformer failure pathways — lightning,
-  moisture and animal contact are others — and its share of distribution transformer
-  failures is [open].
+  until the insulation fails dielectrically and the unit is lost [inference]. IEEE C57.91-2011
+  gives the rate as an aging acceleration factor, F_AA = exp(15000/383 − 15000/(θ_H + 273)),
+  which equals 1 at a 110 °C hottest-spot. A day's equivalent aging is the mean of its hourly
+  factors ([Dong et al. 2019](../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md)) [verified]. Evaluated, the factor is about
+  0.54 at 104 °C, 1.8 at 116 °C, 2.7 at 120 °C and 17 at 140 °C. It doubles roughly every 7 °C
+  near 110 °C, and the interval widens slowly as temperature rises [verified]. Those values are
+  arithmetic on the restated equation. Thermal aging is one of several transformer failure
+  pathways — lightning, moisture and animal contact are others — and its share of
+  distribution transformer failures is [open].
 properties:
   consequence: Outage to all customers served by the unit until it is replaced; replacement cost of the unit [inference].
   drivers: Peak load above nameplate; high ambient temperature at peak; moisture and oxygen in the oil accelerating aging [inference].
   effects:
     - driver: winding hottest-spot temperature above reference
       sign: "+"
-      magnitude: "aging acceleration roughly doubling per 6–8 °C, per the IEEE C57.91 Arrhenius relation"
-      claim_tag: inference
-      source: null
+      magnitude: "aging acceleration factor exp(15000/383 − 15000/(θ_H + 273)); 1 at 110 °C, about 2.7 at 120 °C, doubling roughly every 7 °C near 110 °C"
+      claim_tag: verified
+      source: wayback-20260115191652-https-arxiv-org-pdf-1805-00630
   indicators: Loading hours above nameplate from AMI or load-research data; dissolved-gas analysis on larger units [inference].
   claim_tag: inference
 links:
@@ -26,5 +30,7 @@ links:
   - target: ../service-level-measure/saidi.yml
     relationship: degrades
     claim_tag: inference
+  - target: ../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md
+    relationship: cites
   - target: ../failure-mode.ont.yml
     relationship: instance-of

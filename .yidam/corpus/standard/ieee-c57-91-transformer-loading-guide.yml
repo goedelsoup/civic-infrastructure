@@ -1,21 +1,29 @@
 class: standard
 label: IEEE C57.91 Guide for Loading Mineral-Oil-Immersed Transformers
 description: |
-  The IEEE guide for loading oil-immersed transformers above nameplate rating. It relates
-  load and ambient temperature to winding hottest-spot temperature, and hottest-spot
-  temperature to the rate of insulation aging, taking 110 °C as the reference hottest-spot
-  for 65 °C-rise insulation [inference]. It is the basis on which a distribution utility
-  decides how far a transformer may be overloaded at peak [inference]. The current edition
-  in force is [open] — the 2011 edition is the one recalled, and a later revision may exist.
+  The IEEE guide for loading oil-immersed transformers above nameplate rating. It relates load
+  and ambient temperature to winding hottest-spot temperature through exponential top-oil and
+  hottest-spot rises. It relates hottest-spot temperature to the rate of insulation aging
+  through an Arrhenius-form aging acceleration factor, with 110 °C as the reference
+  hottest-spot. The 2011 edition is restated to this effect by
+  [Dong et al. 2019](../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md), who also take 120 °C from it as the suggested
+  top-oil operating limit [verified]. The guide's own text is copyrighted and not held, so
+  these points rest on that restatement. Normal insulation life is 7,500 days (20.55 years)
+  at a constant 30 °C ambient and rated load; Dong et al. cite this to a secondary source
+  rather than to the guide [verified]. That it is C57.91's figure is [inference]. It is the
+  basis on which a distribution utility decides how far a transformer may be overloaded at
+  peak [inference]. Whether an edition after 2011 is in force is [open].
 
   IEEE is a US-incorporated body and C57 is an ANSI-accredited US transformer standards series, so the guide is issued in the United States, though it is applied beyond it [inference].
 properties:
   issuer: IEEE
-  edition: "[open] 2011 recalled; current edition unconfirmed"
+  edition: "2011 (C57.91-2011), as restated by Dong et al. 2019; any later edition unconfirmed"
   scope: Thermal loading of mineral-oil-immersed distribution and power transformers above nameplate, and the insulation aging it costs.
 links:
   - target: ../jurisdiction/united-states.yml
     relationship: issued-in
     claim_tag: inference
+  - target: ../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md
+    relationship: cites
   - target: ../standard.ont.yml
     relationship: instance-of
