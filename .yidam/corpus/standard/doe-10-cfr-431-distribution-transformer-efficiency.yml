@@ -1,0 +1,35 @@
+class: standard
+label: DOE Energy Conservation Standards for Distribution Transformers (10 CFR 431 Subpart K)
+description: |
+  The US Department of Energy's minimum-efficiency standards for distribution transformers,
+  made under the Energy Policy and Conservation Act. They are binding on transformers
+  manufactured after each effective date, unlike the IEEE and AASHTO guides held here
+  ([10 CFR 431.196](../../catalog/wayback-20250203023810-https-www-govinfo-gov-content-pkg.md))
+  [verified]. Their scope is the regulatory definition of a distribution transformer:
+  - input voltage of 34.5 kV or less;
+  - output voltage of 600 V or less;
+  - rated for 60 Hz;
+  - 10–2500 kVA if liquid-immersed, 15–2500 kVA if dry-type;
+  - thirteen named types excluded.
+
+  ([10 CFR 431.192](../../catalog/wayback-20250203171052-https-www-govinfo-gov-content-pkg.md))
+  [verified]. Each kVA rating has a minimum efficiency. For single-phase liquid-immersed
+  units built from 2016, it runs from 98.70% at 10 kVA to 99.55% at 833 kVA, at 50 percent
+  per-unit load [verified]. It governs losses, not loading, life or cost: an efficiency floor
+  sets a unit's purchase price and running losses, and does not lengthen its life
+  [inference].
+properties:
+  issuer: US Department of Energy
+  edition: "10 CFR 431.192 and 431.196 as revised to 1 January 2023 (standards from 1 January 2016); any later amendment is [open]"
+  scope: Minimum efficiency, by kVA rating, of low-voltage dry-type, liquid-immersed and medium-voltage dry-type distribution transformers manufactured for the US market; testing per appendix A to subpart K.
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: issued-in
+    claim_tag: verified
+    source: wayback-20250203023810-https-www-govinfo-gov-content-pkg
+  - target: ../../catalog/wayback-20250203023810-https-www-govinfo-gov-content-pkg.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250203171052-https-www-govinfo-gov-content-pkg.md
+    relationship: cites
+  - target: ../standard.ont.yml
+    relationship: instance-of
