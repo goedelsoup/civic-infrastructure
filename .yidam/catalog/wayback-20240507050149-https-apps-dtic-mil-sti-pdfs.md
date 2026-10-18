@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20240507050149/https://apps.dtic.mil/sti/pdfs/ADA227464.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 180736593142d2176098651a92dc1c6fe3f843b0d2adc0a821f35cc96cb99659
+    bytes: 11396437
+    media_type: application/pdf
+    retrieved: 2026-10-18
+    from: 0
 ---
 
 # wayback:20240507050149/https://apps.dtic.mil/sti/pdfs/ADA227464.pdf
