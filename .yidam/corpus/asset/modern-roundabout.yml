@@ -1,23 +1,32 @@
 class: asset
 label: Modern Roundabout
 description: |
-  A circular intersection with yield-at-entry, counter-clockwise circulation (in right-hand
-  traffic) around a central island, and deflected entries [inference]. By the ontology decision it is held here as built
-  infrastructure only — its construction cost, the pavement and islands it is made of, and
-  how they wear; how traffic behaves in it (capacity, delay, conflict points, safety effect)
-  is traffic-design's and is not held here.
+  A circular intersection in which traffic travels counterclockwise (in right-hand traffic)
+  around a central island and entering traffic yields to circulating traffic, with
+  channelized approaches and curvature that holds speeds down
+  ([NCHRP 672](../../catalog/wayback-20220423082056-https-onlinepubs-trb-org-onlinepubs.md)
+  §1.1–1.2) [verified]. By the ontology decision it is held here as built infrastructure
+  only: its construction cost, the pavement, curbs and islands it is made of, and how they
+  wear. How traffic behaves in it (capacity, delay, conflict points, safety effect) is
+  traffic-design's and is not held here.
 
-  Its build and renewal cost relative to a signalized intersection is [open]; no catalogued
-  cost source yet.
+  NCHRP 672 compares its cost only to a signal's, with no dollar figure. A new single-lane
+  roundabout in an unbuilt setting can cost about as much as a traffic signal. A larger one
+  in a built-out area can cost more, mostly through its footprint and right-of-way.
+  Operation and maintenance can cost less than for a signal, but illumination, signing,
+  marking and landscaping cost slightly more (§2.2.7, §3.7.3.2) [verified]. A build or
+  renewal cost with a jurisdiction and price-year is [open]: no catalogued source gives one.
 properties:
-  material: asphalt or concrete pavement, concrete truck apron and curbs, landscaped central island
-  typical_capacity: "[open] Sized by inscribed circle diameter and lane count; no structural capacity measure distinguishes it from the street pavement."
-  design_life: "[open] Not held; follows the pavement and curb elements it is built of."
-  condition_scale: PCI 0–100 for its pavement (ASTM D6433)
+  material: asphalt concrete for most circulatory roadways, portland cement concrete in some; truck apron commonly concrete or concrete with brick pavers; contrasting curbs; central island landscaped or hardscaped (NCHRP 672 §6.8.8) [verified]
+  typical_capacity: "Sized by inscribed circle diameter and lane count. Typical diameters: mini-roundabout 45–90 ft, single-lane 90–180 ft, multilane 150–300 ft (NCHRP 672 Exhibit 1-9) [verified]. No structural capacity measure distinguishes it from the street pavement [inference]."
+  design_life: "About 25 years, against 10 for a typical signal, per NCHRP 672 §2.2.7 [verified]. The guide cites the figure to one 1997 ITE conference paper, and that it holds for the pavement and curbs as built is [inference]. Portland cement concrete generally has a longer design life than asphalt under truck traffic [verified]."
+  condition_scale: "PCI 0–100 for its pavement, as for any flexible pavement (USACERL; Shahin & Walther 1990) [inference]; its standardisation as ASTM D6433 is [inference]"
   sibling_correspondence: "[open] Corresponds to the modern roundabout in traffic-design (a facility or design element there — which is not yet confirmed). Boundary: this node holds cost, lifecycle and condition; traffic-design holds behaviour. Where cost-driving geometry such as inscribed diameter belongs is [open]."
 links:
   - target: ../service-network/street-right-of-way.yml
     relationship: part-of
     claim_tag: inference
+  - target: ../../catalog/wayback-20220423082056-https-onlinepubs-trb-org-onlinepubs.md
+    relationship: cites
   - target: ../asset.ont.yml
     relationship: instance-of
