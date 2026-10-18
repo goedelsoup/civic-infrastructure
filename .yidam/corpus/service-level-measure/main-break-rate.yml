@@ -4,7 +4,9 @@ description: |
   The number of main breaks per unit length of main per year, the standard integrity measure
   of a water distribution system [inference]. US practice usually reports it per 100 miles
   per year; international practice per 100 km per year, so a stated rate must carry its unit
-  [inference].
+  [inference]. Few utilities set a replacement trigger on it. In a 2018 survey only 28% of
+  respondents held a target break rate, and those averaged 11 breaks/(100 mi·yr)
+  ([Folkman 2018](../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md)) [verified].
 
   Main breaks are failures of distribution and transmission mains, so the rate measures the drinking-water distribution network [inference].
 properties:
@@ -14,5 +16,7 @@ links:
   - target: ../service-network/water-distribution.yml
     relationship: measures
     claim_tag: inference
+  - target: ../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md
+    relationship: cites
   - target: ../service-level-measure.ont.yml
     relationship: instance-of

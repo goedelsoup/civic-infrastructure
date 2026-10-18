@@ -13,15 +13,23 @@ description: |
   corrosivity dominates for iron. Across the report's seven corrosion-index categories, cast
   iron runs from 4.93 to 57.20 and ductile iron from 0.57 to 7.69 [verified].
 
-  The 14.0 figure pools the US and Canada. The report separates them only in a chart, and a
-  US-only rate is [open]. The survey was supported by the Uni-Bell PVC Pipe Association.
+  The 14.0 figure pools the US and Canada. The report separates the two only by material
+  (Figure 25), in breaks/(100 mi·yr), US / Canada: cast iron 33.2 / 48.4, ductile iron
+  5.0 / 12.6, asbestos cement 10.8 / 4.9, steel 8.4 / 1.9, concrete steel cylinder 3.1 / 2.7,
+  PVC 2.6 / 1.1 [verified]. It attributes Canada's iron rates to very corrosive soils
+  [verified]. An all-material US-only rate is not given and is [open]. Weighting the US
+  material rates by the pooled mileage shares cannot recover it, because the US share of each
+  material's mileage is not reported [inference].
+
+  Only 28% of detailed-survey respondents held a target break rate for triggering
+  replacement. Those who did averaged 11 breaks/(100 mi·yr) [verified]. The survey was supported by the Uni-Bell PVC Pipe Association.
   Its between-material ranking is credible in direction, because the gaps are large and the
   2012 survey agreed, but the sponsor has an interest in it [inference].
 
   The overall result is a value of the main break rate, so the survey also evidences that
   measure directly [verified].
 properties:
-  result: "[verified] 14.0 breaks/(100 mi·yr) pooled over 281 US and Canadian utilities (2012 survey: 11). By material: CI 34.8, AC 10.4, steel 7.6, DI 5.5, CSC 3.1, PVC 2.3, other 12.4."
+  result: "[verified] 14.0 breaks/(100 mi·yr) pooled over 281 US and Canadian utilities (2012 survey: 11). By material: CI 34.8, AC 10.4, steel 7.6, DI 5.5, CSC 3.1, PVC 2.3, other 12.4. US only / Canada only: CI 33.2 / 48.4, DI 5.0 / 12.6, AC 10.8 / 4.9, steel 8.4 / 1.9, CSC 3.1 / 2.7, PVC 2.6 / 1.1."
   period: "[verified] A 12-month period reported in a survey conducted April–June 2017, stated to mostly coincide with calendar 2016."
   method: |
     Email survey of utilities, followed up by phone; respondents self-selected [verified].

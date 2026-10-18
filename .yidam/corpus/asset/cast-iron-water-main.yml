@@ -7,7 +7,8 @@ description: |
   frost and ground movement show up as circumferential breaks [inference]. In [Folkman 2018](../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md) it is
   28% of surveyed main length, and its break rate of 34.8 breaks/(100 mi·yr) is the highest
   of any material, up 43% from 2012. 82% of it is over 50 years old, and the circumferential
-  crack is its most common failure mode [verified].
+  crack is its most common failure mode. Split by country it breaks at 33.2 in the US and
+  48.4 in Canada, where the report points to very corrosive soils [verified].
 properties:
   material: grey cast iron, often unlined in older installations
   typical_capacity: Nominal diameter, commonly 100–300 mm (4–12 in) in distribution [inference].
