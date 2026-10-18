@@ -64,7 +64,7 @@ Sorted by: kind, then alphabetically.
 | [pavement-condition-index.yml](service-level-measure/pavement-condition-index.yml) | service-level-measure | Pavement Condition Index (PCI) | 3 | 5v / 2i / 0o | 0v / 1i / 0o | 32 |
 | [saidi.yml](service-level-measure/saidi.yml) | service-level-measure | System Average Interruption Duration Index (SAIDI) | 3 | 1v / 4i / 0o | 0v / 1i / 0o | 23 |
 | [power-distribution.yml](service-network/power-distribution.yml) | service-network | Electric Power Distribution Network | 2 | 0v / 4i / 0o | 0v / 1i / 0o | 17 |
-| [street-right-of-way.yml](service-network/street-right-of-way.yml) | service-network | Street Right-of-Way Network | 2 | 0v / 3i / 0o | 0v / 1i / 0o | 17 |
+| [street-right-of-way.yml](service-network/street-right-of-way.yml) | service-network | Street Right-of-Way Network | 3 | 3v / 4i / 0o | 0v / 1i / 0o | 27 |
 | [water-distribution.yml](service-network/water-distribution.yml) | service-network | Drinking-Water Distribution Network | 3 | 2v / 5i / 0o | 1v / 0i / 0o | 24 |
 | [aashto-1993-pavement-design-guide.yml](standard/aashto-1993-pavement-design-guide.yml) | standard | AASHTO Guide for Design of Pavement Structures (1993) | 3 | 2v / 2i / 1o | 0v / 1i / 0o | 25 |
 | [doe-10-cfr-431-distribution-transformer-efficiency.yml](standard/doe-10-cfr-431-distribution-transformer-efficiency.yml) | standard | DOE Energy Conservation Standards for Distribution Transformers (10 CFR 431 Subpart K) | 4 | 3v / 1i / 1o | 1v / 0i / 0o | 35 |
