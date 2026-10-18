@@ -1,7 +1,9 @@
 ---
-name: wayback-20220209115717-https-swefcapps-unm-edu-britool
-type: document
-obtained: false
+name: Folkman 2018 — Water Main Break Rates in the USA and Canada, A Comprehensive Study
+description: Utah State University Buried Structures Laboratory survey (March 2018) of 281 US and Canadian utilities' main breaks over a 12-month period mostly in 2016 — overall and per-material break rates, compared with the 2012 survey.
+type: report
+obtained: true
+retrieved: 2026-10-18
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,98 @@ artifacts:
     from: 0
 ---
 
-# wayback:20220209115717/https://swefcapps.unm.edu/britool/Downloads/Water_Main_Break_Rates_In_the_USA_and_Canada_A_Comprehensive_Study_2018.pdf
+# Folkman 2018 — Water Main Break Rates in the USA and Canada, A Comprehensive Study
 
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+Steven Folkman, Ph.D., P.E., Utah State University Buried Structures Laboratory, *Water Main
+Break Rates In the USA and Canada: A Comprehensive Study*, March 2018, 48 pages. It follows
+the same laboratory's 2012 survey and compares results with it. The acknowledgements (§14.2)
+state the work "was completed with support from Uni-Bell PVC Pipe Association and the Water
+Finance Research Foundation". Uni-Bell is a PVC pipe trade body, and the report's
+material comparisons favour PVC; any claim resting on a between-material ranking should
+carry that.
+
+The copy is not from Utah State University. It is a file hosted by the University of New
+Mexico's Southwest Environmental Finance Center (`swefcapps.unm.edu/britool/Downloads/`),
+as the Wayback Machine captured it on 2022-02-09. The PDF's metadata gives a creation date of
+2018-03-01 and the report's own title.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The 2022-02-09 snapshot's PDF, as text extracted from the PDF itself (not OCR). Read in full:
+the executive summary; Major Findings 1–18; §2.1 Methodology; the opening of §5 and §5.1
+including Table 5 (failure data by material) and the text on Figure 25 (US vs Canada); and
+Table 7 (cast and ductile iron break rates by soil corrosion index category).
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+In the report's own terms:
+
+- **Survey.** Conducted during 2017; emails sent April–June 2017. Respondents reported
+  failures over "a previous 12-month time period" that "mostly coincides with the year 2016".
+  308 utilities answered the basic survey, 281 gave break data, 98 answered the detailed
+  survey. Break data covers 170,569 miles of main, stated as 12.9% of US and Canadian main
+  length, serving 52,477,346 people. Water supply mains only; sewer and force mains and pipe
+  under 3 inches excluded. Failures from construction damage or service-line tapping were
+  excluded as "not indicative of pipe degradation".
+- **Method.** A material's rate is total failures for that material across all utilities
+  divided by its total length: a pooled ratio, not a mean of utility rates.
+- **Overall rate.** 23,803 failures over 1,705.69 hundred miles = 14.0 breaks/(100 mi·yr),
+  up 27% from 11 in the 2012 survey.
+- **By material (Table 5), 2018 rate / 2012 rate, breaks/(100 mi·yr):** asbestos cement
+  10.4 / 7.1 (21,589 mi); cast iron 34.8 / 24.4 (48,471 mi); concrete steel cylinder 3.1 / 5.4
+  (4,940 mi); ductile iron 5.5 / 4.9 (47,595 mi); PVC 2.3 / 2.6 (37,704 mi); steel 7.6 / 13.5
+  (4,765 mi); other 12.4 / 21 (5,506 mi). The report says rates for the four materials
+  making up over 90% of pipe (AC, CI, DI, PVC) "will be most accurate".
+- **Corrosion (Table 7).** Cast iron runs from 4.93 breaks/(100 mi·yr) in the least
+  corrosive soil category (5 utilities) to 57.20 in the most corrosive (86 utilities). For
+  ductile iron the range is 0.57 to 7.69. The headline "20 times" and "10 times" ratios come
+  from these extremes.
+- **Other stated metrics.** 308 people served per mile of main. 0.8% of pipe replaced per
+  year, stated as a 125-year replacement cycle. Average reported age of a failing main is
+  50 years, against 47 in 2012. 16% of mains were reported beyond useful life, against 8% in
+  2012.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- That US break rates are 14.0. That figure pools US and Canadian utilities. The report
+  separates the two countries only for selected materials, and only in a bar chart
+  (Figure 25), which was not read reliably from extracted text.
+- A national rate from a random sample. Respondents self-selected from an email
+  campaign. The 12.9% coverage figure measures size, not representativeness.
+- A consistent definition of "break" across utilities, beyond the exclusions stated.
+- Any deterioration model. It cites Kleiner (2002) for exponential growth in break rates
+  and draws an illustrative curve (Figure 21), but it fits no model to its own data except
+  the corrosion-index regressions (Figures 34–35), which were not read.
+- Repair or replacement costs. The report discusses cost only qualitatively in the sections
+  read.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+§§3–4 (materials, age and diameter, pressure and demand); §§5.2–5.5 (age effects, the
+target replacement break rate, common failure age and mode, cohorts); §6 beyond Table 7,
+including the regression fits; §§7–13 (construction failures, condition assessment,
+leakage, replacement plans, approved materials, installation, asset management including
+§13.1 on life-cycle cost); Table 9 (aggregate investment needs through 2035 and 2050);
+the regional and country breakdowns plotted in Figures 24–25; and the references. The
+2023 capture of the same address has a different digest and a smaller size. It is a
+different file and was not compared.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+Chart values exist only as glyphs in extracted text and cannot be relied on for figures.
+The two-column layout interleaves text when extracted; each figure above was checked
+against its own table row or sentence.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+No copyright or licence statement appears in the text. The publisher is Utah State
+University; this copy is a third party's redistribution, captured by the Internet Archive.
+An archive holding a copy is not a licence to redistribute it. Cite it; do not vendor it.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+The snapshot is fixed. A later study in the same series is reported to exist but has not
+been catalogued. Until one is, this survey is the most recent per-material break-rate
+source here.
