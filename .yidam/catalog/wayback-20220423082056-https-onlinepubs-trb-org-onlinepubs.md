@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20220423082056/https://onlinepubs.trb.org/onlinepubs/nchrp/nchrp_rpt_672.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: b4f12927027476c392d6274ccd267607b5400f4cdfba0ff01f7480d9e0acc979
+    bytes: 21577603
+    media_type: application/pdf
+    retrieved: 2026-10-18
+    from: 0
 ---
 
 # wayback:20220423082056/https://onlinepubs.trb.org/onlinepubs/nchrp/nchrp_rpt_672.pdf
