@@ -1,0 +1,21 @@
+class: service-level-measure
+label: Service-Level Measure
+foundational_type:
+  ontology: bfo
+  type: generically-dependent-continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A defined measure of the service a network or asset delivers — pressure, SAIDI outage
+  minutes, pavement condition index — that models predict and failure modes degrade.
+properties:
+  - name: unit
+    type: string
+    description: The unit or scale of the measure.
+  - name: definition
+    type: text
+    description: How the measure is computed, and what it includes or excludes.
+edges:
+  - relationship: defined-by
+    target: standard
+    direction: out
+    description: The standard that defines how the measure is computed.

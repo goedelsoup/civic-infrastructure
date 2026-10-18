@@ -1,0 +1,20 @@
+class: standard
+label: Standard
+foundational_type:
+  ontology: bfo
+  type: generically-dependent-continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A published design standard, measurement standard or management practice — an AWWA
+  manual, an AASHTO guide, ISO 55000 — that specifies assets or defines measures without
+  reducing to parameters.
+properties:
+  - name: issuer
+    type: string
+    description: The body that publishes the standard.
+  - name: edition
+    type: string
+    description: The edition or year relied on.
+  - name: scope
+    type: text
+    description: What the standard governs.

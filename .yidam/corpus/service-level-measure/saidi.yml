@@ -1,0 +1,13 @@
+class: service-level-measure
+label: System Average Interruption Duration Index (SAIDI)
+description: |
+  The total duration of sustained interruptions experienced by the average customer over a
+  year, in minutes, as defined in IEEE 1366 [inference]. It is reported both including and
+  excluding major event days, and the two differ greatly, so a stated SAIDI must say which
+  [inference].
+properties:
+  unit: minutes per customer per year
+  definition: Sum over sustained interruptions of customer-minutes interrupted, divided by total customers served [inference].
+links:
+  - target: ../service-level-measure.ont.yml
+    relationship: instance-of

@@ -1,0 +1,44 @@
+class: asset
+label: Asset
+foundational_type:
+  ontology: bfo
+  type: object
+  iri: http://purl.obolibrary.org/obo/BFO_0000030
+description: |
+  A type of built element of a public system — a ductile-iron water main, a distribution
+  transformer, a flexible pavement, a modern roundabout — characterized by what it costs over
+  its life, its condition and how it fails; the hub, because every other class here describes
+  an asset or a network of them.
+properties:
+  - name: material
+    type: string
+    description: The governing material or construction type, where it distinguishes cost or failure (ductile iron, PVC, asphalt over granular base).
+  - name: typical_capacity
+    type: text
+    description: The capacity this asset type is sized by, with its unit (diameter in mm, kVA rating, ESAL design traffic).
+  - name: design_life
+    type: text
+    description: Expected service life as a range in years, tagged, with the basis it rests on.
+  - name: condition_scale
+    type: string
+    description: The condition rating scale applied to this asset type (PCI 0-100, a 1-5 pipe condition grade).
+  - name: sibling_correspondence
+    type: text
+    description: The node in a sibling corpus this asset type corresponds to (e.g. traffic-design facility or design element), and the ownership boundary between them.
+edges:
+  - relationship: part-of
+    target: service-network
+    direction: out
+    description: The network whose service this asset type helps deliver.
+  - relationship: incurs
+    target: lifecycle-cost
+    direction: out
+    description: A cost line this asset type incurs over its life.
+  - relationship: subject-to
+    target: failure-mode
+    direction: out
+    description: A pathway by which this asset type loses service.
+  - relationship: specified-by
+    target: standard
+    direction: out
+    description: A design or management standard governing this asset type.

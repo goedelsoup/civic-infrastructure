@@ -1,0 +1,15 @@
+class: load-condition
+label: Peak Load on a Distribution Transformer
+description: |
+  The coincident peak demand of the customers a distribution transformer serves, taken
+  against its kVA nameplate rating and the ambient temperature at the time of peak
+  [inference]. In summer-peaking systems the peak coincides with high ambient temperature,
+  which compounds the thermal stress [inference]. Customer demand belongs to
+  land-use-activity; the transformer's loading against its rating is owned here.
+properties:
+  load_kind: electrical-demand
+  magnitude: "[open] Peak loading as a fraction of nameplate varies by utility and feeder; no representative figure is held yet."
+  owned_by: land-use-activity (customer demand); civic-infrastructure (loading against rating)
+links:
+  - target: ../load-condition.ont.yml
+    relationship: instance-of

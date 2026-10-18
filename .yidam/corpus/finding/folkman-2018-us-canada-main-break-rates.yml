@@ -1,0 +1,26 @@
+class: finding
+label: US and Canada Water Main Break Rates, 2018 Survey (Folkman, Utah State University)
+description: |
+  Steven Folkman's 2018 survey for the Utah State University Buried Structures Laboratory of
+  main break rates reported by US and Canadian utilities, a follow-up to the 2012 survey
+  [inference]. It is recalled as reporting an overall rate of about 14 breaks per 100 miles
+  per year, up from about 11 in 2012, with cast iron and asbestos cement among the materials
+  with the highest and most increased rates [inference]. Per-material figures are [open] until
+  the report is catalogued.
+properties:
+  result: "[inference] Overall about 14 breaks per 100 miles per year across responding utilities, up from about 11 in the 2012 survey; per-material rates [open]."
+  period: Utility-reported data for the survey's reference period; the exact years are [open].
+  method: |
+    Questionnaire survey of utilities reporting main length by material and annual break
+    counts. Self-reported, with responding utilities not a random sample; break definitions
+    vary between utilities [inference].
+  claim_tag: inference
+links:
+  - target: ../failure-mode/water-main-break.yml
+    relationship: evidences
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -1,0 +1,39 @@
+class: failure-mode
+label: Failure Mode
+foundational_type:
+  ontology: bfo
+  type: disposition
+  iri: http://purl.obolibrary.org/obo/BFO_0000016
+description: |
+  A pathway from load, age and condition to loss of service in an asset type — a main break,
+  pavement rutting, a transformer overload — held as a disposition the asset carries before
+  any failure is realized.
+properties:
+  - name: consequence
+    type: text
+    description: What loss of service the failure produces, and for whom.
+  - name: drivers
+    type: text
+    description: The loads, ages and conditions that realize the failure, in prose, tagged.
+  - name: effects
+    description: |
+      Structured causal effects, for an engine to read. A list of maps, each with
+      `driver` (what changes), `sign` (+ or -, on failure rate or likelihood), `magnitude`
+      (a value, range or distribution with its unit, or null where unknown), `claim_tag` and
+      `source` (a catalog stem). Untyped: the CLI has no structured type, so its shape is
+      held here and is not yet checked.
+  - name: indicators
+    type: text
+    description: Observable precursors of the failure (leak frequency, rut depth, loading hours above rating).
+  - name: claim_tag
+    type: claim
+    description: The evidence standing of the pathway as a whole.
+edges:
+  - relationship: driven-by
+    target: load-condition
+    direction: out
+    description: A load condition that drives this failure.
+  - relationship: degrades
+    target: service-level-measure
+    direction: out
+    description: A service-level measure this failure moves.

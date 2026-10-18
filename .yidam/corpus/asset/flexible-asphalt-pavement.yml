@@ -1,0 +1,25 @@
+class: asset
+label: Flexible Asphalt Pavement
+description: |
+  A street or highway pavement of asphalt concrete over granular base and subbase on prepared
+  subgrade, which spreads wheel loads through its layers rather than by slab action
+  [inference]. It is sized by structural number against design ESALs, and deteriorates by
+  cracking, rutting and roughness [inference].
+properties:
+  material: asphalt concrete surface over granular base and subbase
+  typical_capacity: Design traffic in cumulative 18-kip ESALs, carried by a structural number (SN) [inference].
+  design_life: "[open] Design periods of about 20 years are common for new flexible pavements, with resurfacing within that; no catalogued source yet."
+  condition_scale: PCI 0–100 (ASTM D6433)
+  sibling_correspondence: "[open] traffic-design holds the street as a facility; the pavement structure under it is held here. The correspondence node has not been identified."
+links:
+  - target: ../service-network/street-right-of-way.yml
+    relationship: part-of
+    claim_tag: inference
+  - target: ../failure-mode/flexible-pavement-serviceability-loss.yml
+    relationship: subject-to
+    claim_tag: inference
+  - target: ../standard/aashto-1993-pavement-design-guide.yml
+    relationship: specified-by
+    claim_tag: inference
+  - target: ../asset.ont.yml
+    relationship: instance-of

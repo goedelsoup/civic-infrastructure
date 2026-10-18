@@ -1,0 +1,15 @@
+class: load-condition
+label: Fire-Flow Demand on a Distribution Main
+description: |
+  The flow a distribution main must deliver to hydrants during a fire, on top of maximum-day
+  domestic demand, while holding a minimum residual pressure — commonly 20 psi in US practice
+  [inference]. It is the load that sizes many residential mains, because it exceeds peak-hour
+  domestic demand by a wide margin on small mains [inference]. Domestic demand belongs to
+  land-use-activity; the fire-flow requirement is a protection standard and is owned here.
+properties:
+  load_kind: water-demand
+  magnitude: "[open] Set per building or area by the needed-fire-flow method; no representative figure is held here yet."
+  owned_by: civic-infrastructure (fire-flow requirement); land-use-activity (the domestic demand it is added to)
+links:
+  - target: ../load-condition.ont.yml
+    relationship: instance-of

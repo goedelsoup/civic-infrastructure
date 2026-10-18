@@ -1,0 +1,27 @@
+class: service-network
+label: Service Network
+foundational_type:
+  ontology: bfo
+  type: object-aggregate
+  iri: http://purl.obolibrary.org/obo/BFO_0000027
+description: |
+  A connected system of assets that jointly delivers one public service — water supply,
+  wastewater, stormwater, power distribution, solid waste or the street right-of-way — whose
+  capacity constrains where activity can be placed.
+properties:
+  - name: service
+    type: string
+    values: [water-supply, wastewater, stormwater, power-distribution, solid-waste, street-right-of-way]
+    required: true
+    description: The service this network delivers.
+  - name: topology
+    type: text
+    description: How the network is structured (looped or branched, gravity or pressurized, radial feeders).
+  - name: capacity_basis
+    type: text
+    description: What the network's capacity is sized against, with its unit.
+edges:
+  - relationship: serves-under
+    target: load-condition
+    direction: out
+    description: A load condition the network is designed or observed to serve under.

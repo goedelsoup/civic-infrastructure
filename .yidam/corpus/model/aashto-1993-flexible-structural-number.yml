@@ -1,0 +1,57 @@
+class: model
+label: AASHTO 1993 Flexible Pavement Design Equation
+description: |
+  The empirical equation of the 1993 AASHTO guide relating the number of 18-kip ESALs a
+  flexible pavement can carry before losing a given amount of serviceability to its structural
+  number and the resilient modulus of the subgrade [inference]. It is a regression on AASHO
+  Road Test data from one climate and one subgrade, which bounds where its parameters hold
+  [inference].
+properties:
+  model_type: structural
+  formulation: |
+    log10(W18) = Z_R·S_0 + 9.36·log10(SN + 1) − 0.20
+                 + log10(ΔPSI / (4.2 − 1.5)) / (0.40 + 1094 / (SN + 1)^5.19)
+                 + 2.32·log10(M_R) − 8.07
+    W18 is allowable 18-kip ESALs; Z_R the standard normal deviate for design reliability;
+    S_0 the overall standard deviation; ΔPSI the allowed loss of serviceability; M_R the
+    subgrade resilient modulus in psi. SN = a1·D1 + a2·D2·m2 + a3·D3·m3, summing layer
+    coefficient × thickness (in) × drainage coefficient over surface, base and subbase.
+  parameters:
+    - name: overall standard deviation, flexible
+      symbol: S_0
+      unit: dimensionless
+      value: "0.40–0.50"
+      valid_over: flexible pavements, per the 1993 guide
+      claim_tag: inference
+      source: null
+    - name: layer coefficient, dense-graded asphalt concrete surface
+      symbol: a1
+      unit: per inch
+      value: 0.44
+      valid_over: AC surface of typical stiffness
+      claim_tag: inference
+      source: null
+    - name: layer coefficient, granular base
+      symbol: a2
+      unit: per inch
+      value: 0.14
+      valid_over: crushed-stone base of typical stiffness
+      claim_tag: inference
+      source: null
+    - name: layer coefficient, granular subbase
+      symbol: a3
+      unit: per inch
+      value: 0.11
+      valid_over: granular subbase of typical stiffness
+      claim_tag: inference
+      source: null
+  claim_tag: inference
+links:
+  - target: ../failure-mode/flexible-pavement-serviceability-loss.yml
+    relationship: describes
+    claim_tag: inference
+  - target: ../asset/flexible-asphalt-pavement.yml
+    relationship: applies-to
+    claim_tag: inference
+  - target: ../model.ont.yml
+    relationship: instance-of

@@ -1,0 +1,28 @@
+class: lifecycle-cost
+label: US Drinking-Water Transmission and Distribution Capital Need, 20-Year (2015 dollars)
+description: |
+  The transmission-and-distribution category of EPA's sixth Drinking Water Infrastructure
+  Needs Survey and Assessment (published 2018): the capital needed to install, replace or
+  rehabilitate water mains and their appurtenances over 2015–2034 across US community water
+  systems [inference]. The figure is recalled as about $312.6 billion of a total need of
+  about $472.6 billion, in January 2015 dollars [inference]; it has not yet been checked
+  against a catalogued copy of the report, and stays [inference] until it is.
+
+  It is an aggregate need across all main materials and diameters, not a cost per unit of a
+  given material, so it bounds what mains as a class are owed but does not price any one of
+  them [inference]. A per-metre renewal cost by material and diameter is [open].
+properties:
+  cost_component: capital
+  amount_low: 312600000000
+  amount_high: 312600000000
+  currency: USD
+  per_unit: national 20-year capital need, all US community water systems, 2015–2034
+  price_year: 2015-01
+  cost_basis: Survey-based needs assessment (EPA DWINSA, 6th) — utility-reported projects plus modelled needs for small systems; capital only, excluding operation and maintenance [inference].
+  claim_tag: inference
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

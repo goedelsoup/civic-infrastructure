@@ -1,0 +1,26 @@
+class: asset
+label: Grey Cast-Iron Water Main
+description: |
+  A pressurized main of grey (cast) iron, laid in US systems from the nineteenth century until
+  ductile iron displaced it, and still a large share of the length of older systems
+  [inference]. Grey iron is brittle, so wall loss from graphitic corrosion and stresses from
+  frost and ground movement show up as circumferential breaks; it is commonly reported among
+  the highest break rates of any main material [inference].
+properties:
+  material: grey cast iron, often unlined in older installations
+  typical_capacity: Nominal diameter, commonly 100–300 mm (4–12 in) in distribution [inference].
+  design_life: "[open] Many cast-iron mains have served over 100 years; remaining life depends on soil and is not held here."
+  condition_scale: "[open] No single standard scale; utilities grade by break history."
+  sibling_correspondence: "None — no sibling corpus names this asset type [inference]."
+links:
+  - target: ../service-network/water-distribution.yml
+    relationship: part-of
+    claim_tag: inference
+  - target: ../failure-mode/water-main-break.yml
+    relationship: subject-to
+    claim_tag: inference
+  - target: ../lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml
+    relationship: incurs
+    claim_tag: inference
+  - target: ../asset.ont.yml
+    relationship: instance-of

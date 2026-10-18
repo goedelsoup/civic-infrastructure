@@ -1,0 +1,79 @@
+id: ontology
+summary: civic infrastructure — 11 classes with asset as the single hub; aligned to BFO
+corpus_depth: 22              # target instance count; default is 2 per class, min 13; user-configurable
+governance: single-elector    # single-elector | collective
+electors: [goedelsoup]        # the electors named when the governance question was asked
+context: |
+  This corpus is one of six siblings under goedelsoup/ that drive the city-engine game engine.
+  It owns one question: what a piece of infrastructure costs to build and run, how it performs
+  under load, and how it fails. Samudaya pre-committed four axioms (asset, lifecycle-cost,
+  revenue-instrument, service-network) and three constraints (one-of-a-family ownership; no
+  cost without place and price-year; engine output is never evidence). Hints raised a
+  utilities/finance split, structured model parameters, costs for traffic-design's elements,
+  and class alignment with siblings by gather rather than shared schema.
+
+  The dialogue settled five questions:
+  - Finance stays here at genesis, subordinate to asset, holding only what the engine's fiscal
+    loop needs: yield, collection cost, yield dynamics, and debt service as a cost line.
+    Incidence and capitalization belong to urban-land-markets. No seventh sibling yet; the
+    split trigger is recorded as an open question for the first Assessment phase.
+  - Models reduce mostly to parameters (Hazen-Williams C, Manning's n, Weibull/Markov
+    deterioration, rational-method runoff coefficients, structural number and ESALs,
+    transformer loading limits). Each parameter carries a unit, a validity range, and a point
+    value or a distribution. Qualitative frameworks are standards, not models.
+  - failure-mode is its own class, playing the role mechanism plays in traffic-design.
+    Recorded failures are findings, not a failure-event class: the corpus holds evidence about
+    assets, not an asset register.
+  - Assets that traffic-design also names (roundabouts, refuge islands, cycle tracks, signal
+    installations) are asset nodes here, aligned to the sibling by correspondence at matching
+    granularity, holding cost, lifecycle and condition only — never traffic behaviour.
+  - jurisdiction and load-condition kept as classes; cost-index dropped (a published index is
+    a catalog source; conversion is a calculator writing to .yidam/computed/). The user
+    proposed service-level-measure; the agent proposed standard to hold qualitative practice.
+
+  Alignment options were explained with asset and service-network as BFO continuants,
+  failure-mode as a disposition, and load-condition straddling occurrent and quality; and,
+  for UFO, asset as Kind, jurisdiction as Role, revenue-instrument and lifecycle-cost as
+  Relators.
+decision: |
+  Classes (11): asset, service-network, lifecycle-cost, revenue-instrument, failure-mode,
+  model, finding, jurisdiction, load-condition, service-level-measure, standard.
+
+  Edges:
+    asset -part-of-> service-network
+    asset -incurs-> lifecycle-cost
+    asset -subject-to-> failure-mode
+    asset -specified-by-> standard
+    lifecycle-cost -measured-in-> jurisdiction
+    lifecycle-cost -financed-by-> revenue-instrument
+    revenue-instrument -levied-in-> jurisdiction
+    failure-mode -driven-by-> load-condition
+    failure-mode -degrades-> service-level-measure
+    service-network -serves-under-> load-condition
+    model -describes-> failure-mode
+    model -predicts-> service-level-measure
+    model -applies-to-> asset
+    finding -evidences-> model
+    finding -evidences-> failure-mode
+    finding -evidences-> lifecycle-cost
+    finding -observed-in-> jurisdiction
+    service-level-measure -defined-by-> standard
+
+  An asset is a type of built element (a ductile-iron main, a modern roundabout), not a
+  particular installed object. Foundational ontology: bfo. Governance: single-elector;
+  goedelsoup is the sole elector, with agents acting on their behalf.
+rationale: |
+  asset is the only hub because every other concept is a property of an asset or of a network
+  of them; finance was kept subordinate rather than split because, at genesis, no causal
+  pathway about budgets or debt is known that no asset is party to. failure-mode and model are
+  separated so a pathway can be held [open] while a parametric model of it is contested.
+  Failure events were discarded as a class to keep the corpus evidentiary rather than a
+  register. cost-index was discarded because an index is provenance, and making conversion a
+  calculator keeps every price-year change a stated, cited step. lifecycle-cost
+  -measured-in-> jurisdiction makes the place half of the indexed-costs constraint an edge
+  lint can check; price-year is a required property.
+
+  BFO was chosen: the domain's analytical weight falls on the distinction between built
+  objects that persist (assets, networks), their dispositions to fail, and the loading
+  processes they undergo. Single-elector because only one maintainer was named; the sangha
+  can be adopted later if a second elector appears.

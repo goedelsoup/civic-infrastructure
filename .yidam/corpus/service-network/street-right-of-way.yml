@@ -1,0 +1,17 @@
+class: service-network
+label: Street Right-of-Way Network
+description: |
+  The public street network as built infrastructure: pavement structure, intersections and
+  their geometric elements, and the devices installed in them [inference]. By the ontology decision this corpus holds
+  what those elements cost, how they wear and how they fail; how traffic behaves on them is
+  traffic-design's.
+properties:
+  service: street-right-of-way
+  topology: Grid or hierarchical network of links and intersections [inference].
+  capacity_basis: Structural capacity in cumulative ESALs per pavement section; traffic capacity is out of scope here [inference].
+links:
+  - target: ../load-condition/traffic-loading-esal.yml
+    relationship: serves-under
+    claim_tag: inference
+  - target: ../service-network.ont.yml
+    relationship: instance-of

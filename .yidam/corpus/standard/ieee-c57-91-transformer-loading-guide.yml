@@ -1,0 +1,16 @@
+class: standard
+label: IEEE C57.91 Guide for Loading Mineral-Oil-Immersed Transformers
+description: |
+  The IEEE guide for loading oil-immersed transformers above nameplate rating. It relates
+  load and ambient temperature to winding hottest-spot temperature, and hottest-spot
+  temperature to the rate of insulation aging, taking 110 °C as the reference hottest-spot
+  for 65 °C-rise insulation [inference]. It is the basis on which a distribution utility
+  decides how far a transformer may be overloaded at peak [inference]. The current edition
+  in force is [open] — the 2011 edition is the one recalled, and a later revision may exist.
+properties:
+  issuer: IEEE
+  edition: "[open] 2011 recalled; current edition unconfirmed"
+  scope: Thermal loading of mineral-oil-immersed distribution and power transformers above nameplate, and the insulation aging it costs.
+links:
+  - target: ../standard.ont.yml
+    relationship: instance-of

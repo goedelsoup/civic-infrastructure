@@ -1,0 +1,33 @@
+class: revenue-instrument
+label: Revenue Instrument
+foundational_type:
+  ontology: bfo
+  type: generically-dependent-continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A means by which a municipality raises money for infrastructure — a tax, fee, charge,
+  borrowing or transfer — described by what it raises, what collecting it costs and how its
+  yield behaves over time; incidence and capitalization are urban-land-markets' to hold.
+properties:
+  - name: instrument_type
+    type: string
+    values: [property-tax, sales-tax, user-charge, impact-fee, special-assessment, general-obligation-debt, revenue-bond, intergovernmental-transfer]
+    required: true
+    description: The kind of instrument.
+  - name: yield
+    type: text
+    description: What the instrument raises, as a share of revenue or an amount, with jurisdiction and year, tagged.
+  - name: collection_cost
+    type: text
+    description: What administering and collecting the instrument costs, as a share of yield, with jurisdiction and year, tagged.
+  - name: yield_dynamics
+    type: text
+    description: How yield behaves over time — buoyancy, lag behind the base, volatility — tagged.
+  - name: claim_tag
+    type: claim
+    description: The evidence standing of the node as a whole.
+edges:
+  - relationship: levied-in
+    target: jurisdiction
+    direction: out
+    description: A jurisdiction in which this instrument is levied and its figures were measured.

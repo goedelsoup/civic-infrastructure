@@ -1,0 +1,15 @@
+class: jurisdiction
+label: United States
+description: |
+  The United States as a national jurisdiction. National needs surveys (EPA's Drinking Water
+  Infrastructure Needs Survey), federal reliability reporting (EIA Form 861) and US standards
+  bodies (AASHTO, IEEE, ISO the Insurance Services Office) all report or apply at this level
+  [inference]. Costs measured here are in USD and carry their own price-year; by the
+  ontology decision, nothing here converts them.
+properties:
+  level: national
+  country: US
+  currency: USD
+links:
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

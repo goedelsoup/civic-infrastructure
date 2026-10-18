@@ -1,0 +1,24 @@
+class: revenue-instrument
+label: Water Utility User Charge
+description: |
+  The charges a water utility bills its customers — usually a fixed service charge plus a
+  volumetric rate per unit of water used — which in US practice fund operation, maintenance
+  and the debt service on revenue bonds issued for capital [inference]. Its yield tracks
+  metered consumption, so falling per-capita use erodes it unless rates rise [inference].
+
+  Whether finance should stay subordinate to asset in this corpus is [open]. The trigger for
+  revisiting it is the first Assessment phase: split it out only if finance grows its own hub
+  — budget, debt or transfer pathways that no asset is party to. Incidence and
+  capitalization of these charges belong to urban-land-markets, not here.
+properties:
+  instrument_type: user-charge
+  yield: "[open] Not yet held for any jurisdiction."
+  collection_cost: "[open] Billing and collection cost as a share of revenue is not yet held."
+  yield_dynamics: Volumetric revenue moves with consumption — downward with conservation and wet summers, upward with drought-year outdoor use [inference].
+  claim_tag: inference
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: levied-in
+    claim_tag: inference
+  - target: ../revenue-instrument.ont.yml
+    relationship: instance-of

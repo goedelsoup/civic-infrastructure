@@ -1,0 +1,23 @@
+class: asset
+label: Modern Roundabout
+description: |
+  A circular intersection with yield-at-entry, counter-clockwise circulation (in right-hand
+  traffic) around a central island, and deflected entries [inference]. By the ontology decision it is held here as built
+  infrastructure only — its construction cost, the pavement and islands it is made of, and
+  how they wear; how traffic behaves in it (capacity, delay, conflict points, safety effect)
+  is traffic-design's and is not held here.
+
+  Its build and renewal cost relative to a signalized intersection is [open]; no catalogued
+  cost source yet.
+properties:
+  material: asphalt or concrete pavement, concrete truck apron and curbs, landscaped central island
+  typical_capacity: "[open] Sized by inscribed circle diameter and lane count; no structural capacity measure distinguishes it from the street pavement."
+  design_life: "[open] Not held; follows the pavement and curb elements it is built of."
+  condition_scale: PCI 0–100 for its pavement (ASTM D6433)
+  sibling_correspondence: "[open] Corresponds to the modern roundabout in traffic-design (a facility or design element there — which is not yet confirmed). Boundary: this node holds cost, lifecycle and condition; traffic-design holds behaviour. Where cost-driving geometry such as inscribed diameter belongs is [open]."
+links:
+  - target: ../service-network/street-right-of-way.yml
+    relationship: part-of
+    claim_tag: inference
+  - target: ../asset.ont.yml
+    relationship: instance-of

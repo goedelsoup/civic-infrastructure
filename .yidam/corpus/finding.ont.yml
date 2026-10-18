@@ -1,0 +1,40 @@
+class: finding
+label: Finding
+foundational_type:
+  ontology: bfo
+  type: generically-dependent-continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  An empirical result drawn from a cited dataset or study — a break rate per km-year, an
+  outage statistic, a unit-cost survey, a notable single event — never a simulation output.
+properties:
+  - name: result
+    type: text
+    description: The result as stated by its source, with its unit, period and sample.
+  - name: period
+    type: text
+    description: The years the observations cover.
+  - name: method
+    type: text
+    prose: true
+    description: How the result was obtained, and its known limits.
+  - name: claim_tag
+    type: claim
+    description: The evidence standing of the result.
+edges:
+  - relationship: evidences
+    target: model
+    direction: out
+    description: A model this result calibrates, supports or contradicts.
+  - relationship: evidences
+    target: failure-mode
+    direction: out
+    description: A failure pathway this result supports or contradicts.
+  - relationship: evidences
+    target: lifecycle-cost
+    direction: out
+    description: A cost line this result reports or bounds.
+  - relationship: observed-in
+    target: jurisdiction
+    direction: out
+    description: A jurisdiction the observations were made in.

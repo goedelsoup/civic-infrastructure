@@ -1,0 +1,13 @@
+class: service-level-measure
+label: Water Main Break Rate
+description: |
+  The number of main breaks per unit length of main per year, the standard integrity measure
+  of a water distribution system [inference]. US practice usually reports it per 100 miles
+  per year; international practice per 100 km per year, so a stated rate must carry its unit
+  [inference].
+properties:
+  unit: breaks per 100 miles of main per year
+  definition: Count of main breaks repaired in a year divided by system main length in hundreds of miles; service-line and hydrant failures excluded [inference].
+links:
+  - target: ../service-level-measure.ont.yml
+    relationship: instance-of

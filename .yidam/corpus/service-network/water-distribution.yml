@@ -1,0 +1,17 @@
+class: service-network
+label: Drinking-Water Distribution Network
+description: |
+  The pressurized network of transmission and distribution mains, valves, hydrants and
+  service connections that carries treated water from treatment and storage to customers
+  [inference]. Mains are its dominant buried asset by length and by renewal need [inference].
+  It is sized against peak domestic demand and fire flow, whichever governs [inference].
+properties:
+  service: water-supply
+  topology: Looped grid of distribution mains fed by transmission mains, with branched dead-ends at the periphery [inference].
+  capacity_basis: Maximum-day demand plus fire flow at a minimum residual pressure, or peak-hour demand, whichever governs [inference].
+links:
+  - target: ../load-condition/fire-flow-demand.yml
+    relationship: serves-under
+    claim_tag: inference
+  - target: ../service-network.ont.yml
+    relationship: instance-of

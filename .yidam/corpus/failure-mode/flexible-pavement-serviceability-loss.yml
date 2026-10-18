@@ -1,0 +1,33 @@
+class: failure-mode
+label: Flexible Pavement Serviceability Loss
+description: |
+  The progressive loss of ride quality and structural integrity in an asphalt pavement under
+  repeated axle loading and environmental exposure — fatigue (alligator) cracking, rutting,
+  and roughness [inference]. The AASHTO 1993 method aggregates these into a loss of present
+  serviceability index (PSI) [inference]; surveys report the same deterioration as falling
+  PCI [inference]. The relation between PSI loss and PCI loss is [open].
+properties:
+  consequence: Rougher ride and higher vehicle operating costs; water ingress through cracks accelerating base failure; eventual need for reconstruction rather than resurfacing [inference].
+  drivers: Cumulative heavy-axle loading, in ESALs; freeze-thaw and moisture weakening of the base and subgrade; binder oxidation with age [inference].
+  effects:
+    - driver: cumulative ESALs
+      sign: "+"
+      magnitude: null
+      claim_tag: inference
+      source: null
+    - driver: structural number of the pavement section
+      sign: "-"
+      magnitude: null
+      claim_tag: inference
+      source: null
+  indicators: Fatigue cracking in the wheel paths; rut depth; rising roughness (IRI) [inference].
+  claim_tag: inference
+links:
+  - target: ../load-condition/traffic-loading-esal.yml
+    relationship: driven-by
+    claim_tag: inference
+  - target: ../service-level-measure/pavement-condition-index.yml
+    relationship: degrades
+    claim_tag: inference
+  - target: ../failure-mode.ont.yml
+    relationship: instance-of

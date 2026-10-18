@@ -1,0 +1,30 @@
+class: failure-mode
+label: Transformer Insulation Thermal Aging
+description: |
+  The irreversible degradation of a transformer's cellulose insulation with temperature,
+  accelerated when load drives the winding hottest-spot above its reference temperature,
+  until the insulation fails dielectrically and the unit is lost [inference]. Aging roughly
+  doubles for each 6–8 °C above reference on the Arrhenius relation the IEEE loading guide
+  uses [inference]. Thermal aging is one of several transformer failure pathways — lightning,
+  moisture and animal contact are others — and its share of distribution transformer
+  failures is [open].
+properties:
+  consequence: Outage to all customers served by the unit until it is replaced; replacement cost of the unit [inference].
+  drivers: Peak load above nameplate; high ambient temperature at peak; moisture and oxygen in the oil accelerating aging [inference].
+  effects:
+    - driver: winding hottest-spot temperature above reference
+      sign: "+"
+      magnitude: "aging acceleration roughly doubling per 6–8 °C, per the IEEE C57.91 Arrhenius relation"
+      claim_tag: inference
+      source: null
+  indicators: Loading hours above nameplate from AMI or load-research data; dissolved-gas analysis on larger units [inference].
+  claim_tag: inference
+links:
+  - target: ../load-condition/distribution-transformer-peak-load.yml
+    relationship: driven-by
+    claim_tag: inference
+  - target: ../service-level-measure/saidi.yml
+    relationship: degrades
+    claim_tag: inference
+  - target: ../failure-mode.ont.yml
+    relationship: instance-of

@@ -1,0 +1,49 @@
+class: lifecycle-cost
+label: Lifecycle Cost
+foundational_type:
+  ontology: bfo
+  type: generically-dependent-continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One cost line for one asset type — capital, operation, maintenance, renewal or debt service
+  — stated as a range in a named currency, per a named unit, in the jurisdiction and
+  price-year it was measured in.
+properties:
+  - name: cost_component
+    type: string
+    values: [capital, operation, maintenance, renewal, debt-service]
+    required: true
+    description: Which part of the life cycle this line prices.
+  - name: amount_low
+    type: number
+    description: Low end of the reported range, in `currency` per `per_unit`.
+  - name: amount_high
+    type: number
+    description: High end of the reported range, in `currency` per `per_unit`.
+  - name: currency
+    type: string
+    required: true
+    description: ISO 4217 code of the reported amounts (USD, GBP, EUR).
+  - name: per_unit
+    type: string
+    required: true
+    description: The quantity priced (per m of main, per installation, per lane-km per year).
+  - name: price_year
+    type: date
+    required: true
+    description: The price-year the amounts are stated in. Conversion to another year is a cited calculator step, never an edit here.
+  - name: cost_basis
+    type: text
+    description: What kind of figure this is (bid tabulation, engineer's estimate, reported outturn) and what it includes or excludes.
+  - name: claim_tag
+    type: claim
+    description: The evidence standing of the figure as a whole.
+edges:
+  - relationship: measured-in
+    target: jurisdiction
+    direction: out
+    description: The jurisdiction the cost was measured in. Every cost carries one.
+  - relationship: financed-by
+    target: revenue-instrument
+    direction: out
+    description: The instrument this cost line is paid from, where the source says so; a debt-service line names its debt instrument.

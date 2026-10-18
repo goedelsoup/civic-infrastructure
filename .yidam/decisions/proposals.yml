@@ -1,0 +1,52 @@
+id: proposals
+summary: five implied edges, seven connectors (two by source pack), three calculators — all approved as presented
+context: |
+  Implied edges proposed:
+    jurisdiction -within-> jurisdiction — a municipality sits within a state within a country;
+      gives jurisdiction an outgoing edge and lets a regional finding bear on a city cost.
+    load-condition -defined-by-> standard — design loads are standardized (AASHTO ESALs, NOAA
+      Atlas 14 or local drainage-manual design storms, AWWA/ISO fire flow).
+    standard -issued-in-> jurisdiction — a standard holds where it is issued or adopted;
+      specifications and costs diverge across countries.
+    finding -evidences-> service-level-measure — outage statistics evidence SAIDI levels
+      directly, without a model in between.
+    service-level-measure -measures-> service-network — SAIDI measures a power network,
+      pressure a water network.
+  Connectors proposed:
+    scholarly-papers (Crossref / Europe PMC by DOI) -> finding, model — source pack scholarly.
+    archived-reports (Wayback / Internet Archive) -> finding, lifecycle-cost — source pack archive.
+    eia-861 (US EIA Form 861 reliability) -> finding, service-level-measure — crate.
+    census-govfin (US Census Annual Survey of State & Local Government Finances)
+      -> revenue-instrument, finding — crate.
+    bls-ppi (BLS API, PPI and construction-cost series) -> catalog price indices — crate.
+    noaa-pfds (NOAA Atlas 14 Precipitation Frequency Data Server) -> load-condition — crate.
+    ltpp-infopave (FHWA LTPP InfoPave) -> finding, model — crate.
+  Calculators proposed:
+    price-year-conversion — a cost moved between price-years by a cited index ratio; reads
+      lifecycle-cost and a catalog index; writes .yidam/computed/; no prelude domain.
+    lifecycle-present-value — present value and equivalent annual cost over design life;
+      reads asset and lifecycle-cost; prelude domain finance.
+    hydraulic-capacity-check — Manning gravity-pipe capacity and rational-method peak runoff
+      from a model's structured parameters; reads model and load-condition; prelude domain
+      hydrology.
+  Flagged: hydraulic-capacity-check sits near the engine boundary; the crate connectors are
+  all US federal sources.
+decision: |
+  All five implied edges approved as presented.
+  All seven connectors approved as presented.
+  All three calculators approved as presented, including hydraulic-capacity-check with its
+  boundary flag standing: its output is evidence about the internal consistency of model
+  nodes, never about a city.
+prelude_domains: [finance, hydrology]
+prelude_sources: [archive@^0.2, scholarly@^0.1]
+rationale: |
+  finance is vendored because lifecycle-present-value calls present_value. hydrology is
+  vendored because hydraulic-capacity-check calls manning_velocity and rational_product.
+  statistics was considered and not named: no approved calculator calls it.
+  price-year-conversion names no domain because an index ratio needs no library.
+  The scholarly pack replaces a bespoke paper-retrieval crate for scholarly-papers; the
+  archive pack replaces one for archived-reports. The remaining five connectors have no
+  pack and are scaffolded as crate stubs in step 7.
+  The US bias of the crate connectors is accepted at genesis because those sources expose
+  APIs; UK and EU equivalents (Ofwat, Ofgem RIIO, Eurostat GFS) are expected to arrive as
+  archived documents through the archive pack.

@@ -1,0 +1,22 @@
+class: load-condition
+label: Load Condition
+foundational_type:
+  ontology: bfo
+  type: process
+  iri: http://purl.obolibrary.org/obo/BFO_0000015
+description: |
+  A loading process an asset or network performs and fails under — traffic loading, water
+  demand, peak electrical demand, a design storm — with its magnitude and recurrence as
+  qualities of the process.
+properties:
+  - name: load_kind
+    type: string
+    values: [traffic-loading, water-demand, wastewater-flow, electrical-demand, design-storm, climate, ground-movement]
+    required: true
+    description: The kind of load.
+  - name: magnitude
+    type: text
+    description: The load's magnitude and unit, or how it is expressed (ESALs, peak-hour factor, return period).
+  - name: owned_by
+    type: text
+    description: Whether this corpus owns the load or reaches it from a sibling (travel-demand, land-use-activity), and which sibling class it aligns to.

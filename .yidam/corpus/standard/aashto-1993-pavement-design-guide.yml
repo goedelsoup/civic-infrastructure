@@ -1,0 +1,16 @@
+class: standard
+label: AASHTO Guide for Design of Pavement Structures (1993)
+description: |
+  The American Association of State Highway and Transportation Officials' empirical pavement
+  design guide, built on regressions from the AASHO Road Test of 1958–1960 [inference]. It
+  sizes flexible pavements by a structural number against design traffic in 18-kip equivalent
+  single-axle loads (ESALs) and a loss of serviceability (PSI) [inference]. It has been
+  succeeded for many agencies by the mechanistic-empirical method (AASHTOWare Pavement ME),
+  but remains in use [inference]; which US states still design to it is [open].
+properties:
+  issuer: AASHTO
+  edition: "1993"
+  scope: Structural design of flexible and rigid highway pavements by structural number and ESAL design traffic.
+links:
+  - target: ../standard.ont.yml
+    relationship: instance-of

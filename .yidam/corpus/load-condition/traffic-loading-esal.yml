@@ -1,0 +1,16 @@
+class: load-condition
+label: Cumulative Traffic Loading in Equivalent Single-Axle Loads
+description: |
+  Design traffic expressed as the cumulative number of 18-kip (80 kN) equivalent single-axle
+  loads a pavement carries over its design period [inference]. Axle loads are converted by
+  load-equivalency factors that rise roughly with the fourth power of axle load — the AASHO
+  Road Test's "fourth-power law" — so heavy vehicles dominate the total and passenger cars
+  contribute almost nothing [inference]. Vehicle volumes and mix come from travel-demand and
+  traffic-design; their conversion into pavement damage is owned here.
+properties:
+  load_kind: traffic-loading
+  magnitude: "[open] Design-period ESALs depend on truck volume and axle spectra; no representative figure is held yet."
+  owned_by: travel-demand and traffic-design (volumes and vehicle mix); civic-infrastructure (conversion to ESALs)
+links:
+  - target: ../load-condition.ont.yml
+    relationship: instance-of

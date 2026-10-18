@@ -1,0 +1,43 @@
+class: model
+label: Model
+foundational_type:
+  ontology: bfo
+  type: generically-dependent-continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  An analytical model that relates an asset type's load, age or condition to its performance,
+  deterioration or failure, held as a prose formulation beside structured parameters an engine
+  can read.
+properties:
+  - name: model_type
+    type: string
+    values: [hydraulic, hydrologic, deterioration, structural, electrical, statistical]
+    required: true
+    description: The family of model.
+  - name: formulation
+    type: text
+    prose: true
+    description: The model's equations and assumptions, in prose.
+  - name: parameters
+    description: |
+      Structured parameters, for an engine to read. A list of maps, each with `name`, `symbol`,
+      `unit`, `value` (a point value) or `distribution` (a map with `family` and its
+      parameters), `valid_over` (the conditions the value holds for — material, age,
+      diameter range), `claim_tag` and `source` (a catalog stem). Untyped: the CLI has no
+      structured type, so its shape is held here and is not yet checked.
+  - name: claim_tag
+    type: claim
+    description: The evidence standing of the model as applied here.
+edges:
+  - relationship: describes
+    target: failure-mode
+    direction: out
+    description: A failure pathway this model represents.
+  - relationship: predicts
+    target: service-level-measure
+    direction: out
+    description: A service-level measure this model outputs.
+  - relationship: applies-to
+    target: asset
+    direction: out
+    description: An asset type this model is calibrated or valid for.

@@ -1,0 +1,26 @@
+class: asset
+label: Ductile-Iron Water Main
+description: |
+  A pressurized distribution or transmission main of ductile iron, the dominant US material
+  for new metallic mains since the 1970s, typically cement-mortar lined and, in corrosive
+  soils, encased in polyethylene [inference]. It replaced grey cast iron because it is far
+  less brittle; external corrosion in aggressive soils remains its main failure driver
+  [inference].
+properties:
+  material: ductile iron, cement-mortar lined
+  typical_capacity: Nominal diameter, commonly 150–300 mm (6–12 in) for distribution and larger for transmission [inference].
+  design_life: "[open] Service lives of 50–100+ years are commonly asserted and depend heavily on soil corrosivity; no catalogued source yet."
+  condition_scale: "[open] No single standard scale; utilities grade by break history and wall-loss inspection."
+  sibling_correspondence: "None — no sibling corpus names this asset type [inference]."
+links:
+  - target: ../service-network/water-distribution.yml
+    relationship: part-of
+    claim_tag: inference
+  - target: ../failure-mode/water-main-break.yml
+    relationship: subject-to
+    claim_tag: inference
+  - target: ../lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml
+    relationship: incurs
+    claim_tag: inference
+  - target: ../asset.ont.yml
+    relationship: instance-of

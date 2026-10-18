@@ -1,0 +1,17 @@
+class: service-network
+label: Electric Power Distribution Network
+description: |
+  The medium- and low-voltage network from distribution substations to customers: feeders,
+  distribution transformers, and service drops [inference]. Most customer interruption
+  minutes in the US originate on the distribution system rather than in generation or
+  transmission [inference].
+properties:
+  service: power-distribution
+  topology: Predominantly radial feeders from substations, some with normally-open ties to adjacent feeders [inference].
+  capacity_basis: Feeder ampacity and transformer kVA ratings against coincident peak load [inference].
+links:
+  - target: ../load-condition/distribution-transformer-peak-load.yml
+    relationship: serves-under
+    claim_tag: inference
+  - target: ../service-network.ont.yml
+    relationship: instance-of

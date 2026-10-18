@@ -1,0 +1,25 @@
+class: asset
+label: Pole-Mounted Distribution Transformer
+description: |
+  An oil-immersed, single-phase transformer on a distribution pole that steps feeder voltage
+  down to customer service voltage (120/240 V in US practice) for a handful of customers
+  [inference]. Its lifespan is set mostly by insulation aging, which depends on how hard and
+  how hot it is loaded [inference].
+properties:
+  material: mineral-oil-immersed core and coil with cellulose insulation
+  typical_capacity: kVA nameplate rating, commonly 10–100 kVA single-phase in US residential service [inference].
+  design_life: "[open] Nominal insulation life at reference hottest-spot is defined in IEEE C57.91; field life is not held here."
+  condition_scale: "[open] No condition scale is applied to small distribution units; they run to failure [inference]."
+  sibling_correspondence: "None — no sibling corpus names this asset type [inference]."
+links:
+  - target: ../service-network/power-distribution.yml
+    relationship: part-of
+    claim_tag: inference
+  - target: ../failure-mode/transformer-insulation-thermal-aging.yml
+    relationship: subject-to
+    claim_tag: inference
+  - target: ../standard/ieee-c57-91-transformer-loading-guide.yml
+    relationship: specified-by
+    claim_tag: inference
+  - target: ../asset.ont.yml
+    relationship: instance-of

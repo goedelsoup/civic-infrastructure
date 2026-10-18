@@ -1,0 +1,15 @@
+class: standard
+label: ISO Guide for Determination of Needed Fire Flow
+description: |
+  The Insurance Services Office's method for the fire flow a building or area needs, from
+  construction class, occupancy, exposure and communication factors, expressed as a flow
+  sustained for a duration [inference]. It enters water-distribution design because needed
+  fire flow, not domestic demand, often sets the minimum diameter of residential mains
+  [inference]. The edition current at genesis is [open].
+properties:
+  issuer: Insurance Services Office (ISO)
+  edition: "[open] edition unconfirmed"
+  scope: Needed fire flow for a building or area, as a flow rate sustained for a duration, used in community fire-protection grading.
+links:
+  - target: ../standard.ont.yml
+    relationship: instance-of

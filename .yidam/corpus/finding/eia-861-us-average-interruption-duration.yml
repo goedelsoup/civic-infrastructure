@@ -1,0 +1,21 @@
+class: finding
+label: US Average Customer Interruption Duration from EIA Form 861
+description: |
+  The US Energy Information Administration's annual reporting of utilities' SAIDI from Form
+  861, aggregated to a national customer-weighted average [inference]. Recalled as roughly
+  5–8 hours per customer per year including major events in 2020–2022, and about 2 hours
+  excluding them — the gap being weather-driven major events [inference]. Exact yearly values
+  are [open] until the EIA-861 data are catalogued.
+properties:
+  result: "[inference] National average SAIDI roughly 5–8 hours per customer per year with major event days (2020–2022), about 2 hours without; exact values [open]."
+  period: 2020–2022, as recalled; the series runs from 2013 [inference].
+  method: |
+    Utility self-reporting on EIA Form 861 under IEEE 1366 definitions, with and without
+    major event days. Not all utilities report, and some use other definitions [inference].
+  claim_tag: inference
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+    claim_tag: inference
+  - target: ../finding.ont.yml
+    relationship: instance-of
