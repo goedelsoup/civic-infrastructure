@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20220330154439/http://www.bom.gov.au/water/npr/docs/2013-14/Chapter-7-Asset.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 494739e068a543dadabca490a82bed29317e83c6b2912ed4a04bc6d2ba4b1874
+    bytes: 1048576
+    media_type: application/pdf
+    retrieved: 2026-10-18
+    from: 0
 ---
 
 # wayback:20220330154439/http://www.bom.gov.au/water/npr/docs/2013-14/Chapter-7-Asset.pdf
