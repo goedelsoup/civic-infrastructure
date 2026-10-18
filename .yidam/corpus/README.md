@@ -31,7 +31,7 @@ Sorted by: kind, then alphabetically.
 | [eia-861-us-average-interruption-duration.yml](finding/eia-861-us-average-interruption-duration.yml) | finding | US Average Customer Interruption Duration from EIA Form 861 | 3 | 0v / 6i / 2o | 0v / 2i / 0o | 26 |
 | [folkman-2018-us-canada-main-break-rates.yml](finding/folkman-2018-us-canada-main-break-rates.yml) | finding | US and Canada Water Main Break Rates, 2018 Survey (Folkman, Utah State University) | 4 | 0v / 5i / 3o | 0v / 3i / 0o | 31 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 1 | 0v / 1i / 0o | — | 15 |
-| [us-drinking-water-transmission-distribution-need-2015.yml](lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml) | lifecycle-cost | US Drinking-Water Transmission and Distribution Capital Need, 20-Year (2015 dollars) | 2 | 0v / 5i / 1o | 0v / 1i / 0o | 28 |
+| [us-drinking-water-transmission-distribution-need-2015.yml](lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml) | lifecycle-cost | US Drinking-Water Transmission and Distribution Capital Need, 20-Year (2015 dollars) | 3 | 6v / 0i / 1o | 1v / 0i / 0o | 38 |
 | [distribution-transformer-peak-load.yml](load-condition/distribution-transformer-peak-load.yml) | load-condition | Peak Load on a Distribution Transformer | 2 | 0v / 3i / 1o | 0v / 1i / 0o | 20 |
 | [fire-flow-demand.yml](load-condition/fire-flow-demand.yml) | load-condition | Fire-Flow Demand on a Distribution Main | 2 | 0v / 3i / 1o | 0v / 1i / 0o | 20 |
 | [traffic-loading-esal.yml](load-condition/traffic-loading-esal.yml) | load-condition | Cumulative Traffic Loading in Equivalent Single-Axle Loads | 2 | 0v / 2i / 1o | 0v / 1i / 0o | 21 |
