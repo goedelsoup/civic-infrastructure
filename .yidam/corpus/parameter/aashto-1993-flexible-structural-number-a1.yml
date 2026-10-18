@@ -6,10 +6,12 @@ description: |
   determined for the materials of most AASHO Road Test flexible sections: a1 = 0.44. [verified]
   Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)
   §3.5, the text after Eq. 3.2.
+  The source gives no unit for the coefficient, only inches for the layer thickness it
+  multiplies; that it is per inch is [inference].
 properties:
   symbol: "a1"
   value: 0.44
-  unit: "per inch"
+  unit: "unstated"
   distribution: point
   basis: fitted
   valid_over: "the asphalt surface material of the AASHO Road Test flexible sections; other mixes need their own value"

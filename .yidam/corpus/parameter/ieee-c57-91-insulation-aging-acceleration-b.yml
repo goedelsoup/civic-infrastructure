@@ -6,10 +6,12 @@ description: |
   F_AA = exp(15000/383 − 15000/(θ_H + 273)). [verified]
   Source: [Dong, Nassif and Li 2019](../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md)
   Eq. 6, restating C57.91-2011.
+  The source prints 15000 with no unit. That it is in kelvin follows from its division by
+  θ_H + 273 [inference].
 properties:
   symbol: "B"
   value: 15000
-  unit: "K"
+  unit: "unstated"
   distribution: point
   basis: standard
   valid_over: "mineral-oil-immersed transformer cellulose insulation, C57.91-2011"
