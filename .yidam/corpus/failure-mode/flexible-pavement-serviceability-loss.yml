@@ -3,8 +3,9 @@ label: Flexible Pavement Serviceability Loss
 description: |
   The progressive loss of ride quality and structural integrity in an asphalt pavement under
   repeated axle loading and environmental exposure — fatigue (alligator) cracking, rutting,
-  and roughness [inference]. The AASHTO 1993 method aggregates these into a loss of present
-  serviceability index (PSI) [inference]; surveys report the same deterioration as falling
+  and roughness [inference]. The AASHTO method aggregates these into a loss of present
+  serviceability index (PSI). PSI is a correlation of Road Test panel ratings with measured
+  cracking, patching and rut depth, and roughness is its dominant factor ([FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)) [verified]; surveys report the same deterioration as falling
   PCI [inference]. The relation between PSI loss and PCI loss is [open].
 properties:
   consequence: Rougher ride and higher vehicle operating costs; water ingress through cracks accelerating base failure; eventual need for reconstruction rather than resurfacing [inference].
@@ -29,5 +30,7 @@ links:
   - target: ../service-level-measure/pavement-condition-index.yml
     relationship: degrades
     claim_tag: inference
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
   - target: ../failure-mode.ont.yml
     relationship: instance-of

@@ -2,9 +2,11 @@ class: standard
 label: AASHTO Guide for Design of Pavement Structures (1993)
 description: |
   The American Association of State Highway and Transportation Officials' empirical pavement
-  design guide, built on regressions from the AASHO Road Test of 1958–1960 [inference]. It
+  design guide, built on field performance data from the AASHO Road Test of 1958–1960. It
   sizes flexible pavements by a structural number against design traffic in 18-kip equivalent
-  single-axle loads (ESALs) and a loss of serviceability (PSI) [inference]. It has been
+  single-axle loads (ESALs) and an allowed loss of serviceability (PSI). Its major addition
+  over the 1986 edition was overlay rehabilitation design ([FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)) [verified]. In a 1999
+  survey, 65% of 35 responding states used it for both flexible and rigid design [verified]. It has been
   succeeded for many agencies by the mechanistic-empirical method (AASHTOWare Pavement ME),
   but remains in use [inference]; which US states still design to it is [open].
 
@@ -17,5 +19,7 @@ links:
   - target: ../jurisdiction/united-states.yml
     relationship: issued-in
     claim_tag: inference
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
   - target: ../standard.ont.yml
     relationship: instance-of

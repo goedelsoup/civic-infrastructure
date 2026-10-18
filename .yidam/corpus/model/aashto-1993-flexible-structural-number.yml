@@ -1,11 +1,14 @@
 class: model
 label: AASHTO 1993 Flexible Pavement Design Equation
 description: |
-  The empirical equation of the 1993 AASHTO guide relating the number of 18-kip ESALs a
-  flexible pavement can carry before losing a given amount of serviceability to its structural
-  number and the resilient modulus of the subgrade [inference]. It is a regression on AASHO
-  Road Test data from one climate and one subgrade, which bounds where its parameters hold
-  [inference].
+  The empirical equation of the 1993 AASHTO guide. It relates the number of 18-kip ESALs a
+  flexible pavement can carry, before losing a given amount of serviceability, to its
+  structural number and the resilient modulus of the subgrade. The form was introduced in
+  the 1986 Guide and carried unchanged into the 1993 Guide for new design
+  ([FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)) [verified]. It extends a regression on AASHO Road Test data (Ottawa, Illinois,
+  1958–60): one climate, one subgrade, limited materials, no subdrainage, and slightly over
+  1 million axle loads. Use at modern 50–200 million ESALs extrapolates far beyond the data
+  [verified]. That bounds where its parameters hold [inference].
 properties:
   model_type: structural
   formulation: |
@@ -20,31 +23,31 @@ properties:
     - name: overall standard deviation, flexible
       symbol: S_0
       unit: dimensionless
-      value: "0.40–0.50"
-      valid_over: flexible pavements, per the 1993 guide
-      claim_tag: inference
-      source: null
-    - name: layer coefficient, dense-graded asphalt concrete surface
+      value: 0.45
+      valid_over: "flexible pavements; typically 0.35–0.50, with 0.45 the commonly used design value"
+      claim_tag: verified
+      source: wayback-20080922204929-http-www-fhwa-dot-gov-engineering
+    - name: layer coefficient, asphalt concrete surface (AASHO Road Test)
       symbol: a1
       unit: per inch
       value: 0.44
-      valid_over: AC surface of typical stiffness
-      claim_tag: inference
-      source: null
-    - name: layer coefficient, granular base
+      valid_over: the asphalt surface material of the AASHO Road Test flexible sections; other mixes need their own value
+      claim_tag: verified
+      source: wayback-20080922204929-http-www-fhwa-dot-gov-engineering
+    - name: layer coefficient, granular base (AASHO Road Test)
       symbol: a2
       unit: per inch
       value: 0.14
-      valid_over: crushed-stone base of typical stiffness
-      claim_tag: inference
-      source: null
-    - name: layer coefficient, granular subbase
+      valid_over: the granular base of the AASHO Road Test flexible sections; otherwise from correlation with base resilient modulus
+      claim_tag: verified
+      source: wayback-20080922204929-http-www-fhwa-dot-gov-engineering
+    - name: layer coefficient, granular subbase (AASHO Road Test)
       symbol: a3
       unit: per inch
       value: 0.11
-      valid_over: granular subbase of typical stiffness
-      claim_tag: inference
-      source: null
+      valid_over: the granular subbase of the AASHO Road Test flexible sections; otherwise from correlation with subbase resilient modulus
+      claim_tag: verified
+      source: wayback-20080922204929-http-www-fhwa-dot-gov-engineering
   claim_tag: inference
 links:
   - target: ../failure-mode/flexible-pavement-serviceability-loss.yml
@@ -53,5 +56,7 @@ links:
   - target: ../asset/flexible-asphalt-pavement.yml
     relationship: applies-to
     claim_tag: inference
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
