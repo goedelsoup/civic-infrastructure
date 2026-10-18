@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20251016201720/https://files.dep.state.pa.us/Water/BSDW/Public_Water_Supply_Permits/2022_Recommended_Standards_for_Water_Works.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 893ff2ba9a527d69babbce77acec9de5adfb586a2ff59b3a5e41aec32ad95f9f
+    bytes: 2314237
+    media_type: application/pdf
+    retrieved: 2026-10-18
+    from: 0
 ---
 
 # wayback:20251016201720/https://files.dep.state.pa.us/Water/BSDW/Public_Water_Supply_Permits/2022_Recommended_Standards_for_Water_Works.pdf
