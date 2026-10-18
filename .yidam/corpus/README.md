@@ -28,7 +28,7 @@ Sorted by: kind, then alphabetically.
 | [flexible-pavement-serviceability-loss.yml](failure-mode/flexible-pavement-serviceability-loss.yml) | failure-mode | Flexible Pavement Serviceability Loss | 3 | 0v / 6i / 1o | 0v / 2i / 0o | 33 |
 | [transformer-insulation-thermal-aging.yml](failure-mode/transformer-insulation-thermal-aging.yml) | failure-mode | Transformer Insulation Thermal Aging | 3 | 0v / 5i / 1o | 0v / 2i / 0o | 30 |
 | [water-main-break.yml](failure-mode/water-main-break.yml) | failure-mode | Water Main Break | 2 | 1v / 5i / 2o | 0v / 1i / 0o | 37 |
-| [eia-861-us-average-interruption-duration.yml](finding/eia-861-us-average-interruption-duration.yml) | finding | US Average Customer Interruption Duration from EIA Form 861 | 3 | 0v / 6i / 2o | 0v / 2i / 0o | 26 |
+| [eia-861-us-average-interruption-duration.yml](finding/eia-861-us-average-interruption-duration.yml) | finding | US Average Customer Interruption Duration from EIA Form 861 | 5 | 9v / 2i / 2o | 2v / 0i / 0o | 46 |
 | [folkman-2018-us-canada-main-break-rates.yml](finding/folkman-2018-us-canada-main-break-rates.yml) | finding | US and Canada Water Main Break Rates, 2018 Survey (Folkman, Utah State University) | 5 | 10v / 1i / 1o | 2v / 1i / 0o | 50 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 1 | 0v / 1i / 0o | — | 15 |
 | [us-drinking-water-transmission-distribution-need-2015.yml](lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml) | lifecycle-cost | US Drinking-Water Transmission and Distribution Capital Need, 20-Year (2015 dollars) | 3 | 6v / 0i / 1o | 1v / 0i / 0o | 38 |
@@ -40,7 +40,7 @@ Sorted by: kind, then alphabetically.
 | [water-volumetric-user-charge.yml](revenue-instrument/water-volumetric-user-charge.yml) | revenue-instrument | Water Utility User Charge | 2 | 0v / 3i / 3o | 0v / 1i / 0o | 24 |
 | [main-break-rate.yml](service-level-measure/main-break-rate.yml) | service-level-measure | Water Main Break Rate | 2 | 0v / 4i / 0o | 0v / 1i / 0o | 18 |
 | [pavement-condition-index.yml](service-level-measure/pavement-condition-index.yml) | service-level-measure | Pavement Condition Index (PCI) | 2 | 0v / 4i / 0o | 0v / 1i / 0o | 18 |
-| [saidi.yml](service-level-measure/saidi.yml) | service-level-measure | System Average Interruption Duration Index (SAIDI) | 2 | 0v / 4i / 0o | 0v / 1i / 0o | 18 |
+| [saidi.yml](service-level-measure/saidi.yml) | service-level-measure | System Average Interruption Duration Index (SAIDI) | 3 | 1v / 4i / 0o | 0v / 1i / 0o | 23 |
 | [power-distribution.yml](service-network/power-distribution.yml) | service-network | Electric Power Distribution Network | 2 | 0v / 4i / 0o | 0v / 1i / 0o | 17 |
 | [street-right-of-way.yml](service-network/street-right-of-way.yml) | service-network | Street Right-of-Way Network | 2 | 0v / 3i / 0o | 0v / 1i / 0o | 17 |
 | [water-distribution.yml](service-network/water-distribution.yml) | service-network | Drinking-Water Distribution Network | 2 | 0v / 5i / 0o | 0v / 1i / 0o | 17 |
