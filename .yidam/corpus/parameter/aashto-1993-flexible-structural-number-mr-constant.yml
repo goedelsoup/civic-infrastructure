@@ -1,0 +1,25 @@
+class: parameter
+label: "AASHTO 1993 flexible equation constant of the M_R term (mr_constant)"
+description: |
+  The constant that follows 2.32·log10(M_R) in the [AASHTO 1993 flexible pavement design
+  equation](../model/aashto-1993-flexible-structural-number.yml): −8.07. [verified]
+  It first appears in the 1986 Guide's Eq. 3.8, in place of the 1972 soil-support term
+  0.372(Si − 3.0) of Eq. 3.4. The source does not say how it was obtained, so its basis as
+  derived from that term is [inference].
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)
+  Eq. C.2 (= Eq. 3.8).
+properties:
+  symbol: "mr_constant"
+  value: -8.07
+  unit: "dimensionless"
+  distribution: point
+  basis: derived
+  valid_over: "the 1993 flexible equation as written, with W18 in 18-kip ESALs, SN in its inch-based units and M_R in psi; the Road Test's one climate, one subgrade and limited materials bound it"
+  standing: verified
+links:
+  - target: ../model/aashto-1993-flexible-structural-number.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
