@@ -3,11 +3,21 @@ label: Pole-Mounted Distribution Transformer
 description: |
   An oil-immersed, single-phase transformer on a distribution pole that steps feeder voltage
   down to customer service voltage (120/240 V in US practice) for a handful of customers
-  [inference]. Its lifespan is set mostly by insulation aging, which depends on how hard and
-  how hot it is loaded [inference].
+  [inference]. The federal definition of a distribution transformer is:
+  - input of 34.5 kV or less;
+  - output of 600 V or less;
+  - 60 Hz;
+  - 10–2500 kVA if liquid-immersed.
+
+  Each rating within it has a DOE minimum efficiency
+  ([10 CFR 431.192](../../catalog/wayback-20250203171052-https-www-govinfo-gov-content-pkg.md),
+  [10 CFR 431.196](../../catalog/wayback-20250203023810-https-www-govinfo-gov-content-pkg.md))
+  [verified]. The definition does not mention mounting, so that a pole unit falls within it
+  follows from its voltages and rating [inference]. Its lifespan is set mostly by insulation aging, which
+  depends on how hard and how hot it is loaded [inference].
 properties:
-  material: mineral-oil-immersed core and coil with cellulose insulation
-  typical_capacity: kVA nameplate rating, commonly 10–100 kVA single-phase in US residential service [inference].
+  material: "Core and coil immersed in an insulating liquid, the regulatory sense of liquid-immersed (10 CFR 431.192) [verified]; the liquid is mineral oil and the solid insulation cellulose in the common case [inference]."
+  typical_capacity: "kVA nameplate rating. The regulated single-phase liquid-immersed ratings are 10, 15, 25, 37.5, 50, 75, 100, 167, 250, 333, 500, 667 and 833 kVA, with minimum efficiency from 98.70% at 10 kVA to 99.55% at 833 kVA for units built from 2016 (10 CFR 431.192 Table 1; 431.196(b)(2)) [verified]. That pole-mounted units in US residential service commonly fall at 10–100 kVA is [inference]: no catalogued source gives installed units by rating or mounting."
   design_life: "[open] Nominal insulation life at reference hottest-spot is defined in IEEE C57.91; field life is not held here."
   condition_scale: "[open] No condition scale is applied to small distribution units; they run to failure [inference]."
   sibling_correspondence: "None — no sibling corpus names this asset type [inference]."
@@ -21,5 +31,12 @@ links:
   - target: ../standard/ieee-c57-91-transformer-loading-guide.yml
     relationship: specified-by
     claim_tag: inference
+  - target: ../standard/doe-10-cfr-431-distribution-transformer-efficiency.yml
+    relationship: specified-by
+    claim_tag: inference
+  - target: ../../catalog/wayback-20250203023810-https-www-govinfo-gov-content-pkg.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250203171052-https-www-govinfo-gov-content-pkg.md
+    relationship: cites
   - target: ../asset.ont.yml
     relationship: instance-of
