@@ -73,7 +73,7 @@ Nor does it say whether this edition is the one ISO currently uses.
 
 Chapter 2 §§1–4 (construction definitions and effective-area rules), read only in passing;
 the exposure and communication tables of Chapter 4; Chapters 5–6 (separate classification,
-sprinkler recognition); Examples 2; and the rest of Appendix A.
+sprinkler recognition); Example 2; and the rest of Appendix A.
 
 ## Defects
 
