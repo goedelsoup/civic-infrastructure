@@ -10,9 +10,11 @@ description: |
   take a fixed 500–1,500 gpm for one hour, set by the distance to the nearest building
   ([ISO 06-2014](../../catalog/wayback-20250321140357-https-www-isomitigation-com.md)) [verified]. ISO uses NFF to grade a community's water
   supply for its Public Protection Classification, comparing need with measured flow at
-  selected sites [verified]. NFF is an insurance grading measure. That it often sets the
-  minimum diameter of residential mains, through utility or fire-code adoption, is
-  [inference], since no utility or fire-code criterion is held.
+  selected sites [verified]. NFF is an insurance grading measure. It reaches main sizing
+  through design standards: the Ten States Standards tell a water system to set fire flows
+  with ISO or NFPA guidance, and to size hydrant mains to deliver them at 20 psi
+  ([Ten States 2022](../../catalog/wayback-20251016201720-https-files-dep-state-pa-us-water.md)) [verified]. How often ISO, rather than NFPA or a
+  fire code, is the guidance used is [open].
 
   ISO (the Insurance Services Office) grades US communities' fire protection, so the guide is issued in and applies to the United States [inference].
 properties:
@@ -24,6 +26,8 @@ links:
     relationship: issued-in
     claim_tag: inference
   - target: ../../catalog/wayback-20250321140357-https-www-isomitigation-com.md
+    relationship: cites
+  - target: ../../catalog/wayback-20251016201720-https-files-dep-state-pa-us-water.md
     relationship: cites
   - target: ../standard.ont.yml
     relationship: instance-of

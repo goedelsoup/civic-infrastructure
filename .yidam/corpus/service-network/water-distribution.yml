@@ -4,14 +4,21 @@ description: |
   The pressurized network of transmission and distribution mains, valves, hydrants and
   service connections that carries treated water from treatment and storage to customers
   [inference]. Mains are its dominant buried asset by length and by renewal need [inference].
-  It is sized against peak domestic demand and fire flow, whichever governs [inference].
+  Under the Ten States Standards every main is sized by hydraulic analysis to hold 20 psi at
+  all points under all conditions of flow. Mains serving hydrants are at least 6 inches and
+  are sized to carry the required fire flow at that residual; others are at least 3 inches
+  ([Ten States 2022](../../catalog/wayback-20251016201720-https-files-dep-state-pa-us-water.md)) [verified]. That fire flow, rather than domestic
+  demand, governs most small residential mains is [inference].
 properties:
   service: water-supply
   topology: Looped grid of distribution mains fed by transmission mains, with branched dead-ends at the periphery [inference].
-  capacity_basis: Maximum-day demand plus fire flow at a minimum residual pressure, or peak-hour demand, whichever governs [inference].
+  capacity_basis: "20 psi minimum at all points under all flow conditions, by hydraulic analysis; 6-inch minimum where mains serve hydrants and carry fire flow, 3-inch otherwise, per Ten States 2022 [verified]. The governing case as maximum-day plus fire flow, or peak hour, is [inference]."
 links:
   - target: ../load-condition/fire-flow-demand.yml
     relationship: serves-under
-    claim_tag: inference
+    claim_tag: verified
+    source: wayback-20251016201720-https-files-dep-state-pa-us-water
+  - target: ../../catalog/wayback-20251016201720-https-files-dep-state-pa-us-water.md
+    relationship: cites
   - target: ../service-network.ont.yml
     relationship: instance-of

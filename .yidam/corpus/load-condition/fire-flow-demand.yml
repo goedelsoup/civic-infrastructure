@@ -2,17 +2,23 @@ class: load-condition
 label: Fire-Flow Demand on a Distribution Main
 description: |
   The flow a distribution main must deliver to hydrants during a fire, on top of maximum-day
-  domestic demand, while holding a minimum residual pressure — commonly 20 psi in US practice
-  [inference]. ISO's guide states 20 psi only for its sprinklered minima, and the general
-  residual and duration rules sit in its rating schedule, which is not held
-  ([ISO 06-2014](../../catalog/wayback-20250321140357-https-www-isomitigation-com.md)) [verified]. In a single-family area the needed flow is
+  domestic demand, while holding a minimum residual pressure. Under the Ten States Standards
+  that residual is 20 psi at all points under all conditions of flow, and a main serving
+  hydrants must be at least 6 inches and large enough to deliver the required fire flow at it
+  ([Ten States 2022](../../catalog/wayback-20251016201720-https-files-dep-state-pa-us-water.md)) [verified]. That 20 psi is also the usual figure
+  beyond those eleven jurisdictions is [inference]. ISO's guide states 20 psi only for its
+  sprinklered minima, and its general duration rules sit in its rating schedule, which is not
+  held ([ISO 06-2014](../../catalog/wayback-20250321140357-https-www-isomitigation-com.md)) [verified]. In a single-family area the needed flow is
   500–1,500 gpm for one hour, depending on house spacing. For other buildings it is 500–12,000
   gpm by construction, area, occupancy and exposure [verified]. It is the load that sizes many
   residential mains, because it exceeds peak-hour domestic demand by a wide margin on small
   mains [inference]. Domestic demand belongs to land-use-activity; the fire-flow requirement is
   a protection standard and is owned here.
 
-  The ISO needed-fire-flow method is what sets the flow and duration a main must deliver, so it defines this load [inference].
+  The flow itself is set by the water system with guidance from ISO or NFPA, so the ISO
+  needed-fire-flow method defines this load's magnitude where a system adopts it, and the Ten
+  States Standards define the residual it is delivered at [verified]. Which guidance a
+  given system uses is not held [open].
 properties:
   load_kind: water-demand
   magnitude: "500–1,500 gpm for 1 h at 1- and 2-family dwellings of up to 2 storeys (by spacing: >30 ft 500; 21–30 ft 750; 11–20 ft 1,000; 0–10 ft 1,500); 500–12,000 gpm for other buildings [verified]"
@@ -21,7 +27,13 @@ links:
   - target: ../standard/iso-needed-fire-flow-guide.yml
     relationship: defined-by
     claim_tag: inference
+  - target: ../standard/ten-states-recommended-standards-water-works.yml
+    relationship: defined-by
+    claim_tag: verified
+    source: wayback-20251016201720-https-files-dep-state-pa-us-water
   - target: ../../catalog/wayback-20250321140357-https-www-isomitigation-com.md
+    relationship: cites
+  - target: ../../catalog/wayback-20251016201720-https-files-dep-state-pa-us-water.md
     relationship: cites
   - target: ../load-condition.ont.yml
     relationship: instance-of
