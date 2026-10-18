@@ -18,7 +18,35 @@ Fields per node: filename, title, kind (concept/relation/artifact/question/hypot
                  outgoing link count, incoming link count, line count, last commit date.
 Sorted by: kind, then alphabetically.
 -->
-_Run `yidam corpus-index` to populate._
+| Instance | Class | Label | Links out | Claims | Edges | Lines |
+|---|---|---|---|---|---|---|
+| [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 4 | 0v / 4i / 2o | 0v / 3i / 0o | 26 |
+| [ductile-iron-water-main.yml](asset/ductile-iron-water-main.yml) | asset | Ductile-Iron Water Main | 4 | 0v / 4i / 2o | 0v / 3i / 0o | 26 |
+| [flexible-asphalt-pavement.yml](asset/flexible-asphalt-pavement.yml) | asset | Flexible Asphalt Pavement | 4 | 0v / 3i / 2o | 0v / 3i / 0o | 25 |
+| [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 2 | 0v / 1i / 5o | 0v / 1i / 0o | 23 |
+| [pole-mounted-distribution-transformer.yml](asset/pole-mounted-distribution-transformer.yml) | asset | Pole-Mounted Distribution Transformer | 4 | 0v / 5i / 2o | 0v / 3i / 0o | 25 |
+| [flexible-pavement-serviceability-loss.yml](failure-mode/flexible-pavement-serviceability-loss.yml) | failure-mode | Flexible Pavement Serviceability Loss | 3 | 0v / 6i / 1o | 0v / 2i / 0o | 33 |
+| [transformer-insulation-thermal-aging.yml](failure-mode/transformer-insulation-thermal-aging.yml) | failure-mode | Transformer Insulation Thermal Aging | 3 | 0v / 5i / 1o | 0v / 2i / 0o | 30 |
+| [water-main-break.yml](failure-mode/water-main-break.yml) | failure-mode | Water Main Break | 2 | 0v / 5i / 2o | 0v / 1i / 0o | 36 |
+| [eia-861-us-average-interruption-duration.yml](finding/eia-861-us-average-interruption-duration.yml) | finding | US Average Customer Interruption Duration from EIA Form 861 | 3 | 0v / 6i / 2o | 0v / 2i / 0o | 26 |
+| [folkman-2018-us-canada-main-break-rates.yml](finding/folkman-2018-us-canada-main-break-rates.yml) | finding | US and Canada Water Main Break Rates, 2018 Survey (Folkman, Utah State University) | 4 | 0v / 5i / 3o | 0v / 3i / 0o | 31 |
+| [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 1 | 0v / 1i / 0o | — | 15 |
+| [us-drinking-water-transmission-distribution-need-2015.yml](lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml) | lifecycle-cost | US Drinking-Water Transmission and Distribution Capital Need, 20-Year (2015 dollars) | 2 | 0v / 5i / 1o | 0v / 1i / 0o | 28 |
+| [distribution-transformer-peak-load.yml](load-condition/distribution-transformer-peak-load.yml) | load-condition | Peak Load on a Distribution Transformer | 2 | 0v / 3i / 1o | 0v / 1i / 0o | 20 |
+| [fire-flow-demand.yml](load-condition/fire-flow-demand.yml) | load-condition | Fire-Flow Demand on a Distribution Main | 2 | 0v / 3i / 1o | 0v / 1i / 0o | 20 |
+| [traffic-loading-esal.yml](load-condition/traffic-loading-esal.yml) | load-condition | Cumulative Traffic Loading in Equivalent Single-Axle Loads | 2 | 0v / 2i / 1o | 0v / 1i / 0o | 21 |
+| [aashto-1993-flexible-structural-number.yml](model/aashto-1993-flexible-structural-number.yml) | model | AASHTO 1993 Flexible Pavement Design Equation | 3 | 0v / 2i / 0o | 0v / 2i / 0o | 57 |
+| [shamir-howard-exponential-break-model.yml](model/shamir-howard-exponential-break-model.yml) | model | Shamir–Howard Exponential Break-Rate Model | 4 | 0v / 2i / 1o | 0v / 3i / 0o | 44 |
+| [water-volumetric-user-charge.yml](revenue-instrument/water-volumetric-user-charge.yml) | revenue-instrument | Water Utility User Charge | 2 | 0v / 3i / 3o | 0v / 1i / 0o | 24 |
+| [main-break-rate.yml](service-level-measure/main-break-rate.yml) | service-level-measure | Water Main Break Rate | 2 | 0v / 4i / 0o | 0v / 1i / 0o | 18 |
+| [pavement-condition-index.yml](service-level-measure/pavement-condition-index.yml) | service-level-measure | Pavement Condition Index (PCI) | 2 | 0v / 4i / 0o | 0v / 1i / 0o | 18 |
+| [saidi.yml](service-level-measure/saidi.yml) | service-level-measure | System Average Interruption Duration Index (SAIDI) | 2 | 0v / 4i / 0o | 0v / 1i / 0o | 18 |
+| [power-distribution.yml](service-network/power-distribution.yml) | service-network | Electric Power Distribution Network | 2 | 0v / 4i / 0o | 0v / 1i / 0o | 17 |
+| [street-right-of-way.yml](service-network/street-right-of-way.yml) | service-network | Street Right-of-Way Network | 2 | 0v / 3i / 0o | 0v / 1i / 0o | 17 |
+| [water-distribution.yml](service-network/water-distribution.yml) | service-network | Drinking-Water Distribution Network | 2 | 0v / 5i / 0o | 0v / 1i / 0o | 17 |
+| [aashto-1993-pavement-design-guide.yml](standard/aashto-1993-pavement-design-guide.yml) | standard | AASHTO Guide for Design of Pavement Structures (1993) | 2 | 0v / 4i / 1o | 0v / 1i / 0o | 21 |
+| [ieee-c57-91-transformer-loading-guide.yml](standard/ieee-c57-91-transformer-loading-guide.yml) | standard | IEEE C57.91 Guide for Loading Mineral-Oil-Immersed Transformers | 2 | 0v / 3i / 2o | 0v / 1i / 0o | 21 |
+| [iso-needed-fire-flow-guide.yml](standard/iso-needed-fire-flow-guide.yml) | standard | ISO Guide for Determination of Needed Fire Flow | 2 | 0v / 3i / 2o | 0v / 1i / 0o | 20 |
 <!-- /REGEN -->
 
 ## Semantic index status
@@ -30,5 +58,5 @@ Holds: a pointer, and deliberately. The index is a build artifact in no commit, 
        and gated by `yidam regen --check`. Run `yidam index-status` or `yidam doctor` for
        this machine's answer (#895).
 -->
-_Run `yidam regen` to populate._
+_The vector index is a build artifact and is in no commit — whether one exists, and how stale it is, is a fact about a working tree rather than about this revision. Run `yidam index-status` for this machine's answer, or `yidam doctor` for it alongside the rest._
 <!-- /REGEN -->
