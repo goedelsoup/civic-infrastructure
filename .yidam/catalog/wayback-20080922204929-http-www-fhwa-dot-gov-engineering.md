@@ -1,7 +1,9 @@
 ---
-name: wayback-20080922204929-http-www-fhwa-dot-gov-engineering
-type: document
-obtained: false
+name: FHWA NHI-05-037 — Geotechnical Aspects of Pavements, Reference Manual (2006)
+description: FHWA/NHI reference manual (May 2006) restating the AASHTO 1972/1986/1993 pavement design equations, their Road Test basis and limits, and 1993 Guide design inputs; a public-domain secondary for the copyrighted AASHTO guide.
+type: report
+obtained: true
+retrieved: 2026-10-18
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,78 @@ artifacts:
     from: 0
 ---
 
-# wayback:20080922204929/http://www.fhwa.dot.gov/engineering/geotech/pubs/05037/05037.pdf
+# FHWA NHI-05-037 — Geotechnical Aspects of Pavements, Reference Manual (2006)
 
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+*Geotechnical Aspects of Pavements*, Reference Manual, FHWA NHI-05-037, National Highway
+Institute course 132040, Federal Highway Administration, May 2006, 598 pages. It is a
+training manual. It is not a standard, and FHWA's own notice says so. It is catalogued as a
+public-domain restatement of the AASHTO *Guide for Design of Pavement Structures* (1993),
+which is a copyrighted AASHTO publication not held here. Wayback has captured the same digest
+of this file from 2008 to 2025 at two FHWA addresses.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+Text extracted from the PDF itself (not OCR). Read: Chapter 3 §3.5 on the history of the
+AASHTO guides (1972, 1986 and 1993 Guides, the 1998 supplement and the NCHRP 1-37A
+limitations); Table 3-5, the baseline inputs for the 1986 flexible sensitivity study; and
+Appendix C §§C.1–C.2 through Table C-2, covering the 1993 flexible design equation, the
+definition of SN, and the guidance on reliability and S₀.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- **The 1993 flexible equation.** log₁₀W₁₈ = Z_R·S₀ + 9.36·log₁₀(SN+1) − 0.20 +
+  log₁₀(ΔPSI/(4.2−1.5)) / (0.40 + 1094/(SN+1)^5.19) + 2.32·log₁₀M_R − 8.07 (Eq. C.2). Here
+  SN = a₁D₁ + a₂D₂m₂ + a₃D₃m₃, with D in inches (Eq. C.3). The equation is solved implicitly
+  for SN.
+- **Lineage.** This form came in with the 1986 Guide (Eq. 3.8). The 1993 Guide's major
+  additions were overlay rehabilitation design, and "all other geotechnical aspects are
+  identical to those in the 1986 Guide". The original AASHO Road Test equation (Eq. 3.1)
+  lacks the reliability and M_R terms.
+- **Layer coefficients.** a₁ = 0.44, a₂ = 0.14 and a₃ = 0.11 were "determined … for the
+  materials used in the majority of the flexible pavement sections at the AASHO Road
+  Test". They are Road Test values, not generic ones. Other materials get a₂ and a₃ from
+  correlations with resilient modulus, which are "largely empirical … based primarily on
+  engineering judgment with only limited amounts of data".
+- **Drainage coefficients.** m_i values range from 0.4 to 1.4.
+- **S₀ for flexible pavements.** It "typically range[s] between 0.35 and 0.50, with a value of
+  0.45 commonly used for design".
+- **Reliability levels (Table C-2, AASHTO 1993).** Urban interstates 85–99.9%; local roads
+  50–80%.
+- **Basis and limits.** The equations derive from the AASHO Road Test (Ottawa, Illinois,
+  1958–60): one climate, one subgrade, limited materials, no subdrainage, and pavements
+  that "sustained slightly over 1 million axle load applications". Design for today's
+  50–200 million ESALs extrapolates far beyond the data. Performance is measured as loss of
+  the Present Serviceability Index, in which roughness is the dominant factor.
+- **Adoption.** About 80% of states used a 1972, 1986 or 1993 AASHTO Guide (FHWA review,
+  1995–97). 65% of 35 states surveyed in 1999 used the 1993 Guide.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+What the AASHTO 1993 Guide itself says, beyond what is quoted here. This is FHWA's
+restatement. It also does not establish current practice: the manual predates AASHTO's
+mechanistic-empirical guide (MEPDG). Nor does it give pavement costs or a calibration of
+the equation to any particular state.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+Chapters 1–2 and 4–8 (site investigation, materials testing, resilient modulus,
+drainage, ground improvement, sensitivity studies); the rigid pavement equations, except as
+glimpsed; the rest of Appendix C, including Table C-3 values of Z_R and the ΔPSI and M_R
+guidance; and the other appendices.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+Equations are typeset across several lines in the extracted text. Each term above was
+reassembled and checked against both Eq. 3.8 and Eq. C.2, which agree.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A US federal government work, generally in the public domain. The AASHTO Guide it restates
+is copyrighted, and figures reproduced in the manual from AASHTO may carry AASHTO's terms.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+The snapshot is fixed. AASHTO's MEPDG (AASHTOWare Pavement ME) has since become the
+successor method. That is [inference] here, since the successor is not catalogued.
