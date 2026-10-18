@@ -34,7 +34,7 @@ Sorted by: kind, then alphabetically.
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 1v / 1i / 0o | — | 22 |
 | [us-drinking-water-transmission-distribution-need-2015.yml](lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml) | lifecycle-cost | US Drinking-Water Transmission and Distribution Capital Need, 20-Year (2015 dollars) | 3 | 6v / 0i / 1o | 1v / 0i / 0o | 38 |
 | [distribution-transformer-peak-load.yml](load-condition/distribution-transformer-peak-load.yml) | load-condition | Peak Load on a Distribution Transformer | 2 | 0v / 3i / 1o | 0v / 1i / 0o | 20 |
-| [fire-flow-demand.yml](load-condition/fire-flow-demand.yml) | load-condition | Fire-Flow Demand on a Distribution Main | 2 | 0v / 3i / 1o | 0v / 1i / 0o | 20 |
+| [fire-flow-demand.yml](load-condition/fire-flow-demand.yml) | load-condition | Fire-Flow Demand on a Distribution Main | 3 | 3v / 3i / 0o | 0v / 1i / 0o | 27 |
 | [traffic-loading-esal.yml](load-condition/traffic-loading-esal.yml) | load-condition | Cumulative Traffic Loading in Equivalent Single-Axle Loads | 2 | 0v / 2i / 1o | 0v / 1i / 0o | 21 |
 | [aashto-1993-flexible-structural-number.yml](model/aashto-1993-flexible-structural-number.yml) | model | AASHTO 1993 Flexible Pavement Design Equation | 4 | 2v / 1i / 0o | 0v / 2i / 0o | 62 |
 | [shamir-howard-exponential-break-model.yml](model/shamir-howard-exponential-break-model.yml) | model | Shamir–Howard Exponential Break-Rate Model | 4 | 0v / 2i / 1o | 0v / 3i / 0o | 44 |
@@ -47,7 +47,7 @@ Sorted by: kind, then alphabetically.
 | [water-distribution.yml](service-network/water-distribution.yml) | service-network | Drinking-Water Distribution Network | 2 | 0v / 5i / 0o | 0v / 1i / 0o | 17 |
 | [aashto-1993-pavement-design-guide.yml](standard/aashto-1993-pavement-design-guide.yml) | standard | AASHTO Guide for Design of Pavement Structures (1993) | 3 | 2v / 2i / 1o | 0v / 1i / 0o | 25 |
 | [ieee-c57-91-transformer-loading-guide.yml](standard/ieee-c57-91-transformer-loading-guide.yml) | standard | IEEE C57.91 Guide for Loading Mineral-Oil-Immersed Transformers | 3 | 2v / 3i / 1o | 0v / 1i / 0o | 29 |
-| [iso-needed-fire-flow-guide.yml](standard/iso-needed-fire-flow-guide.yml) | standard | ISO Guide for Determination of Needed Fire Flow | 2 | 0v / 3i / 2o | 0v / 1i / 0o | 20 |
+| [iso-needed-fire-flow-guide.yml](standard/iso-needed-fire-flow-guide.yml) | standard | ISO Guide for Determination of Needed Fire Flow | 3 | 2v / 2i / 0o | 0v / 1i / 0o | 29 |
 <!-- /REGEN -->
 
 ## Semantic index status
