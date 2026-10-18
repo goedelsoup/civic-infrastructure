@@ -26,5 +26,9 @@ pub trait Source {
     type Error: std::error::Error;
 
     /// Fetch the records matching `query`, from the live source or from fixtures.
-    fn fetch(&self, query: &Self::Query, mode: Mode) -> Result<Vec<SectionObservation>, Self::Error>;
+    fn fetch(
+        &self,
+        query: &Self::Query,
+        mode: Mode,
+    ) -> Result<Vec<SectionObservation>, Self::Error>;
 }
