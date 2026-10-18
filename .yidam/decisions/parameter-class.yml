@@ -1,0 +1,56 @@
+id: parameter-class
+summary: model parameters move out of the untyped `model.parameters` list into a `parameter` class, one node per published value, in the shape shared across the city-engine family
+context: |
+  The `ontology` decision held that models here reduce mostly to parameters, each with a unit,
+  a validity range and a point value or a distribution, and it stored them as `parameters` on
+  `model`: an untyped list of maps (`name`, `symbol`, `unit`, `value`, `valid_over`,
+  `claim_tag`, `source`). All three model nodes carried one, 11 entries in all.
+
+  traffic-design, a sibling corpus behind city-engine, has moved its model parameters into a
+  `parameter` class whose nodes its engine pack is generated from. The family is adopting the
+  same core shape so that one pack generator can read every corpus.
+
+  Before migrating, the gate was checked against this repository's own list, at 747ffd0 and
+  in a throwaway worktree. `yidam lint` and `mise run ci` accepted, inside one AASHTO entry, a
+  quoted non-number `value`, `claim_tag: bogus-tag`, `source: no-such-catalog-stem` and an
+  undeclared key, all without a finding. The gate checks nothing inside the list. Its only
+  reading of the list is a wrong one: `edge-standing-unheld` takes the nested
+  `claim_tag: open` of the Shamir–Howard entries as that node's own standing
+  (goedelsoup/yidam#1382). Unlike traffic-design's probe, no `claim-property-undeclared` was
+  reported for the nested tags here.
+decision: |
+  Add `parameter` (BFO generically dependent continuant, BFO_0000031) with the family's shared
+  properties, unchanged: `symbol`, `parameter_set`, `value`, `lower`, `upper`, `spread`, `unit`,
+  `distribution` (point | normal | uniform | swept | observed-range), `basis` (fitted | chosen
+  | standard | derived) and `standing` (claim). Edges point out: `parameter-of` → model and
+  `estimated-by` → finding, under `edge_policy: characteristic`. `expresses` is not declared:
+  this corpus holds no population-side class, and none is created to fill it.
+
+  One property is added beyond the core: `valid_over` (text), carrying the list's conditions
+  of validity. No shared property is renamed, retyped or dropped, and neither closed set is
+  widened.
+
+  Remove `parameters` from `model.ont.yml` and from every model node in this phase. A model's
+  `formulation` stays the prose of record; a parameter node that disagrees with it is the
+  node's defect.
+
+  Extracted: one node per list entry (11) and one per numeric constant of the AASHTO 1993
+  flexible equation as its formulation writes it (9), which the list omitted. Not extracted:
+  the 383 and 273 of the C57.91 aging equation (the reference temperature in kelvin and the
+  Celsius offset, not published values of their own; the reference is held as θ_H,ref), the
+  24 hours of F_EQA (an averaging period), the 1 in `(K²R + 1)/(R + 1)`, and values the
+  catalogue holds but no model formulation names — FHWA's drainage-coefficient range
+  0.4–1.4, its 1972 agency-survey ranges of layer coefficients, and the reliability levels of
+  Table C-2. Those are left for a pass that reads them into a model first.
+rationale: |
+  A class rather than the list property because the list sits wholly outside the gate: no
+  value is type-checked, no standing is counted, and no `source` is resolved, so every value
+  an engine reads here was unverifiable by the build. As nodes, `value` is checked as a
+  number, `distribution` and `basis` against closed sets, `standing` as a claim counted by
+  `verified-unsourced`, and the source as a `cites` link that must resolve. A parameter also
+  gains its own place in the graph, so an open value is an open node that `yidam due` and
+  `query` can see rather than a nested key.
+
+  Keeping the core shape identical to the siblings' is the point of the move: one pack
+  generator for the family. `valid_over` is added rather than folded into the description
+  because the list held it for every entry and it bounds where a value may be used.
