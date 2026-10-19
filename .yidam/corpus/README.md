@@ -58,7 +58,7 @@ Sorted by: kind, then alphabetically.
 | [distribution-transformer-peak-load.yml](load-condition/distribution-transformer-peak-load.yml) | load-condition | Peak Load on a Distribution Transformer | 2 | 0v / 3i / 1o | 0v / 1i / 0o | 20 |
 | [fire-flow-demand.yml](load-condition/fire-flow-demand.yml) | load-condition | Fire-Flow Demand on a Distribution Main | 5 | 5v / 2i / 0o | 1v / 1i / 0o | 39 |
 | [traffic-loading-esal.yml](load-condition/traffic-loading-esal.yml) | load-condition | Cumulative Traffic Loading in Equivalent Single-Axle Loads | 2 | 0v / 2i / 1o | 0v / 1i / 0o | 21 |
-| [aashto-1993-flexible-structural-number.yml](model/aashto-1993-flexible-structural-number.yml) | model | AASHTO 1993 Flexible Pavement Design Equation | 4 | 2v / 1i / 0o | 0v / 2i / 0o | 33 |
+| [aashto-1993-flexible-structural-number.yml](model/aashto-1993-flexible-structural-number.yml) | model | AASHTO 1993 Flexible Pavement Design Equation | 5 | 5v / 2i / 1o | 0v / 2i / 0o | 52 |
 | [ieee-c57-91-insulation-aging-acceleration.yml](model/ieee-c57-91-insulation-aging-acceleration.yml) | model | IEEE C57.91 Insulation Aging Acceleration Model | 4 | 1v / 1i / 0o | 0v / 2i / 0o | 35 |
 | [shamir-howard-exponential-break-model.yml](model/shamir-howard-exponential-break-model.yml) | model | Shamir–Howard Exponential Break-Rate Model | 5 | 2v / 2i / 1o | 0v / 3i / 0o | 40 |
 | [aashto-1993-flexible-structural-number-a1.yml](parameter/aashto-1993-flexible-structural-number-a1.yml) | parameter | AASHTO 1993 layer coefficient a1, asphalt concrete surface (AASHO Road Test) | 3 | 1v / 1i / 0o | — | 25 |
