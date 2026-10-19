@@ -37,7 +37,10 @@ Appendix C §§C.1–C.2 through Table C-2, covering the 1993 flexible design eq
 definition of SN, and the guidance on reliability and S₀. A second reading took in Chapter 6
 §6.2, the baseline designs: the scenario assumptions, Table 6-1 (unit costs), Table 6-2 and
 its notes (flexible inputs), the paragraph on initial service life, and the §6.2.3 summary;
-and the passage in §4 on Finnish layer-life practice.
+and the passage in §4 on Finnish layer-life practice. A third reading took in the rest of
+Appendix C §C.2 (Tables C-1 and C-3, the serviceability and resilient-modulus guidance, Figure
+C-1's caption and the worked flexible design), the §6.2.1 flexible design outputs and Table
+6-2's notes, and the opening of §5.4.5 on what a structural layer coefficient is.
 
 ## What it establishes
 
@@ -54,11 +57,34 @@ and the passage in §4 on Finnish layer-life practice.
   Test". They are Road Test values, not generic ones. Other materials get a₂ and a₃ from
   correlations with resilient modulus, which are "largely empirical … based primarily on
   engineering judgment with only limited amounts of data".
+- **What a layer coefficient is (§5.4.5).** "Structural layer coefficients are not
+  fundamental engineering properties for a material", and none can be measured directly. They
+  "were originally defined as simple substitution ratios": how much granular base at a
+  reference stiffness must replace a unit thickness of asphalt to keep the same surface
+  deflection. A material's value depends on its position in the structure as well as its
+  stiffness. The manual gives the coefficients no unit anywhere it was read.
+- **Typical a₁.** "Values of a1 between 0.4 and 0.44 are typically used for dense graded
+  asphalt concrete" (§C.2, with Figure C-1, AASHTO's chart of a₁ against modulus at 68 °F).
 - **Drainage coefficients.** m_i values range from 0.4 to 1.4.
 - **S₀ for flexible pavements.** It "typically range[s] between 0.35 and 0.50, with a value of
   0.45 commonly used for design".
 - **Reliability levels (Table C-2, AASHTO 1993).** Urban interstates 85–99.9%; local roads
-  50–80%.
+  50–80%. Table C-3 gives Z_R for each level, for example −1.282 at 90%, −1.645 at 95% and
+  −2.327 at 99%.
+- **Analysis periods (Table C-1, AASHTO 1993).** High-volume urban 30–50 years, high-volume
+  rural 20–50, low-volume paved 15–25, low-volume aggregate surface 10–20.
+- **Serviceability.** PSI runs from 5 to 0, but real pavements lie between about 4.5 and 1.5.
+  A typical initial p₀ for flexible pavements is 4.2, and a terminal p_t of 2.5 or higher is
+  recommended for major highways, so a typical ΔPSI is 1.7 (Eq. C.5). The manual writes ΔPSI
+  as "pt − po", the reverse sign; the 1.7 is the magnitude.
+- **Worked designs.** Two, for the same hypothetical Maryland arterial, both with Z_R = −1.282
+  (90%), S₀ = 0.45, ΔPSI = 1.7, M_R = 7,500 psi, a₁ = 0.44 and m₂ = 1.0:
+  - **§6.2.1, 15 years (Table 6-2):** W₁₈ = 6.1×10⁶ ESALs with an A-1-a granular base,
+    a₂ = 0.18 (for a base modulus of 40,000 psi), gives SN = 4.61 and SN₁ = 2.35, so
+    5.3 in of AC over 12.7 in of base.
+  - **§C.2, 30 years:** W₁₈ = 11.6 million ESALs with a₂ = 0.17 gives SN = 5.07 and
+    SN₁ = 2.62, so 5.95 → 6 in of AC over 14.3 → 14 in of base.
+  Both a₂ values are above the Road Test's 0.14.
 - **Basis and limits.** The equations derive from the AASHO Road Test (Ottawa, Illinois,
   1958–60): one climate, one subgrade, limited materials, no subdrainage, and pavements
   that "sustained slightly over 1 million axle load applications". Design for today's
@@ -98,14 +124,18 @@ preparation, drainage, traffic control or engineering.
 
 Chapters 1–2, 4–5 and 7–8 and most of 6 (site investigation, materials testing, resilient modulus,
 drainage, ground improvement, sensitivity studies); the rigid pavement equations, except as
-glimpsed; the rest of Appendix C, including Table C-3 values of Z_R and the ΔPSI and M_R
-guidance; and the other appendices.
+glimpsed; Appendix C §C.3 onward (rigid design and the rest); and the other appendices.
 
 ## Defects
 
 §6.2.3 states the baseline costs as "per line-mile" and then, for the rounded thicknesses,
 "per lane-mile". Table 6-1's units and the arithmetic (5.3 × $14,250 + 12.7 × $8,200 =
 $179,665) show lane-mile is meant.
+
+The two worked 30-year designs disagree. §C.2 says it works "in the context of the example
+baseline scenario" and reaches 6 in over 14 in with a₂ = 0.17. §6.2.1 states the 30-year
+section as 6.0 in over 13.7 in, without its inputs, while Table 6-2 has a₂ = 0.18. Neither
+passage notes the difference, and which a₂ the 30-year §6.2.1 section used is not stated.
 
 Equations are typeset across several lines in the extracted text. Each term above was
 reassembled and checked against both Eq. 3.8 and Eq. C.2, which agree.
