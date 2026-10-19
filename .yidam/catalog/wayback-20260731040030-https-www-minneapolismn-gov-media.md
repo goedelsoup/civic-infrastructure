@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260731040030/https://www.minneapolismn.gov/media/-www-content-assets/documents/Water-Mains-Cleaning--Lining-FAQ.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: e833fde0272bca5a07bc036aee65485894b2a678b9604ed797fb162dcd195d04
+    bytes: 993499
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20260731040030/https://www.minneapolismn.gov/media/-www-content-assets/documents/Water-Mains-Cleaning--Lining-FAQ.pdf
