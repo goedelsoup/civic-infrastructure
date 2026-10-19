@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20241125165048/https://cityofrochester.gov/sites/default/files/migrated/WorkArea-linkit.aspx-LinkIdentifier-id-ItemID-8589946934-libID-8589946921.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 7a6dde588c4d74b47bb3e5f115821918c18b445be836879feb03ce2ff8137389
+    bytes: 52797
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20241125165048/https://cityofrochester.gov/sites/default/files/migrated/WorkArea-linkit.aspx-LinkIdentifier-id-ItemID-8589946934-libID-8589946921.pdf
