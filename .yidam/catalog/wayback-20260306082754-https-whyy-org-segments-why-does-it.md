@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260306082754/https://whyy.org/segments/why-does-it-take-so-long-to-upgrade-phillys-water-infrastructure-heres-an-explanation/
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 6156f383da3aba15949df7c240cd41992ad2896e19e78105b44296e7eb1e2a98
+    bytes: 113020
+    media_type: text/html
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20260306082754/https://whyy.org/segments/why-does-it-take-so-long-to-upgrade-phillys-water-infrastructure-heres-an-explanation/
