@@ -1,0 +1,52 @@
+class: lifecycle-cost
+label: Water Main Cleaning and Cement-Mortar Lining, US Project Cost (1984 dollars)
+description: |
+  The total cost of a project to clean and cement-mortar line existing water main, from 51
+  projects by one contractor, Ameron, Inc.: $68,500 to $2,200,000 a project, with a mean of
+  $427,000, in 1984 dollars. The projects lined 3,100 to 88,700 ft, with a mean of 23,000 ft, of
+  6- to 66-inch pipe
+  ([Walski 1985](../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md)
+  ¶40, Table 2-5) [verified]. Mean cost over mean length is about $18.6 per foot. That is a ratio
+  of means, not the mean unit cost of the projects [inference].
+
+  Unit cost falls with project length and rises only slowly with diameter. Walski fits
+  TC/L = 23.66·L^−0.11·D^0.29 dollars per foot (Eq. 2-7, from TC = 23.66·L^0.89·D^0.29, R² 0.81).
+  It gives $23.30/ft for 5,000 ft of 24-inch pipe and $18.09/ft for 50,000 ft, and $20.47/ft
+  for 10,000 ft of 20-inch [verified]. Number of excavations predicts cost better than length
+  (Eq. 2-4, R² 0.87) [verified]. Two projects fall far off the fit: $8.57/ft in a railroad
+  right-of-way, with less excavation, no paving and no valves, and $36.32/ft among many
+  utilities in a congested urban area [verified]. Evaluated at 5,000 ft of 8-inch pipe, the
+  equation gives about $16.9/ft [inference].
+
+  Walski reads the low diameter exponent as making lining "only marginally economical when
+  compared with replacement of small pipes, but … clearly more economical" against large ones
+  [verified]. Set against Philadelphia's 8-inch relays of $96.6/ft in 1982 dollars, from the
+  same report, the fitted 8-inch lining cost is several times lower. The two figures are in
+  different price-years and are not converted here [inference]. Rochester puts lining at
+  one-half to one-third the cost of a new main, without figures
+  ([Rochester FAQ](../../catalog/wayback-20241125165048-https-cityofrochester-gov-sites.md))
+  [verified]. How Walski's "marginally economical" squares with these ratios is not explained
+  in the report. Lining's shorter added life, or a comparison with new laying rather than
+  relaying, are possible reasons. Which applies is [open].
+
+  Where the 51 projects were is not stated. That they were in the United States rests on the
+  report's US scope and the contractor, and is [inference].
+properties:
+  cost_component: renewal
+  amount_low: 68500
+  amount_high: 2200000
+  currency: USD
+  per_unit: one cleaning-and-cement-mortar-lining project on existing water main (3,100–88,700 ft of 6–66 in. pipe; mean 23,000 ft)
+  price_year: "1984"
+  cost_basis: "Actual total project costs of 51 projects performed by Ameron, Inc., as provided to Walski, in 1984 dollars: cleaning and lining, excavations, valve replacement, obstruction removal and temporary bypass piping; mean $427,000. Some projects had unusual features such as repaving by the utility. Locations not given."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+  - target: ../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md
+    relationship: cites
+  - target: ../../catalog/wayback-20241125165048-https-cityofrochester-gov-sites.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of
