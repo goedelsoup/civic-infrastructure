@@ -42,7 +42,56 @@ UNITS = {
     "s/s": "1",
     "P/m²": "1/m^2",
     "s⁻¹": "1/s",
+    # Widened at city-engine 097b804: the schema spelling for each spelling a node may use. The
+    # family's spellings are all listed, though only `days` and `°C` occur here at the time of
+    # writing. `g/km` is left out: it maps to g/(veh*km) only where a node says per vehicle.
+    "%": "%",
+    "percent": "%",
+    "ft": "ft",
+    "mi": "mi",
+    "mile": "mi",
+    "d": "d",
+    "days": "d",
+    "yr": "yr",
+    "years": "yr",
+    "°C": "degC",
+    "µg/m3": "ug/m^3",
+    "µg/m³": "ug/m^3",
+    "dB": "dB",
+    "dB/°C": "dB/degC",
+    "g km-1 vehicle-1": "g/(veh*km)",
+    "minutes/week": "min/week",
 }
+
+# Parameters whose source prints no unit. The node's unit stays `unstated`, because that is what
+# the source gives. The omission names the unit the node itself reads it as, and that reading's
+# standing, so city-engine sees which unit would be needed if the reading were settled. Each note
+# restates the node's own prose; none is a finding of this step.
+UNSTATED = {
+    "parameter/aashto-1993-flexible-structural-number-a1.yml":
+        "FHWA NHI-05-037 Eq. 3.2 gives the thickness in inches and the coefficient no unit; "
+        "dimensionless (a thickness substitution ratio, §5.4.5) or per inch (1/in, not in the schema) "
+        "is held [open] by the node",
+    "parameter/aashto-1993-flexible-structural-number-a2.yml":
+        "FHWA NHI-05-037 Eq. 3.2 gives the thickness in inches and the coefficient no unit; "
+        "dimensionless (a thickness substitution ratio, §5.4.5) or per inch (1/in, not in the schema) "
+        "is held [open] by the node",
+    "parameter/aashto-1993-flexible-structural-number-a3.yml":
+        "FHWA NHI-05-037 Eq. 3.2 gives the thickness in inches and the coefficient no unit; "
+        "dimensionless (a thickness substitution ratio, §5.4.5) or per inch (1/in, not in the schema) "
+        "is held [open] by the node",
+    "parameter/ieee-c57-91-insulation-aging-acceleration-b.yml":
+        "Dong, Nassif and Li 2019 Eq. 6 prints 15000 with no unit; the node reads it as kelvin (K, not "
+        "in the schema) from its division by θ_H + 273 [inference]",
+    "parameter/shamir-howard-exponential-break-model-a.yml":
+        "Kutyłowska 2015 Eq. 1 gives the coefficient no unit, with t in years; the node reads it as per "
+        "year (1/yr, not in the schema) [inference]",
+    "parameter/shamir-howard-exponential-break-model-n-t0.yml":
+        "no source is catalogued for it; the node gives breaks per length per year, the length unit "
+        "the fitting utility's [inference]",
+}
+
+OBSERVED_RANGE = "observed range, no distribution stated"
 
 # model_type → the levels the model serves. Both types held here are closed-form relations
 # evaluated per asset or pavement section, with no network loading and no agents, so the engine
@@ -263,12 +312,22 @@ def parameter(path, node):
     if len(models) != 1:
         return None, f"parameter-of resolves to {len(models)} models"
     model = models[0]
+    # Every reason that holds is named, not only the first: the omissions file is how city-engine
+    # decides what to add next, and a value out for two reasons needs both settled.
+    reasons = []
     tier = props.get("standing")
     if tier not in ("verified", "inference"):
-        return None, f"standing is {tier or 'unstated'}"
+        reasons.append(f"standing is {tier or 'unstated'}")
     unit = UNITS.get(props.get("unit"))
     if unit is None:
-        return None, f"unit {props.get('unit')!r} has no engine unit"
+        reason = f"unit {props.get('unit')!r} has no engine unit"
+        if path in UNSTATED:
+            reason += f": {UNSTATED[path]}"
+        reasons.append(reason)
+    if props.get("distribution") == "observed-range":
+        reasons.append(OBSERVED_RANGE)
+    if reasons:
+        return None, "; ".join(reasons)
     stem = os.path.splitext(os.path.basename(path))[0]
     model_stem = os.path.splitext(os.path.basename(model))[0]
     name = stem[len(model_stem) + 1:] if stem.startswith(model_stem + "-") else stem

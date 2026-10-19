@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; no fixture is yet supported
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, an unstated unit is omitted with its node's reading named, and no fixture is yet supported
 context: |
   city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
   value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
@@ -100,6 +100,38 @@ decision: |
     - distribution observed-range: 1 (AASHTO S_0);
     - standing open: 1 (Shamir–Howard N(t0));
     - the Shamir–Howard model, because no parameter of it is exported.
+
+  **At city-engine's widened schema** (097b804, checked in a throwaway worktree before this
+  revision was written). The unit enum gained `%`, `ft`, `mi`, `d`, `yr`, `degC`, `ug/m^3`,
+  `dB`, `dB/degC`, `g/(veh*km)` and `min/week`, and the pack gained an optional
+  `source_terms` section.
+  - **Units by spelling.** The step maps each spelling the family uses onto the schema's:
+    `days` → `d`, `°C` → `degC`, `percent` → `%`, `mile` → `mi`, `years` → `yr`, and so on.
+    `g/km` is not mapped, because it is per vehicle only where a node says so. Only the pack's
+    `unit` field changes. Every span stays verbatim from the node.
+  - **The five `unstated` units stay unstated.** Each source was re-read for the unit it gives:
+    - FHWA NHI-05-037 Eq. 3.2 gives a1–a3 none, only inches for the thickness;
+    - Dong, Nassif and Li 2019 Eq. 6 prints B's 15000 with none;
+    - Kutyłowska 2015 Eq. 1 gives the Shamir–Howard a none, with t in years.
+    No node is edited to supply one. Each omission now names the unit its node reads the value
+    as (per inch or dimensionless for a1–a3, held [open]; kelvin for B and per year for A, both
+    [inference]), and that the schema lacks it.
+  - **Every reason is named.** A parameter out for more than one reason lists them all.
+    Shamir–Howard A is out for its unit and as an observed range, and N(t0) for its standing and
+    its unit.
+  - **Observed ranges are not relabelled.** A range a source reports as observed is not a
+    uniform distribution. AASHTO S_0 and Shamir–Howard A are omitted as "observed range, no
+    distribution stated".
+  - **No source terms.** The corpus has no source-term class, so the section is left out.
+  - **Exported:** 2 models, 2 parameter sets, 13 parameters and 2 effects. The two new ones
+    are C57.91 L_normal (`d`, inference) and θ_H,ref (`degC`, verified). The pack validates
+    against the schema at 097b804.
+  - **Omitted:** 7 parameters and 1 model.
+    - unit unstated: a1, a2, a3 and B;
+    - unit unstated and an observed range: A;
+    - standing open and unit unstated: N(t0);
+    - an observed range: S_0;
+    - the Shamir–Howard model, because no parameter of it is exported.
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
     changes. A revision that breaks a quoted span fails this repository's run, not the engine's
@@ -111,7 +143,11 @@ rationale: |
   - **Omit rather than convert.** Days, °C and the unstated units are left out by name, not
     turned into seconds, kelvin or a guessed unit. Doing so would put a figure no node states
     into a file that claims every figure is quoted. The omissions file shows city-engine which
-    units this corpus needs.
+    units this corpus needs. A unit the schema has since gained is a spelling to map, not a
+    conversion: `°C` in the node is `degC` in the pack, and the figure is the node's. Where a
+    source prints no unit, the reason names the node's reading of it and that reading's tag, not
+    the bare word `unstated`. That way city-engine sees the unit it would need, and nothing
+    settles the reading.
   - **A curated formulation source, not an edited node.** Tagging the formulation properties
     so the generated rule finds them would be editing nodes to fit a reader. Each description
     already states, with a tag, where the form comes from, and that is the claim the source
