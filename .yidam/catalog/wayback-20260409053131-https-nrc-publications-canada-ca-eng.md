@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260409053131/https://nrc-publications.canada.ca/eng/view/accepted/?id=b0480b27-137b-4ae0-92b8-eacccd41b635
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 49e3385526abb40601167658520b48b79670072ed0b3eb9dc06664cd78e1c84b
+    bytes: 487469
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20260409053131/https://nrc-publications.canada.ca/eng/view/accepted/?id=b0480b27-137b-4ae0-92b8-eacccd41b635
