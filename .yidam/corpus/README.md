@@ -90,12 +90,12 @@ Sorted by: kind, then alphabetically.
 | [shamir-howard-exponential-break-model-a.yml](parameter/shamir-howard-exponential-break-model-a.yml) | parameter | Shamir–Howard break-rate growth coefficient A | 5 | 5v / 4i / 1o | — | 48 |
 | [shamir-howard-exponential-break-model-n-t0.yml](parameter/shamir-howard-exponential-break-model-n-t0.yml) | parameter | Shamir–Howard base-year break rate N(t0) | 4 | 3v / 2i / 1o | — | 36 |
 | [water-volumetric-user-charge.yml](revenue-instrument/water-volumetric-user-charge.yml) | revenue-instrument | Water Utility User Charge | 3 | 4v / 2i / 3o | 0v / 1i / 0o | 35 |
-| [main-break-rate.yml](service-level-measure/main-break-rate.yml) | service-level-measure | Water Main Break Rate | 4 | 5v / 6i / 0o | 0v / 1i / 0o | 44 |
+| [main-break-rate.yml](service-level-measure/main-break-rate.yml) | service-level-measure | Water Main Break Rate | 6 | 7v / 7i / 1o | 0v / 1i / 0o | 59 |
 | [pavement-condition-index.yml](service-level-measure/pavement-condition-index.yml) | service-level-measure | Pavement Condition Index (PCI) | 4 | 7v / 3i / 0o | 0v / 1i / 0o | 45 |
 | [saidi.yml](service-level-measure/saidi.yml) | service-level-measure | System Average Interruption Duration Index (SAIDI) | 3 | 1v / 4i / 0o | 0v / 1i / 0o | 23 |
 | [power-distribution.yml](service-network/power-distribution.yml) | service-network | Electric Power Distribution Network | 2 | 0v / 4i / 0o | 0v / 1i / 0o | 17 |
 | [street-right-of-way.yml](service-network/street-right-of-way.yml) | service-network | Street Right-of-Way Network | 3 | 3v / 4i / 0o | 0v / 1i / 0o | 27 |
-| [water-distribution.yml](service-network/water-distribution.yml) | service-network | Drinking-Water Distribution Network | 8 | 7v / 9i / 2o | 1v / 0i / 0o | 65 |
+| [water-distribution.yml](service-network/water-distribution.yml) | service-network | Drinking-Water Distribution Network | 9 | 8v / 9i / 2o | 1v / 0i / 0o | 71 |
 | [aashto-1993-pavement-design-guide.yml](standard/aashto-1993-pavement-design-guide.yml) | standard | AASHTO Guide for Design of Pavement Structures (1993) | 3 | 2v / 2i / 1o | 0v / 1i / 0o | 25 |
 | [doe-10-cfr-431-distribution-transformer-efficiency.yml](standard/doe-10-cfr-431-distribution-transformer-efficiency.yml) | standard | DOE Energy Conservation Standards for Distribution Transformers (10 CFR 431 Subpart K) | 4 | 3v / 1i / 1o | 1v / 0i / 0o | 35 |
 | [ieee-c57-91-transformer-loading-guide.yml](standard/ieee-c57-91-transformer-loading-guide.yml) | standard | IEEE C57.91 Guide for Loading Mineral-Oil-Immersed Transformers | 3 | 2v / 3i / 1o | 0v / 1i / 0o | 29 |
