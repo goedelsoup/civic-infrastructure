@@ -11,7 +11,7 @@ description: |
 properties:
   material: ductile iron, cement-mortar lined
   typical_capacity: Nominal diameter, commonly 150–300 mm (6–12 in) for distribution and larger for transmission [inference].
-  design_life: "[open] Service lives of 50–100+ years are commonly asserted and depend heavily on soil corrosivity; no catalogued source yet."
+  design_life: "Modelled average service life of 105–120 years in benign ground with evolved laying practice, and 50–60 years in harsh ground with early laying practice, across the four US regions and four system sizes (AWWA 2012 Figure 5) [verified]. These are Nessie Model economic replacement ages, the point where replacement becomes cheaper than continued break repair, not a design standard; the model's failure distributions are unpublished, and AWWA says actual lives in a utility may be quite different [verified]. The twofold spread matches the corrosion sensitivity Folkman 2018 reports for ductile iron [inference]."
   condition_scale: "[open] No single standard scale; utilities grade by break history and wall-loss inspection."
   sibling_correspondence: "None — no sibling corpus names this asset type [inference]."
 links:
@@ -24,5 +24,7 @@ links:
   - target: ../lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml
     relationship: incurs
     claim_tag: inference
+  - target: ../../catalog/wayback-20240129171038-https-www-awwa-org-portals-0-awwa.md
+    relationship: cites
   - target: ../asset.ont.yml
     relationship: instance-of
