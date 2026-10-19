@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260125214303/https://billypenn.com/2022/01/30/philadelphia-water-main-breaks-system-age-repair-cost/
     description: the identifier this entry was added by
+artifacts:
+  - sha256: ca0d0e2ed90b93b7df5b97f19df93d35e2d5c4ba1167d237e6aba66cee6764fe
+    bytes: 225447
+    media_type: text/html
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20260125214303/https://billypenn.com/2022/01/30/philadelphia-water-main-breaks-system-age-repair-cost/
