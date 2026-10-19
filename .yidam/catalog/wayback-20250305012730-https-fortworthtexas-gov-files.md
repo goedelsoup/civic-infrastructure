@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250305012730/https://fortworthtexas.gov/files/assets/public/v/1/the-fwlab/documents/budget-analysis/fy2024-budget/responses/br-24-014-cast-iron-pipe-replacement.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: fe47cc7ef636abc6f4772d76613d68430401864614fec4db83ba31e7f721d7dc
+    bytes: 243021
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20250305012730/https://fortworthtexas.gov/files/assets/public/v/1/the-fwlab/documents/budget-analysis/fy2024-budget/responses/br-24-014-cast-iron-pipe-replacement.pdf
