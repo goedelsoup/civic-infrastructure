@@ -1,0 +1,33 @@
+class: lifecycle-cost
+label: Single-Lane Roundabout Construction, Maryland SHA Real Cost (2000)
+description: |
+  The real construction cost of two single-lane roundabouts built by the Maryland State
+  Highway Administration in 2000: $520,613 (conversion from two-way stop control); $687,434.
+  Compiled in [Khattak, Thompson and Zhao
+  2015](../../catalog/wayback-20250813070553-https-rosap-ntl-bts-gov-view-dot.md) Table 1.2,
+  cited there to MD-SHA 2002, with method "Real Cost" [verified].
+
+  It is one year's line of a series. The Maryland real costs for 1995–2001 run from $232,284
+  to $687,434 in all, each nominal in its own construction year; by the ontology decision
+  they are held a year at a time and never converted onto one price-year. The compilation is
+  secondary. What a Maryland "real cost" includes (design, right-of-way, maintenance of
+  traffic) is not stated [verified], and that it is a construction outturn rather than a
+  total project cost is [inference].
+properties:
+  cost_component: capital
+  amount_low: 520613
+  amount_high: 687434
+  currency: USD
+  per_unit: one single-lane roundabout
+  price_year: "2000"
+  cost_basis: "Real cost (method R), as compiled from MD-SHA 2002 in a 2015 Nebraska research report's Table 1.2; 2 row(s) for 2000. Nominal 2000 dollars. Inclusions not stated. Secondary."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/maryland.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20250813070553-https-rosap-ntl-bts-gov-view-dot
+  - target: ../../catalog/wayback-20250813070553-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of
