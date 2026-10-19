@@ -8,6 +8,12 @@ description: |
   attribution to the standard is inferred.
   Source: [Dong, Nassif and Li 2019](../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md)
   §VI.D, under Eq. 15.
+  A second paper attributes the figure to the standard directly: "The IEEE Std.C57.91-2011
+  mentions 180000 hours as the normal insulation lifetime for distribution transformers"
+  ([Majzoobi, Mahoor and Khodaei 2017](../../catalog/wayback-20260226140251-https-arxiv-org-pdf-1703-01397.md) §II) [verified].
+  180000 hours is 7500 days, the value here [inference]. Two secondary sources now agree on the
+  figure and one names C57.91 as its source. Neither quotes the standard, so the attribution
+  stays [inference] until the standard itself is read.
 properties:
   symbol: "L_normal"
   value: 7500
@@ -20,6 +26,8 @@ links:
   - target: ../model/ieee-c57-91-insulation-aging-acceleration.yml
     relationship: parameter-of
   - target: ../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260226140251-https-arxiv-org-pdf-1703-01397.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of

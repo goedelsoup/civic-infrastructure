@@ -8,6 +8,15 @@ description: |
   Eq. 6, restating C57.91-2011.
   The source prints 15000 with no unit. That it is in kelvin follows from its division by
   θ_H + 273 [inference].
+  A second restatement prints it without a unit too. It adds that "Different experiments and
+  standards declare various amounts for B in the range of 11350 and 18000", and that C57.91-2011
+  "considers 15000 as an appropriate value". It gives the per-unit-life constant A, taking
+  110 °C as one per-unit life, as 9.8 × 10⁻¹⁸
+  ([Majzoobi, Mahoor and Khodaei 2017](../../catalog/wayback-20260226140251-https-arxiv-org-pdf-1703-01397.md) §II, Eqs. 1–2) [verified].
+  exp(−15000/383) is 9.80 × 10⁻¹⁸, so A is fixed by B and the 110 °C reference, not a
+  second fitted constant [inference]. 15000 is the standard's choice within a spread of reported
+  values. That spread is not a distribution, and the experiments behind its ends are not named
+  [inference]. The unit stays unstated as both sources print it.
 properties:
   symbol: "B"
   value: 15000
@@ -20,6 +29,8 @@ links:
   - target: ../model/ieee-c57-91-insulation-aging-acceleration.yml
     relationship: parameter-of
   - target: ../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260226140251-https-arxiv-org-pdf-1703-01397.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
