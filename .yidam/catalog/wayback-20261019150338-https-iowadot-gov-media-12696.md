@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20261019150338/https://iowadot.gov/media/12696/download
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 788a7c77d1170058038f40f28e5ae116245a24b586041bc62e03b4ba59d3793d
+    bytes: 152794
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20261019150338/https://iowadot.gov/media/12696/download
