@@ -8,8 +8,10 @@ description: |
   Intersection Control Evaluation, not a bid or an outturn [verified]. What they include
   beyond construction (design, utilities, lighting) is not stated [verified].
 
-  It sits above the Maryland real costs of 1995–2001 ($232,284–687,434) and below the 2012–2014 Washington figures ($4.5–7.8 million) held beside it. The gap mixes price-year, scope and setting, and these sources cannot separate them
-  [inference]. Nothing here converts between price-years.
+  It sits well above Maryland's single-lane real costs of 1995–2001 ($232,284–687,434),
+  held here year by year, and below the 2012–2014 Washington figures ($4.5–7.8 million),
+  mostly funding amounts, that the roundabout node notes. The gap mixes price-year, scope and
+  setting, and these sources cannot separate them [inference]. Nothing here converts between price-years.
 properties:
   cost_component: capital
   amount_low: 2000000

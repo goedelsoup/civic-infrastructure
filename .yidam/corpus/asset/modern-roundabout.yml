@@ -29,8 +29,16 @@ description: |
   Washington figures, $4.5–7.8 million and mostly funding amounts, are an order higher
   [verified]. Costs rose across the period and also differ by scope, setting and cost basis,
   and these sources cannot separate the two [inference]. Each year's Maryland figure is held
-  as its own cost line, never converted. A current typical cost by category, and any renewal
-  cost, are [open].
+  as its own cost line, never converted.
+
+  A current cost by category comes from Iowa DOT's screening guidance: $2.0–3.0 million for a
+  single-lane roundabout and $2.5–4.0 million for a multilane one, in 2024 dollars, assuming
+  minimal right-of-way and based on Iowa's estimating tools and completed projects
+  ([Iowa DOT ICE cost ranges](../../catalog/wayback-20261019150338-https-iowadot-gov-media-12696.md)) [verified]. The same table puts a signalized intersection at
+  $300,000–500,000 [verified]. So in Iowa's current practice a roundabout costs several times
+  a signal to build, unlike NCHRP 672's single-lane, unbuilt-setting case of rough parity
+  [inference]. What Iowa's ranges include beyond construction is not stated. A typical cost
+  outside Iowa, and any renewal cost, remain [open].
 properties:
   material: asphalt concrete for most circulatory roadways, portland cement concrete in some; truck apron commonly concrete or concrete with brick pavers; contrasting curbs; central island landscaped or hardscaped (NCHRP 672 §6.8.8) [verified]
   typical_capacity: "Sized by inscribed circle diameter and lane count. Typical diameters: mini-roundabout 45–90 ft, single-lane 90–180 ft, multilane 150–300 ft (NCHRP 672 Exhibit 1-9) [verified]. No structural capacity measure distinguishes it from the street pavement [inference]."
@@ -66,6 +74,14 @@ links:
     relationship: incurs
     claim_tag: verified
     source: wayback-20250813070553-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/iowa-single-lane-roundabout-expected-cost-2024.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20261019150338-https-iowadot-gov-media-12696
+  - target: ../lifecycle-cost/iowa-multilane-roundabout-expected-cost-2024.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20261019150338-https-iowadot-gov-media-12696
   - target: ../service-network/street-right-of-way.yml
     relationship: part-of
     claim_tag: inference
@@ -74,6 +90,8 @@ links:
   - target: ../../catalog/wayback-20251025164518-https-rosap-ntl-bts-gov-view-dot.md
     relationship: cites
   - target: ../../catalog/wayback-20250813070553-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../../catalog/wayback-20261019150338-https-iowadot-gov-media-12696.md
     relationship: cites
   - target: ../asset.ont.yml
     relationship: instance-of
