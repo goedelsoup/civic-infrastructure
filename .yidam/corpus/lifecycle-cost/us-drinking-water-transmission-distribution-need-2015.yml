@@ -17,7 +17,12 @@ description: |
   It is an aggregate over every main material and diameter, so it bounds what this asset
   family is owed but prices no single asset type [verified]. The report gives no per-foot
   table, saying only that urban pipe work can approach "hundreds or thousands of dollars per
-  foot" [verified]. A per-metre renewal cost by material and diameter is [open].
+  foot" [verified]. The one per-foot figure now held is a single city's new-main cost:
+  Lubbock, Texas, priced aggregate installed main at $45 (4-inch) to $128 (12-inch) per foot
+  in December 2022, on a PVC basis and excluding engineering
+  ([Lubbock 2022 unit water costs](../../catalog/wayback-20260422232614-https-www-mylubbock-us.md)) [verified]. It is not a renewal cost and does not
+  scale to this national figure [inference]. A renewal cost per foot by material and diameter
+  remains [open].
 properties:
   cost_component: capital
   amount_low: 312600000000
@@ -33,6 +38,8 @@ links:
     claim_tag: verified
     source: wayback-20181024040113-https-www-epa-gov-sites-production
   - target: ../../catalog/wayback-20181024040113-https-www-epa-gov-sites-production.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260422232614-https-www-mylubbock-us.md
     relationship: cites
   - target: ../lifecycle-cost.ont.yml
     relationship: instance-of
