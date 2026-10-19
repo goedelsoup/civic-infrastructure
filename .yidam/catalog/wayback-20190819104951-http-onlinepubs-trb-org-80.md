@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20190819104951/http://onlinepubs.trb.org:80/Onlinepubs/nchrp/nchrp_rpt_128.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 7f13f3d135f7166110ab42cc7c38cf8a69997510d50122ce7371785180c779cd
+    bytes: 7497784
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20190819104951/http://onlinepubs.trb.org:80/Onlinepubs/nchrp/nchrp_rpt_128.pdf
