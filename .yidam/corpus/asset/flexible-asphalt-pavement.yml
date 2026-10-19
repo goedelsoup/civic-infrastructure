@@ -8,7 +8,7 @@ description: |
 properties:
   material: asphalt concrete surface over granular base and subbase
   typical_capacity: Design traffic in cumulative 18-kip ESALs, carried by a structural number (SN) [inference].
-  design_life: "[open] Design periods of about 20 years are common for new flexible pavements, with resurfacing within that; no catalogued source yet."
+  design_life: "A 15-year initial service life is typical for new flexible pavements and is the value in the 1993 AASHTO Guide's design examples; current trends are toward longer-life or perpetual designs, and a 30-year life adds about 0.7 in of AC and 1 in of base to FHWA's baseline section (FHWA NHI-05-037 §6.2.1) [verified]. Initial service life is to first rehabilitation, not to reconstruction [inference]. Finnish practice presumes 15–20 years for the surface, 30–50 for base and subbase (NHI-05-037 §4) [verified]."
   condition_scale: "PCI 0–100 (USACERL; Shahin & Walther 1990) [verified]; its standardisation as ASTM D6433 is [inference]"
   sibling_correspondence: "[open] traffic-design holds the street as a facility; the pavement structure under it is held here. The correspondence node has not been identified."
 links:
@@ -21,6 +21,12 @@ links:
   - target: ../standard/aashto-1993-pavement-design-guide.yml
     relationship: specified-by
     claim_tag: inference
+  - target: ../lifecycle-cost/maryland-flexible-pavement-baseline-initial-construction-2002.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20080922204929-http-www-fhwa-dot-gov-engineering
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
   - target: ../../catalog/wayback-20240507050149-https-apps-dtic-mil-sti-pdfs.md
     relationship: cites
   - target: ../asset.ont.yml
