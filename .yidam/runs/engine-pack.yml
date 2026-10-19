@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 28e815257e942b2f48839fb7c8b072cab9c2eac917c53e2fa59cfd721dcb1b42
+input_state: f1c16c8043de568cb2980d33050a9ba7e73c6aa66eca88c39393e7a98fcb3395
 input:
-  commit: d6d234129878dc05a39bf45c6f48c95eec4b0e0d
+  commit: 0a7bb34cdc589cb78c3cf8cf9d3835f3edbce924
   manifest_sha256: 18025fb99b047d07dbe5018449805e3176ca145003986d473c9a33f099d640a0
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -46,11 +46,11 @@ input:
   - path: .yidam/corpus/parameter/README.md
     sha256: 5d0ca6c237597ad67f068d973614b5ce0c06e9bf57a27fa02e311bad36c8f6fd
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-a1.yml
-    sha256: ab7a0c511e6a67e259686b9669a83489a2584cb87a64096c20728bc476739ba9
+    sha256: 5f683b74bfa1eb498da5b07845afca013a06fcb7067db3658a1b9e0b54cd6c9b
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-a2.yml
-    sha256: aa70c1c697be22345d11dc8e69ec58d35259f9f2cc1ed06f68ee3ab54bb108cb
+    sha256: b82b1059dd2ce8e5a141c8813411dd63be5c72050302c3ee4de2e500246d50bc
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-a3.yml
-    sha256: 8fadca38665b2ed60fc7aeed80b3606eb1677cd2290d9de3d810a913394ed038
+    sha256: 9cac1475d9693ef87456f259625b5089af835b5f76ea0b4d734c0a3628fad9e2
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-constant-term.yml
     sha256: dcec59bd934740f5c3b19a26b5417a30ba0dedd44388994f7423d488eab890a7
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-denominator-coefficient.yml
@@ -89,12 +89,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: feae211d481515f20d136cd3dec88f198c9c943a187899dc7868005e6002553f
+  resolved_graph_sha256: 07225dcfbefaa619d78e840ba44d421508066e955621d9041ae6fe7cc3ada116
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: b215f788d4bfa5979540f8da0872156e708d588907194e3c0929e28b163200b1
+  sha256: 8d8757a7d35f4f084d44940f3452a6f90710d89ed972c318c0dd704c455a857a
 - path: .yidam/computed/engine-pack.json
-  sha256: e74e7bf4bb3ca2d7e5a32aa831a1e432e48021b395481075d54d7d1b8c532234
+  sha256: 6f4a5c39afa01523b8d6637fceb031e699e5067d91c07c9d4f0c0f4043883b80
