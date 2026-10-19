@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260212073112/https://www.pooledfund.org/Document/Download?id=8377
     description: the identifier this entry was added by
+artifacts:
+  - sha256: fd7626b5b8520e064f11691273e0c21daa441c862e89bd474206126be2181356
+    bytes: 3607632
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20260212073112/https://www.pooledfund.org/Document/Download?id=8377
