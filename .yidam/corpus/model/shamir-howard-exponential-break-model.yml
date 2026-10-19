@@ -2,18 +2,27 @@ class: model
 label: Shamir–Howard Exponential Break-Rate Model
 description: |
   A deterioration model in which a pipe's annual break rate grows exponentially with age,
-  published by Shamir and Howard in the Journal of the American Water Works Association in
-  1979 as the basis for choosing the economically optimal year to replace a main
-  [inference]. It remains the reference point for later statistical break models (Kleiner
-  and Rajani's reviews among them) [inference]. Its growth rate is fit per utility, material
-  and soil, and no representative value is held here yet [open].
+  attributed to Shamir and Howard, Journal of the American Water Works Association 71 (1979)
+  248–258, and restated as λ(t) = λ(t0)·e^{a·(t−t0)} with a "dependent on the diameter and
+  material of the pipe" ([Kutyłowska 2015](../../catalog/wayback-20240415051830-https-pp-bme-hu-ci-article-download.md) Eq. 1)
+  [verified]. The 1979 paper itself is not held; this is the formulation as a secondary
+  source gives it. That Shamir and Howard used it to choose the economically optimal year to
+  replace a main is [inference].
+  It assumes deterioration is simply due to ageing. Fitted to two Polish cities'
+  records it overpredicts failure rates, because high-failure sections were replaced, and
+  Kutyłowska's modified regression fits better ([Kutyłowska 2015](../../catalog/wayback-20240415051830-https-pp-bme-hu-ci-article-download.md) §4–5) [verified].
+  That it remains the reference point for later statistical break models is [inference].
+  A material-specific value of its growth coefficient is [open]: the restating source says
+  none is given for grey cast iron, steel or other materials.
 properties:
   model_type: deterioration
   formulation: |
     N(t) = N(t0) · exp(A · (t − t0)), where N(t) is the break rate (breaks per unit length per
     year) in year t, t0 the base year (installation or first observation), and A the
-    break-rate growth coefficient (per year). Replacement is economic when the present value
-    of expected future repair costs exceeds the present value of replacement.
+    break-rate growth coefficient. Kutyłowska 2015 writes the same form as
+    λ(t) = λ(t0)·e^{a·(t−t0)}, λ in fail./(km·a), t and t0 in years. Replacement is economic
+    when the present value of expected future repair costs exceeds the present value of
+    replacement.
   claim_tag: inference
 links:
   - target: ../failure-mode/water-main-break.yml
@@ -25,5 +34,7 @@ links:
   - target: ../service-level-measure/main-break-rate.yml
     relationship: predicts
     claim_tag: inference
+  - target: ../../catalog/wayback-20240415051830-https-pp-bme-hu-ci-article-download.md
+    relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

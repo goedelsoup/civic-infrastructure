@@ -1,20 +1,28 @@
 class: parameter
 label: "Shamir–Howard break-rate growth coefficient A"
 description: |
-  The break-rate growth coefficient A of the [Shamir–Howard exponential break-rate
-  model](../model/shamir-howard-exponential-break-model.yml). It is fit per utility, material,
-  diameter class and soil, and no published value is held here. [open]
-  No source is catalogued for it, so its unit is unstated; the formulation's t in years makes
-  it per year [inference].
+  The break-rate growth coefficient A (written a by Kutyłowska) of the [Shamir–Howard
+  exponential break-rate model](../model/shamir-howard-exponential-break-model.yml).
+  "Coefficient 'a' varies in the range of 0.05 - 0.15", citing Shamir and Howard 1979 and
+  Tabesh et al. 2009 ([Kutyłowska 2015](../../catalog/wayback-20240415051830-https-pp-bme-hu-ci-article-download.md) §3) [verified]. The range is carried from those
+  two sources, not fitted by the paper, and is not split by material. Per the same paper,
+  Shamir and Howard give a as material-dependent but no values for grey cast iron, steel or
+  other materials [verified]. A value per material, diameter or soil is [open].
+  The source gives no unit for a. With t in years the exponent is dimensionless only if a is
+  per year [inference].
 properties:
   symbol: "A"
   unit: "unstated"
-  distribution: point
+  distribution: observed-range
+  lower: 0.05
+  upper: 0.15
   basis: fitted
-  valid_over: "fit per utility, material, diameter class and soil"
-  standing: open
+  valid_over: "as restated across the fits Shamir and Howard 1979 and Tabesh et al. 2009 report; not split by material, diameter or soil"
+  standing: verified
 links:
   - target: ../model/shamir-howard-exponential-break-model.yml
     relationship: parameter-of
+  - target: ../../catalog/wayback-20240415051830-https-pp-bme-hu-ci-article-download.md
+    relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
