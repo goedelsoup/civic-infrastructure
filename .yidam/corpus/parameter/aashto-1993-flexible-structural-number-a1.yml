@@ -12,6 +12,16 @@ description: |
   fundamental material properties and cannot be measured directly [verified]. A ratio of
   thicknesses has no unit, which would leave SN in inches. Reading the coefficient as per
   inch would make SN dimensionless. Which reading AASHTO intends is [open].
+  One state agency states the per-inch reading. North Carolina DOT's 2019 AASHTO 1993 design
+  procedure heads its table of new-pavement coefficients "(per inch)", and counts a stabilized
+  subgrade as 1.0 under a separate "(for layer)" heading
+  ([NCDOT 2019](../../catalog/wayback-20250805175238-https-connect-ncdot-gov-resources.md)
+  p. 6) [verified]. Keeping the two headings apart suggests the per-inch one is deliberate
+  [inference]. It lists 0.44 for both its Superpave surface and intermediate courses, the Road Test's
+  surface value [verified], and 0.30 for its asphalt base course [verified]. That it carries the Road Test
+  value over is likely, but NCDOT does not say so [inference]. NCDOT gives no source for its
+  coefficients, and its reading is one agency's, not the Guide's. So the unit here stays
+  unstated, as NHI prints it, and AASHTO's own reading stays [open].
 properties:
   symbol: "a1"
   value: 0.44
@@ -24,6 +34,8 @@ links:
   - target: ../model/aashto-1993-flexible-structural-number.yml
     relationship: parameter-of
   - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250805175238-https-connect-ncdot-gov-resources.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
