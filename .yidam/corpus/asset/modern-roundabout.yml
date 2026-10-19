@@ -20,9 +20,17 @@ description: |
   KY 363 and KY 1006, for an original contract amount of $1,977,962.31 in October 2014
   ([KYTC 2016](../../catalog/wayback-20251025164518-https-rosap-ntl-bts-gov-view-dot.md))
   [verified]. That contract also carried utility relocation and drainage, and the project's
-  lane configuration is not stated [verified]. A single project cannot show what a roundabout
-  of a given category typically costs [inference]. A typical build cost by category, and any
-  renewal cost, are [open].
+  lane configuration is not stated [verified].
+
+  For single-lane roundabouts, Maryland SHA's real costs for ten built in 1995–2001 ran from
+  $232,284 to $687,434 each, and NCHRP Synthesis 264 put the late-1990s US average at
+  $250,000 (range $10,000–500,000, design and engineering included), both as compiled by
+  [Khattak, Thompson and Zhao 2015](../../catalog/wayback-20250813070553-https-rosap-ntl-bts-gov-view-dot.md) Table 1.2 [verified]. The same table's 2012–2014
+  Washington figures, $4.5–7.8 million and mostly funding amounts, are an order higher
+  [verified]. Costs rose across the period and also differ by scope, setting and cost basis,
+  and these sources cannot separate the two [inference]. Each year's Maryland figure is held
+  as its own cost line, never converted. A current typical cost by category, and any renewal
+  cost, are [open].
 properties:
   material: asphalt concrete for most circulatory roadways, portland cement concrete in some; truck apron commonly concrete or concrete with brick pavers; contrasting curbs; central island landscaped or hardscaped (NCHRP 672 §6.8.8) [verified]
   typical_capacity: "Sized by inscribed circle diameter and lane count. Typical diameters: mini-roundabout 45–90 ft, single-lane 90–180 ft, multilane 150–300 ft (NCHRP 672 Exhibit 1-9) [verified]. No structural capacity measure distinguishes it from the street pavement [inference]."
@@ -34,12 +42,38 @@ links:
     relationship: incurs
     claim_tag: verified
     source: wayback-20251025164518-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/maryland-single-lane-roundabout-construction-1995.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20250813070553-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/maryland-single-lane-roundabout-construction-1996.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20250813070553-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/maryland-single-lane-roundabout-construction-1998.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20250813070553-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/maryland-single-lane-roundabout-construction-1999.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20250813070553-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/maryland-single-lane-roundabout-construction-2000.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20250813070553-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/maryland-single-lane-roundabout-construction-2001.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20250813070553-https-rosap-ntl-bts-gov-view-dot
   - target: ../service-network/street-right-of-way.yml
     relationship: part-of
     claim_tag: inference
   - target: ../../catalog/wayback-20220423082056-https-onlinepubs-trb-org-onlinepubs.md
     relationship: cites
   - target: ../../catalog/wayback-20251025164518-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250813070553-https-rosap-ntl-bts-gov-view-dot.md
     relationship: cites
   - target: ../asset.ont.yml
     relationship: instance-of
