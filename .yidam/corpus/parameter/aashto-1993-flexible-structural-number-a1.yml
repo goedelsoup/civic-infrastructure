@@ -36,6 +36,18 @@ description: |
   calls D "a single number", prints its worked index of 4.5 without a unit, and says the weights
   are "per unit thickness" (p. 37) [verified]. So the source of the value does not settle its unit
   either, and the reading stays [open].
+  NCHRP's 1972 evaluation of the AASHO Interim Guides reads the other way. Its glossary calls the
+  structural number "an index number ... that may be converted to thickness of various flexible
+  pavement layers through the use of suitable layer coefficients", and a layer coefficient "the
+  empirical relationship between structural number (SN) for a pavement structure and layer
+  thickness". It converts a difference in structural number "to inches of asphaltic concrete
+  surfacing, using the coefficient of 0.44"
+  ([NCHRP 128](../../catalog/wayback-20190819104951-http-onlinepubs-trb-org-80.md) pp. 5, 22)
+  [verified]. An index converted to inches by dividing by a coefficient makes the coefficient
+  index per inch, and so the per-inch reading [inference]. But NCHRP 128 prints no unit either,
+  and its glossary is "of terms used in this report", not the Interim Guide's [verified]. So
+  the 1962 source of the values leans to a ratio and the 1972 evaluation to per inch. Neither
+  states a unit, and AASHTO's own reading stays [open].
 properties:
   symbol: "a1"
   value: 0.44
@@ -52,6 +64,8 @@ links:
   - target: ../../catalog/wayback-20250805175238-https-connect-ncdot-gov-resources.md
     relationship: cites
   - target: ../../catalog/wayback-20240411130749-https-onlinepubs-trb-org-onlinepubs.md
+    relationship: cites
+  - target: ../../catalog/wayback-20190819104951-http-onlinepubs-trb-org-80.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
