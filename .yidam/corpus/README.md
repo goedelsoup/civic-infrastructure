@@ -22,7 +22,7 @@ Sorted by: kind, then alphabetically.
 |---|---|---|---|---|---|---|
 | [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 7 | 5v / 5i / 1o | 0v / 4i / 0o | 41 |
 | [ductile-iron-water-main.yml](asset/ductile-iron-water-main.yml) | asset | Ductile-Iron Water Main | 10 | 7v / 5i / 1o | 2v / 4i / 0o | 56 |
-| [flexible-asphalt-pavement.yml](asset/flexible-asphalt-pavement.yml) | asset | Flexible Asphalt Pavement | 7 | 3v / 5i / 1o | 1v / 3i / 0o | 33 |
+| [flexible-asphalt-pavement.yml](asset/flexible-asphalt-pavement.yml) | asset | Flexible Asphalt Pavement | 8 | 4v / 6i / 1o | 1v / 3i / 0o | 35 |
 | [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 15 | 11v / 6i / 3o | 9v / 1i / 0o | 97 |
 | [pole-mounted-distribution-transformer.yml](asset/pole-mounted-distribution-transformer.yml) | asset | Pole-Mounted Distribution Transformer | 7 | 3v / 7i / 2o | 0v / 4i / 0o | 42 |
 | [pvc-water-main.yml](asset/pvc-water-main.yml) | asset | PVC Water Main | 13 | 9v / 4i / 3o | 5v / 3i / 0o | 67 |
@@ -65,9 +65,9 @@ Sorted by: kind, then alphabetically.
 | [aashto-1993-flexible-structural-number.yml](model/aashto-1993-flexible-structural-number.yml) | model | AASHTO 1993 Flexible Pavement Design Equation | 5 | 6v / 3i / 1o | 0v / 2i / 0o | 62 |
 | [ieee-c57-91-insulation-aging-acceleration.yml](model/ieee-c57-91-insulation-aging-acceleration.yml) | model | IEEE C57.91 Insulation Aging Acceleration Model | 4 | 1v / 1i / 0o | 0v / 2i / 0o | 35 |
 | [shamir-howard-exponential-break-model.yml](model/shamir-howard-exponential-break-model.yml) | model | Shamir–Howard Exponential Break-Rate Model | 6 | 4v / 3i / 1o | 0v / 3i / 0o | 50 |
-| [aashto-1993-flexible-structural-number-a1.yml](parameter/aashto-1993-flexible-structural-number-a1.yml) | parameter | AASHTO 1993 layer coefficient a1, asphalt concrete surface (AASHO Road Test) | 3 | 2v / 0i / 1o | — | 29 |
-| [aashto-1993-flexible-structural-number-a2.yml](parameter/aashto-1993-flexible-structural-number-a2.yml) | parameter | AASHTO 1993 layer coefficient a2, granular base (AASHO Road Test) | 3 | 3v / 1i / 1o | — | 32 |
-| [aashto-1993-flexible-structural-number-a3.yml](parameter/aashto-1993-flexible-structural-number-a3.yml) | parameter | AASHTO 1993 layer coefficient a3, granular subbase (AASHO Road Test) | 3 | 2v / 0i / 1o | — | 29 |
+| [aashto-1993-flexible-structural-number-a1.yml](parameter/aashto-1993-flexible-structural-number-a1.yml) | parameter | AASHTO 1993 layer coefficient a1, asphalt concrete surface (AASHO Road Test) | 4 | 5v / 1i / 2o | — | 41 |
+| [aashto-1993-flexible-structural-number-a2.yml](parameter/aashto-1993-flexible-structural-number-a2.yml) | parameter | AASHTO 1993 layer coefficient a2, granular base (AASHO Road Test) | 4 | 5v / 2i / 2o | — | 44 |
+| [aashto-1993-flexible-structural-number-a3.yml](parameter/aashto-1993-flexible-structural-number-a3.yml) | parameter | AASHTO 1993 layer coefficient a3, granular subbase (AASHO Road Test) | 4 | 4v / 1i / 2o | — | 39 |
 | [aashto-1993-flexible-structural-number-constant-term.yml](parameter/aashto-1993-flexible-structural-number-constant-term.yml) | parameter | AASHTO 1993 flexible equation constant term (constant_term) | 3 | 2v / 0i / 0o | — | 25 |
 | [aashto-1993-flexible-structural-number-denominator-coefficient.yml](parameter/aashto-1993-flexible-structural-number-denominator-coefficient.yml) | parameter | AASHTO 1993 flexible equation coefficient of the serviceability-term denominator (denominator_coefficient) | 3 | 2v / 0i / 0o | — | 25 |
 | [aashto-1993-flexible-structural-number-denominator-constant.yml](parameter/aashto-1993-flexible-structural-number-denominator-constant.yml) | parameter | AASHTO 1993 flexible equation constant of the serviceability-term denominator (denominator_constant) | 3 | 2v / 0i / 0o | — | 26 |
