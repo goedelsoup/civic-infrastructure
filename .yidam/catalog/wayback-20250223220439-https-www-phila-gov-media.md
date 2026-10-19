@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250223220439/https://www.phila.gov/media/20180430170205/19AprilPublicHearing.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 5a327393abf6182474c40cf8733817ad4d021dfba190aeb34915b6cc3eb55492
+    bytes: 301124
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20250223220439/https://www.phila.gov/media/20180430170205/19AprilPublicHearing.pdf
