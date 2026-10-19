@@ -1,7 +1,9 @@
 ---
-name: wayback-20241125165048-https-cityofrochester-gov-sites
-type: document
-obtained: false
+name: "City of Rochester (NY) — Water Main Cleaning and Lining Project FAQ"
+description: Undated (file created 2011) one-page City of Rochester notice explaining why and how unlined cast-iron mains are cleaned and cement-mortar lined, with the city's cost comparison against replacement and its lining history since 1944.
+type: report
+obtained: true
+retrieved: 2026-10-19
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,56 @@ artifacts:
     from: 0
 ---
 
-# wayback:20241125165048/https://cityofrochester.gov/sites/default/files/migrated/WorkArea-linkit.aspx-LinkIdentifier-id-ItemID-8589946934-libID-8589946921.pdf
+# City of Rochester (NY) — Water Main Cleaning and Lining Project FAQ
 
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+"Water Main Cleaning and Lining Project — Frequently Asked Questions", a one-page public notice
+from the City of Rochester, New York, for residents on streets where mains are to be
+rehabilitated. It is undated; the PDF's metadata gives a creation date of 2011-03-01. The copy
+read is the Wayback capture of 2024-11-25 of the file at the city's site.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The whole page, from its born-digital text layer.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+The city's own statements, as of the document:
+- Cast iron mains laid before the 1950s were made without a cement mortar lining. Unlined
+  pipe forms tuberculation, which reduces flow and, if dislodged, water quality.
+- Cleaning and lining is "a proven, cost effective solution to rehabilitate structurally sound
+  cast iron water mains", and improves fire flow by smoothing the interior.
+- The city began cleaning and lining in 1944 and has done "over 200 miles" since. It "has
+  active water mains that were lined almost 60 years ago".
+- Lining costs "approximately one-half to one-third the cost of purchasing and installing a new
+  water main". A new main needs a continuous trench; lining needs only small pits at valves or
+  bends.
+- Method: temporary bypass pipes on each side of the street, services connected by hose and
+  meters removed; pits usually every 500 to 800 feet; a mechanical scraper, flushing, and
+  sprayed cement mortar; disinfection and Health Department testing before return to service.
+  The fire department can connect to the bypass. A section takes about 1 to 2½ months.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- Any cost in dollars, or the basis of the "one-half to one-third" comparison (which diameters,
+  years or contracts).
+- That lining extends life by any stated number of years; it says only that some lined mains
+  are still in service after almost 60 years.
+- When it was written. The 2011 creation date is the file's, not necessarily the text's.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+Nothing; it is one page. It points to a city project website, not retrieved.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+None found in the text layer.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A municipal public notice on the city's public site. The Wayback copy is a reading copy.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+The snapshot is fixed. The "over 200 miles" and "almost 60 years" are as of an undated text.
