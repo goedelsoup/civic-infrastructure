@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20251025164518/https://rosap.ntl.bts.gov/view/dot/50887/dot_50887_DS1.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: a5fe1397c31d4c28dd70152e4aa6f2c2e6d590758c726245f0e2f01e789365af
+    bytes: 4110394
+    media_type: text/html
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20251025164518/https://rosap.ntl.bts.gov/view/dot/50887/dot_50887_DS1.pdf
