@@ -1,7 +1,9 @@
 ---
-name: wayback-20260731040030-https-www-minneapolismn-gov-media
-type: document
-obtained: false
+name: "City of Minneapolis — Water Mains Cleaning & Lining FAQ (2018)"
+description: City of Minneapolis Public Works notice of March 2018 giving the city's main inventory, its yearly rehabilitation rate, the choice between cement-mortar and structural liners, and the life extension it claims for lining.
+type: report
+obtained: true
+retrieved: 2026-10-19
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,56 @@ artifacts:
     from: 0
 ---
 
-# wayback:20260731040030/https://www.minneapolismn.gov/media/-www-content-assets/documents/Water-Mains-Cleaning--Lining-FAQ.pdf
+# City of Minneapolis — Water Mains Cleaning & Lining FAQ (2018)
 
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+"Water Mains: Cleaning & Lining FAQ", a three-page public notice from the City of Minneapolis,
+Minnesota, Public Works, "Last updated on March 2, 2018". The copy read is the Wayback capture of
+2026-07-31. Captures from 2024-02-16 and 2026-01-08 carry the same digest.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+All three pages, from the born-digital text layer.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+The city's own statements, as of March 2018:
+- Minneapolis has 1,000 miles of water mains. About 750 miles were installed before the
+  1960s, when pipes were unlined cast iron. Pipe laid since the mid-1960s is ductile iron with a
+  factory cement lining.
+- It rehabilitates "approximately 7 miles of water mains each year".
+- Rehabilitation is cleaning followed by either a cement mortar lining, for mains that are
+  "structurally sound" but corroded and tuberculated, or a "structural compound" liner, a
+  resin-saturated liner cured with heat to make a free-standing pipe within the old one,
+  for mains that are not structurally sound. Service taps are reopened robotically.
+- Lining increases flow capacity, protects against corrosion, and "extend[s] service life by
+  50 years or more".
+- Method: bypass piping; access pits every 600–750 feet, mostly at intersections; lining
+  dries in about 24 hours; then flushing, disinfection and testing. A project takes 1–3 months.
+- Lining costs are not assessed to the property.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- Any cost.
+- How the "50 years or more" was arrived at. It is a public notice's claim, not a measured
+  life.
+- The split of the 7 miles a year between cement mortar and structural liners, or whether the
+  rate held after 2018.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+Nothing beyond the three pages; the photographs and the temporary-supply diagram were not
+examined.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+The text layer flattens the photo captions into the body text.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A municipal public notice on the city's public site. The Wayback copy is a reading copy.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+The snapshot is fixed. The document is dated March 2018, and the 7 miles a year is as of then.
