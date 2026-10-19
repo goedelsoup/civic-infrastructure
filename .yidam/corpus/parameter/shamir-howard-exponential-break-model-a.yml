@@ -33,9 +33,33 @@ description: |
   ([Kleiner and Rajani 2004](../../catalog/wayback-20260409064949-https-nrc-publications-canada-ca-eng.md) p. 13) [verified].
   Goodness of fit is not given. a1 is the age term of a multicovariate generalisation, not a
   single-variate A, so its value need not equal what the age-only model would fit [inference].
-  It too is below 0.05–0.15. Whether cast iron in Ontario ages more slowly than the restated
-  range, or whether the covariates absorb part of the trend, is [open]. Values of 0.04, 0.025,
-  0.02 and 0.015 a year in the same paper are assumed for illustration, not fitted [verified].
+  It too is below 0.05–0.15 [inference].
+  Values of 0.04, 0.025, 0.02 and 0.015 a year in the same paper are assumed for illustration,
+  not fitted [verified].
+  The companion case studies fit five 150 mm groups in Ottawa and Scarborough by material and
+  vintage, with the same covariates
+  ([Rajani and Kleiner 2007](../../catalog/wayback-20260409055659-https-nrc-publications-canada-ca-eng.md)
+  Tables 1–2) [verified]:
+
+  | Group | Material | Vintage | CP retrofit | km | Ageing | Adj. r² |
+  |---|---|---|---|---|---|---|
+  | OT-1a | spun cast iron | 1954–74 | no | 208 | 0.053 | 0.558 |
+  | OT-1b | spun cast iron | 1954–74 | yes | 19 | 0.082 | 0.316 |
+  | SC-1 | pit cast iron | 1921–40 | no | 59 | 0.012 | −0.099 |
+  | SC-3a | ductile iron | 1960–96 | no | 50 | 0.133 | 0.524 |
+  | SC-3b | ductile iron | 1960–96 | yes | 96 | 0.172 | 0.780 |
+
+  Table 2 prints no unit. The text reads 0.053 as breaks per km rising "about 5.3% annually"
+  [verified], so these are per year [inference]. SC-1 shows no coherent ageing at all, which
+  the authors attribute to thick-walled pre-1957 pit cast iron still in its constant-rate phase
+  [verified].
+  So the held fits run from no detectable ageing to 0.172, and do not sit inside 0.05–0.15.
+  Spun cast iron of the 1950s–70s falls at its low end, and ductile iron of the 1960s–90s in
+  Scarborough at or above its top [inference]. Ductile ageing faster than cast iron here runs
+  against its material's reputation [inference]. The authors call 0.133 "extremely high" and give no
+  cause, so why is [open]. Every one of these is the age term of a multicovariate fit at 150 mm
+  in two Ontario networks. A single-variate A per material, diameter or soil, of the kind the
+  restated range describes, is still [open].
 properties:
   symbol: "A"
   unit: "per year"
@@ -55,6 +79,8 @@ links:
   - target: ../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md
     relationship: cites
   - target: ../../catalog/wayback-20260409064949-https-nrc-publications-canada-ca-eng.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260409055659-https-nrc-publications-canada-ca-eng.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
