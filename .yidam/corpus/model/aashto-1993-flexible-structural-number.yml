@@ -26,6 +26,16 @@ description: |
   a working design method in a large share of states, not a historical one [inference]. That
   map counts several agencies as implemented that were still running AASHTO 1993 designs
   beside it [verified]. Which states use it now, and on local roads, is [open].
+
+  A worked design: FHWA's 15-year baseline for a hypothetical Maryland principal arterial
+  takes W18 = 6.1×10⁶ ESALs, 90% reliability (Z_R = −1.282), S_0 = 0.45, ΔPSI = 1.7 and
+  M_R = 7,500 psi, and needs SN = 4.61. Its 30-year design takes W18 = 11.6 million ESALs
+  and needs SN = 5.07
+  ([FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)
+  Table 6-2, §6.2.1, §C.2) [verified]. The formulation above returns about 6.06×10⁶ ESALs at
+  SN = 4.61 and 11.7 million at SN = 5.07 for those inputs. So it reproduces both designs to
+  within 1% [inference]. Those figures are the corpus's check of its own transcription, not
+  a source's.
 properties:
   model_type: structural
   formulation: |
