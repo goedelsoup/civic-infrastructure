@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20200325061747/https://apps.dtic.mil/dtic/tr/fulltext/u2/a157492.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 8990f39b9ba059888b5644ca3689ba0bd7d71b2a5cba283ed9919ecda517c31c
+    bytes: 5030599
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20200325061747/https://apps.dtic.mil/dtic/tr/fulltext/u2/a157492.pdf
