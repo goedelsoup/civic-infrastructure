@@ -1,7 +1,9 @@
 ---
-name: wayback-20250221231917-https-www-phila-gov-media
-type: document
-obtained: false
+name: "Philadelphia Water Department Statement No. 2 — direct testimony of Melissa LaBuda, FY2019–2021 rate proceeding (February 2018)"
+description: Sworn direct testimony of PWD's Deputy Commissioner of Finance to the Philadelphia Water, Sewer and Storm Water Rate Board on the FY2019–2021 rate request and its financial plan, with rating-agency reports attached; it gives the capital program's size but no cost per mile of main replacement.
+type: report
+obtained: true
+retrieved: 2026-10-19
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,56 @@ artifacts:
     from: 0
 ---
 
-# wayback:20250221231917/https://www.phila.gov/media/20180212144517/PWDStatementNo2DirectTestimonyandSchedulesofMelissaLaBuda.pdf
+# Philadelphia Water Department Statement No. 2 — direct testimony of Melissa LaBuda, FY2019–2021 rate proceeding (February 2018)
 
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+PWD Statement No. 2, *Direct Testimony and Schedules of Melissa LaBuda*, PWD's Deputy
+Commissioner of Finance. It was given before the Philadelphia Water, Sewer and Storm Water Rate
+Board in the matter of PWD's proposed rates for Fiscal Years 2019–2021, and is dated February
+12, 2018. The file is a 158-page born-digital PDF (Adobe Acrobat Pro 2017, created February
+12, 2018). It holds the testimony and Schedules ML-1 to ML-6: résumé, Financial Plan, bond
+counsel memorandum, rating agency reports, Water Fund projection summary, and financial advisor
+memorandum.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The Wayback capture of 2025-02-21 (20250221231917), 12,111,521 bytes, sha256 787994ea…,
+ending in `%%EOF`. It was read through `pdftotext -layout`. The testimony was read in full,
+and the rating-agency reports were searched for water-main mileage and cost.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+What PWD's finance witness swore to in February 2018:
+
+- the rate filing (Schedule BV-E1, Table C-7) includes $1.1 billion of capital improvements
+  for FY19–FY21, among them water main replacements (A11);
+- $885 million (82%) of the capital program over the rate period is to be debt-funded.
+
+The attached Fitch report puts PWD's FY2018–2023 CIP at $2.2 billion, or $366 million a year,
+and names water main replacement among its spending priorities.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+It gives no cost per mile of main replacement, no miles replaced, and no dollar line for the
+main replacement program. The Top Fifteen Projects table it points to is in PWD Exhibit 5,
+not in this file. The searched result was null for those questions.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+The full Financial Plan (ML-2) and the bond and advisor memoranda (ML-3, ML-6) were not read
+line by line. Other statements in the same proceeding are separate files.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+None found in the parts read.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A public filing of the City of Philadelphia. The archive's copy is not a licence to
+redistribute it.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+The snapshot is fixed. It states PWD's plan as of February 2018 for FY2019–2021, superseded
+by later rate proceedings.
