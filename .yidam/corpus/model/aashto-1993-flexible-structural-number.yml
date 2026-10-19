@@ -9,6 +9,23 @@ description: |
   1958–60): one climate, one subgrade, limited materials, no subdrainage, and slightly over
   1 million axle loads. Use at modern 50–200 million ESALs extrapolates far beyond the data
   [verified]. That bounds where its parameters hold [inference].
+
+  Its successor, the mechanistic-empirical MEPDG and its AASHTOWare Pavement ME Design
+  software (2011), had not displaced it by November 2018. Agencies reported their status at
+  that month's Pavement ME National Users Group meeting
+  ([Users Group 2018](../../catalog/wayback-20260212073112-https-www-pooledfund-org-document.md) Table 16) [verified]:
+  - **AASHTO 1993 as the primary method:** Maryland and Nebraska; Oklahoma and Florida for
+    asphalt; North Carolina, with Pavement ME shadow designs; FHWA Federal Lands; and Manitoba.
+  - **Both methods in parallel:** Alberta, Arizona, Kansas, Louisiana, Maine, Nevada, North
+    Dakota, Ontario and Pennsylvania. Michigan treats it as the initial design.
+  - **Pavement ME fully implemented:** Colorado, Indiana, Missouri, Wisconsin, Virginia and
+    Utah.
+
+  The meeting's map counts 14 agencies, across the US and Canada, as having implemented
+  Pavement ME for asphalt, and 34 as planning to [verified]. So in 2018 the equation was still
+  a working design method in a large share of states, not a historical one [inference]. That
+  map counts several agencies as implemented that were still running AASHTO 1993 designs
+  beside it [verified]. Which states use it now, and on local roads, is [open].
 properties:
   model_type: structural
   formulation: |
@@ -28,6 +45,8 @@ links:
     relationship: applies-to
     claim_tag: inference
   - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260212073112-https-www-pooledfund-org-document.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
