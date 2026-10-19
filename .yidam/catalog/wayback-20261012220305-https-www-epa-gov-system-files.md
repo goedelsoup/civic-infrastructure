@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20261012220305/https://www.epa.gov/system/files/documents/2023-09/Seventh%20DWINSA_September2023_Final.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 0ce46291929c6ed0f35e41711a51dad1029e02740692c1076b5be2626b3cc847
+    bytes: 2042311
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20261012220305/https://www.epa.gov/system/files/documents/2023-09/Seventh%20DWINSA_September2023_Final.pdf
