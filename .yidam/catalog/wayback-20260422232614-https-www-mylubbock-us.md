@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260422232614/https://www.mylubbock.us/DocumentCenter/View/6045/Water-Pro-Rata-Unit-Costs-PDF
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 7d5260046b9715e40943a74f5fc9ceb4e560542db6b136847fee717e72b4f506
+    bytes: 213229
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20260422232614/https://www.mylubbock.us/DocumentCenter/View/6045/Water-Pro-Rata-Unit-Costs-PDF
