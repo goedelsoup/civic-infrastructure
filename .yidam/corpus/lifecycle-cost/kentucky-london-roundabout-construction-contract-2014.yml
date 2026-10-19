@@ -1,0 +1,33 @@
+class: lifecycle-cost
+label: Roundabout Construction Contract, KY 363 at KY 1006, London, Kentucky (let 2014)
+description: |
+  The original contract amount for building one modern roundabout in place of a four-way stop
+  at KY 363 and KY 1006 in London, Kentucky: $1,977,962.31, let in October 2014 and closed in
+  October 2015 ([KYTC 2016](../../catalog/wayback-20251025164518-https-rosap-ntl-bts-gov-view-dot.md), narrative and Change Order No. 1) [verified].
+  Its one change order added $39,514.60 of work at a net change of $0.00 [verified]. No final
+  contract amount is given.
+
+  It is one project's contract, not a unit cost. The contract also carried utility
+  relocation, drainage structures, curb and gutter, lighting, signing and marking
+  [verified]. It does not include design, right-of-way or the agency's own engineering
+  [inference]. The lane configuration and inscribed diameter are not stated, so it cannot be
+  placed in NCHRP 672's single-lane or multilane category [verified]. That its price level is
+  that of the October 2014 letting is [inference].
+properties:
+  cost_component: capital
+  amount_low: 1977962.31
+  amount_high: 1977962.31
+  currency: USD
+  per_unit: one roundabout installation (the whole construction contract, including utility relocation and drainage)
+  price_year: "2014-10"
+  cost_basis: "Original contract amount at award (Contract ID 141064, HSIP 5292(006)), from the change order. Construction only. Funded by a $1 million FHWA AID Demonstration grant and HSIP funds. Not an outturn: the one change order nets to zero, and no final amount is reported."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/kentucky.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20251025164518-https-rosap-ntl-bts-gov-view-dot
+  - target: ../../catalog/wayback-20251025164518-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

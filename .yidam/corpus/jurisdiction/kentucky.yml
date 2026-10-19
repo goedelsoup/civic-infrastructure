@@ -1,0 +1,22 @@
+class: jurisdiction
+label: Kentucky
+description: |
+  The Commonwealth of Kentucky as a state jurisdiction within the United States. It enters
+  this corpus through the Kentucky Transportation Cabinet, which let and managed the London
+  roundabout contract on state routes KY 363 and KY 1006
+  ([KYTC 2016](../../catalog/wayback-20251025164518-https-rosap-ntl-bts-gov-view-dot.md)) [verified]. Its bid prices reflect its own contractors and
+  specifications, so a cost measured here does not stand for the US as a whole [inference].
+  Costs are in USD with their own price-year; by the ontology decision, nothing here converts
+  them.
+properties:
+  level: state
+  country: US
+  currency: USD
+links:
+  - target: united-states.yml
+    relationship: within
+    claim_tag: inference
+  - target: ../../catalog/wayback-20251025164518-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
