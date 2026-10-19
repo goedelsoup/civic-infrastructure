@@ -1,0 +1,30 @@
+class: lifecycle-cost
+label: Single-Lane Roundabout, Iowa DOT Range of Expected Cost (2024 dollars)
+description: |
+  Iowa DOT's range of expected cost for a single-lane roundabout, $2,000,000–3,000,000 in year 2024 dollars
+  ([Iowa DOT ICE cost ranges](../../catalog/wayback-20261019150338-https-iowadot-gov-media-12696.md)) [verified]. The ranges were "developed based on State
+  intersection cost estimating tools and costs for completed intersection projects", and
+  "assume minimal right-of-way acquisition" [verified]. They are screening guidance for an
+  Intersection Control Evaluation, not a bid or an outturn [verified]. What they include
+  beyond construction (design, utilities, lighting) is not stated [verified].
+
+  It sits above the Maryland real costs of 1995–2001 ($232,284–687,434) and below the 2012–2014 Washington figures ($4.5–7.8 million) held beside it. The gap mixes price-year, scope and setting, and these sources cannot separate them
+  [inference]. Nothing here converts between price-years.
+properties:
+  cost_component: capital
+  amount_low: 2000000
+  amount_high: 3000000
+  currency: USD
+  per_unit: one single-lane roundabout installation, assuming minimal right-of-way acquisition
+  price_year: "2024"
+  cost_basis: "Range of expected cost from Iowa DOT ICE Supporting Guidance (PDF dated May 2026), based on State intersection cost estimating tools and completed Iowa projects. Inclusions beyond construction not stated. Screening guidance, not an outturn."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/iowa.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20261019150338-https-iowadot-gov-media-12696
+  - target: ../../catalog/wayback-20261019150338-https-iowadot-gov-media-12696.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

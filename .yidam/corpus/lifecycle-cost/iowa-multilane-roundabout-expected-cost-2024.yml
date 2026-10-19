@@ -1,0 +1,30 @@
+class: lifecycle-cost
+label: Multilane Roundabout, Iowa DOT Range of Expected Cost (2024 dollars)
+description: |
+  Iowa DOT's range of expected cost for a multilane roundabout, $2,500,000–4,000,000 in year 2024 dollars
+  ([Iowa DOT ICE cost ranges](../../catalog/wayback-20261019150338-https-iowadot-gov-media-12696.md)) [verified]. The ranges were "developed based on State
+  intersection cost estimating tools and costs for completed intersection projects", and
+  "assume minimal right-of-way acquisition" [verified]. They are screening guidance for an
+  Intersection Control Evaluation, not a bid or an outturn [verified]. What they include
+  beyond construction (design, utilities, lighting) is not stated [verified].
+
+  No other multilane roundabout cost is held here to set beside it. The gap mixes price-year, scope and setting, and these sources cannot separate them
+  [inference]. Nothing here converts between price-years.
+properties:
+  cost_component: capital
+  amount_low: 2500000
+  amount_high: 4000000
+  currency: USD
+  per_unit: one multilane roundabout installation, assuming minimal right-of-way acquisition
+  price_year: "2024"
+  cost_basis: "Range of expected cost from Iowa DOT ICE Supporting Guidance (PDF dated May 2026), based on State intersection cost estimating tools and completed Iowa projects. Inclusions beyond construction not stated. Screening guidance, not an outturn."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/iowa.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20261019150338-https-iowadot-gov-media-12696
+  - target: ../../catalog/wayback-20261019150338-https-iowadot-gov-media-12696.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

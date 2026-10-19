@@ -1,0 +1,21 @@
+class: jurisdiction
+label: Iowa
+description: |
+  The State of Iowa as a state jurisdiction within the United States. It enters this corpus
+  through the Iowa Department of Transportation, whose Intersection Control Evaluation
+  guidance gives ranges of expected cost for intersection alternatives in 2024 dollars
+  ([Iowa DOT ICE cost ranges](../../catalog/wayback-20261019150338-https-iowadot-gov-media-12696.md)) [verified]. Those ranges rest on Iowa's own estimating tools
+  and completed projects, so they do not stand for the US as a whole [inference]. Costs are
+  in USD with their own price-year; by the ontology decision, nothing here converts them.
+properties:
+  level: state
+  country: US
+  currency: USD
+links:
+  - target: united-states.yml
+    relationship: within
+    claim_tag: inference
+  - target: ../../catalog/wayback-20261019150338-https-iowadot-gov-media-12696.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
