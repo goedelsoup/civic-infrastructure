@@ -53,13 +53,27 @@ description: |
   [verified], so these are per year [inference]. SC-1 shows no coherent ageing at all, which
   the authors attribute to thick-walled pre-1957 pit cast iron still in its constant-rate phase
   [verified].
+  An earlier Ottawa study fits 150–300 mm groups with the same covariates
+  ([Kleiner, McDonald and Rajani 2003](../../catalog/wayback-20200222012748-https-nrc-publications-canada-ca-eng.md)
+  Figs. 1, 5, 6) [verified]:
+
+  | Group | Material | Vintage | km | Ageing | Adj. r² |
+  |---|---|---|---|---|---|
+  | 1a, no retrofit | cast iron | 1961–71 | 280 | 0.046 | 0.631 |
+  | Crystal Beach, retrofitted | cast iron | 1961–70 | 9 | 0.079 | 0.324 |
+  | 2a, no retrofit | ductile iron | 1972–77 | 126 | 0.037 | 0.242 |
+
+  The text reads 0.046 and 0.037 as "about 4.6%" and "about 3.7%" a year [verified]. Group 1a's
+  vintage lies inside OT-1a's 1954–74, but it gives 0.046 where OT-1a gives 0.053. Whether the two
+  rest on the same records is not stated [inference].
   So the held fits run from no detectable ageing to 0.172, and do not sit inside 0.05–0.15.
-  Spun cast iron of the 1950s–70s falls at its low end, and ductile iron of the 1960s–90s in
-  Scarborough at or above its top [inference]. Ductile ageing faster than cast iron here runs
-  against its material's reputation [inference]. The authors call 0.133 "extremely high" and give no
-  cause, so why is [open]. Every one of these is the age term of a multicovariate fit at 150 mm
-  in two Ontario networks. A single-variate A per material, diameter or soil, of the kind the
-  restated range describes, is still [open].
+  Ottawa's cast and ductile iron fall at or below its low end, and Scarborough's ductile iron of
+  the 1960s–90s at or above its top [inference]. In Ottawa, ductile iron ages slower than cast
+  iron. In Scarborough it ages faster. So the order of the materials is not the same in the two
+  networks, and fast ductile ageing is Scarborough's, not ductile iron's [inference]. The 2007
+  authors call 0.133 "extremely high" and give no cause, so why is [open]. Every one of these is
+  the age term of a multicovariate fit in two Ontario networks. A single-variate A per material,
+  diameter or soil, of the kind the restated range describes, is still [open].
 properties:
   symbol: "A"
   unit: "per year"
@@ -81,6 +95,8 @@ links:
   - target: ../../catalog/wayback-20260409064949-https-nrc-publications-canada-ca-eng.md
     relationship: cites
   - target: ../../catalog/wayback-20260409055659-https-nrc-publications-canada-ca-eng.md
+    relationship: cites
+  - target: ../../catalog/wayback-20200222012748-https-nrc-publications-canada-ca-eng.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
