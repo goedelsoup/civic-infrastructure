@@ -33,10 +33,11 @@ planning-level estimates. Each Part stands as a separate report.
 ## What was read
 
 The OCR text layer of the 2020-03-25 capture. Read: the introduction (Part I); Part II's
-regression method for cleaning and cement-mortar lining (¶¶45–53 and Eqs. 2-3 to 2-7) and its
+verification data (¶40, Table 2-5) and regression method for cleaning and cement-mortar
+lining (¶¶45–55 and Eqs. 2-3 to 2-10) and its
 dollar basis (¶33); Part IV, break repair costs (¶¶201–215, Tables 4-1, 4-2, 4-4, 4-5); all of
 Part V, pipe replacement (¶¶216–236, Tables 5-1 to 5-3); and Part VII, the summary. Every
-figure quoted below was checked against the scanned page rendered as an image (pp. 73, 74,
+figure quoted below was checked against the scanned page rendered as an image (pp. 22, 26, 73, 74,
 78, 79 and 81 of the report), because the OCR misreads digits.
 
 ## What it establishes
@@ -84,8 +85,12 @@ figure quoted below was checked against the scanned page rendered as an image (p
   for example $23.30/ft for 5,000 ft of 24-in. pipe and $18.09/ft for 50,000 ft. The low
   exponent on diameter means lining "may be only marginally economical when compared with
   replacement of small pipes, but it is clearly more economical" against replacing large
-  ones. Actual projects ranged from $8.57/ft (a railroad right-of-way) to $36.32/ft
-  (congested urban).
+  ones. The 51 projects were Ameron, Inc.'s, on 6- to 66-in. pipe. Table 2-5 gives their
+  lengths as 3,100–88,700 ft (mean 23,000) and their project costs as $68,500–2,200,000 (mean
+  $427,000). Two projects are singled out as special cases the equations miss: $8.57/ft in a
+  railroad right-of-way, with less excavation, no paving and no valves, and $36.32/ft among
+  many utilities in a congested urban area. These are outliers named by the report, not the
+  range of the 51.
 - **Break repair costs (Part IV, 1983 $ per break).**
   - Philadelphia, 416 actual breaks in 1975–81 (Table 4-2). An 8-in. main costs $895
     circumferential, $1,202 split bell and $1,053 longitudinal; 16–48 in. costs $2,237,
@@ -109,7 +114,7 @@ It does not establish:
 - the material of the pipe removed, or the land use, beyond Pitometer district;
 - what a relay costs outside older Northeastern cities. Walski argues they stand for "most
   older cities" but shows no data from elsewhere;
-- where the 51 cleaning-and-lining projects were.
+- where the 51 cleaning-and-lining projects were, or the unit cost of each.
 
 ## What else it holds, unread
 
@@ -126,6 +131,9 @@ The OCR text layer misreads digits and symbols. It reads $92–113/ft as "$92/ft
 the 10-, 20-, 30- and 36-in. rows of Table 5-3 as "to", "2()", "3)" and "3b", and drops
 exponent signs in Eqs. 2-3 to 2-7. The quotations above follow the page images. Eq. 2-7
 was checked by reproducing the report's own examples ($23.30, $18.09 and $20.47/ft).
+
+Table 2-5 prints a mean temporary-bypass length of 25,000 ft (over 39 projects) against a
+range of 1,960–16,000 ft. The page image shows the same, so the inconsistency is the report's.
 
 Table 5-2 prints 342 $/ft for both 12-in. and 30-in. steel. That is as printed, and whether
 the 12-in. value is a transcription error is not knowable from the report.
