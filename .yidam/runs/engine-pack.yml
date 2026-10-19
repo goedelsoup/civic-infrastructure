@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: b3811a248a334727b28be85105f9952314f485e4e261257605582ceaff682352
+input_state: 3850cf0a6f53e3aab2683e1ea405a4ef0acacf657661c397489a10b3b908769b
 input:
-  commit: 2e22669647a61c3204d06809647d824ea26af018
+  commit: 65c9ccdefcf02661e263ed50418bd89420e60ed0
   manifest_sha256: 18025fb99b047d07dbe5018449805e3176ca145003986d473c9a33f099d640a0
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -82,19 +82,19 @@ input:
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml
     sha256: 8ce92ec0bc491906a011b86cedc98afc1aaaa0dbf93c62ee6f8abd75f7b8e413
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-a.yml
-    sha256: 77f8884a1aaccfe896d801559f75ec76964b5ca694f4a9bc05df5b02e17b72e3
+    sha256: 69553218eb1b59acf72f525eee179b56816ebe4e0fe9d760f97b3f244496f720
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-n-t0.yml
     sha256: ef599247b600c2ff1b670f378d8aaae21ee6edfeea561dbf4ebad14a0280a5a2
   - path: .yidam/corpus/service-level-measure/pavement-condition-index.yml
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: 592342a9e4ab69350134253f85cf0a85a2359150125cc4510ccf9ff000c6de3b
+  resolved_graph_sha256: 0a8c2e502eb890a0583ad117bf54cb0efde644c00d2e75fd6da001ce1d28fd71
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 1059c7cc3defc54ad37af697f4211e68f24454295be317a6afa88379a34d89a4
+  sha256: 84881fc84996e5b622e0eb8601b32ffb6f9959a5b1a604ecaa24cbca6ce5fa82
 - path: .yidam/computed/engine-pack.json
-  sha256: 068a4a84ed504d254da9b82c745e95a54ed377ef9d41c746e8ee5b902a2aeab1
+  sha256: e65ec066d0d2044ec30cd8ca269b1a42c7e4c65cc6cd3afe209b762245ecd2b1
