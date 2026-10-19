@@ -1,0 +1,23 @@
+class: jurisdiction
+label: Fort Worth, Texas
+description: |
+  The City of Fort Worth, Texas, as a municipal jurisdiction. Its Water Utility is a city
+  department. It enters this corpus through the city manager's budget response of September
+  2023 on replacing cast iron water main, which estimates the cost by diameter
+  ([Fort Worth BR 24-014](../../catalog/wayback-20250305012730-https-fortworthtexas-gov-files.md)) [verified]. Those estimates reflect one
+  utility's contractors, soils and streets, so a cost measured here does not stand for Texas
+  or the US [inference]. Costs are in USD with their own price-year; by the ontology decision,
+  nothing here converts them.
+properties:
+  level: municipal
+  country: US
+  currency: USD
+links:
+  - target: texas.yml
+    relationship: within
+    claim_tag: verified
+    source: wayback-20250305012730-https-fortworthtexas-gov-files
+  - target: ../../catalog/wayback-20250305012730-https-fortworthtexas-gov-files.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

@@ -1,0 +1,56 @@
+class: lifecycle-cost
+label: Cast Iron Water Main Replacement, Fort Worth Estimate per Foot (2023 dollars)
+description: |
+  Fort Worth's Water Utility estimates the cost of replacing cast iron and unknown-material
+  water main at $350 to $900 per linear foot in September 2023, rising with diameter
+  ([Fort Worth BR 24-014](../../catalog/wayback-20250305012730-https-fortworthtexas-gov-files.md) p. 2) [verified]:
+
+  | Diameter | $/ft | $/mile | Miles (CI + unknown) |
+  |---|---|---|---|
+  | under 6 in | 350 | 1,848,000 | 27.85 + 10.40 |
+  | 6–8 in | 350 | 1,848,000 | 471.80 + 80.00 |
+  | 10–12 in | 400 | 2,112,000 | 131.25 + 17.03 |
+  | 14–16 in | 500 | 2,640,000 | 21.87 + 3.50 |
+  | 18–24 in | 650 | 3,432,000 | 28.80 + 6.25 |
+  | over 24 in | 900 | 4,752,000 | 4.18 + 2.13 |
+
+  Over the 805-mile inventory, the utility totals $1,620,849,624, an average of $2,013,303 a
+  mile, and says the largest pipe costs "over 2.5 times more" than the smallest [verified].
+  Two thirds of the inventory is 6–8 in., which is why the average sits near the small-pipe
+  rate [inference].
+
+  This is renewal under built streets. The city's own estimate for 6–8 in. is about four times
+  Lubbock's December 2022 schedule price of $89/ft for new 8-inch main
+  ([Lubbock 8-inch](lubbock-8-inch-water-main-aggregate-cost-2022.yml)) [inference]. The two
+  are different cities and different kinds of figure (a planning estimate against a pro rata
+  charge), so the ratio is indicative only. It agrees in direction with Walski's 1982 finding
+  that relaying costs more than new laying [inference].
+
+  It is an estimate for budgeting, not a bid or outturn. What it includes (engineering,
+  paving, service reconnection) and what it is based on are not stated, and are [open].
+
+  How fast the inventory is renewed: since the February 2021 winter storm, the utility has
+  aimed to replace 20 miles of cast iron a year, and in September 2023 expected it "may
+  reach" that rate that year [verified]. At 20 miles a year, the 805 miles would take about 40
+  years [inference]. At the average rate, 20 miles is about $40 million a year, against
+  $84.5 million of pay-go capital recommended for FY2024 for all water and sewer line work
+  and facilities [inference]. The utility put the rate impact of an extra $10 million of
+  pay-go at a 7.8% water rate increase in FY2024 instead of 3.5% [verified].
+properties:
+  cost_component: renewal
+  amount_low: 350
+  amount_high: 900
+  currency: USD
+  per_unit: one linear foot of cast iron (or unknown-material) water main replaced, by diameter band from under 6 in ($350) to over 24 in ($900)
+  price_year: "2023-09"
+  cost_basis: "Water Utility planning estimate of replacement cost per linear foot by diameter, in the City Manager's FY2024 budget response No. 24-014 (September 7, 2023). Not a bid tabulation or outturn; inclusions (engineering, paving, services) not stated. Inventory-weighted average $2,013,303 per mile."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/fort-worth.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20250305012730-https-fortworthtexas-gov-files
+  - target: ../../catalog/wayback-20250305012730-https-fortworthtexas-gov-files.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of
