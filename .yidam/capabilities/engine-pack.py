@@ -61,6 +61,24 @@ UNITS = {
     "dB/°C": "dB/degC",
     "g km-1 vehicle-1": "g/(veh*km)",
     "minutes/week": "min/week",
+    # Widened at city-engine 1dcd837. What is counted (residents, jobs, line-stops) is the
+    # parameter's name, not its unit. A compound unit built on these, such as `ln ratio per unit
+    # SGF`, is not mapped.
+    "per inch": "1/in",
+    "1/in": "1/in",
+    "per ft": "1/ft",
+    "1/ft": "1/ft",
+    "per year": "1/yr",
+    "1/yr": "1/yr",
+    "kelvin": "K",
+    "K": "K",
+    "persons per vehicle": "persons/veh",
+    "ln ratio": "ln",
+    "index": "index",
+    "count": "count",
+    "line-stops": "count",
+    "thousand residents": "thousands",
+    "thousand jobs": "thousands",
 }
 
 # Parameters whose source prints no unit. The node's unit stays `unstated`, because that is what
@@ -70,28 +88,40 @@ UNITS = {
 UNSTATED = {
     "parameter/aashto-1993-flexible-structural-number-a1.yml":
         "FHWA NHI-05-037 Eq. 3.2 gives the thickness in inches and the coefficient no unit; "
-        "dimensionless (a thickness substitution ratio, §5.4.5) or per inch (1/in, not in the schema) "
-        "is held [open] by the node",
+        "dimensionless (a thickness substitution ratio, §5.4.5) or per inch (1/in) is held [open] by "
+        "the node, so neither is exported",
     "parameter/aashto-1993-flexible-structural-number-a2.yml":
         "FHWA NHI-05-037 Eq. 3.2 gives the thickness in inches and the coefficient no unit; "
-        "dimensionless (a thickness substitution ratio, §5.4.5) or per inch (1/in, not in the schema) "
-        "is held [open] by the node",
+        "dimensionless (a thickness substitution ratio, §5.4.5) or per inch (1/in) is held [open] by "
+        "the node, so neither is exported",
     "parameter/aashto-1993-flexible-structural-number-a3.yml":
         "FHWA NHI-05-037 Eq. 3.2 gives the thickness in inches and the coefficient no unit; "
-        "dimensionless (a thickness substitution ratio, §5.4.5) or per inch (1/in, not in the schema) "
-        "is held [open] by the node",
-    "parameter/ieee-c57-91-insulation-aging-acceleration-b.yml":
-        "Dong, Nassif and Li 2019 Eq. 6 prints 15000 with no unit; the node reads it as kelvin (K, not "
-        "in the schema) from its division by θ_H + 273 [inference]",
-    "parameter/shamir-howard-exponential-break-model-a.yml":
-        "Kutyłowska 2015 Eq. 1 gives the coefficient no unit, with t in years; the node reads it as per "
-        "year (1/yr, not in the schema) [inference]",
+        "dimensionless (a thickness substitution ratio, §5.4.5) or per inch (1/in) is held [open] by "
+        "the node, so neither is exported",
     "parameter/shamir-howard-exponential-break-model-n-t0.yml":
         "no source is catalogued for it; the node gives breaks per length per year, the length unit "
         "the fitting utility's [inference]",
 }
 
-OBSERVED_RANGE = "observed range, no distribution stated"
+# Parameters whose source prints no unit but whose node reads one, tagged [inference]. The node's
+# unit stays `unstated`; the pack carries the node's reading, at tier inference whatever the
+# value's own standing, with that reading as the governing text. `span`, where given, replaces the
+# generated value line: B's value line is beyond reach of its reading, so its source is the
+# description's sentence that prints 15000 and reads the unit, both verbatim.
+UNIT_READINGS = {
+    "parameter/ieee-c57-91-insulation-aging-acceleration-b.yml": {
+        "unit": "K",
+        "span": "The source prints 15000 with no unit. That it is in kelvin follows from its division by",
+        "note": "Neither restatement held (Dong, Nassif and Li 2019; Majzoobi, Mahoor and Khodaei 2017) "
+                "prints a unit for B. K is the node's reading from the division by θ_H + 273 [inference]; "
+                "the value itself is [verified]. The node's unit property is `unstated`.",
+    },
+    "parameter/shamir-howard-exponential-break-model-a.yml": {
+        "unit": "1/yr",
+        "note": "Kutyłowska 2015 gives no unit for a, with t in years. 1/yr is the node's reading "
+                "[inference]; the range itself is [verified]. The node's unit property is `unstated`.",
+    },
+}
 
 # model_type → the levels the model serves. Both types held here are closed-form relations
 # evaluated per asset or pavement section, with no network loading and no agents, so the engine
@@ -319,13 +349,16 @@ def parameter(path, node):
     if tier not in ("verified", "inference"):
         reasons.append(f"standing is {tier or 'unstated'}")
     unit = UNITS.get(props.get("unit"))
+    reading = UNIT_READINGS.get(path) if unit is None else None
+    if reading is not None:
+        unit = reading["unit"]
+        if tier in ("verified", "inference"):
+            tier = "inference"  # a value is no firmer than the unit it is read in
     if unit is None:
         reason = f"unit {props.get('unit')!r} has no engine unit"
         if path in UNSTATED:
             reason += f": {UNSTATED[path]}"
         reasons.append(reason)
-    if props.get("distribution") == "observed-range":
-        reasons.append(OBSERVED_RANGE)
     if reasons:
         return None, "; ".join(reasons)
     stem = os.path.splitext(os.path.basename(path))[0]
@@ -350,6 +383,11 @@ def parameter(path, node):
     elif dist == "uniform" and "lower" in props and "upper" in props:
         entry["distribution"] = {"kind": "uniform", "min": props["lower"], "max": props["upper"]}
         span = value_span(text, ["lower", "upper"])
+    elif dist == "observed-range" and "lower" in props and "upper" in props:
+        # Bounds only: the engine never samples them. A node's design value beside the range (S_0's
+        # 0.45) is not carried, as the schema takes a value or a distribution, not both.
+        entry["distribution"] = {"kind": "observed-range", "min": props["lower"], "max": props["upper"]}
+        span = value_span(text, ["lower", "upper"])
     elif dist == "swept" and "value" in props and "lower" in props and "upper" in props:
         entry["value"] = props["value"]
         span = value_span(text, ["value"])
@@ -357,10 +395,16 @@ def parameter(path, node):
         return None, f"distribution {dist} without the values the schema needs for it"
     if span is None:
         return None, "its values are not on lines of their own"
+    if reading is not None and "span" in reading:
+        span = reading["span"]
     governing = tag_span(text, tier, span)
     if governing is None:
         return None, f"no [{tier}] within {REACH} bytes of its value"
-    entry.update({"unit": unit, "tier": tier, "source": src(path, span, governing)})
+    note = reading["note"] if reading is not None else None
+    if dist == "observed-range" and "value" in props:
+        note = (f"The node also gives {props['value']} as the value commonly used; the schema takes a "
+                "value or a distribution, not both, so only the observed range is carried.")
+    entry.update({"unit": unit, "tier": tier, "source": src(path, span, governing, note)})
     if dist == "swept":
         range_span = value_span(text, ["lower", "upper"])
         entry["valid_range"] = {"min": props["lower"], "max": props["upper"], "tier": tier,

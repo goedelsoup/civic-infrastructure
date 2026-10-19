@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, an unstated unit is omitted with its node's reading named, and no fixture is yet supported
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, and no fixture is yet supported
 context: |
   city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
   value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
@@ -132,6 +132,35 @@ decision: |
     - standing open and unit unstated: N(t0);
     - an observed range: S_0;
     - the Shamir–Howard model, because no parameter of it is exported.
+
+  **At city-engine's schema of 1dcd837** (checked in a throwaway worktree before this revision
+  was written). The unit enum gained `1/in`, `1/ft`, `1/yr`, `K`, `persons/veh`, `ln`, `index`,
+  `count` and `thousands`, and the distribution gained an `observed-range` kind: bounds only,
+  never sampled.
+  - **New spellings.** `per inch`, `per ft`, `per year`, `kelvin`, `persons per vehicle`, `ln
+    ratio`, `index`, `line-stops` (a count) and `thousand residents` / `thousand jobs` map onto
+    them. A compound unit built on these is not mapped.
+  - **A unit the source does not print, read by the node at [inference].** Two nodes keep
+    `unit: unstated` and read a unit in their prose:
+    - C57.91 B as kelvin, from its division by θ_H + 273;
+    - Shamir–Howard A as per year, with t in years.
+    Each now comes in with the node's reading as its unit (`K`, `1/yr`), at tier inference,
+    whatever the value's own standing. A value is no firmer than the unit it is read in. The
+    governing text is the reading's own [inference] sentence, and a note says the source prints
+    no unit. B's value line lies 879 bytes from that sentence, beyond the engine's 600, so its
+    span is the description's sentence that prints 15000 and reads the unit, both verbatim. No
+    node is edited.
+  - **A unit the node holds [open] stays out.** AASHTO a1–a3 are dimensionless or per inch, and
+    the node does not settle which. That `1/in` is now in the enum does not choose for it.
+  - **Observed ranges come in as observed-range.** AASHTO S_0 (0.35–0.50, verified) and
+    Shamir–Howard A (0.05–0.15). S_0's 0.45 design value is not carried, because the schema
+    takes a value or a distribution, not both; its note says so.
+  - **Exported:** 3 models, 3 parameter sets, 16 parameters and 2 effects. The Shamir–Howard
+    model enters with A as its one parameter. The pack validates against the schema at 1dcd837,
+    and check-spans finds 21 spans holding across 25 nodes.
+  - **Omitted:** 4 parameters and no model.
+    - unit held [open] by the node: a1, a2 and a3;
+    - standing open and unit unstated: N(t0).
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
     changes. A revision that breaks a quoted span fails this repository's run, not the engine's
@@ -147,7 +176,10 @@ rationale: |
     conversion: `°C` in the node is `degC` in the pack, and the figure is the node's. Where a
     source prints no unit, the reason names the node's reading of it and that reading's tag, not
     the bare word `unstated`. That way city-engine sees the unit it would need, and nothing
-    settles the reading.
+    settles the reading. Once the schema holds the unit a node reads at [inference], the pack
+    carries that reading at inference: it is the node's claim, tagged as the node tags it, and
+    the pack's tier says no more than the node does. A reading held [open] settles nothing to
+    carry.
   - **A curated formulation source, not an edited node.** Tagging the formulation properties
     so the generated rule finds them would be editing nodes to fit a reader. Each description
     already states, with a tag, where the form comes from, and that is the claim the source
