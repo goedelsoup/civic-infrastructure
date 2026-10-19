@@ -26,6 +26,16 @@ description: |
   That fit is below the 0.05–0.15 range. It mixes two materials and runs in calendar time over
   a network that was being replaced, so it is not a pipe-age coefficient for one cohort
   [inference].
+  A second fit is for one material and one cohort. It covers 84.4 km of 100–300 mm cast iron
+  at a Southern Ontario utility, installed 1950–70 and never cathodically retrofitted, over
+  1965–98. With freezing index, rain deficit and hotspot cathodic protection as covariates, the
+  "background ageing coefficient was found to be a1 = 0.043/year"
+  ([Kleiner and Rajani 2004](../../catalog/wayback-20260409064949-https-nrc-publications-canada-ca-eng.md) p. 13) [verified].
+  Goodness of fit is not given. a1 is the age term of a multicovariate generalisation, not a
+  single-variate A, so its value need not equal what the age-only model would fit [inference].
+  It too is below 0.05–0.15. Whether cast iron in Ontario ages more slowly than the restated
+  range, or whether the covariates absorb part of the trend, is [open]. Values of 0.04, 0.025,
+  0.02 and 0.015 a year in the same paper are assumed for illustration, not fitted [verified].
 properties:
   symbol: "A"
   unit: "per year"
@@ -43,6 +53,8 @@ links:
   - target: ../../catalog/wayback-20251206091725-https-nrc-publications-canada-ca-eng.md
     relationship: cites
   - target: ../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260409064949-https-nrc-publications-canada-ca-eng.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
