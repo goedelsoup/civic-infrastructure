@@ -1,5 +1,5 @@
-# Capabilities declared at bootstrap. None has a `run`: each is declared and not built, and
-# `yidam run` refuses it by name until it gains one.
+# Capabilities declared at bootstrap have no `run`: each is declared and not built, and
+# `yidam run` refuses it by name until it gains one. `engine-pack` is built.
 
 # Moves a lifecycle-cost figure from its price-year to a target price-year by the ratio of a
 # cited catalog index series (a BLS PPI or construction cost index) between the two years.
@@ -28,4 +28,25 @@ verb   = "compute"
 kind   = "calculator"
 reads  = [".yidam/corpus/model/**", ".yidam/corpus/parameter/**", ".yidam/corpus/load-condition/**"]
 writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# The corpus's models and parameter sets, generated from the parameter class, with the effects
+# city-engine reads, as the engine's pack format (city-engine schema/engine-pack.schema.json).
+# Every quoted span is checked against the node it names before the pack is written; what is
+# left out is listed with its reason. Decided in .yidam/decisions/engine-pack.yml.
+[capability.engine-pack]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/engine-pack.py"]
+reads  = [
+  ".yidam/capabilities/engine-pack.py",
+  ".yidam/corpus/parameter/**",
+  ".yidam/corpus/model/**",
+  ".yidam/corpus/failure-mode/flexible-pavement-serviceability-loss.yml",
+  ".yidam/corpus/failure-mode/transformer-insulation-thermal-aging.yml",
+  ".yidam/corpus/load-condition/traffic-loading-esal.yml",
+  ".yidam/corpus/load-condition/distribution-transformer-peak-load.yml",
+  ".yidam/corpus/service-level-measure/pavement-condition-index.yml",
+  ".yidam/corpus/service-level-measure/saidi.yml",
+]
+writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
 verb   = "compute"

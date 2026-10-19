@@ -1,0 +1,125 @@
+id: engine-pack
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; no fixture is yet supported
+context: |
+  city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
+  value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
+  pack_format 1). traffic-design publishes one, by the method of its own `engine-pack`
+  decision. This corpus has none.
+
+  The `parameter-class` decision already moved this corpus's model values into the shared
+  `parameter` class: 20 parameter nodes over three models, so the generated half can be read
+  from the graph without a migration. Three things differ from traffic-design:
+  - models here carry `model_type`, not `model_family`;
+  - no model's `formulation` property carries a claim tag, so the reference rule (the first
+    formulation line, governed by a tagged line within reach) finds no span for any model;
+  - no parameter node names a `parameter_set`, and every catalog stem is a Wayback capture
+    stem with no publication year in it.
+
+  The engine will have to build these scenario concepts before any of this corpus's reported
+  figures can be run as fixtures:
+  - a pavement section with a layered structure (structural number), a subgrade resilient
+    modulus, and cumulative ESAL loading;
+  - a distribution transformer under an hourly load and ambient-temperature cycle, with its
+    winding hottest-spot temperature;
+  - a water-main inventory by material and age cohort (a pipe network), carrying break rates.
+  It also needs units its enum does not hold: a temperature (°C), days, psi, and a break rate
+  per length per year.
+decision: |
+  Build `engine-pack`, a calculator, writing `.yidam/computed/engine-pack.json` (pack_format 1,
+  `corpus` civic-infrastructure, `produced_by.kind` capability, `corpus_commit` the run's input
+  commit) and `.yidam/computed/engine-pack-omissions.yml`. Standard library only.
+
+  - **Generated: models and parameter sets.** traffic-design's generated half is carried over
+    with its rules unchanged:
+    - standing verified or inference;
+    - a unit that maps onto the schema's enum, with dimensionless as 1;
+    - a distribution that has what the schema needs;
+    - the source span is the parameter's own `value:` line, governed by the first line of its
+      node carrying its tag within 600 bytes;
+    - the set is the `parameter_set`, slugged, or, failing that, the cited catalog entry's stem
+      cut after its year. No parameter here names a set, and a Wayback stem has no
+      publication year: the capture timestamp runs into the digits after it, so the rule leaves
+      the whole stem as the set id (`wayback-20080922204929-http-www-fhwa-dot-gov-engineering`).
+      No set name is invented.
+    - names come from the file stem after the model's stem, so `sn_coefficient`, `m`, `n`. No
+      engine binding fixes other names yet.
+    Two adaptations:
+    - fidelity is read from `model_type`;
+    - a model whose formulation lines carry no tag takes a curated formulation source, below.
+  - **Fidelity.** `structural` and `deterioration` map to macro. The AASHTO 1993 equation, the
+    C57.91 aging model and the Shamir–Howard break model are closed-form relations evaluated
+    per pavement section, transformer or pipe. They involve no network loading and no agents,
+    so the engine runs them citywide and analytically. `hydraulic`, `hydrologic`,
+    `electrical` and `statistical` have no model yet and stay unmapped. A model of those types
+    is omitted, with that reason, until this decision maps it.
+  - **Curated: formulation sources.** For each model, the description's tagged sentence that
+    states the form:
+    - AASHTO 1993: "the 1986 Guide and carried unchanged into the 1993 Guide for new design",
+      [verified];
+    - C57.91: "The thermal model of IEEE C57.91-2011 for mineral-oil-immersed transformers.",
+      [verified];
+    - Shamir–Howard: "restated as λ(t) = λ(t0)·e^{a·(t−t0)}", [verified].
+    Each carries a note that the formulation property itself is untagged. The generated rule is
+    tried first, so a model that later tags its formulation is read from it.
+  - **Curated: effects.** Two, both [inference] and with no magnitude:
+    - `axle-loading-lowers-pci`: cumulative ESAL loading → flexible pavement serviceability
+      loss → PCI, decrease;
+    - `peak-load-aging-raises-saidi`: transformer peak load → insulation thermal aging →
+      SAIDI, increase.
+    The Shamir–Howard growth of break rate with age is [verified], but it is not exported. Its
+    cause, pipe age, is no node here.
+  - **Scenarios and fixtures: none.** Every candidate is blocked by the corpus as it stands:
+    - C57.91 aging factor about 0.54 at 104 °C, 1.8 at 116, 2.7 at 120 and 17 at 140, a
+      [verified] derivation in the insulation-aging node. Its B has an unstated unit and its
+      reference temperature is in °C, so neither is exported, and the scenario's input is a
+      temperature the enum cannot carry.
+    - Folkman 2018 break rates, for example cast iron at 34.8 breaks/(100 mi·yr). Shamir–Howard's
+      N(t0) is [open], its A has an unstated unit and an observed range, and the rate's unit is
+      not in the enum.
+    - AASHTO 1993 allowable ESALs: no node states a W18 computed for a given SN and M_R, so
+      there is no target. Its M_R is in psi, which the enum also lacks.
+  - **Checked as the engine checks it.** Before writing, the step holds every source to
+    city-engine's span rule:
+    - the span is verbatim in the node file;
+    - a text carrying the recorded tier's tag lies within 600 bytes of it;
+    - no span carries [open];
+    - every named node is in the input tree.
+    A curated source that fails stops the run. A generated parameter that fails is omitted and
+    listed with its reason.
+
+  **At the first run** (checked in a throwaway worktree before this decision was written):
+  - **Exported:** 2 models, 2 parameter sets, 11 parameters and 2 effects.
+    - AASHTO 1993: 9 dimensionless constants.
+    - C57.91: m and n.
+    - The pack validates against the schema, and an independent re-check of all 15 sources
+      found none failing.
+  - **Omitted:** 9 parameters and 1 model.
+    - unit unstated: 5 (AASHTO a1, a2 and a3; C57.91 B; Shamir–Howard A);
+    - unit days: 1 (C57.91 normal insulation life);
+    - unit °C: 1 (C57.91 reference hottest-spot temperature);
+    - distribution observed-range: 1 (AASHTO S_0);
+    - standing open: 1 (Shamir–Howard N(t0));
+    - the Shamir–Howard model, because no parameter of it is exported.
+rationale: |
+  - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
+    changes. A revision that breaks a quoted span fails this repository's run, not the engine's
+    check.
+  - **One generator for the family.** The `parameter-class` decision kept the core shape
+    identical to the siblings' so that one generator reads every corpus. Carrying
+    traffic-design's generated half over almost unchanged keeps that promise. Its only change
+    is the property that names a model's kind.
+  - **Omit rather than convert.** Days, °C and the unstated units are left out by name, not
+    turned into seconds, kelvin or a guessed unit. Doing so would put a figure no node states
+    into a file that claims every figure is quoted. The omissions file shows city-engine which
+    units this corpus needs.
+  - **A curated formulation source, not an edited node.** Tagging the formulation properties
+    so the generated rule finds them would be editing nodes to fit a reader. Each description
+    already states, with a tag, where the form comes from, and that is the claim the source
+    records.
+  - **No fixture rather than an invented one.** Each candidate needs a parameter the corpus
+    does not export or a unit the engine lacks. A fixture run without them would test a
+    gameplay default against a finding. These are candidate questions for later passes, not
+    settled by this decision:
+    - the units of AASHTO's a1–a3 and of C57.91's B;
+    - a worked W18 figure;
+    - whether the formulation properties should carry their own tags.
