@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250805175238/https://connect.ncdot.gov/resources/Materials/MaterialsResources/Pavement%20Design%20Manual.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: d39f9f80734c25bbf88b23590c48d525352aff3429133d432d2d22eb035448db
+    bytes: 713887
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20250805175238/https://connect.ncdot.gov/resources/Materials/MaterialsResources/Pavement%20Design%20Manual.pdf
