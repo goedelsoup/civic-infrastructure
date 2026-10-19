@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20240129171038/https://www.awwa.org/Portals/0/AWWA/Government/BuriedNoLonger.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: ef88c62da65a5bb57294e39991b7e8019df83f264f58668cb0055dd55c816ece
+    bytes: 2472055
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20240129171038/https://www.awwa.org/Portals/0/AWWA/Government/BuriedNoLonger.pdf
