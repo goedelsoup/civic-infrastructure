@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "1a45f705a7dc89e89d5c1e658fa3b33f11719be9",
+  "corpus_commit": "3fa22e6669f40e8c3e07c3a4299476768fbcf66d",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -262,12 +262,11 @@
                 "max": 0.15
               },
               "unit": "1/yr",
-              "tier": "inference",
+              "tier": "verified",
               "source": {
                 "node": "parameter/shamir-howard-exponential-break-model-a.yml",
                 "span": "lower: 0.05\n  upper: 0.15",
-                "tier_span": "per year [inference]",
-                "note": "Kutyłowska 2015 gives no unit for a, with t in years. 1/yr is the node's reading [inference]; the range itself is [verified]. The node's unit property is `unstated`."
+                "tier_span": "0.031–0.033 ([Kleiner and Rajani 2002](../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md) Table 2) [verified]"
               }
             }
           ]
