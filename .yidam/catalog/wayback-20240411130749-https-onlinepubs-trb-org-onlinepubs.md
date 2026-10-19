@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20240411130749/https://onlinepubs.trb.org/Onlinepubs/sr/sr61/sr-61e.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 6778d86f6f69704f819f1b0e4cbce5db20b6a667f1112d2d7aed0799d4b8bd03
+    bytes: 29663059
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20240411130749/https://onlinepubs.trb.org/Onlinepubs/sr/sr61/sr-61e.pdf
