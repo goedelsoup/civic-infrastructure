@@ -38,7 +38,7 @@ Sorted by: kind, then alphabetically.
 | [traffic-loading-esal.yml](load-condition/traffic-loading-esal.yml) | load-condition | Cumulative Traffic Loading in Equivalent Single-Axle Loads | 2 | 0v / 2i / 1o | 0v / 1i / 0o | 21 |
 | [aashto-1993-flexible-structural-number.yml](model/aashto-1993-flexible-structural-number.yml) | model | AASHTO 1993 Flexible Pavement Design Equation | 4 | 2v / 1i / 0o | 0v / 2i / 0o | 33 |
 | [ieee-c57-91-insulation-aging-acceleration.yml](model/ieee-c57-91-insulation-aging-acceleration.yml) | model | IEEE C57.91 Insulation Aging Acceleration Model | 4 | 1v / 1i / 0o | 0v / 2i / 0o | 35 |
-| [shamir-howard-exponential-break-model.yml](model/shamir-howard-exponential-break-model.yml) | model | Shamir–Howard Exponential Break-Rate Model | 4 | 0v / 2i / 1o | 0v / 3i / 0o | 29 |
+| [shamir-howard-exponential-break-model.yml](model/shamir-howard-exponential-break-model.yml) | model | Shamir–Howard Exponential Break-Rate Model | 5 | 2v / 2i / 1o | 0v / 3i / 0o | 40 |
 | [aashto-1993-flexible-structural-number-a1.yml](parameter/aashto-1993-flexible-structural-number-a1.yml) | parameter | AASHTO 1993 layer coefficient a1, asphalt concrete surface (AASHO Road Test) | 3 | 1v / 1i / 0o | — | 25 |
 | [aashto-1993-flexible-structural-number-a2.yml](parameter/aashto-1993-flexible-structural-number-a2.yml) | parameter | AASHTO 1993 layer coefficient a2, granular base (AASHO Road Test) | 3 | 1v / 1i / 0o | — | 25 |
 | [aashto-1993-flexible-structural-number-a3.yml](parameter/aashto-1993-flexible-structural-number-a3.yml) | parameter | AASHTO 1993 layer coefficient a3, granular subbase (AASHO Road Test) | 3 | 1v / 1i / 0o | — | 25 |
@@ -57,7 +57,7 @@ Sorted by: kind, then alphabetically.
 | [ieee-c57-91-insulation-aging-acceleration-m.yml](parameter/ieee-c57-91-insulation-aging-acceleration-m.yml) | parameter | IEEE C57.91 hottest-spot rise exponent m, ONAN | 3 | 1v / 0i / 0o | — | 23 |
 | [ieee-c57-91-insulation-aging-acceleration-n.yml](parameter/ieee-c57-91-insulation-aging-acceleration-n.yml) | parameter | IEEE C57.91 top-oil rise exponent n, ONAN | 3 | 1v / 0i / 0o | — | 23 |
 | [ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml](parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml) | parameter | IEEE C57.91 reference hottest-spot temperature θ_H,ref | 3 | 1v / 0i / 0o | — | 24 |
-| [shamir-howard-exponential-break-model-a.yml](parameter/shamir-howard-exponential-break-model-a.yml) | parameter | Shamir–Howard break-rate growth coefficient A | 2 | 0v / 1i / 1o | — | 20 |
+| [shamir-howard-exponential-break-model-a.yml](parameter/shamir-howard-exponential-break-model-a.yml) | parameter | Shamir–Howard break-rate growth coefficient A | 3 | 2v / 1i / 1o | — | 28 |
 | [shamir-howard-exponential-break-model-n-t0.yml](parameter/shamir-howard-exponential-break-model-n-t0.yml) | parameter | Shamir–Howard base-year break rate N(t0) | 2 | 0v / 1i / 1o | — | 20 |
 | [water-volumetric-user-charge.yml](revenue-instrument/water-volumetric-user-charge.yml) | revenue-instrument | Water Utility User Charge | 3 | 4v / 2i / 3o | 0v / 1i / 0o | 35 |
 | [main-break-rate.yml](service-level-measure/main-break-rate.yml) | service-level-measure | Water Main Break Rate | 4 | 5v / 6i / 0o | 0v / 1i / 0o | 44 |
