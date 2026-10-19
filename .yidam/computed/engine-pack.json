@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "2bc42082d40f3607ece7849f447b278d2ab1c804",
+  "corpus_commit": "1a45f705a7dc89e89d5c1e658fa3b33f11719be9",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -122,6 +122,23 @@
               }
             },
             {
+              "name": "s0",
+              "symbol": "S_0",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 0.35,
+                "max": 0.5
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-s0.yml",
+                "span": "lower: 0.35\n  upper: 0.5",
+                "tier_span": "0.35 to 0.50, with 0.45 commonly used for design. [verified]",
+                "note": "The node also gives 0.45 as the value commonly used; the schema takes a value or a distribution, not both, so only the observed range is carried."
+              }
+            },
+            {
               "name": "sn_coefficient",
               "symbol": "sn_coefficient",
               "value": 9.36,
@@ -154,6 +171,19 @@
           "id": "wayback-20260115191652-https-arxiv-org-pdf-1805-00630",
           "label": "wayback-20260115191652-https-arxiv-org-pdf-1805-00630",
           "parameters": [
+            {
+              "name": "b",
+              "symbol": "B",
+              "value": 15000,
+              "unit": "K",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/ieee-c57-91-insulation-aging-acceleration-b.yml",
+                "span": "The source prints 15000 with no unit. That it is in kelvin follows from its division by",
+                "tier_span": "θ_H + 273 [inference]",
+                "note": "Neither restatement held (Dong, Nassif and Li 2019; Majzoobi, Mahoor and Khodaei 2017) prints a unit for B. K is the node's reading from the division by θ_H + 273 [inference]; the value itself is [verified]. The node's unit property is `unstated`."
+              }
+            },
             {
               "name": "l_normal",
               "symbol": "L_normal",
@@ -200,6 +230,44 @@
                 "node": "parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml",
                 "span": "value: 110",
                 "tier_span": "model](../model/ieee-c57-91-insulation-aging-acceleration.yml), at which F_AA = 1: 110 °C. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/shamir-howard-exponential-break-model.yml",
+      "label": "Shamir–Howard Exponential Break-Rate Model",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/shamir-howard-exponential-break-model.yml",
+        "span": "restated as λ(t) = λ(t0)·e^{a·(t−t0)}",
+        "tier_span": "[verified]. The 1979 paper itself is not held",
+        "note": "The formulation property carries no tag; this is the description's tagged statement of the form."
+      },
+      "parameter_sets": [
+        {
+          "id": "wayback-20240415051830-https-pp-bme-hu-ci-article-download",
+          "label": "wayback-20240415051830-https-pp-bme-hu-ci-article-download",
+          "parameters": [
+            {
+              "name": "a",
+              "symbol": "A",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 0.05,
+                "max": 0.15
+              },
+              "unit": "1/yr",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/shamir-howard-exponential-break-model-a.yml",
+                "span": "lower: 0.05\n  upper: 0.15",
+                "tier_span": "per year [inference]",
+                "note": "Kutyłowska 2015 gives no unit for a, with t in years. 1/yr is the node's reading [inference]; the range itself is [verified]. The node's unit property is `unstated`."
               }
             }
           ]
