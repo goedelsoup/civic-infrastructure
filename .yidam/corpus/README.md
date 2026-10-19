@@ -20,12 +20,12 @@ Sorted by: kind, then alphabetically.
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
-| [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 5 | 3v / 5i / 1o | 0v / 3i / 0o | 31 |
-| [ductile-iron-water-main.yml](asset/ductile-iron-water-main.yml) | asset | Ductile-Iron Water Main | 5 | 3v / 5i / 1o | 0v / 3i / 0o | 30 |
+| [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 7 | 5v / 5i / 1o | 0v / 4i / 0o | 41 |
+| [ductile-iron-water-main.yml](asset/ductile-iron-water-main.yml) | asset | Ductile-Iron Water Main | 7 | 5v / 5i / 1o | 0v / 4i / 0o | 40 |
 | [flexible-asphalt-pavement.yml](asset/flexible-asphalt-pavement.yml) | asset | Flexible Asphalt Pavement | 7 | 3v / 5i / 1o | 1v / 3i / 0o | 33 |
 | [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 15 | 11v / 6i / 3o | 9v / 1i / 0o | 97 |
 | [pole-mounted-distribution-transformer.yml](asset/pole-mounted-distribution-transformer.yml) | asset | Pole-Mounted Distribution Transformer | 7 | 3v / 7i / 2o | 0v / 4i / 0o | 42 |
-| [pvc-water-main.yml](asset/pvc-water-main.yml) | asset | PVC Water Main | 11 | 7v / 4i / 2o | 5v / 2i / 0o | 56 |
+| [pvc-water-main.yml](asset/pvc-water-main.yml) | asset | PVC Water Main | 13 | 9v / 4i / 3o | 5v / 3i / 0o | 67 |
 | [flexible-pavement-serviceability-loss.yml](failure-mode/flexible-pavement-serviceability-loss.yml) | failure-mode | Flexible Pavement Serviceability Loss | 5 | 3v / 8i / 1o | 0v / 2i / 0o | 54 |
 | [transformer-insulation-thermal-aging.yml](failure-mode/transformer-insulation-thermal-aging.yml) | failure-mode | Transformer Insulation Thermal Aging | 4 | 2v / 4i / 1o | 0v / 2i / 0o | 36 |
 | [water-main-break.yml](failure-mode/water-main-break.yml) | failure-mode | Water Main Break | 2 | 1v / 5i / 2o | 0v / 1i / 0o | 37 |
@@ -53,7 +53,8 @@ Sorted by: kind, then alphabetically.
 | [maryland-single-lane-roundabout-construction-1999.yml](lifecycle-cost/maryland-single-lane-roundabout-construction-1999.yml) | lifecycle-cost | Single-Lane Roundabout Construction, Maryland SHA Real Cost (1999) | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 33 |
 | [maryland-single-lane-roundabout-construction-2000.yml](lifecycle-cost/maryland-single-lane-roundabout-construction-2000.yml) | lifecycle-cost | Single-Lane Roundabout Construction, Maryland SHA Real Cost (2000) | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 33 |
 | [maryland-single-lane-roundabout-construction-2001.yml](lifecycle-cost/maryland-single-lane-roundabout-construction-2001.yml) | lifecycle-cost | Single-Lane Roundabout Construction, Maryland SHA Real Cost (2001) | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 32 |
-| [us-drinking-water-transmission-distribution-need-2015.yml](lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml) | lifecycle-cost | US Drinking-Water Transmission and Distribution Capital Need, 20-Year (2015 dollars) | 4 | 7v / 1i / 1o | 1v / 0i / 0o | 45 |
+| [us-drinking-water-transmission-distribution-need-2015.yml](lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml) | lifecycle-cost | US Drinking-Water Transmission and Distribution Capital Need, 20-Year (2015 dollars) | 5 | 8v / 1i / 1o | 1v / 0i / 0o | 52 |
+| [us-drinking-water-transmission-distribution-need-2021.yml](lifecycle-cost/us-drinking-water-transmission-distribution-need-2021.yml) | lifecycle-cost | US Drinking-Water Distribution and Transmission Capital Need, 20-Year (2021 dollars) | 3 | 5v / 0i / 0o | 1v / 0i / 0o | 38 |
 | [distribution-transformer-peak-load.yml](load-condition/distribution-transformer-peak-load.yml) | load-condition | Peak Load on a Distribution Transformer | 2 | 0v / 3i / 1o | 0v / 1i / 0o | 20 |
 | [fire-flow-demand.yml](load-condition/fire-flow-demand.yml) | load-condition | Fire-Flow Demand on a Distribution Main | 5 | 5v / 2i / 0o | 1v / 1i / 0o | 39 |
 | [traffic-loading-esal.yml](load-condition/traffic-loading-esal.yml) | load-condition | Cumulative Traffic Loading in Equivalent Single-Axle Loads | 2 | 0v / 2i / 1o | 0v / 1i / 0o | 21 |
