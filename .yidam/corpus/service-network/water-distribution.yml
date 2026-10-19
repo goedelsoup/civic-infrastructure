@@ -23,8 +23,17 @@ description: |
   main, averaging 580 ft each
   ([Walski 1985](../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md)
   Part V) [verified]. That is about 3.5 miles a year, though it counts only 8-inch relays
-  [inference]. What a mile of that replacement costs now is not in either source, and is
-  [open].
+  [inference]. What a mile of Philadelphia's replacement costs now is not in either source,
+  and is [open].
+
+  Fort Worth gives one current figure. In September 2023 its Water Utility estimated
+  replacing its 805 miles of cast iron at about $2.0 million a mile on average, from $350 a
+  foot at 8 inches and below to $900 over 24 inches. Its goal is 20 miles a year
+  ([Fort Worth BR 24-014](../../catalog/wayback-20250305012730-https-fortworthtexas-gov-files.md);
+  [estimate](../lifecycle-cost/fort-worth-cast-iron-water-main-replacement-estimate-2023.yml))
+  [verified]. At that pace its cast iron would be gone in about 40 years, and the 20 miles
+  would cost about $40 million a year [inference]. One Texas utility's estimate does not
+  stand for Philadelphia's costs [inference].
 properties:
   service: water-supply
   topology: Looped grid of distribution mains fed by transmission mains, with branched dead-ends at the periphery [inference].
@@ -39,6 +48,8 @@ links:
   - target: ../../catalog/wayback-20250219213523-https-www-phila-gov-media.md
     relationship: cites
   - target: ../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250305012730-https-fortworthtexas-gov-files.md
     relationship: cites
   - target: ../service-network.ont.yml
     relationship: instance-of

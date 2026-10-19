@@ -31,6 +31,12 @@ description: |
   [inference]. If all 7 miles a year went to unlined cast iron, which the city does not say,
   rehabilitating its 750 miles would take about 107 years [inference]. What lining cost per project in 1984 dollars is held
   in [the lining cost node](../lifecycle-cost/us-water-main-cleaning-and-lining-project-cost-1984.yml).
+
+  Replacing it is costed in one city now. Fort Worth's 805 miles of cast iron and
+  unknown-material main, the unknown "almost always cast-iron", was estimated in 2023 at
+  $1.62 billion to replace, about $2.0 million a mile
+  ([Fort Worth BR 24-014](../../catalog/wayback-20250305012730-https-fortworthtexas-gov-files.md)) [verified]. Its utility finds that
+  condition scores predict failure better than risk scores [verified].
 properties:
   material: grey cast iron, often unlined in older installations
   typical_capacity: Nominal diameter, commonly 100–300 mm (4–12 in) in distribution [inference].
@@ -53,6 +59,12 @@ links:
   - target: ../lifecycle-cost/us-water-main-cleaning-and-lining-project-cost-1984.yml
     relationship: incurs
     claim_tag: inference
+  - target: ../lifecycle-cost/fort-worth-cast-iron-water-main-replacement-estimate-2023.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20250305012730-https-fortworthtexas-gov-files
+  - target: ../../catalog/wayback-20250305012730-https-fortworthtexas-gov-files.md
+    relationship: cites
   - target: ../../catalog/wayback-20241125165048-https-cityofrochester-gov-sites.md
     relationship: cites
   - target: ../../catalog/wayback-20260731040030-https-www-minneapolismn-gov-media.md
