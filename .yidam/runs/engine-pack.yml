@@ -1,0 +1,100 @@
+format_version: 2
+step: engine-pack
+kind: calculator
+verb: compute
+run:
+- python3
+- .yidam/capabilities/engine-pack.py
+input_state: 5500b0225a9234f7bfabfadf0bc667ae28935f0a94b94ca9b34d2afe057d2798
+input:
+  commit: 44a0ef656b214d7996499fc383f4a694f7f45e91
+  manifest_sha256: 18025fb99b047d07dbe5018449805e3176ca145003986d473c9a33f099d640a0
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  reads:
+  - .yidam/capabilities/engine-pack.py
+  - .yidam/corpus/parameter/**
+  - .yidam/corpus/model/**
+  - .yidam/corpus/failure-mode/flexible-pavement-serviceability-loss.yml
+  - .yidam/corpus/failure-mode/transformer-insulation-thermal-aging.yml
+  - .yidam/corpus/load-condition/traffic-loading-esal.yml
+  - .yidam/corpus/load-condition/distribution-transformer-peak-load.yml
+  - .yidam/corpus/service-level-measure/pavement-condition-index.yml
+  - .yidam/corpus/service-level-measure/saidi.yml
+  files:
+  - path: .yidam/capabilities/engine-pack.py
+    sha256: 64172e7627361313994e8708214f09f91bc3188f9eb510f26498e2501e677691
+  - path: .yidam/corpus/failure-mode/flexible-pavement-serviceability-loss.yml
+    sha256: 93d894638818abd4b900dcc166fd65a6e94f396be6f83c4faa01f3c181226285
+  - path: .yidam/corpus/failure-mode/transformer-insulation-thermal-aging.yml
+    sha256: 928b0a54a8c830203ed2199ee0b32da1fbae4c1bea2851748501e44c9987d6b4
+  - path: .yidam/corpus/load-condition/distribution-transformer-peak-load.yml
+    sha256: 63d9c7e80faba8a48aa0b7e0ee58617173de8d3de3d9afc464cf8edf2367ec28
+  - path: .yidam/corpus/load-condition/traffic-loading-esal.yml
+    sha256: abe3246fe68fcd4f4ee3ee4b5e176875e7380383644910a055c18e3ba90fe529
+  - path: .yidam/corpus/model/ACTIONS.md
+    sha256: 29cdc23b016a2090dff780dae838709efc71fb46b45bcac5488d0d20e7b9b527
+  - path: .yidam/corpus/model/README.md
+    sha256: dd0e0cd7f7a522ef38b0a02e96f112484571eef17f06e7e95751d6ae3c10f17a
+  - path: .yidam/corpus/model/aashto-1993-flexible-structural-number.yml
+    sha256: 76a590b2717261737c80f7b6fabac7bb51fbc7c6e35c85bd5f46ae5004e31450
+  - path: .yidam/corpus/model/ieee-c57-91-insulation-aging-acceleration.yml
+    sha256: 9914a3abc0433927e21f22c5174775d0b508d01d57ae87e70c0dda7bbda240e6
+  - path: .yidam/corpus/model/shamir-howard-exponential-break-model.yml
+    sha256: 227b05508c9ef08b0c525ca8bcb97cac6280de2cf39693709ee044c395edbe9f
+  - path: .yidam/corpus/parameter/ACTIONS.md
+    sha256: 0441dde51a3cd9eddae1718a69c9f7b1bc0ed04e87d763493ad0f64b0f8d0e99
+  - path: .yidam/corpus/parameter/README.md
+    sha256: 5d0ca6c237597ad67f068d973614b5ce0c06e9bf57a27fa02e311bad36c8f6fd
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-a1.yml
+    sha256: de2da784f89452d6ac8361f605de588faf6c1ae8fefb1953e35d0025f947e747
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-a2.yml
+    sha256: 8eefd9ac74ff22f899276a77701109cabe7bbec0d043baf978e172567bd36087
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-a3.yml
+    sha256: a26948282cc47843e6760bff8315ce902ef6b2d3ec9c23b418e219cba8361994
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-constant-term.yml
+    sha256: dcec59bd934740f5c3b19a26b5417a30ba0dedd44388994f7423d488eab890a7
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-denominator-coefficient.yml
+    sha256: dadd288e07af4df7a7910fd729b463f284258382d82a87d63faf13b71997bf42
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-denominator-constant.yml
+    sha256: f33edf8644fa8ea639ec5179c551f3dff5bc22536a5e46b4376940a306774d18
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-denominator-exponent.yml
+    sha256: 652afd5c11a878a8e1c1c07fdba7d6aa7a7dbdc63c0a3bdfdac543f61585db7a
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-mr-coefficient.yml
+    sha256: 862a38c4e568254da7d75471ae628f495403d68dd4daef6c7fb8c6d1ea36943b
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-mr-constant.yml
+    sha256: 23e73000877f39fa974203d32315b657444e12539e5be10734d841b2ae9b1bad
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-psi-initial-ref.yml
+    sha256: 90a25ba2c617000cf5b03ffa663fd4e1371f9f5b883e811861f14624af11f17c
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-psi-terminal-ref.yml
+    sha256: 51269c798377c473aac9dacc70fcd61b566ca8d812324e2cb1d3dee94e240a82
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-s0.yml
+    sha256: 21069b109293adf34dd7f30fe226ad0fcf4311957cf9dae13736d51bda6b2710
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-sn-coefficient.yml
+    sha256: 689ed4df5e5092458d508b52304790a95c07368299c6af86fde9ef697d7642c6
+  - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-b.yml
+    sha256: 9f1c2f9b1556f6e9f4d5310e52ea49cc44eeb2974098367868a4628ba4d18c98
+  - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-l-normal.yml
+    sha256: d213eefe20ce26dbc46032b85aae1e945397989d7e6b5084a7bd6f04558f1e71
+  - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-m.yml
+    sha256: c4abab5aa8ff15ed4aa7ddc2d22677986a33125b19020bd2fcc9d7f5e75ddae0
+  - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-n.yml
+    sha256: 298e0c46d2b8fdddd8f05cacf51acfa6c42c5676d69bd5025343904e8bf2ee36
+  - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml
+    sha256: 8ce92ec0bc491906a011b86cedc98afc1aaaa0dbf93c62ee6f8abd75f7b8e413
+  - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-a.yml
+    sha256: aacc16057a78d3144e9952ee323efd6b2f5bff2c85b73728a733126a84efa1b6
+  - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-n-t0.yml
+    sha256: fa2aad74709d1fb6128202f1b9b1fa0c3e0342af092e530fa0aa750ff34c8d81
+  - path: .yidam/corpus/service-level-measure/pavement-condition-index.yml
+    sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
+  - path: .yidam/corpus/service-level-measure/saidi.yml
+    sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
+  resolved_graph_sha256: 3e44897a08dce2590ede7e491e467b5a6b8a709f44625ad36998bc81d1c52513
+writes:
+- .yidam/computed/engine-pack.json
+- .yidam/computed/engine-pack-omissions.yml
+outputs:
+- path: .yidam/computed/engine-pack-omissions.yml
+  sha256: 607334865f235825ab95a8ea21f141b47c7b681d3b40e8158753c06804518fb3
+- path: .yidam/computed/engine-pack.json
+  sha256: 1652e61c27d07a22aebadfe8fee11838761e144ea7e9ee1d0bcacb8443324621

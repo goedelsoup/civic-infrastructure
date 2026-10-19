@@ -1,0 +1,217 @@
+{
+  "pack_format": 1,
+  "corpus": "civic-infrastructure",
+  "corpus_commit": "44a0ef656b214d7996499fc383f4a694f7f45e91",
+  "produced_by": {
+    "kind": "capability",
+    "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
+    "note": "Models and parameter sets are generated from the parameter class; formulation sources and effects are curated in the capability, and no scenario or fixture is yet supported by the corpus. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
+  },
+  "models": [
+    {
+      "node": "model/aashto-1993-flexible-structural-number.yml",
+      "label": "AASHTO 1993 Flexible Pavement Design Equation",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/aashto-1993-flexible-structural-number.yml",
+        "span": "the 1986 Guide and carried unchanged into the 1993 Guide for new design",
+        "tier_span": "engineering.md)) [verified]",
+        "note": "The formulation property carries no tag; this is the description's tagged statement of the form."
+      },
+      "parameter_sets": [
+        {
+          "id": "wayback-20080922204929-http-www-fhwa-dot-gov-engineering",
+          "label": "wayback-20080922204929-http-www-fhwa-dot-gov-engineering",
+          "parameters": [
+            {
+              "name": "constant_term",
+              "symbol": "constant_term",
+              "value": -0.2,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-constant-term.yml",
+                "span": "value: -0.2",
+                "tier_span": "term: −0.20. [verified]"
+              }
+            },
+            {
+              "name": "denominator_coefficient",
+              "symbol": "denominator_coefficient",
+              "value": 1094,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-denominator-coefficient.yml",
+                "span": "value: 1094",
+                "tier_span": "equation](../model/aashto-1993-flexible-structural-number.yml): 1094. [verified]"
+              }
+            },
+            {
+              "name": "denominator_constant",
+              "symbol": "denominator_constant",
+              "value": 0.4,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-denominator-constant.yml",
+                "span": "value: 0.4",
+                "tier_span": "equation](../model/aashto-1993-flexible-structural-number.yml): 0.40. [verified]"
+              }
+            },
+            {
+              "name": "denominator_exponent",
+              "symbol": "denominator_exponent",
+              "value": 5.19,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-denominator-exponent.yml",
+                "span": "value: 5.19",
+                "tier_span": "equation](../model/aashto-1993-flexible-structural-number.yml): 5.19. [verified]"
+              }
+            },
+            {
+              "name": "mr_coefficient",
+              "symbol": "mr_coefficient",
+              "value": 2.32,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-mr-coefficient.yml",
+                "span": "value: 2.32",
+                "tier_span": "equation](../model/aashto-1993-flexible-structural-number.yml): 2.32. [verified]"
+              }
+            },
+            {
+              "name": "mr_constant",
+              "symbol": "mr_constant",
+              "value": -8.07,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-mr-constant.yml",
+                "span": "value: -8.07",
+                "tier_span": "equation](../model/aashto-1993-flexible-structural-number.yml): −8.07. [verified]"
+              }
+            },
+            {
+              "name": "psi_initial_ref",
+              "symbol": "psi_initial_ref",
+              "value": 4.2,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-psi-initial-ref.yml",
+                "span": "value: 4.2",
+                "tier_span": "4.2. [verified]"
+              }
+            },
+            {
+              "name": "psi_terminal_ref",
+              "symbol": "psi_terminal_ref",
+              "value": 1.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-psi-terminal-ref.yml",
+                "span": "value: 1.5",
+                "tier_span": "1.5. [verified]"
+              }
+            },
+            {
+              "name": "sn_coefficient",
+              "symbol": "sn_coefficient",
+              "value": 9.36,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-sn-coefficient.yml",
+                "span": "value: 9.36",
+                "tier_span": "equation](../model/aashto-1993-flexible-structural-number.yml): 9.36. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/ieee-c57-91-insulation-aging-acceleration.yml",
+      "label": "IEEE C57.91 Insulation Aging Acceleration Model",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/ieee-c57-91-insulation-aging-acceleration.yml",
+        "span": "The thermal model of IEEE C57.91-2011 for mineral-oil-immersed transformers.",
+        "tier_span": "1805-00630.md) [verified]",
+        "note": "The formulation property carries no tag; this is the description's tagged statement of the form."
+      },
+      "parameter_sets": [
+        {
+          "id": "wayback-20260115191652-https-arxiv-org-pdf-1805-00630",
+          "label": "wayback-20260115191652-https-arxiv-org-pdf-1805-00630",
+          "parameters": [
+            {
+              "name": "m",
+              "symbol": "m",
+              "value": 0.8,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ieee-c57-91-insulation-aging-acceleration-m.yml",
+                "span": "value: 0.8",
+                "tier_span": "(ONAN) cooling: m = 0.8. [verified]"
+              }
+            },
+            {
+              "name": "n",
+              "symbol": "n",
+              "value": 0.8,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ieee-c57-91-insulation-aging-acceleration-n.yml",
+                "span": "value: 0.8",
+                "tier_span": "(ONAN) cooling: n = 0.8. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "axle-loading-lowers-pci",
+      "cause": "load-condition/traffic-loading-esal.yml",
+      "mechanism": "failure-mode/flexible-pavement-serviceability-loss.yml",
+      "measure": "service-level-measure/pavement-condition-index.yml",
+      "sign": "decrease",
+      "tier": "inference",
+      "source": {
+        "node": "failure-mode/flexible-pavement-serviceability-loss.yml",
+        "span": "The progressive loss of ride quality and structural integrity in an asphalt pavement under\n  repeated axle loading",
+        "tier_span": "surveys report the same deterioration as falling\n  PCI [inference]",
+        "note": "The node's drivers name cumulative heavy-axle loading, in ESALs [inference]; no magnitude is held."
+      }
+    },
+    {
+      "id": "peak-load-aging-raises-saidi",
+      "cause": "load-condition/distribution-transformer-peak-load.yml",
+      "mechanism": "failure-mode/transformer-insulation-thermal-aging.yml",
+      "measure": "service-level-measure/saidi.yml",
+      "sign": "increase",
+      "tier": "inference",
+      "source": {
+        "node": "failure-mode/transformer-insulation-thermal-aging.yml",
+        "span": "consequence: Outage to all customers served by the unit until it is replaced; replacement cost of the unit [inference].",
+        "note": "Aging is accelerated when load drives the hottest-spot above reference, until the unit is lost [inference]; the outage it causes raises SAIDI. No magnitude on SAIDI is held."
+      }
+    }
+  ],
+  "scenarios": [],
+  "fixtures": []
+}

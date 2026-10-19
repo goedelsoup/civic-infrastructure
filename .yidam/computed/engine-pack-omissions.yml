@@ -1,0 +1,37 @@
+# What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
+# .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
+input_commit: 44a0ef656b214d7996499fc383f4a694f7f45e91
+exported:
+  models: 2
+  parameter_sets: 2
+  parameters: 11
+  scenarios: 0
+  fixtures: 0
+  effects: 2
+models:
+  - model: model/aashto-1993-flexible-structural-number.yml
+    sets: [wayback-20080922204929-http-www-fhwa-dot-gov-engineering]
+  - model: model/ieee-c57-91-insulation-aging-acceleration.yml
+    sets: [wayback-20260115191652-https-arxiv-org-pdf-1805-00630]
+omitted_models:
+  - node: model/shamir-howard-exponential-break-model.yml
+    reason: "no parameter node of it is exported"
+omitted_parameters:
+  - node: parameter/aashto-1993-flexible-structural-number-a1.yml
+    reason: "unit 'unstated' has no engine unit"
+  - node: parameter/aashto-1993-flexible-structural-number-a2.yml
+    reason: "unit 'unstated' has no engine unit"
+  - node: parameter/aashto-1993-flexible-structural-number-a3.yml
+    reason: "unit 'unstated' has no engine unit"
+  - node: parameter/aashto-1993-flexible-structural-number-s0.yml
+    reason: "distribution observed-range without the values the schema needs for it"
+  - node: parameter/ieee-c57-91-insulation-aging-acceleration-b.yml
+    reason: "unit 'unstated' has no engine unit"
+  - node: parameter/ieee-c57-91-insulation-aging-acceleration-l-normal.yml
+    reason: "unit 'days' has no engine unit"
+  - node: parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml
+    reason: "unit '°C' has no engine unit"
+  - node: parameter/shamir-howard-exponential-break-model-a.yml
+    reason: "unit 'unstated' has no engine unit"
+  - node: parameter/shamir-howard-exponential-break-model-n-t0.yml
+    reason: "standing is open"
