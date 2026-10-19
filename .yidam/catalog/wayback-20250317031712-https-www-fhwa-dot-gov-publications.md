@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250317031712/https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/21041/21041.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: faff9352fb4c456f38b3bce625f21075b79f0031feddb20ae33cabf2d4d9e638
+    bytes: 1476760
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20250317031712/https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/21041/21041.pdf
