@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250219213523/https://www.phila.gov/media/20200211170411/PWDStatementNo4DirectTestimonyandSchedulesofDonnaSchwartzandBenjaminJewell.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 2f9fd7555afe1e7bce5a529d228988298846a40597719b1ce16f8d8d67bc1c41
+    bytes: 369564
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20250219213523/https://www.phila.gov/media/20200211170411/PWDStatementNo4DirectTestimonyandSchedulesofDonnaSchwartzandBenjaminJewell.pdf
