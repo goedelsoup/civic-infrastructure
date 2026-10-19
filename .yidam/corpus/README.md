@@ -20,8 +20,8 @@ Sorted by: kind, then alphabetically.
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
-| [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 4 | 1v / 4i / 2o | 0v / 3i / 0o | 29 |
-| [ductile-iron-water-main.yml](asset/ductile-iron-water-main.yml) | asset | Ductile-Iron Water Main | 4 | 1v / 4i / 2o | 0v / 3i / 0o | 28 |
+| [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 5 | 3v / 5i / 1o | 0v / 3i / 0o | 31 |
+| [ductile-iron-water-main.yml](asset/ductile-iron-water-main.yml) | asset | Ductile-Iron Water Main | 5 | 3v / 5i / 1o | 0v / 3i / 0o | 30 |
 | [flexible-asphalt-pavement.yml](asset/flexible-asphalt-pavement.yml) | asset | Flexible Asphalt Pavement | 7 | 3v / 5i / 1o | 1v / 3i / 0o | 33 |
 | [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 12 | 9v / 5i / 3o | 7v / 1i / 0o | 79 |
 | [pole-mounted-distribution-transformer.yml](asset/pole-mounted-distribution-transformer.yml) | asset | Pole-Mounted Distribution Transformer | 7 | 3v / 7i / 2o | 0v / 4i / 0o | 42 |
