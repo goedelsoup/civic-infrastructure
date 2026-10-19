@@ -88,7 +88,7 @@ Sorted by: kind, then alphabetically.
 | [ieee-c57-91-insulation-aging-acceleration-n.yml](parameter/ieee-c57-91-insulation-aging-acceleration-n.yml) | parameter | IEEE C57.91 top-oil rise exponent n, ONAN | 3 | 1v / 0i / 0o | — | 23 |
 | [ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml](parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml) | parameter | IEEE C57.91 reference hottest-spot temperature θ_H,ref | 3 | 1v / 0i / 0o | — | 24 |
 | [shamir-howard-exponential-break-model-a.yml](parameter/shamir-howard-exponential-break-model-a.yml) | parameter | Shamir–Howard break-rate growth coefficient A | 8 | 11v / 9i / 3o | — | 102 |
-| [shamir-howard-exponential-break-model-n-t0.yml](parameter/shamir-howard-exponential-break-model-n-t0.yml) | parameter | Shamir–Howard base-year break rate N(t0) | 4 | 3v / 2i / 1o | — | 36 |
+| [shamir-howard-exponential-break-model-n-t0.yml](parameter/shamir-howard-exponential-break-model-n-t0.yml) | parameter | Shamir–Howard base-year break rate N(t0) | 7 | 7v / 6i / 2o | — | 69 |
 | [water-volumetric-user-charge.yml](revenue-instrument/water-volumetric-user-charge.yml) | revenue-instrument | Water Utility User Charge | 3 | 4v / 2i / 3o | 0v / 1i / 0o | 35 |
 | [main-break-rate.yml](service-level-measure/main-break-rate.yml) | service-level-measure | Water Main Break Rate | 7 | 9v / 8i / 2o | 0v / 1i / 0o | 66 |
 | [pavement-condition-index.yml](service-level-measure/pavement-condition-index.yml) | service-level-measure | Pavement Condition Index (PCI) | 4 | 7v / 3i / 0o | 0v / 1i / 0o | 45 |
