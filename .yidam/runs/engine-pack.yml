@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: f1c16c8043de568cb2980d33050a9ba7e73c6aa66eca88c39393e7a98fcb3395
+input_state: 6bfdef42c2da74601ca6134c23677770ecbed75e7fcb3f3b5c646b31ab56752f
 input:
-  commit: 0a7bb34cdc589cb78c3cf8cf9d3835f3edbce924
+  commit: 2bc42082d40f3607ece7849f447b278d2ab1c804
   manifest_sha256: 18025fb99b047d07dbe5018449805e3176ca145003986d473c9a33f099d640a0
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -72,9 +72,9 @@ input:
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-sn-coefficient.yml
     sha256: 689ed4df5e5092458d508b52304790a95c07368299c6af86fde9ef697d7642c6
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-b.yml
-    sha256: 9f1c2f9b1556f6e9f4d5310e52ea49cc44eeb2974098367868a4628ba4d18c98
+    sha256: 2bcf839045d3d2315ae557042c7403e0cc4dce2dffecd2b3a3674c17ebc27ce8
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-l-normal.yml
-    sha256: d213eefe20ce26dbc46032b85aae1e945397989d7e6b5084a7bd6f04558f1e71
+    sha256: 9cb0f31c7544d725601355e4eef6a255855ea9a956bfaf1ef278695f2ffcb24a
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-m.yml
     sha256: c4abab5aa8ff15ed4aa7ddc2d22677986a33125b19020bd2fcc9d7f5e75ddae0
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-n.yml
@@ -89,12 +89,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: 07225dcfbefaa619d78e840ba44d421508066e955621d9041ae6fe7cc3ada116
+  resolved_graph_sha256: cedc28419b36112fee8965e2c2258838660a2be80b0610d2e27eec46f3f8d149
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 8d8757a7d35f4f084d44940f3452a6f90710d89ed972c318c0dd704c455a857a
+  sha256: 513bf646d80854808ecc70e42cfbe63da7d3b7eaf1961c97e2169f9499b2a6d4
 - path: .yidam/computed/engine-pack.json
-  sha256: 6f4a5c39afa01523b8d6637fceb031e699e5067d91c07c9d4f0c0f4043883b80
+  sha256: 163e71d7e2926ed40132d40a8b850a0d0bb00ed0fa92c24ea91854c9506227e4

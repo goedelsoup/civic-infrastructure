@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "0a7bb34cdc589cb78c3cf8cf9d3835f3edbce924",
+  "corpus_commit": "2bc42082d40f3607ece7849f447b278d2ab1c804",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -163,7 +163,7 @@
               "source": {
                 "node": "parameter/ieee-c57-91-insulation-aging-acceleration-l-normal.yml",
                 "span": "value: 7500",
-                "tier_span": "constant 30 °C ambient and continuous rated load. [inference]"
+                "tier_span": "180000 hours is 7500 days, the value here [inference]"
               }
             },
             {
