@@ -1,0 +1,35 @@
+class: lifecycle-cost
+label: Flexible Pavement Initial Construction, FHWA Baseline Design at Maryland 2002 Unit Prices
+description: |
+  The initial construction cost of FHWA's baseline flexible pavement design, 5.3 in of hot
+  mix asphalt over 12.7 in of graded aggregate base, priced with Maryland State Highway
+  Administration typical unit costs: $180,000 per lane-mile, or $185,000 at the rounded
+  thicknesses of 5.5 in and 13 in ([FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md) §6.2.3, Table 6-1)
+  [verified]. The design is for a hypothetical four-lane arterial near College Park,
+  Maryland, on a silty clay subgrade, for 6.1 million ESALs over a 15-year initial service
+  life [verified].
+
+  It is a worked example's materials cost, not an agency's outturn. It prices only the
+  in-place asphalt and base, at $14,250 and $8,200 per lane-mile-inch. Excavation,
+  subgrade preparation, drainage, traffic control and engineering are not in it [inference].
+  The same table puts the rigid baseline at $342,000 per lane-mile; that line belongs to a
+  rigid pavement asset not yet held here. That the unit prices are 2002 price levels rests
+  on the table's citation "(MDSHA, 2002)" [inference].
+properties:
+  cost_component: capital
+  amount_low: 180000
+  amount_high: 185000
+  currency: USD
+  per_unit: lane-mile of new flexible pavement, 5.3–5.5 in HMA over 12.7–13 in graded aggregate base
+  price_year: "2002"
+  cost_basis: "Engineer's worked-example estimate: layer thickness × typical in-place unit price per lane-mile-inch (HMA $36/ton, range $30–50; GAB $42/cy, range $24–60), MDSHA 2002. Materials in place only; the low figure is at design thicknesses, the high at rounded thicknesses. Not a bid tabulation or outturn."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/maryland.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20080922204929-http-www-fhwa-dot-gov-engineering
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

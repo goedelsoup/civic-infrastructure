@@ -1,0 +1,22 @@
+class: jurisdiction
+label: Maryland
+description: |
+  The State of Maryland as a state jurisdiction within the United States. It enters this
+  corpus through the Maryland State Highway Administration's 2002 paving unit prices, which
+  FHWA's pavement geotechnics manual uses for its worked designs
+  ([FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md) Table 6-1) [verified]. A state highway agency's
+  unit prices reflect its own bid market and specifications, so costs measured here do not
+  stand for the US as a whole [inference]. Costs are in USD with their own price-year; by the
+  ontology decision, nothing here converts them.
+properties:
+  level: state
+  country: US
+  currency: USD
+links:
+  - target: united-states.yml
+    relationship: within
+    claim_tag: inference
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
