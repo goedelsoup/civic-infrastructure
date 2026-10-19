@@ -22,6 +22,20 @@ description: |
   value over is likely, but NCDOT does not say so [inference]. NCDOT gives no source for its
   coefficients, and its reading is one agency's, not the Guide's. So the unit here stays
   unstated, as NHI prints it, and AASHTO's own reading stays [open].
+  The value comes from the Road Test itself. Its Report 5 fits a thickness index
+  D = 0.44D1 + 0.14D2 + 0.11D3, with thicknesses "expressed in inches", so a1 = 0.44 for the
+  asphalt surface is the weight of Eq. 19. The unweighted-applications fit gives 0.37 (Eq. 22)
+  ([HRB SR 61E](../../catalog/wayback-20240411130749-https-onlinepubs-trb-org-onlinepubs.md)
+  pp. viii, 36, 40) [verified]. That AASHTO carries 0.44 forward from Eq. 19 is [inference], since
+  the report does not use the name structural number. The report prints no unit for the
+  coefficients or for D either [verified]. What it does say leans to the ratio reading. "If the
+  coefficients a1, a2 and a3 ... are each assigned a value of one, D is the total structure
+  thickness" (p. 36). Eq. 19 means "an inch of surfacing was about three times as effective as an
+  inch of base and four times as effective as an inch of subbase" [verified]. Weights of one that
+  return a thickness in inches are pure numbers, so D is in inches [inference]. But the report also
+  calls D "a single number", prints its worked index of 4.5 without a unit, and says the weights
+  are "per unit thickness" (p. 37) [verified]. So the source of the value does not settle its unit
+  either, and the reading stays [open].
 properties:
   symbol: "a1"
   value: 0.44
@@ -36,6 +50,8 @@ links:
   - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
     relationship: cites
   - target: ../../catalog/wayback-20250805175238-https-connect-ncdot-gov-resources.md
+    relationship: cites
+  - target: ../../catalog/wayback-20240411130749-https-onlinepubs-trb-org-onlinepubs.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
