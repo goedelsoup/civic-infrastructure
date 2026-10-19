@@ -1,0 +1,56 @@
+class: asset
+label: PVC Water Main
+description: |
+  A pressurized distribution main of polyvinyl chloride, in the US commonly AWWA C900 pipe
+  [inference]. In [Folkman 2018](../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md) it is 37,704 miles of the surveyed main and breaks at
+  2.3 breaks/(100 mi·yr), against 2.6 in 2012, the lowest rate of the four materials that
+  make up over 90% of pipe. Split by country it breaks at 2.6 in the US and 1.1 in Canada
+  [verified]. That survey was supported by Uni-Bell, a PVC pipe trade body [verified], so any
+  ranking of materials should carry that interest [inference].
+
+  One installed cost is held: the City of Lubbock, Texas, prices C900 PVC pipe from $36 per
+  foot (4-inch) to $161 (16-inch). Its aggregate water main cost runs from $45 per foot
+  (4-inch) to $128 (12-inch), in its schedule of December 1, 2022 ([Lubbock 2022 unit water costs](../../catalog/wayback-20260422232614-https-www-mylubbock-us.md))
+  [verified]. Those are new-main costs for pro rata charges. A renewal cost per foot under
+  built streets is [open].
+properties:
+  material: polyvinyl chloride; C900 DR18 in the Lubbock schedule
+  typical_capacity: "Nominal diameter; Lubbock prices 4–16 in (C900) [verified]. AWWA 2012's appendix distributes PVC only in its under-6 and 6–10 in classes, not in its over-10 in class [verified]."
+  design_life: "Modelled average service life of 55–100 years across the four US regions and four system sizes: 100 in the Northeast, 55 in the Midwest and South, 70 in the West (AWWA 2012 Figure 5) [verified]. These are Nessie Model economic replacement ages, not a design standard [verified]. PVC has been laid widely only since about the 1970s, so these lives are extrapolated rather than observed [inference]."
+  condition_scale: "[open] No single standard scale; utilities grade by break history."
+  sibling_correspondence: "None — no sibling corpus names this asset type [inference]."
+links:
+  - target: ../service-network/water-distribution.yml
+    relationship: part-of
+    claim_tag: inference
+  - target: ../failure-mode/water-main-break.yml
+    relationship: subject-to
+    claim_tag: inference
+  - target: ../lifecycle-cost/lubbock-4-inch-water-main-aggregate-cost-2022.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20260422232614-https-www-mylubbock-us
+  - target: ../lifecycle-cost/lubbock-6-inch-water-main-aggregate-cost-2022.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20260422232614-https-www-mylubbock-us
+  - target: ../lifecycle-cost/lubbock-8-inch-water-main-aggregate-cost-2022.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20260422232614-https-www-mylubbock-us
+  - target: ../lifecycle-cost/lubbock-10-inch-water-main-aggregate-cost-2022.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20260422232614-https-www-mylubbock-us
+  - target: ../lifecycle-cost/lubbock-12-inch-water-main-aggregate-cost-2022.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20260422232614-https-www-mylubbock-us
+  - target: ../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md
+    relationship: cites
+  - target: ../../catalog/wayback-20240129171038-https-www-awwa-org-portals-0-awwa.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260422232614-https-www-mylubbock-us.md
+    relationship: cites
+  - target: ../asset.ont.yml
+    relationship: instance-of

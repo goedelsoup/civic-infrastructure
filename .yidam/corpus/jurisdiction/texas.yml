@@ -1,0 +1,20 @@
+class: jurisdiction
+label: Texas
+description: |
+  The State of Texas as a state jurisdiction within the United States. It enters this corpus
+  only as the state containing the City of Lubbock, whose unit cost schedule carries the
+  city's name with "Texas" ([Lubbock 2022 unit water costs](../../catalog/wayback-20260422232614-https-www-mylubbock-us.md)) [verified]. No Texas state cost is
+  held. Costs are in USD with their own price-year; by the ontology decision, nothing here
+  converts them.
+properties:
+  level: state
+  country: US
+  currency: USD
+links:
+  - target: united-states.yml
+    relationship: within
+    claim_tag: inference
+  - target: ../../catalog/wayback-20260422232614-https-www-mylubbock-us.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

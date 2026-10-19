@@ -1,0 +1,32 @@
+class: lifecycle-cost
+label: 8-Inch Water Main, Lubbock Aggregate Cost per Foot (December 2022)
+description: |
+  The City of Lubbock's aggregate water main cost for 8-inch main, $89.00 per foot, in
+  its unit water cost schedule of December 1, 2022 ([Lubbock 2022 unit water costs](../../catalog/wayback-20260422232614-https-www-mylubbock-us.md)) [verified].
+  The schedule calls it a "simplified formula" for "water main adjacent line calculations".
+  The same schedule prices 8-inch C900 PVC pipe alone at $61.00 per linear foot. Its
+  prices "include installation and materials" and every item needed to complete the
+  project "except engineering" [verified]. That the aggregate spreads valves, hydrants and
+  fittings over main length is [inference]: the page does not say what it adds.
+
+  It prices new main for pro rata charges, not renewal of existing main under built
+  streets. Renewal adds removal or abandonment, pavement restoration, traffic control and
+  service reconnection, so it would likely cost more per foot [inference].
+properties:
+  cost_component: capital
+  amount_low: 89
+  amount_high: 89
+  currency: USD
+  per_unit: one linear foot of 8-inch water main (aggregate, C900 PVC basis), installed, excluding engineering
+  price_year: "2022-12"
+  cost_basis: "City of Lubbock pro rata unit cost schedule dated December 1, 2022 (column 'PRORATA 2022'). Installed, materials included, engineering excluded. Pipe priced as C900 PVC DR18. A charge schedule, not a bid or outturn; new main, not renewal."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/lubbock.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20260422232614-https-www-mylubbock-us
+  - target: ../../catalog/wayback-20260422232614-https-www-mylubbock-us.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

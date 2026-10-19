@@ -1,0 +1,22 @@
+class: jurisdiction
+label: Lubbock, Texas
+description: |
+  The City of Lubbock, Texas, as a municipal jurisdiction. It enters this corpus through its
+  water unit cost schedule of December 1, 2022, which prices installed water main, valves,
+  hydrants and fittings for pro rata charges ([Lubbock 2022 unit water costs](../../catalog/wayback-20260422232614-https-www-mylubbock-us.md)) [verified].
+  Those prices reflect one city's contractors, soils and street conditions, so a cost
+  measured here does not stand for Texas or the US [inference]. Costs are in USD with their
+  own price-year; by the ontology decision, nothing here converts them.
+properties:
+  level: municipal
+  country: US
+  currency: USD
+links:
+  - target: texas.yml
+    relationship: within
+    claim_tag: verified
+    source: wayback-20260422232614-https-www-mylubbock-us
+  - target: ../../catalog/wayback-20260422232614-https-www-mylubbock-us.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
