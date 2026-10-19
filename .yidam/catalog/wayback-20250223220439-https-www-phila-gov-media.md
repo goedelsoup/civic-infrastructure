@@ -1,7 +1,9 @@
 ---
-name: wayback-20250223220439-https-www-phila-gov-media
-type: document
-obtained: false
+name: "Philadelphia Water, Sewer and Storm Water Rate Board — public input hearing minutes, April 19, 2018"
+description: Verbatim minutes of a public input hearing in PWD's FY2019–2021 rate proceeding, with the Water Department's presentation of its replacement targets and its main break counts for FY2017 and the 2017–18 winter; no cost per mile.
+type: report
+obtained: true
+retrieved: 2026-10-19
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,59 @@ artifacts:
     from: 0
 ---
 
-# wayback:20250223220439/https://www.phila.gov/media/20180430170205/19AprilPublicHearing.pdf
+# Philadelphia Water, Sewer and Storm Water Rate Board — public input hearing minutes, April 19, 2018
 
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+The court reporter's minutes of a formal public input hearing before the Philadelphia Water,
+Sewer and Storm Water Rate Board. It was held at 6:30 p.m. on Thursday, April 19, 2018, at Holy
+Family University, in the FY2019–2021 rate proceeding. Sonny Popowsky chaired and Nancy
+Brockway was Hearing Officer. It was reported by Denise Weller of Precision Reporting, Inc. It
+records an introduction by Commissioner Debra McCarty, then a Water Department presentation by
+John DiGiulio, PWD's community relations manager. Community Legal Services and members of the
+public follow. The file is a 66-page PDF of a verbatim transcript.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The Wayback capture of 2025-02-23 (20250223220439), 301,124 bytes, sha256 5a327393…, ending
+in `%%EOF`, read through `pdftotext -layout`. Pages 1–9 were read in full: the opening, the
+commissioner and the PWD presentation. The rest was searched for miles, per-mile cost and
+dollar figures.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+What PWD's presenter said on April 19, 2018 (pp. 5, 8–9):
+
+- PWD is "looking to increase our water main replacements from 20 miles a year to
+  approximately 40 miles a year", and sewer replacement from 8 to 10 miles a year;
+- "last fiscal year, we had over 700 water main breaks in the entire fiscal year", and
+  between December and February of that winter, 675;
+- the rate request is for about $116 million, or 10.6%, over three years, and water main
+  and sewer replacement are a "driving force".
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+It gives no cost per mile of main replacement and no length of water main. These are a
+presenter's statements at a public input hearing, not sworn testimony or a filed schedule.
+It does not say how a break is counted. "Last fiscal year" is presumably FY2017, but the
+transcript does not name it.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+Public comment and Community Legal Services' statement (pp. 10–66) were searched, not read in
+full.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+It is a verbatim transcript of speech, with spoken slips. "We operate over 3,716 miles of …
+sewers" follows a garbled sentence about treatment plants (pp. 5–6). Slide content is not
+reproduced.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A public record of the City of Philadelphia. The archive's copy is not a licence to
+redistribute it.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+The snapshot is fixed. It records one evening in April 2018.
