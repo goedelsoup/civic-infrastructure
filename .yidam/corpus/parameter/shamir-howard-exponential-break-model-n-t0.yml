@@ -3,12 +3,24 @@ label: "Shamir–Howard base-year break rate N(t0)"
 description: |
   The base-year break rate N(t0) of the [Shamir–Howard exponential break-rate
   model](../model/shamir-howard-exponential-break-model.yml). It is fit to the segment or
-  cohort under study, and no published value is held here. [open]
-  No source is catalogued for it, so its unit is unstated. The formulation gives breaks per
-  unit length per year; the length unit is the fitting utility's [inference].
+  cohort under study. What value it takes for a given material and age cohort is [open].
+  Two restatements give N in "km-1 year-1"
+  ([Kleiner and Rajani 2001](../../catalog/wayback-20251206091725-https-nrc-publications-canada-ca-eng.md) Eq. 1;
+  [Kleiner and Rajani 2002](../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md) Eq. 1) [verified].
+  That km is Shamir and Howard's own length unit is [inference], since the 1979 paper is not
+  held. The two restatements place t0 differently. The 2001 review takes N(t0) "at the year of
+  installation of the pipe (i.e., when the pipe is new)". The 2002 paper takes "a reference
+  year to for which the breakage rate is known", in its example "the first year that breakage
+  data were available" [verified].
+  One fit is held. For Ottawa-Carleton's cast and ductile iron mains up to 12 in., 1973–98,
+  the time-only fit gives N(x_t0) of 0.054 breaks/km, and 0.047–0.049 with covariates added
+  ([Kleiner and Rajani 2002](../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md) Table 2) [verified].
+  Its t0 is then 1973, the first year of the data, and the figure is a network-wide rate for
+  two materials, not the rate of new pipe [inference]. One utility's fit does not give the
+  parameter a general value, so none is held.
 properties:
   symbol: "N(t0)"
-  unit: "unstated"
+  unit: "per km per year"
   distribution: point
   basis: fitted
   valid_over: "the segment or cohort the fit was made on"
@@ -16,5 +28,9 @@ properties:
 links:
   - target: ../model/shamir-howard-exponential-break-model.yml
     relationship: parameter-of
+  - target: ../../catalog/wayback-20251206091725-https-nrc-publications-canada-ca-eng.md
+    relationship: cites
+  - target: ../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md
+    relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
