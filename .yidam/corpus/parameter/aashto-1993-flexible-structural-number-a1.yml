@@ -7,7 +7,11 @@ description: |
   Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)
   §3.5, the text after Eq. 3.2.
   The source gives no unit for the coefficient, only inches for the layer thickness it
-  multiplies; that it is per inch is [inference].
+  multiplies. Its §5.4.5 defines layer coefficients as "simple substitution ratios" of one
+  layer's thickness for another's at equal surface deflection, and says they are not
+  fundamental material properties and cannot be measured directly [verified]. A ratio of
+  thicknesses has no unit, which would leave SN in inches. Reading the coefficient as per
+  inch would make SN dimensionless. Which reading AASHTO intends is [open].
 properties:
   symbol: "a1"
   value: 0.44
