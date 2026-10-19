@@ -9,6 +9,22 @@ description: |
   are sized to carry the required fire flow at that residual; others are at least 3 inches
   ([Ten States 2022](../../catalog/wayback-20251016201720-https-files-dep-state-pa-us-water.md)) [verified]. That fire flow, rather than domestic
   demand, governs most small residential mains is [inference].
+
+  How fast a network is renewed is set by how many miles a year are replaced. Philadelphia's
+  Water Department testified in February 2020 that its mains average over 80 years old. It
+  had raised annual replacement from 19 to 32 miles and was targeting 42 miles a year by
+  FY2024, at which rate "it will take about 75 years to replace the entire system". It
+  operates 3,100 miles of water mains
+  ([PWD Statement No. 4](../../catalog/wayback-20250219213523-https-www-phila-gov-media.md)
+  A5, Schedule DS-1) [verified]. Dividing 3,100 miles by each rate gives a full-replacement
+  cycle of about 163 years at 19 miles, 97 at 32 and 74 at 42. The last matches PWD's own
+  "about 75 years" [inference]. The 42 miles a year is a target, and whether it was met is
+  [open]. For contrast, in 1973–82 the city let about 32 contracts a year to relay 8-inch
+  main, averaging 580 ft each
+  ([Walski 1985](../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md)
+  Part V) [verified]. That is about 3.5 miles a year, though it counts only 8-inch relays
+  [inference]. What a mile of that replacement costs now is not in either source, and is
+  [open].
 properties:
   service: water-supply
   topology: Looped grid of distribution mains fed by transmission mains, with branched dead-ends at the periphery [inference].
@@ -19,6 +35,10 @@ links:
     claim_tag: verified
     source: wayback-20251016201720-https-files-dep-state-pa-us-water
   - target: ../../catalog/wayback-20251016201720-https-files-dep-state-pa-us-water.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250219213523-https-www-phila-gov-media.md
+    relationship: cites
+  - target: ../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md
     relationship: cites
   - target: ../service-network.ont.yml
     relationship: instance-of
