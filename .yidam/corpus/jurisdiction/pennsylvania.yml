@@ -1,0 +1,20 @@
+class: jurisdiction
+label: Pennsylvania
+description: |
+  The Commonwealth of Pennsylvania as a state jurisdiction within the United States. It enters
+  this corpus as the state containing Philadelphia, whose water main relay costs Walski
+  compiled ([Walski 1985](../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md) Part V) [verified]. No cost here is
+  measured at state level. Costs are in USD with their own price-year; by the ontology
+  decision, nothing here converts them.
+properties:
+  level: state
+  country: US
+  currency: USD
+links:
+  - target: united-states.yml
+    relationship: within
+    claim_tag: inference
+  - target: ../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

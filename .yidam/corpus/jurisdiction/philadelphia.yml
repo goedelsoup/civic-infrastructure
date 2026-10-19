@@ -1,0 +1,22 @@
+class: jurisdiction
+label: Philadelphia, Pennsylvania
+description: |
+  The City of Philadelphia, Pennsylvania, as a municipal jurisdiction. It enters this corpus
+  through its Water Department's bid prices for relaying water mains in 1973–1982, as
+  compiled by Walski ([Walski 1985](../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md) Table 5-1) [verified]. Walski
+  calls it a city "as highly developed as Philadelphia, which should include most older
+  cities" [verified]. That its relay costs stand for older, built-out US cities and not for
+  the US as a whole is [inference]. Costs are in USD with their own price-year; by the
+  ontology decision, nothing here converts them.
+properties:
+  level: municipal
+  country: US
+  currency: USD
+links:
+  - target: pennsylvania.yml
+    relationship: within
+    claim_tag: inference
+  - target: ../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
