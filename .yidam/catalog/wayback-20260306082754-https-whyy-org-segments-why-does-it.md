@@ -1,7 +1,7 @@
 ---
 name: "WHYY — Why does it take so long to upgrade Philly's water infrastructure? (Blumgart, July 2018)"
 description: A WHYY news explainer after Philadelphia's July 3, 2018 48-inch main break, giving network mileage, break rates and replacement pace from the water commissioners, and unattributed per-mile replacement costs and a full-replacement total.
-type: article
+type: document
 obtained: true
 retrieved: 2026-10-19
 ttl_days: 3650
