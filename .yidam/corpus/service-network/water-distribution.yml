@@ -22,7 +22,11 @@ description: |
   was "looking to increase our water main replacements from 20 miles a year to approximately
   40 miles a year"
   ([Rate Board hearing, April 2018](../../catalog/wayback-20250223220439-https-www-phila-gov-media.md)
-  p. 8) [verified]. The 42 miles a year is a target, and whether it was met is [open].
+  p. 8) [verified]. By January 2022 the date for 42 miles had moved. PWD's spokesperson put the
+  FY2020 goal at 34 miles, rising 2 miles a year to 42 by FY2026, with a "significant decrease"
+  in miles replaced in FY2021 from COVID-19
+  ([Billy Penn 2022](../../catalog/wayback-20260125214303-https-billypenn-com-2022-01-30.md))
+  [verified]. The 42 miles a year is a target, and whether it was met is [open].
   For contrast, in 1973–82 the city let about 32 contracts a year to relay 8-inch
   main, averaging 580 ft each
   ([Walski 1985](../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md)
@@ -34,7 +38,11 @@ description: |
   [as reported](../lifecycle-cost/philadelphia-water-main-replacement-cost-per-mile-2018.yml))
   [verified]. PWD's sworn February 2018 finance testimony gives no per-mile cost
   ([PWD Statement No. 2](../../catalog/wayback-20250221231917-https-www-phila-gov-media.md))
-  [verified]. A sworn or current per-mile cost for Philadelphia is [open].
+  [verified]. PWD "budgeted $78 million in the 2020 fiscal year to speed up its replacement
+  program", against that year's 34-mile goal (Billy Penn 2022) [verified]. If the whole $78
+  million bought the 34 miles, that would be about $2.3 million a mile. But neither what the
+  budget covers nor the miles actually replaced are stated, so it is not a cost per mile
+  [inference]. A sworn or current per-mile cost for Philadelphia is [open].
 
   Fort Worth gives one current figure. In September 2023 its Water Utility estimated
   replacing its 805 miles of cast iron at about $2.0 million a mile on average, from $350 a
@@ -60,6 +68,8 @@ links:
   - target: ../../catalog/wayback-20250221231917-https-www-phila-gov-media.md
     relationship: cites
   - target: ../../catalog/wayback-20250223220439-https-www-phila-gov-media.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260125214303-https-billypenn-com-2022-01-30.md
     relationship: cites
   - target: ../../catalog/wayback-20260306082754-https-whyy-org-segments-why-does-it.md
     relationship: cites

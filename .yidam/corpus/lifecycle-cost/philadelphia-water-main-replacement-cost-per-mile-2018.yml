@@ -23,8 +23,12 @@ description: |
   are journalism, not a sworn figure. PWD's February 2018 finance testimony gives the capital
   program, $1.1 billion for FY19–FY21, but no cost per mile
   ([PWD Statement No. 2](../../catalog/wayback-20250221231917-https-www-phila-gov-media.md))
-  [verified]. A sworn or engineering per-mile cost for Philadelphia is [open], and so is any
-  figure after 2018.
+  [verified]. In January 2022 PWD's spokesperson gave a $78 million FY2020 replacement budget
+  against a 34-mile goal, but not what it covers or how many miles it bought
+  ([Billy Penn 2022](../../catalog/wayback-20260125214303-https-billypenn-com-2022-01-30.md))
+  [verified]. Dividing the two gives about $2.3 million a mile, but that is a budget over a
+  target, not a cost per mile [inference]. A sworn or engineering per-mile cost for
+  Philadelphia is [open], and so is any figure after 2018.
 
   The distribution rate is close to Fort Worth's September 2023 estimate of about $1.85 million
   a mile for 6–8 in. cast iron
@@ -47,6 +51,8 @@ links:
   - target: ../../catalog/wayback-20260306082754-https-whyy-org-segments-why-does-it.md
     relationship: cites
   - target: ../../catalog/wayback-20250221231917-https-www-phila-gov-media.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260125214303-https-billypenn-com-2022-01-30.md
     relationship: cites
   - target: ../lifecycle-cost.ont.yml
     relationship: instance-of

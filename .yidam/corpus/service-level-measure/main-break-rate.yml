@@ -25,7 +25,12 @@ description: |
     Over the 3,100 miles PWD swore to in 2020, 700 breaks is about 23 per 100 miles. The
     267 is 26.7 per 100 miles [inference]. One is a single year and the other a five-year
     average over 3,200 miles, so they need not agree [inference]. Which year or base explains
-    the gap is [open].
+    the gap is [open]. In January 2022 PWD's spokesperson gave an average of 776 breaks a year
+    over the last 15 years, 179 in January and 34 in September since 1965
+    ([Billy Penn 2022](../../catalog/wayback-20260125214303-https-billypenn-com-2022-01-30.md))
+    [verified]. Over 3,100 miles, 776 is about 25 per 100 miles a year [inference]. The spokesperson said
+    that in 2020 the city's breaks per mile "fell below the national average", in the article's
+    paraphrase [verified]. Which national average was meant is not given, and is [open].
 
   So a stated rate must carry its unit, its scope (which mains, whether leaks count) and its
   aggregation (pooled or median). Two figures that differ on any of these are not
@@ -54,6 +59,8 @@ links:
   - target: ../../catalog/wayback-20260306082754-https-whyy-org-segments-why-does-it.md
     relationship: cites
   - target: ../../catalog/wayback-20250223220439-https-www-phila-gov-media.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260125214303-https-billypenn-com-2022-01-30.md
     relationship: cites
   - target: ../service-level-measure.ont.yml
     relationship: instance-of
