@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 5a06a93b3ab4e42df30ad09372f3f66a29bcbe4a243a4705c00f11c42fa5dc96
+input_state: d7936e8db4feb3939759fa8bdce1bb6a23f5b573c15f858dbc478b6400a79e64
 input:
-  commit: eb6958dc5f45e1dadadce610ea946a17b8aa5b81
+  commit: 3d114a6c36a720ed4462ba8e844325174f62582f
   manifest_sha256: 18025fb99b047d07dbe5018449805e3176ca145003986d473c9a33f099d640a0
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -82,19 +82,19 @@ input:
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml
     sha256: 8ce92ec0bc491906a011b86cedc98afc1aaaa0dbf93c62ee6f8abd75f7b8e413
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-a.yml
-    sha256: dd8b9168b030d281688201adc4b3ca50efc1fa8375cc8d2c420c311b95c706b1
+    sha256: 0cc18716223611e4393342966c83cb8c77b114f84d6f07527331b62bd39a3c20
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-n-t0.yml
     sha256: ef599247b600c2ff1b670f378d8aaae21ee6edfeea561dbf4ebad14a0280a5a2
   - path: .yidam/corpus/service-level-measure/pavement-condition-index.yml
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: fefe15b277360eb8fe2c858e9ba4b623a57177eccd4c8ac8f489702fdaa6a0c4
+  resolved_graph_sha256: 47bc4480ad188f0270281d4ebc9c92b39a12174d495e30789078cb9c493153da
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 8416df7564c3b3b1ef8e09a98fbc680a4a5ac2788c7c49504637cbc3989cf263
+  sha256: aa994721b0e2488a704fe4baad73ad1ab3b043d3ace004737a09800bd535935a
 - path: .yidam/computed/engine-pack.json
-  sha256: 9ff0aad26fb71874e76e72bdfa43617fd0b94d7ef97ae06a6f132ddfb9b282e0
+  sha256: a69043453b4b10127b38e2d5c15f3a43f307b3e3303c3437c942d8c46135f5d3
