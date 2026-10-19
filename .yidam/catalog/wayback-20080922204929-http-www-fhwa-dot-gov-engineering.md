@@ -34,7 +34,10 @@ Text extracted from the PDF itself (not OCR). Read: Chapter 3 §3.5 on the histo
 AASHTO guides (1972, 1986 and 1993 Guides, the 1998 supplement and the NCHRP 1-37A
 limitations); Table 3-5, the baseline inputs for the 1986 flexible sensitivity study; and
 Appendix C §§C.1–C.2 through Table C-2, covering the 1993 flexible design equation, the
-definition of SN, and the guidance on reliability and S₀.
+definition of SN, and the guidance on reliability and S₀. A second reading took in Chapter 6
+§6.2, the baseline designs: the scenario assumptions, Table 6-1 (unit costs), Table 6-2 and
+its notes (flexible inputs), the paragraph on initial service life, and the §6.2.3 summary;
+and the passage in §4 on Finnish layer-life practice.
 
 ## What it establishes
 
@@ -61,6 +64,24 @@ definition of SN, and the guidance on reliability and S₀.
   that "sustained slightly over 1 million axle load applications". Design for today's
   50–200 million ESALs extrapolates far beyond the data. Performance is measured as loss of
   the Present Serviceability Index, in which roughness is the dominant factor.
+- **Initial service life.** The flexible baseline design uses a 15-year initial service
+  life, which "is typical for flexible pavements and equal to the values used in the design
+  examples in the 1993 AASHTO Guide". The manual adds that "current trends are toward longer
+  life or 'perpetual' pavement designs": a 30-year life under the 1993 Guide needs 6.0 in of
+  AC over 13.7 in of base, against 5.3 over 12.7 for 15 years. The rigid baseline uses 25
+  years.
+- **Unit costs (Table 6-1, cited to MDSHA 2002).** "Typical in-place initial construction
+  unit costs for paving materials in Maryland", for use in the example problems:
+  hot mix asphalt $30–50/ton, typical $36/ton, or $14,250 per lane-mile-inch; PCC without
+  steel $110–180/cy, typical $144/cy, or $28,200 per lane-mile-inch; graded aggregate base
+  $24–60/cy, typical $42/cy, or $8,200 per lane-mile-inch.
+- **Baseline initial construction cost (§6.2.3).** The flexible baseline, 5.3 in of AC over
+  12.7 in of base for a hypothetical four-lane arterial near College Park, Maryland, on a
+  silty clay subgrade, costs $180,000 per lane-mile from Table 6-1 ($185,000 at rounded
+  thicknesses). The rigid baseline, 10.4 in of PCC over 6 in of base, costs $342,000
+  ($345,000).
+- **Finnish layer lives (§4).** Finnish practice presumes subgrade treatment lasts 60–100
+  years, base and subbase 30–50, and surface 15–20.
 - **Adoption.** About 80% of states used a 1972, 1986 or 1993 AASHTO Guide (FHWA review,
   1995–97). 65% of 35 states surveyed in 1999 used the 1993 Guide.
 
@@ -68,17 +89,23 @@ definition of SN, and the guidance on reliability and S₀.
 
 What the AASHTO 1993 Guide itself says, beyond what is quoted here. This is FHWA's
 restatement. It also does not establish current practice: the manual predates AASHTO's
-mechanistic-empirical guide (MEPDG). Nor does it give pavement costs or a calibration of
-the equation to any particular state.
+mechanistic-empirical guide (MEPDG). Nor does it give a calibration of the equation to any particular state. Its costs are
+material costs for a worked example, from one state's 2002 unit prices. They do not
+establish what any agency paid for a pavement, and they include no excavation, subgrade
+preparation, drainage, traffic control or engineering.
 
 ## What else it holds, unread
 
-Chapters 1–2 and 4–8 (site investigation, materials testing, resilient modulus,
+Chapters 1–2, 4–5 and 7–8 and most of 6 (site investigation, materials testing, resilient modulus,
 drainage, ground improvement, sensitivity studies); the rigid pavement equations, except as
 glimpsed; the rest of Appendix C, including Table C-3 values of Z_R and the ΔPSI and M_R
 guidance; and the other appendices.
 
 ## Defects
+
+§6.2.3 states the baseline costs as "per line-mile" and then, for the rounded thicknesses,
+"per lane-mile". Table 6-1's units and the arithmetic (5.3 × $14,250 + 12.7 × $8,200 =
+$179,665) show lane-mile is meant.
 
 Equations are typeset across several lines in the extracted text. Each term above was
 reassembled and checked against both Eq. 3.8 and Eq. C.2, which agree.
