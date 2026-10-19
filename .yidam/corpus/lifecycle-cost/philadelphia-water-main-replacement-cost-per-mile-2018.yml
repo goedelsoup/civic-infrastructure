@@ -1,0 +1,52 @@
+class: lifecycle-cost
+label: Philadelphia Water Main Replacement Cost per Mile, as Reported (July 2018)
+description: |
+  The cost per mile to replace Philadelphia's water mains, as WHYY reported it in July 2018
+  after the 48-inch main break at Sansom and Juniper Streets
+  ([WHYY 2018](../../catalog/wayback-20260306082754-https-whyy-org-segments-why-does-it.md)) [verified]:
+
+  | Main | Diameter | $/mile | Miles |
+  |---|---|---|---|
+  | distribution | 6–12 in | 1,750,000 | 2,800 |
+  | transmission | 16–93 in | 4,250,000 | 400 |
+  | the 48-inch main that broke | 48 in | 6,000,000 | — |
+
+  In the same voice, the article says replacing the whole system "would require $7 billion"
+  [verified]. 2,800 miles at $1.75 million and 400 at $4.25 million come to $6.6 billion, so
+  the $7 billion is about the two rates times the two lengths, rounded up [inference].
+  At $1.75 million a mile, a distribution main costs about $331 a foot [inference].
+
+  These figures are in the article's own prose, not in a quotation. It does not say who gave
+  them, what they include, or what price-year they are in [verified]. That they came from the
+  Water Department is likely, since the commissioners are the article's only sources on the
+  system, but it is [inference]. Taking July 2018 as the price-year is [inference] too. They
+  are journalism, not a sworn figure. PWD's February 2018 finance testimony gives the capital
+  program, $1.1 billion for FY19–FY21, but no cost per mile
+  ([PWD Statement No. 2](../../catalog/wayback-20250221231917-https-www-phila-gov-media.md))
+  [verified]. A sworn or engineering per-mile cost for Philadelphia is [open], and so is any
+  figure after 2018.
+
+  The distribution rate is close to Fort Worth's September 2023 estimate of about $1.85 million
+  a mile for 6–8 in. cast iron
+  ([Fort Worth 2023](fort-worth-cast-iron-water-main-replacement-estimate-2023.yml)). The two
+  differ in city, price-year and kind of figure, and are not converted here [inference].
+properties:
+  cost_component: renewal
+  amount_low: 1750000
+  amount_high: 6000000
+  currency: USD
+  per_unit: one mile of water main replaced, from $1.75 million for 6–12 in. distribution mains to $4.25 million for 16–93 in. transmission mains and $6 million for 48 in.
+  price_year: "2018-07"
+  cost_basis: "Per-mile replacement costs printed without attribution in a WHYY news explainer of July 13, 2018. No price-year, scope or source is stated. The date is the article's, and reading it as the price-year is inference. Not a sworn filing, bid or engineering estimate."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/philadelphia.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20260306082754-https-whyy-org-segments-why-does-it
+  - target: ../../catalog/wayback-20260306082754-https-whyy-org-segments-why-does-it.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250221231917-https-www-phila-gov-media.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

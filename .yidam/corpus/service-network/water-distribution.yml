@@ -23,8 +23,14 @@ description: |
   main, averaging 580 ft each
   ([Walski 1985](../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md)
   Part V) [verified]. That is about 3.5 miles a year, though it counts only 8-inch relays
-  [inference]. What a mile of Philadelphia's replacement costs now is not in either source,
-  and is [open].
+  [inference]. Neither source gives a cost per mile. In July 2018 WHYY reported $1.75 million a
+  mile for 6–12 in. distribution mains and $4.25 million for transmission mains, without saying
+  who supplied the figures or their price-year
+  ([WHYY 2018](../../catalog/wayback-20260306082754-https-whyy-org-segments-why-does-it.md);
+  [as reported](../lifecycle-cost/philadelphia-water-main-replacement-cost-per-mile-2018.yml))
+  [verified]. PWD's sworn February 2018 finance testimony gives no per-mile cost
+  ([PWD Statement No. 2](../../catalog/wayback-20250221231917-https-www-phila-gov-media.md))
+  [verified]. A sworn or current per-mile cost for Philadelphia is [open].
 
   Fort Worth gives one current figure. In September 2023 its Water Utility estimated
   replacing its 805 miles of cast iron at about $2.0 million a mile on average, from $350 a
@@ -46,6 +52,10 @@ links:
   - target: ../../catalog/wayback-20251016201720-https-files-dep-state-pa-us-water.md
     relationship: cites
   - target: ../../catalog/wayback-20250219213523-https-www-phila-gov-media.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250221231917-https-www-phila-gov-media.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260306082754-https-whyy-org-segments-why-does-it.md
     relationship: cites
   - target: ../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md
     relationship: cites
