@@ -21,14 +21,14 @@ Sorted by: kind, then alphabetically.
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
 | [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 7 | 5v / 5i / 1o | 0v / 4i / 0o | 41 |
-| [ductile-iron-water-main.yml](asset/ductile-iron-water-main.yml) | asset | Ductile-Iron Water Main | 7 | 5v / 5i / 1o | 0v / 4i / 0o | 40 |
+| [ductile-iron-water-main.yml](asset/ductile-iron-water-main.yml) | asset | Ductile-Iron Water Main | 10 | 7v / 5i / 1o | 2v / 4i / 0o | 56 |
 | [flexible-asphalt-pavement.yml](asset/flexible-asphalt-pavement.yml) | asset | Flexible Asphalt Pavement | 7 | 3v / 5i / 1o | 1v / 3i / 0o | 33 |
 | [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 15 | 11v / 6i / 3o | 9v / 1i / 0o | 97 |
 | [pole-mounted-distribution-transformer.yml](asset/pole-mounted-distribution-transformer.yml) | asset | Pole-Mounted Distribution Transformer | 7 | 3v / 7i / 2o | 0v / 4i / 0o | 42 |
 | [pvc-water-main.yml](asset/pvc-water-main.yml) | asset | PVC Water Main | 13 | 9v / 4i / 3o | 5v / 3i / 0o | 67 |
 | [flexible-pavement-serviceability-loss.yml](failure-mode/flexible-pavement-serviceability-loss.yml) | failure-mode | Flexible Pavement Serviceability Loss | 5 | 3v / 8i / 1o | 0v / 2i / 0o | 54 |
 | [transformer-insulation-thermal-aging.yml](failure-mode/transformer-insulation-thermal-aging.yml) | failure-mode | Transformer Insulation Thermal Aging | 4 | 2v / 4i / 1o | 0v / 2i / 0o | 36 |
-| [water-main-break.yml](failure-mode/water-main-break.yml) | failure-mode | Water Main Break | 2 | 1v / 5i / 2o | 0v / 1i / 0o | 37 |
+| [water-main-break.yml](failure-mode/water-main-break.yml) | failure-mode | Water Main Break | 3 | 3v / 7i / 2o | 0v / 1i / 0o | 53 |
 | [eia-861-us-average-interruption-duration.yml](finding/eia-861-us-average-interruption-duration.yml) | finding | US Average Customer Interruption Duration from EIA Form 861 | 5 | 9v / 2i / 2o | 2v / 0i / 0o | 46 |
 | [folkman-2018-us-canada-main-break-rates.yml](finding/folkman-2018-us-canada-main-break-rates.yml) | finding | US and Canada Water Main Break Rates, 2018 Survey (Folkman, Utah State University) | 6 | 13v / 1i / 0o | 3v / 1i / 0o | 62 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 1v / 1i / 0o | — | 20 |
@@ -36,6 +36,8 @@ Sorted by: kind, then alphabetically.
 | [kentucky.yml](jurisdiction/kentucky.yml) | jurisdiction | Kentucky | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
 | [lubbock.yml](jurisdiction/lubbock.yml) | jurisdiction | Lubbock, Texas | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 22 |
 | [maryland.yml](jurisdiction/maryland.yml) | jurisdiction | Maryland | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
+| [pennsylvania.yml](jurisdiction/pennsylvania.yml) | jurisdiction | Pennsylvania | 3 | 1v / 0i / 0o | 0v / 1i / 0o | 20 |
+| [philadelphia.yml](jurisdiction/philadelphia.yml) | jurisdiction | Philadelphia, Pennsylvania | 3 | 2v / 1i / 0o | 0v / 1i / 0o | 22 |
 | [texas.yml](jurisdiction/texas.yml) | jurisdiction | Texas | 3 | 1v / 0i / 0o | 0v / 1i / 0o | 20 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 1v / 1i / 0o | — | 22 |
 | [iowa-multilane-roundabout-expected-cost-2024.yml](lifecycle-cost/iowa-multilane-roundabout-expected-cost-2024.yml) | lifecycle-cost | Multilane Roundabout, Iowa DOT Range of Expected Cost (2024 dollars) | 3 | 3v / 1i / 0o | 1v / 0i / 0o | 30 |
@@ -53,6 +55,8 @@ Sorted by: kind, then alphabetically.
 | [maryland-single-lane-roundabout-construction-1999.yml](lifecycle-cost/maryland-single-lane-roundabout-construction-1999.yml) | lifecycle-cost | Single-Lane Roundabout Construction, Maryland SHA Real Cost (1999) | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 33 |
 | [maryland-single-lane-roundabout-construction-2000.yml](lifecycle-cost/maryland-single-lane-roundabout-construction-2000.yml) | lifecycle-cost | Single-Lane Roundabout Construction, Maryland SHA Real Cost (2000) | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 33 |
 | [maryland-single-lane-roundabout-construction-2001.yml](lifecycle-cost/maryland-single-lane-roundabout-construction-2001.yml) | lifecycle-cost | Single-Lane Roundabout Construction, Maryland SHA Real Cost (2001) | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 32 |
+| [philadelphia-12-inch-water-main-relay-1982.yml](lifecycle-cost/philadelphia-12-inch-water-main-relay-1982.yml) | lifecycle-cost | 12-Inch Water Main Relay, Philadelphia Mean Cost per Foot (1982 dollars) | 3 | 5v / 2i / 0o | 1v / 0i / 0o | 39 |
+| [philadelphia-8-inch-water-main-relay-1982.yml](lifecycle-cost/philadelphia-8-inch-water-main-relay-1982.yml) | lifecycle-cost | 8-Inch Water Main Relay, Philadelphia Mean Cost per Foot (1982 dollars) | 3 | 7v / 2i / 0o | 1v / 0i / 0o | 40 |
 | [us-drinking-water-transmission-distribution-need-2015.yml](lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml) | lifecycle-cost | US Drinking-Water Transmission and Distribution Capital Need, 20-Year (2015 dollars) | 5 | 8v / 1i / 1o | 1v / 0i / 0o | 52 |
 | [us-drinking-water-transmission-distribution-need-2021.yml](lifecycle-cost/us-drinking-water-transmission-distribution-need-2021.yml) | lifecycle-cost | US Drinking-Water Distribution and Transmission Capital Need, 20-Year (2021 dollars) | 3 | 5v / 0i / 0o | 1v / 0i / 0o | 38 |
 | [distribution-transformer-peak-load.yml](load-condition/distribution-transformer-peak-load.yml) | load-condition | Peak Load on a Distribution Transformer | 2 | 0v / 3i / 1o | 0v / 1i / 0o | 20 |
@@ -60,7 +64,7 @@ Sorted by: kind, then alphabetically.
 | [traffic-loading-esal.yml](load-condition/traffic-loading-esal.yml) | load-condition | Cumulative Traffic Loading in Equivalent Single-Axle Loads | 2 | 0v / 2i / 1o | 0v / 1i / 0o | 21 |
 | [aashto-1993-flexible-structural-number.yml](model/aashto-1993-flexible-structural-number.yml) | model | AASHTO 1993 Flexible Pavement Design Equation | 5 | 6v / 3i / 1o | 0v / 2i / 0o | 62 |
 | [ieee-c57-91-insulation-aging-acceleration.yml](model/ieee-c57-91-insulation-aging-acceleration.yml) | model | IEEE C57.91 Insulation Aging Acceleration Model | 4 | 1v / 1i / 0o | 0v / 2i / 0o | 35 |
-| [shamir-howard-exponential-break-model.yml](model/shamir-howard-exponential-break-model.yml) | model | Shamir–Howard Exponential Break-Rate Model | 5 | 2v / 2i / 1o | 0v / 3i / 0o | 40 |
+| [shamir-howard-exponential-break-model.yml](model/shamir-howard-exponential-break-model.yml) | model | Shamir–Howard Exponential Break-Rate Model | 6 | 4v / 3i / 1o | 0v / 3i / 0o | 50 |
 | [aashto-1993-flexible-structural-number-a1.yml](parameter/aashto-1993-flexible-structural-number-a1.yml) | parameter | AASHTO 1993 layer coefficient a1, asphalt concrete surface (AASHO Road Test) | 3 | 2v / 0i / 1o | — | 29 |
 | [aashto-1993-flexible-structural-number-a2.yml](parameter/aashto-1993-flexible-structural-number-a2.yml) | parameter | AASHTO 1993 layer coefficient a2, granular base (AASHO Road Test) | 3 | 3v / 1i / 1o | — | 32 |
 | [aashto-1993-flexible-structural-number-a3.yml](parameter/aashto-1993-flexible-structural-number-a3.yml) | parameter | AASHTO 1993 layer coefficient a3, granular subbase (AASHO Road Test) | 3 | 2v / 0i / 1o | — | 29 |
