@@ -20,7 +20,7 @@ Sorted by: kind, then alphabetically.
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
-| [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 7 | 5v / 5i / 1o | 0v / 4i / 0o | 41 |
+| [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 10 | 7v / 7i / 1o | 0v / 5i / 0o | 65 |
 | [ductile-iron-water-main.yml](asset/ductile-iron-water-main.yml) | asset | Ductile-Iron Water Main | 10 | 7v / 5i / 1o | 2v / 4i / 0o | 56 |
 | [flexible-asphalt-pavement.yml](asset/flexible-asphalt-pavement.yml) | asset | Flexible Asphalt Pavement | 8 | 4v / 6i / 1o | 1v / 3i / 0o | 35 |
 | [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 15 | 11v / 6i / 3o | 9v / 1i / 0o | 97 |
@@ -59,6 +59,7 @@ Sorted by: kind, then alphabetically.
 | [philadelphia-8-inch-water-main-relay-1982.yml](lifecycle-cost/philadelphia-8-inch-water-main-relay-1982.yml) | lifecycle-cost | 8-Inch Water Main Relay, Philadelphia Mean Cost per Foot (1982 dollars) | 3 | 7v / 2i / 0o | 1v / 0i / 0o | 40 |
 | [us-drinking-water-transmission-distribution-need-2015.yml](lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml) | lifecycle-cost | US Drinking-Water Transmission and Distribution Capital Need, 20-Year (2015 dollars) | 5 | 8v / 1i / 1o | 1v / 0i / 0o | 52 |
 | [us-drinking-water-transmission-distribution-need-2021.yml](lifecycle-cost/us-drinking-water-transmission-distribution-need-2021.yml) | lifecycle-cost | US Drinking-Water Distribution and Transmission Capital Need, 20-Year (2021 dollars) | 3 | 5v / 0i / 0o | 1v / 0i / 0o | 38 |
+| [us-water-main-cleaning-and-lining-project-cost-1984.yml](lifecycle-cost/us-water-main-cleaning-and-lining-project-cost-1984.yml) | lifecycle-cost | Water Main Cleaning and Cement-Mortar Lining, US Project Cost (1984 dollars) | 4 | 6v / 4i / 1o | 0v / 1i / 0o | 52 |
 | [distribution-transformer-peak-load.yml](load-condition/distribution-transformer-peak-load.yml) | load-condition | Peak Load on a Distribution Transformer | 2 | 0v / 3i / 1o | 0v / 1i / 0o | 20 |
 | [fire-flow-demand.yml](load-condition/fire-flow-demand.yml) | load-condition | Fire-Flow Demand on a Distribution Main | 5 | 5v / 2i / 0o | 1v / 1i / 0o | 39 |
 | [traffic-loading-esal.yml](load-condition/traffic-loading-esal.yml) | load-condition | Cumulative Traffic Loading in Equivalent Single-Axle Loads | 2 | 0v / 2i / 1o | 0v / 1i / 0o | 21 |
