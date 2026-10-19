@@ -8,6 +8,20 @@ description: |
   driver of large measured effect. In [Folkman 2018](../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md), cast-iron break rates rise about twelvefold, and
   ductile-iron rates about thirteenfold, from the least to the most corrosive of seven soil
   categories [verified]. Which driver dominates for other materials is [open].
+
+  A break's repair cost depends on the main's diameter and on the kind of break.
+  Philadelphia's 416 breaks of 1975–1981 cost, in 1983 dollars, $895 for a circumferential
+  break in 8-inch main, $1,202 for a split bell and $1,053 for a longitudinal split. In 16–48
+  inch mains they cost $2,237, $3,904 and $5,620. A circumferential break takes a clamp,
+  while split-bell and longitudinal breaks need pipe cut out and replaced. Repairs took
+  7.7–10.6 hours on 8-inch main and 21.9–47.1 hours on 16–48 inch main, with a spread of
+  about ±60%
+  ([Walski 1985](../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md) Tables 4-2, 4-5) [verified]. Other cities' figures in the same
+  report run from $839 (Binghamton, synthetic, 8 inch) to $7,323 (New York, direct bureau
+  cost) [verified]. Philadelphia's average 580-ft relay contract, at about $96/ft in 1982
+  dollars, cost about $56,000, roughly 10 to 60 times one break repair there, a year apart in
+  price basis [inference]. That gap is what a
+  repair-or-replace break model weighs [inference].
 properties:
   consequence: Loss of supply or pressure to customers on the isolated segment, flooding and road damage at the break, and repair cost; a boil-water notice where pressure loss risks contamination [inference].
   drivers: Pipe age and wall loss from external corrosion in aggressive soils; cold-weather ground frost and thermal contraction; pressure transients; traffic loading over shallow mains [inference]. Their relative weight is [open].
@@ -33,5 +47,7 @@ links:
   - target: ../service-level-measure/main-break-rate.yml
     relationship: degrades
     claim_tag: inference
+  - target: ../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md
+    relationship: cites
   - target: ../failure-mode.ont.yml
     relationship: instance-of
