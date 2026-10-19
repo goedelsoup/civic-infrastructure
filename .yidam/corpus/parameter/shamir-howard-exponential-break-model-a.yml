@@ -74,6 +74,16 @@ description: |
   authors call 0.133 "extremely high" and give no cause, so why is [open]. Every one of these is
   the age term of a multicovariate fit in two Ontario networks. A single-variate A per material,
   diameter or soil, of the kind the restated range describes, is still [open].
+  The same authors' only network outside Ontario is Connellsville, Pennsylvania: pit cast iron
+  and galvanized steel laid about the 1880s, with breaks recorded over 2005–08. It was fitted
+  without an ageing term, "because ageing is not likely to play a significant role when the
+  analysis period is as short as 3½ years"
+  ([Rajani, Kleiner and Sink 2011](../../catalog/wayback-20260409053131-https-nrc-publications-canada-ca-eng.md)
+  p. 4) [verified]. So it gives no A, and a fit outside Ontario is still [open]. The paper also
+  fits Scarborough's 1960–83 ductile iron (SC-4) and reports a "significantly higher ageing rate"
+  there, without printing it (p. 6) [verified]. That agrees with SC-3's high values above. Its
+  model is a non-homogeneous Poisson rate with an "ageing coefficient" ψ, not the Shamir–Howard
+  form, so ψ would not be A even if it were printed [inference].
 properties:
   symbol: "A"
   unit: "per year"
@@ -97,6 +107,8 @@ links:
   - target: ../../catalog/wayback-20260409055659-https-nrc-publications-canada-ca-eng.md
     relationship: cites
   - target: ../../catalog/wayback-20200222012748-https-nrc-publications-canada-ca-eng.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260409053131-https-nrc-publications-canada-ca-eng.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
