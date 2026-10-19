@@ -10,9 +10,22 @@ description: |
   other materials [verified]. A value per material, diameter or soil is [open].
   The source gives no unit for a. With t in years the exponent is dimensionless only if a is
   per year [inference].
+  Two later restatements print the unit. Both give A as the "coefficient of breakage rate
+  growth (year-1)"
+  ([Kleiner and Rajani 2001](../../catalog/wayback-20251206091725-https-nrc-publications-canada-ca-eng.md) Eq. 1, Table 1;
+  [Kleiner and Rajani 2002](../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md) Eq. 1) [verified].
+  The 1979 paper is not held, so that per year is Shamir and Howard's own unit, and not the
+  reviewers' convention, is [inference].
+  One fit is held. For Ottawa-Carleton's cast and ductile iron mains up to 12 in., 1973–98,
+  the time-only fit gives an "ageing rate for old pipe" of 0.027. Adding covariates gives
+  0.031–0.033 ([Kleiner and Rajani 2002](../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md) Table 2) [verified].
+  Its text gives 0.029 and 0.034 for the same cases, which the table does not print [verified].
+  That fit is below the 0.05–0.15 range. It mixes two materials and runs in calendar time over
+  a network that was being replaced, so it is not a pipe-age coefficient for one cohort
+  [inference].
 properties:
   symbol: "A"
-  unit: "unstated"
+  unit: "per year"
   distribution: observed-range
   lower: 0.05
   upper: 0.15
@@ -23,6 +36,10 @@ links:
   - target: ../model/shamir-howard-exponential-break-model.yml
     relationship: parameter-of
   - target: ../../catalog/wayback-20240415051830-https-pp-bme-hu-ci-article-download.md
+    relationship: cites
+  - target: ../../catalog/wayback-20251206091725-https-nrc-publications-canada-ca-eng.md
+    relationship: cites
+  - target: ../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
