@@ -23,7 +23,7 @@ Sorted by: kind, then alphabetically.
 | [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 4 | 1v / 4i / 2o | 0v / 3i / 0o | 29 |
 | [ductile-iron-water-main.yml](asset/ductile-iron-water-main.yml) | asset | Ductile-Iron Water Main | 4 | 1v / 4i / 2o | 0v / 3i / 0o | 28 |
 | [flexible-asphalt-pavement.yml](asset/flexible-asphalt-pavement.yml) | asset | Flexible Asphalt Pavement | 7 | 3v / 5i / 1o | 1v / 3i / 0o | 33 |
-| [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 5 | 7v / 5i / 3o | 1v / 1i / 0o | 45 |
+| [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 12 | 9v / 5i / 3o | 7v / 1i / 0o | 79 |
 | [pole-mounted-distribution-transformer.yml](asset/pole-mounted-distribution-transformer.yml) | asset | Pole-Mounted Distribution Transformer | 7 | 3v / 7i / 2o | 0v / 4i / 0o | 42 |
 | [flexible-pavement-serviceability-loss.yml](failure-mode/flexible-pavement-serviceability-loss.yml) | failure-mode | Flexible Pavement Serviceability Loss | 4 | 1v / 5i / 1o | 0v / 2i / 0o | 36 |
 | [transformer-insulation-thermal-aging.yml](failure-mode/transformer-insulation-thermal-aging.yml) | failure-mode | Transformer Insulation Thermal Aging | 4 | 2v / 4i / 1o | 0v / 2i / 0o | 36 |
@@ -36,6 +36,12 @@ Sorted by: kind, then alphabetically.
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 1v / 1i / 0o | — | 22 |
 | [kentucky-london-roundabout-construction-contract-2014.yml](lifecycle-cost/kentucky-london-roundabout-construction-contract-2014.yml) | lifecycle-cost | Roundabout Construction Contract, KY 363 at KY 1006, London, Kentucky (let 2014) | 3 | 4v / 2i / 0o | 1v / 0i / 0o | 33 |
 | [maryland-flexible-pavement-baseline-initial-construction-2002.yml](lifecycle-cost/maryland-flexible-pavement-baseline-initial-construction-2002.yml) | lifecycle-cost | Flexible Pavement Initial Construction, FHWA Baseline Design at Maryland 2002 Unit Prices | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 35 |
+| [maryland-single-lane-roundabout-construction-1995.yml](lifecycle-cost/maryland-single-lane-roundabout-construction-1995.yml) | lifecycle-cost | Single-Lane Roundabout Construction, Maryland SHA Real Cost (1995) | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 34 |
+| [maryland-single-lane-roundabout-construction-1996.yml](lifecycle-cost/maryland-single-lane-roundabout-construction-1996.yml) | lifecycle-cost | Single-Lane Roundabout Construction, Maryland SHA Real Cost (1996) | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 33 |
+| [maryland-single-lane-roundabout-construction-1998.yml](lifecycle-cost/maryland-single-lane-roundabout-construction-1998.yml) | lifecycle-cost | Single-Lane Roundabout Construction, Maryland SHA Real Cost (1998) | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 32 |
+| [maryland-single-lane-roundabout-construction-1999.yml](lifecycle-cost/maryland-single-lane-roundabout-construction-1999.yml) | lifecycle-cost | Single-Lane Roundabout Construction, Maryland SHA Real Cost (1999) | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 33 |
+| [maryland-single-lane-roundabout-construction-2000.yml](lifecycle-cost/maryland-single-lane-roundabout-construction-2000.yml) | lifecycle-cost | Single-Lane Roundabout Construction, Maryland SHA Real Cost (2000) | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 33 |
+| [maryland-single-lane-roundabout-construction-2001.yml](lifecycle-cost/maryland-single-lane-roundabout-construction-2001.yml) | lifecycle-cost | Single-Lane Roundabout Construction, Maryland SHA Real Cost (2001) | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [us-drinking-water-transmission-distribution-need-2015.yml](lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml) | lifecycle-cost | US Drinking-Water Transmission and Distribution Capital Need, 20-Year (2015 dollars) | 3 | 6v / 0i / 1o | 1v / 0i / 0o | 38 |
 | [distribution-transformer-peak-load.yml](load-condition/distribution-transformer-peak-load.yml) | load-condition | Peak Load on a Distribution Transformer | 2 | 0v / 3i / 1o | 0v / 1i / 0o | 20 |
 | [fire-flow-demand.yml](load-condition/fire-flow-demand.yml) | load-condition | Fire-Flow Demand on a Distribution Main | 5 | 5v / 2i / 0o | 1v / 1i / 0o | 39 |
