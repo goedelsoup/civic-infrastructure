@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: a94d5332647fb17a105d7357f635d81fd6362f357201bc373fdc66a4cfc4d585
+input_state: 3b8be47b11b849cf834fda14f049574ffe69c08009a4cad2f9c52f5ebd3d3726
 input:
-  commit: 1848f9cee45b6838c4b5948963ca96647da58189
+  commit: aacf306fda1a8b03579bbb29de133e8e054489ef
   manifest_sha256: 18025fb99b047d07dbe5018449805e3176ca145003986d473c9a33f099d640a0
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -40,7 +40,7 @@ input:
   - path: .yidam/corpus/model/ieee-c57-91-insulation-aging-acceleration.yml
     sha256: 9914a3abc0433927e21f22c5174775d0b508d01d57ae87e70c0dda7bbda240e6
   - path: .yidam/corpus/model/shamir-howard-exponential-break-model.yml
-    sha256: 227b05508c9ef08b0c525ca8bcb97cac6280de2cf39693709ee044c395edbe9f
+    sha256: 573b03f5695255fc42a33c2c178daa7bebe07b5ef0ccea77e77209a3ff2c76fc
   - path: .yidam/corpus/parameter/ACTIONS.md
     sha256: 0441dde51a3cd9eddae1718a69c9f7b1bc0ed04e87d763493ad0f64b0f8d0e99
   - path: .yidam/corpus/parameter/README.md
@@ -89,12 +89,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: 3e44897a08dce2590ede7e491e467b5a6b8a709f44625ad36998bc81d1c52513
+  resolved_graph_sha256: feae211d481515f20d136cd3dec88f198c9c943a187899dc7868005e6002553f
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: c50fb237b984839164f7b9b52fed883490e329fb6639795dba89690f079f5bc8
+  sha256: a16b09e6c86c6f7ed27c649344f4864b7c9a3cc4b1313c224f8ccddd81e63f28
 - path: .yidam/computed/engine-pack.json
-  sha256: cd93d5f37fae06d5a5ad214c4a648741210a573964c09d5e4f11fd99a991f935
+  sha256: e92f034e1c9fd9aabc42579d66084ba17b76205bb1ca795166c2fdab6fe7f9c6
