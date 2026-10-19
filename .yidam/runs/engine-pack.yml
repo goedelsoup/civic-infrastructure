@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: c888cba7375a2815972cc317726a0e0147556f41e7c0b7d33a892c5d0c8b3f43
+input_state: b3811a248a334727b28be85105f9952314f485e4e261257605582ceaff682352
 input:
-  commit: 3fa22e6669f40e8c3e07c3a4299476768fbcf66d
+  commit: 2e22669647a61c3204d06809647d824ea26af018
   manifest_sha256: 18025fb99b047d07dbe5018449805e3176ca145003986d473c9a33f099d640a0
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -22,7 +22,7 @@ input:
   - .yidam/corpus/service-level-measure/saidi.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 5aba7f01030cfbdbac0f651ce686c02afd15deb2d2f9314e164d4e622eabab75
+    sha256: deab3d32c60ddd1586cfc98cf37029d2873e82ec89c08371803c642f48f317ab
   - path: .yidam/corpus/failure-mode/flexible-pavement-serviceability-loss.yml
     sha256: 93d894638818abd4b900dcc166fd65a6e94f396be6f83c4faa01f3c181226285
   - path: .yidam/corpus/failure-mode/transformer-insulation-thermal-aging.yml
@@ -82,7 +82,7 @@ input:
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml
     sha256: 8ce92ec0bc491906a011b86cedc98afc1aaaa0dbf93c62ee6f8abd75f7b8e413
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-a.yml
-    sha256: cb366e584e76c5c94a2e3be69aa9f22d20d18b74834dd70d5e1ae6766b67caa1
+    sha256: 77f8884a1aaccfe896d801559f75ec76964b5ca694f4a9bc05df5b02e17b72e3
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-n-t0.yml
     sha256: ef599247b600c2ff1b670f378d8aaae21ee6edfeea561dbf4ebad14a0280a5a2
   - path: .yidam/corpus/service-level-measure/pavement-condition-index.yml
@@ -95,6 +95,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: b47a87c9c792488e4e58ed059338e45889e82e65c25cc7368f8c2b0c960086bc
+  sha256: 1059c7cc3defc54ad37af697f4211e68f24454295be317a6afa88379a34d89a4
 - path: .yidam/computed/engine-pack.json
-  sha256: 48b3256959bf537ba4f8e6634e9679f73d2e393a1db24c078c169d7dbecaaac5
+  sha256: 068a4a84ed504d254da9b82c745e95a54ed377ef9d41c746e8ee5b902a2aeab1
