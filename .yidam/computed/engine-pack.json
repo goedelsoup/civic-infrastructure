@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "aacf306fda1a8b03579bbb29de133e8e054489ef",
+  "corpus_commit": "d6d234129878dc05a39bf45c6f48c95eec4b0e0d",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -155,6 +155,18 @@
           "label": "wayback-20260115191652-https-arxiv-org-pdf-1805-00630",
           "parameters": [
             {
+              "name": "l_normal",
+              "symbol": "L_normal",
+              "value": 7500,
+              "unit": "d",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/ieee-c57-91-insulation-aging-acceleration-l-normal.yml",
+                "span": "value: 7500",
+                "tier_span": "constant 30 °C ambient and continuous rated load. [inference]"
+              }
+            },
+            {
               "name": "m",
               "symbol": "m",
               "value": 0.8,
@@ -176,6 +188,18 @@
                 "node": "parameter/ieee-c57-91-insulation-aging-acceleration-n.yml",
                 "span": "value: 0.8",
                 "tier_span": "(ONAN) cooling: n = 0.8. [verified]"
+              }
+            },
+            {
+              "name": "theta_h_ref",
+              "symbol": "θ_H,ref",
+              "value": 110,
+              "unit": "degC",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml",
+                "span": "value: 110",
+                "tier_span": "model](../model/ieee-c57-91-insulation-aging-acceleration.yml), at which F_AA = 1: 110 °C. [verified]"
               }
             }
           ]
