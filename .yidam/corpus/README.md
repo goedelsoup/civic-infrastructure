@@ -20,7 +20,7 @@ Sorted by: kind, then alphabetically.
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
-| [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 10 | 7v / 7i / 1o | 0v / 5i / 0o | 65 |
+| [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 12 | 9v / 7i / 1o | 1v / 5i / 0o | 77 |
 | [ductile-iron-water-main.yml](asset/ductile-iron-water-main.yml) | asset | Ductile-Iron Water Main | 10 | 7v / 5i / 1o | 2v / 4i / 0o | 56 |
 | [flexible-asphalt-pavement.yml](asset/flexible-asphalt-pavement.yml) | asset | Flexible Asphalt Pavement | 8 | 4v / 6i / 1o | 1v / 3i / 0o | 35 |
 | [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 15 | 11v / 6i / 3o | 9v / 1i / 0o | 97 |
@@ -32,6 +32,7 @@ Sorted by: kind, then alphabetically.
 | [eia-861-us-average-interruption-duration.yml](finding/eia-861-us-average-interruption-duration.yml) | finding | US Average Customer Interruption Duration from EIA Form 861 | 5 | 9v / 2i / 2o | 2v / 0i / 0o | 46 |
 | [folkman-2018-us-canada-main-break-rates.yml](finding/folkman-2018-us-canada-main-break-rates.yml) | finding | US and Canada Water Main Break Rates, 2018 Survey (Folkman, Utah State University) | 6 | 13v / 1i / 0o | 3v / 1i / 0o | 62 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 1v / 1i / 0o | — | 20 |
+| [fort-worth.yml](jurisdiction/fort-worth.yml) | jurisdiction | Fort Worth, Texas | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 23 |
 | [iowa.yml](jurisdiction/iowa.yml) | jurisdiction | Iowa | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 21 |
 | [kentucky.yml](jurisdiction/kentucky.yml) | jurisdiction | Kentucky | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
 | [lubbock.yml](jurisdiction/lubbock.yml) | jurisdiction | Lubbock, Texas | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 22 |
@@ -40,6 +41,7 @@ Sorted by: kind, then alphabetically.
 | [philadelphia.yml](jurisdiction/philadelphia.yml) | jurisdiction | Philadelphia, Pennsylvania | 4 | 3v / 1i / 0o | 0v / 1i / 0o | 28 |
 | [texas.yml](jurisdiction/texas.yml) | jurisdiction | Texas | 3 | 1v / 0i / 0o | 0v / 1i / 0o | 20 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 1v / 1i / 0o | — | 22 |
+| [fort-worth-cast-iron-water-main-replacement-estimate-2023.yml](lifecycle-cost/fort-worth-cast-iron-water-main-replacement-estimate-2023.yml) | lifecycle-cost | Cast Iron Water Main Replacement, Fort Worth Estimate per Foot (2023 dollars) | 3 | 4v / 5i / 1o | 1v / 0i / 0o | 56 |
 | [iowa-multilane-roundabout-expected-cost-2024.yml](lifecycle-cost/iowa-multilane-roundabout-expected-cost-2024.yml) | lifecycle-cost | Multilane Roundabout, Iowa DOT Range of Expected Cost (2024 dollars) | 3 | 3v / 1i / 0o | 1v / 0i / 0o | 30 |
 | [iowa-single-lane-roundabout-expected-cost-2024.yml](lifecycle-cost/iowa-single-lane-roundabout-expected-cost-2024.yml) | lifecycle-cost | Single-Lane Roundabout, Iowa DOT Range of Expected Cost (2024 dollars) | 3 | 3v / 0i / 0o | 1v / 0i / 0o | 32 |
 | [kentucky-london-roundabout-construction-contract-2014.yml](lifecycle-cost/kentucky-london-roundabout-construction-contract-2014.yml) | lifecycle-cost | Roundabout Construction Contract, KY 363 at KY 1006, London, Kentucky (let 2014) | 3 | 4v / 2i / 0o | 1v / 0i / 0o | 33 |
@@ -92,7 +94,7 @@ Sorted by: kind, then alphabetically.
 | [saidi.yml](service-level-measure/saidi.yml) | service-level-measure | System Average Interruption Duration Index (SAIDI) | 3 | 1v / 4i / 0o | 0v / 1i / 0o | 23 |
 | [power-distribution.yml](service-network/power-distribution.yml) | service-network | Electric Power Distribution Network | 2 | 0v / 4i / 0o | 0v / 1i / 0o | 17 |
 | [street-right-of-way.yml](service-network/street-right-of-way.yml) | service-network | Street Right-of-Way Network | 3 | 3v / 4i / 0o | 0v / 1i / 0o | 27 |
-| [water-distribution.yml](service-network/water-distribution.yml) | service-network | Drinking-Water Distribution Network | 5 | 4v / 7i / 2o | 1v / 0i / 0o | 44 |
+| [water-distribution.yml](service-network/water-distribution.yml) | service-network | Drinking-Water Distribution Network | 6 | 5v / 9i / 2o | 1v / 0i / 0o | 55 |
 | [aashto-1993-pavement-design-guide.yml](standard/aashto-1993-pavement-design-guide.yml) | standard | AASHTO Guide for Design of Pavement Structures (1993) | 3 | 2v / 2i / 1o | 0v / 1i / 0o | 25 |
 | [doe-10-cfr-431-distribution-transformer-efficiency.yml](standard/doe-10-cfr-431-distribution-transformer-efficiency.yml) | standard | DOE Energy Conservation Standards for Distribution Transformers (10 CFR 431 Subpart K) | 4 | 3v / 1i / 1o | 1v / 0i / 0o | 35 |
 | [ieee-c57-91-transformer-loading-guide.yml](standard/ieee-c57-91-transformer-loading-guide.yml) | standard | IEEE C57.91 Guide for Loading Mineral-Oil-Immersed Transformers | 3 | 2v / 3i / 1o | 0v / 1i / 0o | 29 |
