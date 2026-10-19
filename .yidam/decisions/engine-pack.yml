@@ -161,6 +161,22 @@ decision: |
   - **Omitted:** 4 parameters and no model.
     - unit held [open] by the node: a1, a2 and a3;
     - standing open and unit unstated: N(t0).
+
+  **On city-engine's draft question about Shamir–Howard A** (its
+  `docs/open-questions/civic-infrastructure-shamir-howard-a-tier-span.md`, at `3fa22e6`). Two
+  restatements found since give A per year, and the node's unit became `per year`. The pack then
+  carried A at verified, governed by the first [verified] within reach of its property lines. That
+  tag closes the node's sentence on the Ottawa fit, which lies below the range.
+  - **A property-held value's source is the sentence that states it.** Where the generated rule's
+    nearest tag belongs to another claim, a curated `span` quotes the description's sentence that
+    states the value. Of the 16 exported parameters only A was misgoverned. Every other tier span
+    is its value's own sentence.
+  - **A unit paired with a value by inference caps the tier.** No source prints A's 0.05–0.15
+    with a unit. Kutyłowska prints the range with none, and Kleiner and Rajani print the unit
+    without the range, so the pairing is [inference]. A is carried at inference again. Its
+    governing text is the node's sentence reading the unit from t in years, and its note names
+    each claim with its tag. This is the rule B already follows, extended to a unit the node
+    states but no source states for this value.
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
     changes. A revision that breaks a quoted span fails this repository's run, not the engine's

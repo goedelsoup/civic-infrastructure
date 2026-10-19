@@ -104,12 +104,15 @@ UNSTATED = {
         "the schema has no unit for",
 }
 
-# Parameters whose source prints no unit but whose node reads one, tagged [inference]. (Shamir–
-# Howard A was one until two restatements were found that print it per year.) The node's
-# unit stays `unstated`; the pack carries the node's reading, at tier inference whatever the
-# value's own standing, with that reading as the governing text. `span`, where given, replaces the
-# generated value line: B's value line is beyond reach of its reading, so its source is the
-# description's sentence that prints 15000 and reads the unit, both verbatim.
+# Parameters whose unit, as paired with this value, rests on an [inference] in the node. The pack
+# carries them at tier inference whatever the value's own standing: a value is no firmer than the
+# unit it is read in. Each entry gives
+# - `unit`: the node's reading, where the node's unit is `unstated` (B);
+# - `span`: the description's sentence that states the value, in place of the property lines,
+#   so the source points at the claim the value comes from;
+# - `tier_span`: where given, the sentence that reads the unit, as the governing text; else the
+#   first [inference] within reach;
+# - `note`: what the value and the unit each rest on, with their tags.
 UNIT_READINGS = {
     "parameter/ieee-c57-91-insulation-aging-acceleration-b.yml": {
         "unit": "K",
@@ -117,6 +120,18 @@ UNIT_READINGS = {
         "note": "Neither restatement held (Dong, Nassif and Li 2019; Majzoobi, Mahoor and Khodaei 2017) "
                 "prints a unit for B. K is the node's reading from the division by θ_H + 273 [inference]; "
                 "the value itself is [verified]. The node's unit property is `unstated`.",
+    },
+    # Kleiner and Rajani print A per year, but not this range, which Kutyłowska prints with no
+    # unit. Her quoted range lies 610 bytes from the start of the line holding the tag on her
+    # unit reading, so the whole sentence is the governing text.
+    "parameter/shamir-howard-exponential-break-model-a.yml": {
+        "span": "\"Coefficient 'a' varies in the range of 0.05 - 0.15\"",
+        "tier_span": "The source gives no unit for a. With t in years the exponent is dimensionless only if a is\n"
+                     "  per year [inference]",
+        "note": "The range is Kutyłowska 2015 §3 [verified]. She prints no unit; with t in years a is per "
+                "year [inference]. Kleiner and Rajani 2001 and 2002 print A in year-1 [verified], but not "
+                "this range, and that per year is Shamir and Howard's own unit is [inference]. No source "
+                "prints the range with its unit.",
     },
 }
 
@@ -346,9 +361,10 @@ def parameter(path, node):
     if tier not in ("verified", "inference"):
         reasons.append(f"standing is {tier or 'unstated'}")
     unit = UNITS.get(props.get("unit"))
-    reading = UNIT_READINGS.get(path) if unit is None else None
+    reading = UNIT_READINGS.get(path)
     if reading is not None:
-        unit = reading["unit"]
+        if unit is None:
+            unit = reading.get("unit")
         if tier in ("verified", "inference"):
             tier = "inference"  # a value is no firmer than the unit it is read in
     if unit is None:
@@ -394,7 +410,9 @@ def parameter(path, node):
         return None, "its values are not on lines of their own"
     if reading is not None and "span" in reading:
         span = reading["span"]
-    governing = tag_span(text, tier, span)
+    governing = reading.get("tier_span") if reading is not None else None
+    if governing is None:
+        governing = tag_span(text, tier, span)
     if governing is None:
         return None, f"no [{tier}] within {REACH} bytes of its value"
     note = reading["note"] if reading is not None else None
