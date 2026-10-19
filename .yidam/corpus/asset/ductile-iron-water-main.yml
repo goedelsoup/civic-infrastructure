@@ -8,6 +8,11 @@ description: |
   34.8. Corrosion is its predominant failure mode, and its rate in the most corrosive
   soils is over ten times that in the least. Split by country it breaks at 5.0 in the US and
   12.6 in Canada [verified].
+
+  In the seventh DWINSA's surveyed systems, ductile iron is 25% of existing pipe length and
+  34.16% of the length they expect to replace pipe with. 34% of systems name it the likely
+  material for new pipe ([EPA 2023 DWINSA](../../catalog/wayback-20261012220305-https-www-epa-gov-system-files.md) Exhibits 4.5–4.7) [verified]. These are
+  unweighted responses from 72% of surveyed systems, not national shares [verified].
 properties:
   material: ductile iron, cement-mortar lined
   typical_capacity: Nominal diameter, commonly 150–300 mm (6–12 in) for distribution and larger for transmission [inference].
@@ -15,6 +20,9 @@ properties:
   condition_scale: "[open] No single standard scale; utilities grade by break history and wall-loss inspection."
   sibling_correspondence: "None — no sibling corpus names this asset type [inference]."
 links:
+  - target: ../lifecycle-cost/us-drinking-water-transmission-distribution-need-2021.yml
+    relationship: incurs
+    claim_tag: inference
   - target: ../service-network/water-distribution.yml
     relationship: part-of
     claim_tag: inference
@@ -25,6 +33,8 @@ links:
     relationship: incurs
     claim_tag: inference
   - target: ../../catalog/wayback-20240129171038-https-www-awwa-org-portals-0-awwa.md
+    relationship: cites
+  - target: ../../catalog/wayback-20261012220305-https-www-epa-gov-system-files.md
     relationship: cites
   - target: ../asset.ont.yml
     relationship: instance-of

@@ -13,6 +13,12 @@ description: |
   (4-inch) to $128 (12-inch), in its schedule of December 1, 2022 ([Lubbock 2022 unit water costs](../../catalog/wayback-20260422232614-https-www-mylubbock-us.md))
   [verified]. Those are new-main costs for pro rata charges. A renewal cost per foot under
   built streets is [open].
+
+  In the seventh DWINSA's surveyed systems, "plastic" is 35% of existing pipe length and
+  54.26% of the length they expect to replace pipe with. 47% of systems name it the likely
+  material for new pipe ([EPA 2023 DWINSA](../../catalog/wayback-20261012220305-https-www-epa-gov-system-files.md) Exhibits 4.5–4.7) [verified]. These are
+  unweighted responses, not national shares [verified]. The survey does not split plastic
+  into PVC and HDPE, so how much of it is PVC is [open].
 properties:
   material: polyvinyl chloride; C900 DR18 in the Lubbock schedule
   typical_capacity: "Nominal diameter; Lubbock prices 4–16 in (C900) [verified]. AWWA 2012's appendix distributes PVC only in its under-6 and 6–10 in classes, not in its over-10 in class [verified]."
@@ -20,6 +26,9 @@ properties:
   condition_scale: "[open] No single standard scale; utilities grade by break history."
   sibling_correspondence: "None — no sibling corpus names this asset type [inference]."
 links:
+  - target: ../lifecycle-cost/us-drinking-water-transmission-distribution-need-2021.yml
+    relationship: incurs
+    claim_tag: inference
   - target: ../service-network/water-distribution.yml
     relationship: part-of
     claim_tag: inference
@@ -51,6 +60,8 @@ links:
   - target: ../../catalog/wayback-20240129171038-https-www-awwa-org-portals-0-awwa.md
     relationship: cites
   - target: ../../catalog/wayback-20260422232614-https-www-mylubbock-us.md
+    relationship: cites
+  - target: ../../catalog/wayback-20261012220305-https-www-epa-gov-system-files.md
     relationship: cites
   - target: ../asset.ont.yml
     relationship: instance-of

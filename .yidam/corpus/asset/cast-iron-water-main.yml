@@ -9,6 +9,11 @@ description: |
   of any material, up 43% from 2012. 82% of it is over 50 years old, and the circumferential
   crack is its most common failure mode. Split by country it breaks at 33.2 in the US and
   48.4 in Canada, where the report points to very corrosive soils [verified].
+
+  In the seventh DWINSA's surveyed systems, cast iron is 16% of existing pipe length but
+  0.93% of the length they expect to replace pipe with. Cast iron is "replaced with ductile
+  iron or plastic pipe" ([EPA 2023 DWINSA](../../catalog/wayback-20261012220305-https-www-epa-gov-system-files.md) Exhibits 4.5–4.7) [verified]. These are
+  unweighted responses from 72% of surveyed systems, not national shares [verified].
 properties:
   material: grey cast iron, often unlined in older installations
   typical_capacity: Nominal diameter, commonly 100–300 mm (4–12 in) in distribution [inference].
@@ -16,6 +21,9 @@ properties:
   condition_scale: "[open] No single standard scale; utilities grade by break history."
   sibling_correspondence: "None — no sibling corpus names this asset type [inference]."
 links:
+  - target: ../lifecycle-cost/us-drinking-water-transmission-distribution-need-2021.yml
+    relationship: incurs
+    claim_tag: inference
   - target: ../service-network/water-distribution.yml
     relationship: part-of
     claim_tag: inference
@@ -26,6 +34,8 @@ links:
     relationship: incurs
     claim_tag: inference
   - target: ../../catalog/wayback-20240129171038-https-www-awwa-org-portals-0-awwa.md
+    relationship: cites
+  - target: ../../catalog/wayback-20261012220305-https-www-epa-gov-system-files.md
     relationship: cites
   - target: ../asset.ont.yml
     relationship: instance-of

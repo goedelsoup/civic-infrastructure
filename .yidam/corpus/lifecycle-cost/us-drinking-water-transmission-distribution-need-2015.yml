@@ -23,6 +23,11 @@ description: |
   ([Lubbock 2022 unit water costs](../../catalog/wayback-20260422232614-https-www-mylubbock-us.md)) [verified]. It is not a renewal cost and does not
   scale to this national figure [inference]. A renewal cost per foot by material and diameter
   remains [open].
+
+  The seventh DWINSA succeeds this survey. Its distribution/transmission need is $420.8
+  billion in January 2021 dollars for 2021–2040 ([EPA 2023 DWINSA](../../catalog/wayback-20261012220305-https-www-epa-gov-system-files.md)) [verified], held as its
+  own cost line. EPA restates this survey's total in 2021 dollars itself, but this node is
+  not converted.
 properties:
   cost_component: capital
   amount_low: 312600000000
@@ -40,6 +45,8 @@ links:
   - target: ../../catalog/wayback-20181024040113-https-www-epa-gov-sites-production.md
     relationship: cites
   - target: ../../catalog/wayback-20260422232614-https-www-mylubbock-us.md
+    relationship: cites
+  - target: ../../catalog/wayback-20261012220305-https-www-epa-gov-system-files.md
     relationship: cites
   - target: ../lifecycle-cost.ont.yml
     relationship: instance-of
