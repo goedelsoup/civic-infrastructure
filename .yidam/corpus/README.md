@@ -37,7 +37,7 @@ Sorted by: kind, then alphabetically.
 | [lubbock.yml](jurisdiction/lubbock.yml) | jurisdiction | Lubbock, Texas | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 22 |
 | [maryland.yml](jurisdiction/maryland.yml) | jurisdiction | Maryland | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
 | [pennsylvania.yml](jurisdiction/pennsylvania.yml) | jurisdiction | Pennsylvania | 3 | 1v / 0i / 0o | 0v / 1i / 0o | 20 |
-| [philadelphia.yml](jurisdiction/philadelphia.yml) | jurisdiction | Philadelphia, Pennsylvania | 3 | 2v / 1i / 0o | 0v / 1i / 0o | 22 |
+| [philadelphia.yml](jurisdiction/philadelphia.yml) | jurisdiction | Philadelphia, Pennsylvania | 4 | 3v / 1i / 0o | 0v / 1i / 0o | 28 |
 | [texas.yml](jurisdiction/texas.yml) | jurisdiction | Texas | 3 | 1v / 0i / 0o | 0v / 1i / 0o | 20 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 1v / 1i / 0o | — | 22 |
 | [iowa-multilane-roundabout-expected-cost-2024.yml](lifecycle-cost/iowa-multilane-roundabout-expected-cost-2024.yml) | lifecycle-cost | Multilane Roundabout, Iowa DOT Range of Expected Cost (2024 dollars) | 3 | 3v / 1i / 0o | 1v / 0i / 0o | 30 |
@@ -91,7 +91,7 @@ Sorted by: kind, then alphabetically.
 | [saidi.yml](service-level-measure/saidi.yml) | service-level-measure | System Average Interruption Duration Index (SAIDI) | 3 | 1v / 4i / 0o | 0v / 1i / 0o | 23 |
 | [power-distribution.yml](service-network/power-distribution.yml) | service-network | Electric Power Distribution Network | 2 | 0v / 4i / 0o | 0v / 1i / 0o | 17 |
 | [street-right-of-way.yml](service-network/street-right-of-way.yml) | service-network | Street Right-of-Way Network | 3 | 3v / 4i / 0o | 0v / 1i / 0o | 27 |
-| [water-distribution.yml](service-network/water-distribution.yml) | service-network | Drinking-Water Distribution Network | 3 | 2v / 5i / 0o | 1v / 0i / 0o | 24 |
+| [water-distribution.yml](service-network/water-distribution.yml) | service-network | Drinking-Water Distribution Network | 5 | 4v / 7i / 2o | 1v / 0i / 0o | 44 |
 | [aashto-1993-pavement-design-guide.yml](standard/aashto-1993-pavement-design-guide.yml) | standard | AASHTO Guide for Design of Pavement Structures (1993) | 3 | 2v / 2i / 1o | 0v / 1i / 0o | 25 |
 | [doe-10-cfr-431-distribution-transformer-efficiency.yml](standard/doe-10-cfr-431-distribution-transformer-efficiency.yml) | standard | DOE Energy Conservation Standards for Distribution Transformers (10 CFR 431 Subpart K) | 4 | 3v / 1i / 1o | 1v / 0i / 0o | 35 |
 | [ieee-c57-91-transformer-loading-guide.yml](standard/ieee-c57-91-transformer-loading-guide.yml) | standard | IEEE C57.91 Guide for Loading Mineral-Oil-Immersed Transformers | 3 | 2v / 3i / 1o | 0v / 1i / 0o | 29 |
