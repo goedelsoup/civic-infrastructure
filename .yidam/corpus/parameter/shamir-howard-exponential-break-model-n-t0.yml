@@ -16,8 +16,35 @@ description: |
   the time-only fit gives N(x_t0) of 0.054 breaks/km, and 0.047–0.049 with covariates added
   ([Kleiner and Rajani 2002](../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md) Table 2) [verified].
   Its t0 is then 1973, the first year of the data, and the figure is a network-wide rate for
-  two materials, not the rate of new pipe [inference]. One utility's fit does not give the
-  parameter a general value, so none is held.
+  two materials, not the rate of new pipe [inference].
+  An Ottawa study fits it by material and vintage, for 150–300 mm mains, with freezing index,
+  rain deficit and hot-spot cathodic protection as covariates. Each coefficient panel prints an
+  "Initial breakage rate (No)"
+  ([Kleiner, McDonald and Rajani 2003](../../catalog/wayback-20200222012748-https-nrc-publications-canada-ca-eng.md)
+  Figs. 1, 5, 6) [verified]:
+
+  | Group | Material | Vintage | km | Fit from | N0 | Ageing |
+  |---|---|---|---|---|---|---|
+  | 1a, no retrofit | cast iron | 1961–71 | 280 | 1972 | 0.073 | 0.046 |
+  | Crystal Beach, retrofitted | cast iron | 1961–70 | 9 | 1972 | 0.116 | 0.079 |
+  | 2a, no retrofit | ductile iron | 1972–77 | 126 | 1976 | 0.064 | 0.037 |
+
+  The panels print no unit. The charts plot breaks/km a year, so N0 is in the restatements'
+  km-1 year-1 [inference]. The fit-from years are the start of the break records (1972) and the
+  year the text says Group 2a's analysis begins (1976). That t0 is that year, and not the year of
+  installation, is [inference]. At t0 the cast iron was 1–11 years old and the ductile iron 0–4,
+  so neither N0 is the rate of new pipe, though 2a's is close [inference]. Crystal Beach was
+  singled out for its high breakage, so its N0 is not a cohort rate [inference].
+  Two other values in the same authors' work are assumed, not fitted. One is N(t0) = 0.1 "# / km"
+  "at age zero" in an illustration
+  ([Kleiner and Rajani 2004](../../catalog/wayback-20260409064949-https-nrc-publications-canada-ca-eng.md)
+  p. 31) [verified]. The other is an initial rate of 5 breaks/100 km assumed for
+  replacement pipe
+  ([Rajani and Kleiner 2007](../../catalog/wayback-20260409055659-https-nrc-publications-canada-ca-eng.md))
+  [verified]. The 2007 case studies print no N0 for their fitted groups [verified].
+  So the held fits run from 0.047 to 0.116 breaks/km a year, all from Ottawa's network [inference].
+  One city's fits, taken at different ages for different groups, do not give the parameter a
+  general value. A value per material and age cohort elsewhere is still [open], so none is held.
 properties:
   symbol: "N(t0)"
   unit: "per km per year"
@@ -31,6 +58,12 @@ links:
   - target: ../../catalog/wayback-20251206091725-https-nrc-publications-canada-ca-eng.md
     relationship: cites
   - target: ../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md
+    relationship: cites
+  - target: ../../catalog/wayback-20200222012748-https-nrc-publications-canada-ca-eng.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260409064949-https-nrc-publications-canada-ca-eng.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260409055659-https-nrc-publications-canada-ca-eng.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
