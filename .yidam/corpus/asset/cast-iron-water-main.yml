@@ -14,6 +14,23 @@ description: |
   0.93% of the length they expect to replace pipe with. Cast iron is "replaced with ductile
   iron or plastic pipe" ([EPA 2023 DWINSA](../../catalog/wayback-20261012220305-https-www-epa-gov-system-files.md) Exhibits 4.5–4.7) [verified]. These are
   unweighted responses from 72% of surveyed systems, not national shares [verified].
+
+  Unlined cast iron that is still structurally sound can be rehabilitated in place instead of
+  replaced. The main is scraped clean of tuberculation and sprayed with cement mortar, working
+  from pits dug every 500 to 800 feet while customers are fed from bypass piping. Rochester
+  laid cast iron without a cement lining before the 1950s. It began lining in 1944, has lined
+  over 200 miles, still has mains in service lined almost 60 years ago, and puts lining at
+  one-half to one-third the cost of a new main
+  ([Rochester FAQ](../../catalog/wayback-20241125165048-https-cityofrochester-gov-sites.md))
+  [verified]. In 2018 Minneapolis had about 750 of its 1,000 miles of main laid as unlined cast
+  iron before the 1960s, and rehabilitated about 7 miles a year. It uses a cement mortar lining
+  where the main is structurally sound, and a heat-cured resin liner that stands as a pipe
+  within the pipe where it is not. It claims lining extends service life "by 50 years or more"
+  ([Minneapolis FAQ](../../catalog/wayback-20260731040030-https-www-minneapolismn-gov-media.md))
+  [verified]. The 50 years is a city's claim in a public notice, not a measured life
+  [inference]. If all 7 miles a year went to unlined cast iron, which the city does not say,
+  rehabilitating its 750 miles would take about 107 years [inference]. What lining cost per project in 1984 dollars is held
+  in [the lining cost node](../lifecycle-cost/us-water-main-cleaning-and-lining-project-cost-1984.yml).
 properties:
   material: grey cast iron, often unlined in older installations
   typical_capacity: Nominal diameter, commonly 100–300 mm (4–12 in) in distribution [inference].
@@ -33,6 +50,13 @@ links:
   - target: ../lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml
     relationship: incurs
     claim_tag: inference
+  - target: ../lifecycle-cost/us-water-main-cleaning-and-lining-project-cost-1984.yml
+    relationship: incurs
+    claim_tag: inference
+  - target: ../../catalog/wayback-20241125165048-https-cityofrochester-gov-sites.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260731040030-https-www-minneapolismn-gov-media.md
+    relationship: cites
   - target: ../../catalog/wayback-20240129171038-https-www-awwa-org-portals-0-awwa.md
     relationship: cites
   - target: ../../catalog/wayback-20261012220305-https-www-epa-gov-system-files.md
