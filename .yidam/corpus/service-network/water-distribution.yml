@@ -18,8 +18,12 @@ description: |
   ([PWD Statement No. 4](../../catalog/wayback-20250219213523-https-www-phila-gov-media.md)
   A5, Schedule DS-1) [verified]. Dividing 3,100 miles by each rate gives a full-replacement
   cycle of about 163 years at 19 miles, 97 at 32 and 74 at 42. The last matches PWD's own
-  "about 75 years" [inference]. The 42 miles a year is a target, and whether it was met is
-  [open]. For contrast, in 1973–82 the city let about 32 contracts a year to relay 8-inch
+  "about 75 years" [inference]. Two years earlier, in April 2018, PWD told the Rate Board it
+  was "looking to increase our water main replacements from 20 miles a year to approximately
+  40 miles a year"
+  ([Rate Board hearing, April 2018](../../catalog/wayback-20250223220439-https-www-phila-gov-media.md)
+  p. 8) [verified]. The 42 miles a year is a target, and whether it was met is [open].
+  For contrast, in 1973–82 the city let about 32 contracts a year to relay 8-inch
   main, averaging 580 ft each
   ([Walski 1985](../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md)
   Part V) [verified]. That is about 3.5 miles a year, though it counts only 8-inch relays
@@ -54,6 +58,8 @@ links:
   - target: ../../catalog/wayback-20250219213523-https-www-phila-gov-media.md
     relationship: cites
   - target: ../../catalog/wayback-20250221231917-https-www-phila-gov-media.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250223220439-https-www-phila-gov-media.md
     relationship: cites
   - target: ../../catalog/wayback-20260306082754-https-whyy-org-segments-why-does-it.md
     relationship: cites
