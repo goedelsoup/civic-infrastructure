@@ -6,7 +6,23 @@ description: |
   and roughness [inference]. The AASHTO method aggregates these into a loss of present
   serviceability index (PSI). PSI is a correlation of Road Test panel ratings with measured
   cracking, patching and rut depth, and roughness is its dominant factor ([FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)) [verified]; surveys report the same deterioration as falling
-  PCI [inference]. The relation between PSI loss and PCI loss is [open].
+  PCI [inference].
+
+  For US federal reporting, one published relation runs from PCI to the HPMS present
+  serviceability rating (PSR). PSR is a subjective 0–5 rating that "generally reflects road
+  roughness". It is not shown to be the AASHTO PSI, though both are 0–5 ride ratings
+  [inference]. For asphalt (AC) pavement, Caltrans recommends Mok and Smith's 1997 relation,
+  PSR = −0.55 · ln[(100 / PCIadj) − 1] + 2.17, where PCIadj is PCI computed without
+  low-severity cracking ([FHWA-HRT-21-041](../../catalog/wayback-20250317031712-https-www-fhwa-dot-gov-publications.md) equation 2) [verified]. The report prints the first operator as "∗". It is read
+  as "/" because only that matches the report's own thresholds, PSR 4 at PCIadj above 96 and
+  PSR 2 at 40 [inference]. The relation was fitted to windshield ratings against PCI under
+  the Bay Area MTC's distress definitions. FHWA cautions against using it with a PCI computed
+  under other guidelines [verified]. The curve's slope is 55 / (PCIadj · (100 − PCIadj)).
+  PSR therefore falls fastest as PCIadj leaves 100 and slowest near 50: it is about 3.4 at
+  90, 2.6 at 70 and 2.2 at 50. It also exceeds 5 above a PCIadj of about 99.4. So one PSR
+  loss maps to very different PCI losses at different starting conditions [inference]. How PSI loss relates to PCI loss for a
+  PCI computed under ASTM D6433, and whether PSR can stand in for PSI in the AASHTO design
+  equation, remain [open].
 properties:
   consequence: Rougher ride and higher vehicle operating costs; water ingress through cracks accelerating base failure; eventual need for reconstruction rather than resurfacing [inference].
   drivers: Cumulative heavy-axle loading, in ESALs; freeze-thaw and moisture weakening of the base and subgrade; binder oxidation with age [inference].
@@ -31,6 +47,8 @@ links:
     relationship: degrades
     claim_tag: inference
   - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250317031712-https-www-fhwa-dot-gov-publications.md
     relationship: cites
   - target: ../failure-mode.ont.yml
     relationship: instance-of

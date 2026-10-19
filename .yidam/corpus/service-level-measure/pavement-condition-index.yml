@@ -18,6 +18,17 @@ description: |
   US municipal pavement management systems report, are [inference]: the source predates
   both, and nothing later is catalogued.
 
+  Under 23 CFR 490.309(b), a State DOT may report pavement condition on National Highway
+  System roads posted under 40 mph as a present serviceability rating (PSR). It may convert
+  PCI to PSR by a method FHWA approves. The reference conversion is the Caltrans-recommended
+  Mok–Smith relation for PCI computed under the Bay Area MTC's procedure. On it, Good
+  (PSR ≥ 4) needs PCI above 96 for asphalt and above 80 for concrete, and Poor (PSR < 2) is
+  at a PCI of about 40 for both
+  ([FHWA-HRT-21-041](../../catalog/wayback-20250317031712-https-www-fhwa-dot-gov-publications.md)) [verified]. FHWA cautions that the relation rests on MTC's distress definitions
+  and thresholds, and should be used with caution for a PCI computed under other guidelines
+  [verified]. So the same number on two agencies' PCI scales need not mean the same
+  condition [inference].
+
   PCI rates the pavement surface of streets, so it measures the street right-of-way network [inference].
 properties:
   unit: index, 0 (failed) to 100 (excellent)
@@ -27,6 +38,8 @@ links:
     relationship: measures
     claim_tag: inference
   - target: ../../catalog/wayback-20240507050149-https-apps-dtic-mil-sti-pdfs.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250317031712-https-www-fhwa-dot-gov-publications.md
     relationship: cites
   - target: ../service-level-measure.ont.yml
     relationship: instance-of
