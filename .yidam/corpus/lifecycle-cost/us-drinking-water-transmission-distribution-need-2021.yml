@@ -1,0 +1,38 @@
+class: lifecycle-cost
+label: US Drinking-Water Distribution and Transmission Capital Need, 20-Year (2021 dollars)
+description: |
+  The distribution/transmission category of EPA's seventh Drinking Water Infrastructure
+  Needs Survey and Assessment ([EPA 2023 DWINSA](../../catalog/wayback-20261012220305-https-www-epa-gov-system-files.md)):
+  $420.8 billion of the State survey's $625 billion, in January 2021 dollars, for projects
+  from January 1, 2021 through December 31, 2040 [verified]. It is the largest category, 67
+  percent [verified]. The State survey covers the states, Puerto Rico, DC and the US
+  territories. The $4.1 billion Tribal survey is outside this figure [verified]. How
+  Puerto Rico and the territories sit in this corpus's jurisdictions is held, not decided.
+
+  Like the sixth survey's figure, it is DWSRF-eligible need documented as committed, feasible
+  and necessary, not spending. It mixes rehabilitation, replacement and new installation, and
+  its project costs include engineering and design [verified]. It is an aggregate over every
+  material and diameter, and the report gives no cost per foot [verified].
+
+  EPA itself restates the 2015 survey's total in 2021 dollars by its Construction Cost Index
+  factor, and finds a 14.3% real increase in total need [verified]. That is EPA's
+  conversion. This node converts nothing, and the 2015 category figure is held as its own
+  cost line.
+properties:
+  cost_component: capital
+  amount_low: 420800000000
+  amount_high: 420800000000
+  currency: USD
+  per_unit: national 20-year DWSRF-eligible capital need, distribution and transmission, US public water systems (State survey), 2021–2040
+  price_year: "2021-01"
+  cost_basis: "Statistical survey: all 708 large CWS, 2,181 medium CWS, a national sample of 606 small CWS and 134 NPNCWS (3,526 responses, 97.6%), extrapolated to each state. Capital only, including engineering and design. Excludes the Tribal survey and the cost of proposed or recently promulgated regulations."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20261012220305-https-www-epa-gov-system-files
+  - target: ../../catalog/wayback-20261012220305-https-www-epa-gov-system-files.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of
