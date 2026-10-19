@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250221231917/https://www.phila.gov/media/20180212144517/PWDStatementNo2DirectTestimonyandSchedulesofMelissaLaBuda.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 787994ea01785da7b1347bc9dc9cea93af27546d10a39f428b80f664d0d062af
+    bytes: 12111521
+    media_type: application/pdf
+    retrieved: 2026-10-19
+    from: 0
 ---
 
 # wayback:20250221231917/https://www.phila.gov/media/20180212144517/PWDStatementNo2DirectTestimonyandSchedulesofMelissaLaBuda.pdf
