@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 5500b0225a9234f7bfabfadf0bc667ae28935f0a94b94ca9b34d2afe057d2798
+input_state: a94d5332647fb17a105d7357f635d81fd6362f357201bc373fdc66a4cfc4d585
 input:
-  commit: 44a0ef656b214d7996499fc383f4a694f7f45e91
+  commit: 1848f9cee45b6838c4b5948963ca96647da58189
   manifest_sha256: 18025fb99b047d07dbe5018449805e3176ca145003986d473c9a33f099d640a0
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -36,7 +36,7 @@ input:
   - path: .yidam/corpus/model/README.md
     sha256: dd0e0cd7f7a522ef38b0a02e96f112484571eef17f06e7e95751d6ae3c10f17a
   - path: .yidam/corpus/model/aashto-1993-flexible-structural-number.yml
-    sha256: 76a590b2717261737c80f7b6fabac7bb51fbc7c6e35c85bd5f46ae5004e31450
+    sha256: 5d08c4f07bf4effaba7b5e94d9e40609d5700b8eb3bd807965bcfa3de94a501b
   - path: .yidam/corpus/model/ieee-c57-91-insulation-aging-acceleration.yml
     sha256: 9914a3abc0433927e21f22c5174775d0b508d01d57ae87e70c0dda7bbda240e6
   - path: .yidam/corpus/model/shamir-howard-exponential-break-model.yml
@@ -46,11 +46,11 @@ input:
   - path: .yidam/corpus/parameter/README.md
     sha256: 5d0ca6c237597ad67f068d973614b5ce0c06e9bf57a27fa02e311bad36c8f6fd
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-a1.yml
-    sha256: de2da784f89452d6ac8361f605de588faf6c1ae8fefb1953e35d0025f947e747
+    sha256: ab7a0c511e6a67e259686b9669a83489a2584cb87a64096c20728bc476739ba9
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-a2.yml
-    sha256: 8eefd9ac74ff22f899276a77701109cabe7bbec0d043baf978e172567bd36087
+    sha256: aa70c1c697be22345d11dc8e69ec58d35259f9f2cc1ed06f68ee3ab54bb108cb
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-a3.yml
-    sha256: a26948282cc47843e6760bff8315ce902ef6b2d3ec9c23b418e219cba8361994
+    sha256: 8fadca38665b2ed60fc7aeed80b3606eb1677cd2290d9de3d810a913394ed038
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-constant-term.yml
     sha256: dcec59bd934740f5c3b19a26b5417a30ba0dedd44388994f7423d488eab890a7
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-denominator-coefficient.yml
@@ -95,6 +95,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 607334865f235825ab95a8ea21f141b47c7b681d3b40e8158753c06804518fb3
+  sha256: c50fb237b984839164f7b9b52fed883490e329fb6639795dba89690f079f5bc8
 - path: .yidam/computed/engine-pack.json
-  sha256: 1652e61c27d07a22aebadfe8fee11838761e144ea7e9ee1d0bcacb8443324621
+  sha256: cd93d5f37fae06d5a5ad214c4a648741210a573964c09d5e4f11fd99a991f935
