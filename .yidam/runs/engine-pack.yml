@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 8ad609a1c8a7964012fa1ea8e564ec2b37863cc9feae1da2c982487891a63c2b
+input_state: 778aab0414a2665709ce7bb3de9554814e456a6b629bb48086093c21067dc3b1
 input:
-  commit: f06840a814eca12216b430daaef70f7d7757ae6b
+  commit: c1272101c64da0b3ddf032ea25bab7def35442c3
   manifest_sha256: 18025fb99b047d07dbe5018449805e3176ca145003986d473c9a33f099d640a0
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -82,19 +82,19 @@ input:
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml
     sha256: 8ce92ec0bc491906a011b86cedc98afc1aaaa0dbf93c62ee6f8abd75f7b8e413
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-a.yml
-    sha256: 0cc18716223611e4393342966c83cb8c77b114f84d6f07527331b62bd39a3c20
+    sha256: d2541a936fe4d7ef716ede3472c574abedcbd5c2573d1c37b2bb18f93c7d6739
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-n-t0.yml
     sha256: 0a1d5e76c58044031dc3c37c30d08a6c16d71cd4a4a05b428decbcc4a8ca13bf
   - path: .yidam/corpus/service-level-measure/pavement-condition-index.yml
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: 421dd27c9dd49d7eb67d8f01b55604765a57e7be2038a81aa9d2a917e4bda098
+  resolved_graph_sha256: 73ef09e195f79a8a12b7a9fbadc108c279a833a04af470c85690e86af323cf9a
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 304eb69eb53294a893d0f35c7b9780b93d02044a95a83999e7e3686e8ab3f09c
+  sha256: 980587730bb87b551f9038c9cd1818fbf68a07bf06279ae990e0adf02a201105
 - path: .yidam/computed/engine-pack.json
-  sha256: 3a3a76033b4a3cd1ed56eba2c5a1396dd113bb7431c5fe63bed3a5feb935d04b
+  sha256: 87238528789c25f0104a256fcbdd7f39f9100d85d1d772c22ac6f46ac0c9ea25
