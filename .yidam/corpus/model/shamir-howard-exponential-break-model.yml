@@ -14,6 +14,14 @@ description: |
   That it remains the reference point for later statistical break models is [inference].
   A material-specific value of its growth coefficient is [open]: the restating source says
   none is given for grey cast iron, steel or other materials.
+
+  A second secondary source lists Shamir and Howard 1979 among the "methods to evaluate
+  alternatives for pipe replacement and rehabilitation". It reports that they "used repair
+  costs of $1,000 with a range of $500 to $2,000 in 1977 dollars" for Calgary, Alberta,
+  without saying how they reached them
+  ([Walski 1985](../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md) ¶¶3, 202) [verified]. So the model was applied with a
+  per-break repair cost against a replacement cost [inference]. Walski adds that applying such
+  methods "is often limited by lack of information on costs" [verified].
 properties:
   model_type: deterioration
   formulation: |
@@ -35,6 +43,8 @@ links:
     relationship: predicts
     claim_tag: inference
   - target: ../../catalog/wayback-20240415051830-https-pp-bme-hu-ci-article-download.md
+    relationship: cites
+  - target: ../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
