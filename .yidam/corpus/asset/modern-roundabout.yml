@@ -14,8 +14,15 @@ description: |
   roundabout in an unbuilt setting can cost about as much as a traffic signal. A larger one
   in a built-out area can cost more, mostly through its footprint and right-of-way.
   Operation and maintenance can cost less than for a signal, but illumination, signing,
-  marking and landscaping cost slightly more (§2.2.7, §3.7.3.2) [verified]. A build or
-  renewal cost with a jurisdiction and price-year is [open]: no catalogued source gives one.
+  marking and landscaping cost slightly more (§2.2.7, §3.7.3.2) [verified].
+
+  One built cost is held: the Kentucky Transportation Cabinet let the London roundabout, at
+  KY 363 and KY 1006, for an original contract amount of $1,977,962.31 in October 2014
+  ([KYTC 2016](../../catalog/wayback-20251025164518-https-rosap-ntl-bts-gov-view-dot.md))
+  [verified]. That contract also carried utility relocation and drainage, and the project's
+  lane configuration is not stated [verified]. A single project cannot show what a roundabout
+  of a given category typically costs [inference]. A typical build cost by category, and any
+  renewal cost, are [open].
 properties:
   material: asphalt concrete for most circulatory roadways, portland cement concrete in some; truck apron commonly concrete or concrete with brick pavers; contrasting curbs; central island landscaped or hardscaped (NCHRP 672 §6.8.8) [verified]
   typical_capacity: "Sized by inscribed circle diameter and lane count. Typical diameters: mini-roundabout 45–90 ft, single-lane 90–180 ft, multilane 150–300 ft (NCHRP 672 Exhibit 1-9) [verified]. No structural capacity measure distinguishes it from the street pavement [inference]."
@@ -23,10 +30,16 @@ properties:
   condition_scale: "PCI 0–100 for its pavement, as for any flexible pavement (USACERL; Shahin & Walther 1990) [inference]; its standardisation as ASTM D6433 is [inference]"
   sibling_correspondence: "[open] Corresponds to the modern roundabout in traffic-design (a facility or design element there — which is not yet confirmed). Boundary: this node holds cost, lifecycle and condition; traffic-design holds behaviour. Where cost-driving geometry such as inscribed diameter belongs is [open]."
 links:
+  - target: ../lifecycle-cost/kentucky-london-roundabout-construction-contract-2014.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20251025164518-https-rosap-ntl-bts-gov-view-dot
   - target: ../service-network/street-right-of-way.yml
     relationship: part-of
     claim_tag: inference
   - target: ../../catalog/wayback-20220423082056-https-onlinepubs-trb-org-onlinepubs.md
+    relationship: cites
+  - target: ../../catalog/wayback-20251025164518-https-rosap-ntl-bts-gov-view-dot.md
     relationship: cites
   - target: ../asset.ont.yml
     relationship: instance-of
