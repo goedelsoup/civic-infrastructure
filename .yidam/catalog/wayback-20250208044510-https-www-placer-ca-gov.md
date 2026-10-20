@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250208044510/https://www.placer.ca.gov/DocumentCenter/View/81332/Placer-County_Granite-Bay_ICE-Report_FINAL_082223
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 60553c822d68a338dbf15860d4552f2e99c3ef67d59334412fd8b66542398cf1
+    bytes: 12171130
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20250208044510/https://www.placer.ca.gov/DocumentCenter/View/81332/Placer-County_Granite-Bay_ICE-Report_FINAL_082223
