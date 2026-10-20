@@ -67,9 +67,26 @@ description: |
   separates them. One covers banks of every age and the other first-year loading only. So
   whether they agree cannot be judged from what is held, and is [open] [inference]. How peak
   loading varies by utility, feeder or climate stays [open].
+  A second utility's count is held, as threshold counts rather than a distribution. Kissimmee
+  Utility Authority, in Central Florida, summed its customers' AMI peak kW on the 2020 winter and
+  summer system peak dates under each single-phase transformer, and divided by rated kVA. Of
+  7,858 units, 2,104 peaked over 80%: 240 of 1,772 overhead (13.5%) and 1,864 of 6,086 underground
+  (30.6%). 172 were over 150%, 90 of them 25 kVA units
+  ([Panton 2021](../../catalog/wayback-20240413175432-https-handbook-geospatial-psu-edu.md)
+  Appendix A1, Fig. 11) [verified]. Units over 150% cluster in a short-term rental district, and
+  the design standard puts 2 to 3 homes on a 25 kVA unit [verified].
+  The ratio is again kW over rated kVA. A sum of each customer's peak can exceed the
+  transformer's coincident peak, and the paper does not say which reading it took. A quarter of
+  meters were not yet on AMI, and multi-consumer service points were left out, which pushes the
+  other way. So the net bias of these counts is [open] [inference].
+  The printed shares divide by a count the charts call the group total. If that count were
+  instead the units not over 80%, 2,104 would be 21% of 9,962 rather than 27% of 7,858, and the
+  paper does not settle which [inference]. Either way, a fifth to a quarter of KUA's single-phase
+  units peaked above 80% of rating in 2020. Dominion's mode of 0.46 says nothing directly about
+  its upper tail, so the two utilities cannot be ranked from what is held [inference].
 properties:
   load_kind: electrical-demand
-  magnitude: "[open] Peak loading as a fraction of nameplate varies by utility and feeder; no representative figure is held. DOE's rulemaking assumes, for liquid-immersed units, a first-year peak of 50–130% of nameplate with a median of 85% (DOE TSD 2021). One utility's 2018 meter data give peak kW / nameplate kVA with a mode of 0.46 across 60,725 banks (Mulkey 2020) [verified]."
+  magnitude: "[open] Peak loading as a fraction of nameplate varies by utility and feeder; no representative figure is held. DOE's rulemaking assumes, for liquid-immersed units, a first-year peak of 50–130% of nameplate with a median of 85% (DOE TSD 2021). One utility's 2018 meter data give peak kW / nameplate kVA with a mode of 0.46 across 60,725 banks (Mulkey 2020) [verified]. A second utility's 2020 AMI peaks put 2,104 of 7,858 single-phase units over 80% of rated kVA (Panton 2021) [verified]."
   owned_by: land-use-activity (customer demand); civic-infrastructure (loading against rating)
 links:
   - target: ../standard/ieee-c57-91-transformer-loading-guide.yml
@@ -82,6 +99,8 @@ links:
   - target: ../../catalog/wayback-20250519120828-https-www-govinfo-gov-content-pkg-fr.md
     relationship: cites
   - target: ../../catalog/wayback-20250205131520-https-www-govinfo-gov-content-pkg-fr.md
+    relationship: cites
+  - target: ../../catalog/wayback-20240413175432-https-handbook-geospatial-psu-edu.md
     relationship: cites
   - target: ../load-condition.ont.yml
     relationship: instance-of
