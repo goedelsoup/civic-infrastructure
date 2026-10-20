@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20230112050545/https://downloads.regulations.gov/EERE-2019-BT-STD-0018-0022/content.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 81f5400c2f82053fedc83db282d733faa4559a2065db958447c52ae1381649b3
+    bytes: 28637626
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20230112050545/https://downloads.regulations.gov/EERE-2019-BT-STD-0018-0022/content.pdf
