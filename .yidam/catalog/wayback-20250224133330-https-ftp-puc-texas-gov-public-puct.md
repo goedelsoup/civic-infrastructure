@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250224133330/https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.52/25.52.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: f81c5450408c75ec5b4e0280cc105a3e28bbf1e8d008d9554c0a0c9e3b45f7bf
+    bytes: 158213
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20250224133330/https://ftp.puc.texas.gov/public/puct-info/agency/rulesnlaws/subrules/electric/25.52/25.52.pdf
