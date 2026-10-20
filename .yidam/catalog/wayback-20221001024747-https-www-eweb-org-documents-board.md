@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20221001024747/https://www.eweb.org/documents/board-meetings/2020/11-02-20/pre-meeting-questions-agenda-110220.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: c267fc2ce196e2dd3ab5751fd0b506f97d9ce68cd6fa40bdaad6bfaaa0ecb606
+    bytes: 381997
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20221001024747/https://www.eweb.org/documents/board-meetings/2020/11-02-20/pre-meeting-questions-agenda-110220.pdf
