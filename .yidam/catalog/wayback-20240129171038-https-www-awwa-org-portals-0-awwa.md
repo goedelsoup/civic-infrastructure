@@ -34,7 +34,7 @@ AWWA addresses, captured 2018–2024, all with one digest.
 
 The 2024-01-29 snapshot's PDF, as text extracted from the PDF itself (not OCR). Read:
 - the acknowledgments and introduction;
-- the methodology (pp. 5–9);
+- the methodology (pp. 5–9), including Figure 3;
 - Figure 5, also read from page 8 rendered as an image;
 - Figure 6;
 - Key Findings 1–3;
@@ -56,6 +56,12 @@ The 2024-01-29 snapshot's PDF, as text extracted from the PDF itself (not OCR). 
   life", "the point in time when replacement or rehabilitation becomes less expensive in
   going forward than the costs of numerous unscheduled breaks", so as to hold current
   service levels.
+- **Replacement value by material (Figure 3, millions of 2010 dollars; checked on the
+  rendered page 7).** The aggregate current replacement value of US water pipes is $2,143,589M.
+  Cast iron $455,416M, cement-lined cast iron $446,927M, ductile iron $461,258M, asbestos
+  cement $325,674M, PVC $323,637M, steel $68,719M and PCCP $61,957M. Rows and columns sum
+  to within $1M of the printed totals. This is value, not length, and is modelled from the
+  reconstructed inventories, not measured.
 - **Service lives (Figure 5, "Derived Current Service Lives (Years)").** These are average
   estimated service lives by material and by region × system size. LSL marks benign ground
   and evolved laying practice; SSL marks harsh ground and early laying practice.
