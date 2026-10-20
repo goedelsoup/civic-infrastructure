@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20261007233123/https://www.eia.gov/todayinenergy/detail.php?id=66744
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 03989b3a721858b64edc909a1dc1578985bf346379da263e6e44afe06ba74a15
+    bytes: 14312
+    media_type: text/html
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20261007233123/https://www.eia.gov/todayinenergy/detail.php?id=66744
