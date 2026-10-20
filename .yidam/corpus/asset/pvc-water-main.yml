@@ -19,6 +19,22 @@ description: |
   material for new pipe ([EPA 2023 DWINSA](../../catalog/wayback-20261012220305-https-www-epa-gov-system-files.md) Exhibits 4.5–4.7) [verified]. These are
   unweighted responses, not national shares [verified]. The survey does not split plastic
   into PVC and HDPE, so how much of it is PVC is [open].
+
+  Its share of the network is held three ways. In Folkman's survey, PVC is 22% of the 170,569
+  surveyed miles of US and Canadian main, behind cast iron and ductile iron at 28% each
+  ([Folkman 2018](../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md)
+  Figures 9–10) [verified]. By region it runs from 7% in Region 6 (MN, WI, MI, IL, IN, OH) to
+  37% in Region 5 (AZ, NM, OK, TX, AR, LA), and is 36% in Region 9, which is Canada (Figures 1,
+  11) [verified]. Weighting those rounded regional shares by Table 1's miles puts US PVC at
+  about 31,600 of 153,430 miles, near 21% [inference]. The respondents chose themselves, and
+  the survey was supported by Uni-Bell [verified]. AWWA's modelled national inventory puts PVC
+  at $323,637 million of $2,143,589 million in replacement value, in 2010 dollars
+  ([AWWA 2012](../../catalog/wayback-20240129171038-https-www-awwa-org-portals-0-awwa.md)
+  Figure 3) [verified], about 15% [inference]. That is value, not length, and PVC sits in the smaller diameter
+  classes, so its share of length would be higher [inference]. DWINSA's 35% plastic is an
+  unweighted mean over systems and includes HDPE [verified]. The three measure a
+  self-selected length, a modelled value and a per-system share, so they do not conflict, and
+  a national share of length is still [open] [inference].
 properties:
   material: polyvinyl chloride; C900 DR18 in the Lubbock schedule
   typical_capacity: "Nominal diameter; Lubbock prices 4–16 in (C900) [verified]. AWWA 2012's appendix distributes PVC only in its under-6 and 6–10 in classes, not in its over-10 in class [verified]."
