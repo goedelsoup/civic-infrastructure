@@ -1,0 +1,22 @@
+class: jurisdiction
+label: California
+description: |
+  The State of California as a state jurisdiction within the United States. It enters this
+  corpus through Placer County's Granite Bay ICE study, which values crashes and delay with
+  Caltrans's Cal-B/C parameters
+  ([Placer County ICE 2023](../../catalog/wayback-20250208044510-https-www-placer-ca-gov.md) Appendix A) [verified].
+  California holds no cost directly here; its costs are held at the Placer County level
+  [inference]. Costs are in USD with their own price-year; by the ontology decision, nothing
+  here converts them.
+properties:
+  level: state
+  country: US
+  currency: USD
+links:
+  - target: united-states.yml
+    relationship: within
+    claim_tag: inference
+  - target: ../../catalog/wayback-20250208044510-https-www-placer-ca-gov.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

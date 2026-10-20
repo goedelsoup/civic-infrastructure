@@ -78,7 +78,25 @@ description: |
   signal, and the Arkansas site at 1.65 times [inference]. These are draft planning estimates,
   and no maintenance cost is given
   [verified].
-  A typical cost for the US as a whole, and any renewal cost, remain [open].
+  Annual running costs are held only as planning figures, and they disagree. Placer County,
+  California's 2023 Granite Bay ICE study gives every roundabout $1,960 a year: $560 for
+  illumination and $1,400 for landscaping. Every signal gets $13,560, of which $8,000 is
+  retiming and power and $5,000 is signal maintenance. These are the consultant's figures from
+  earlier studies, and the same for single-lane and multilane roundabouts
+  ([Placer County ICE 2023](../../catalog/wayback-20250208044510-https-www-placer-ca-gov.md) Attachment B, Table 7) [verified].
+  WisDOT's 2020 WIS 76 presentation gives $1,500 a year for both the roundabout and the signal
+  ([WisDOT 2020](../../catalog/wayback-20250913205935-https-wisconsindot-gov-documents.md)) [verified]. WisDOT's statewide figures, known only
+  through a state senator's 2015 newsletter, put a single-lane roundabout at $7,500 a year and
+  a multilane one at $13,500, against $13,100 for a "four signal intersection"
+  ([Marklein 2015](../../catalog/wayback-20240622030825-https-legis-wisconsin-gov-senate-17.md)) [verified]. What those "annualized" figures include,
+  and what a four-signal intersection is, are not stated, so they are not held as cost lines
+  [inference].
+  So the roundabout's running cost spans $1,500–1,960 a year in the two project-level sources,
+  and its ratio to a signal runs from about a seventh to parity [inference]. That agrees with
+  NCHRP 672's direction, a roundabout costing no more to run than a signal, but not with any
+  one ratio [inference]. All are estimates, and none is a measured outturn.
+  A typical cost for the US as a whole, a measured running cost, and any renewal cost remain
+  [open].
 properties:
   material: asphalt concrete for most circulatory roadways, portland cement concrete in some; truck apron commonly concrete or concrete with brick pavers; contrasting curbs; central island landscaped or hardscaped (NCHRP 672 §6.8.8) [verified]
   typical_capacity: "Sized by inscribed circle diameter and lane count. Typical diameters: mini-roundabout 45–90 ft, single-lane 90–180 ft, multilane 150–300 ft (NCHRP 672 Exhibit 1-9) [verified]. No structural capacity measure distinguishes it from the street pavement [inference]."
@@ -138,6 +156,18 @@ links:
     relationship: incurs
     claim_tag: verified
     source: wayback-20230120172812-https-www-swflroads-com-project
+  - target: ../lifecycle-cost/placer-county-roundabout-illumination-annual-2023.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20250208044510-https-www-placer-ca-gov
+  - target: ../lifecycle-cost/placer-county-roundabout-landscaping-annual-2023.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20250208044510-https-www-placer-ca-gov
+  - target: ../lifecycle-cost/wisconsin-wis76-roundabout-annual-maintenance-2020.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20250913205935-https-wisconsindot-gov-documents
   - target: ../service-network/street-right-of-way.yml
     relationship: part-of
     claim_tag: inference
@@ -162,6 +192,12 @@ links:
   - target: ../../catalog/wayback-20230120172840-https-www-swflroads-com-project.md
     relationship: cites
   - target: ../../catalog/wayback-20230120172803-https-www-swflroads-com-project.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250208044510-https-www-placer-ca-gov.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250913205935-https-wisconsindot-gov-documents.md
+    relationship: cites
+  - target: ../../catalog/wayback-20240622030825-https-legis-wisconsin-gov-senate-17.md
     relationship: cites
   - target: ../asset.ont.yml
     relationship: instance-of

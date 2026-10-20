@@ -1,0 +1,28 @@
+class: lifecycle-cost
+label: Roundabout Illumination, Annual, Placer County ICE Unit Cost, California (2023)
+description: |
+  The annual illumination cost that Placer County's 2023 Granite Bay ICE study assigns to each
+  roundabout alternative, $560. Every signal alternative carries the same $560
+  ([Placer County ICE 2023](../../catalog/wayback-20250208044510-https-www-placer-ca-gov.md) Attachment B; Tables 7, 13, 19) [verified].
+  The figure is the same for the study's two multilane roundabouts and its single-lane one
+  [verified]. The study counts "annual power consumption for lighting" in O&M. Whether $560
+  is power alone or includes lamp upkeep is not stated, so this line is held as operation
+  [inference].
+properties:
+  cost_component: operation
+  amount_low: 560
+  amount_high: 560
+  currency: USD
+  per_unit: one roundabout installation, per year
+  price_year: "2023-08"
+  cost_basis: "Planning unit cost in a consultant's ICE study (Kimley-Horn for the County of Placer, Aug 2023), listed as an annual cost 'used in Previous ICE Studies'; the County's own column is blank. Price year taken from the report's date [inference]. Not a measured or outturn cost."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/placer-county-california.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20250208044510-https-www-placer-ca-gov
+  - target: ../../catalog/wayback-20250208044510-https-www-placer-ca-gov.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

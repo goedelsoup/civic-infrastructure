@@ -1,0 +1,25 @@
+class: jurisdiction
+label: Wisconsin
+description: |
+  The State of Wisconsin as a state jurisdiction within the United States. It enters this
+  corpus through the Wisconsin Department of Transportation's roundabout and signal cost
+  estimates. One is a project estimate for WIS 76 and School Road
+  ([WisDOT 2020](../../catalog/wayback-20250913205935-https-wisconsindot-gov-documents.md)) [verified]. The others are statewide figures known only
+  as a state senator relays them
+  ([Marklein 2015](../../catalog/wayback-20240622030825-https-legis-wisconsin-gov-senate-17.md)) [verified]. WisDOT reports 223 roundabouts on State
+  Trunk Highways in 2015, against 7 in 2005, per the same relay [verified]. Costs are in USD
+  with their own price-year; by the ontology decision, nothing here converts them.
+properties:
+  level: state
+  country: US
+  currency: USD
+links:
+  - target: united-states.yml
+    relationship: within
+    claim_tag: inference
+  - target: ../../catalog/wayback-20250913205935-https-wisconsindot-gov-documents.md
+    relationship: cites
+  - target: ../../catalog/wayback-20240622030825-https-legis-wisconsin-gov-senate-17.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

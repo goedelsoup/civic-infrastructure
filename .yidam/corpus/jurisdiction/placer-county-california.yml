@@ -1,0 +1,22 @@
+class: jurisdiction
+label: Placer County, California
+description: |
+  The County of Placer, California, as the road agency for unincorporated Granite Bay. It enters
+  this corpus through its 2023 Granite Bay ICE study of three county intersections
+  ([Placer County ICE 2023](../../catalog/wayback-20250208044510-https-www-placer-ca-gov.md)) [verified]. The study's O&M unit costs are
+  the consultant's figures from earlier studies, put to the County for confirmation, so a cost
+  held here is not shown to be the County's own experience [verified]. Costs are in USD with
+  their own price-year; by the ontology decision, nothing here converts them.
+properties:
+  level: regional
+  country: US
+  currency: USD
+links:
+  - target: california.yml
+    relationship: within
+    claim_tag: verified
+    source: wayback-20250208044510-https-www-placer-ca-gov
+  - target: ../../catalog/wayback-20250208044510-https-www-placer-ca-gov.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

@@ -1,0 +1,28 @@
+class: lifecycle-cost
+label: Roundabout Landscaping Maintenance, Annual, Placer County ICE Unit Cost, California (2023)
+description: |
+  The annual landscaping maintenance cost that Placer County's 2023 Granite Bay ICE study
+  assigns to each roundabout alternative, $1,400. The signal alternatives carry none
+  ([Placer County ICE 2023](../../catalog/wayback-20250208044510-https-www-placer-ca-gov.md) Attachment B; Tables 7, 13, 19) [verified].
+  With illumination it makes up the roundabout's $1,960 a year [inference]. A signal's $13,560
+  is $8,000 for retiming and power, $5,000 for maintenance and $560 for illumination
+  [inference]. Pavement rehabilitation, at $20 a square yard every 20 years, is discounted
+  separately and is not in this line [verified].
+properties:
+  cost_component: maintenance
+  amount_low: 1400
+  amount_high: 1400
+  currency: USD
+  per_unit: one roundabout installation, per year
+  price_year: "2023-08"
+  cost_basis: "Planning unit cost in a consultant's ICE study (Kimley-Horn for the County of Placer, Aug 2023), listed as an annual cost 'used in Previous ICE Studies'; the County's own column is blank. Price year taken from the report's date [inference]. Not a measured or outturn cost."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/placer-county-california.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20250208044510-https-www-placer-ca-gov
+  - target: ../../catalog/wayback-20250208044510-https-www-placer-ca-gov.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

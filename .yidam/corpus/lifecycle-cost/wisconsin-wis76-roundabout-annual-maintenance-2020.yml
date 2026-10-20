@@ -1,0 +1,27 @@
+class: lifecycle-cost
+label: Roundabout Maintenance, Annual, WisDOT WIS 76 Project Estimate, Wisconsin (2020)
+description: |
+  The annual maintenance cost WisDOT gave for the roundabout alternative at WIS 76 and School
+  Road, $1,500. It gave the same $1,500 for the signal alternative and called the two
+  "similar" ([WisDOT 2020](../../catalog/wayback-20250913205935-https-wisconsindot-gov-documents.md)) [verified]. The roundabout's estimated cost is
+  $2 million against $2.4 million for the signal, and it needs 0.48 acres of real estate
+  against 0.26 [verified]. What the maintenance covers, and the roundabout's lane count, are not
+  stated [verified].
+properties:
+  cost_component: maintenance
+  amount_low: 1500
+  amount_high: 1500
+  currency: USD
+  per_unit: one roundabout installation, per year
+  price_year: "2020-08"
+  cost_basis: "Planning figure in a WisDOT public project presentation (Aug 2020); derivation and scope not stated. Price year taken from the presentation's date [inference]. Not a measured or outturn cost."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/wisconsin.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20250913205935-https-wisconsindot-gov-documents
+  - target: ../../catalog/wayback-20250913205935-https-wisconsindot-gov-documents.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of
