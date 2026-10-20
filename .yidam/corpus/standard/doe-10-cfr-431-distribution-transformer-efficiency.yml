@@ -22,7 +22,15 @@ description: |
   transformers manufactured on or after April 23, 2029
   ([DOE final rule 2024](../../catalog/wayback-20250519120828-https-www-govinfo-gov-content-pkg-fr.md);
   [DOE RFI 2026](../../catalog/wayback-20260615174150-https-www-federalregister-gov.md)
-  p. 35904) [verified]. The 2029 efficiency levels are not held here, and are [open].
+  p. 35904) [verified]. For non-submersible liquid-immersed units, the 2029 floor at 50 percent
+  load is 98.77% at 10 kVA, 99.15% at 50 kVA, 99.46% at 167 kVA and 99.64% at 833 kVA
+  single-phase, and 98.92% at 15 kVA to 99.55% at 2500 kVA three-phase. Submersible units keep
+  their 2016 levels
+  ([DOE final rule 2024, printed edition](../../catalog/wayback-20250205131520-https-www-govinfo-gov-content-pkg-fr.md)
+  Tables 5–7, p. 30041) [verified]. Losses are 100% less efficiency. So a 50 kVA unit's losses
+  fall from 0.89% to 0.85% of its load, about a twentieth, and a 167 kVA unit's from 0.67% to
+  0.54%, about a fifth [inference]. The three-phase 2029 floor is lower at 500 kVA (99.38%) than
+  at 300 kVA (99.42%), as printed [verified]. Dry-type levels for 2029 are not held, and are [open].
   DOE says that for certain classes, meeting them would mean moving to amorphous-core designs,
   where most units now use grain-oriented electrical steel cores (p. 35904) [verified].
   The 2029 standard is under review. A June 2026 request for information followed a Presidential
@@ -33,7 +41,7 @@ description: |
   hold is [open].
 properties:
   issuer: US Department of Energy
-  edition: "10 CFR 431.192 and 431.196 as revised to 1 January 2023 (standards from 1 January 2016). Amended by the April 2024 final rule for units manufactured from 23 April 2029, whose levels are not held; that amendment was opened to a request for information in June 2026, and whether it stands is [open]"
+  edition: "10 CFR 431.192 and 431.196 as revised to 1 January 2023 (standards from 1 January 2016). Amended by the April 2024 final rule for units manufactured from 23 April 2029 (liquid-immersed levels held, dry-type not); that amendment was opened to a request for information in June 2026, and whether it stands is [open]"
   scope: Minimum efficiency, by kVA rating, of low-voltage dry-type, liquid-immersed and medium-voltage dry-type distribution transformers manufactured for the US market; testing per appendix A to subpart K.
 links:
   - target: ../jurisdiction/united-states.yml
@@ -47,6 +55,8 @@ links:
   - target: ../../catalog/wayback-20250519120828-https-www-govinfo-gov-content-pkg-fr.md
     relationship: cites
   - target: ../../catalog/wayback-20260615174150-https-www-federalregister-gov.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250205131520-https-www-govinfo-gov-content-pkg-fr.md
     relationship: cites
   - target: ../standard.ont.yml
     relationship: instance-of
