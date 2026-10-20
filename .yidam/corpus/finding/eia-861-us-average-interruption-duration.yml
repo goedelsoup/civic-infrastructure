@@ -72,6 +72,21 @@ description: |
   Oncor's SAIDI falls from 532 minutes to 67 when its own major events are set aside [verified].
   Whether its definition removes more or fewer minutes than a Tmed test would is not knowable from
   the file, which records only that the method is not IEEE [inference].
+  The state rules give two of the largest non-IEEE utilities a written definition. Texas
+  defines a major event as a catastrophic event beyond design limits, which "must include
+  situations where there is a loss of power to 10% or more of the customers in a region over a
+  24-hour period and with all customers not restored within 24 hours"
+  ([PUCT §25.52](../../catalog/wayback-20250224133330-https-ftp-puc-texas-gov-public-puct.md) (c)(4)(D)) [verified]. New York's 16 NYCRR 97.1 defines a major storm
+  as one that interrupts "at least ten percent of customers in an operating area, or if the
+  interruptions last for 24 hours or more". Its interruptions are excluded from the data for
+  service standards
+  ([NY DPS 2022](../../catalog/wayback-20231024232755-https-dps-ny-gov-system-files.md) pp. 2, 6) [verified]. Texas's test needs both conditions and New York's
+  either one [verified]. Both test a share of a region's customers, where Tmed tests a day's
+  system SAIDI against its own history [inference]. Neither source says the utility uses the
+  same definition when it files Form EIA-861, though that is the likely reading, so Oncor's and
+  Con Edison's EIA method stays [open] [inference]. New York's regulator measures chiefly by
+  SAIFI and CAIDI, with SAIDI as their product. Con Edison's 2022 duration per customer served
+  was 0.36 hours excluding major storms and 0.39 including them (appendix) [verified].
   The split barely moves from 2023. That year 734 rows reported under IEEE, with 126.8 million
   customers, and 233 under another standard, with 26.5 million. Of 953 utility–state pairs in
   both years, 18 changed method: 13 to IEEE and 5 away from it. Together they held 1.2 million
@@ -96,7 +111,7 @@ properties:
     combines IEEE utilities, which use the Tmed threshold, with utilities whose major events are
     "self-determined", and it covers about 95% of customers [verified]. For 2024 the utility file
     names them: 747 IEEE utility–state rows and 224 others, including Oncor, Consolidated Edison
-    and Virginia Electric & Power [verified]. What method each non-IEEE utility uses is [open].
+    and Virginia Electric & Power [verified]. Texas and New York define major events by a share of a region's customers with a 24-hour condition (PUCT §25.52; 16 NYCRR 97.1) [verified]. Whether Oncor and Con Edison report to EIA on those definitions, and the method of each other non-IEEE utility, are [open].
   claim_tag: verified
 links:
   - target: ../service-level-measure/saidi.yml
@@ -108,6 +123,10 @@ links:
     claim_tag: verified
     source: wayback-20240125131051-https-www-eia-gov-todayinenergy
   - target: ../../catalog/wayback-20240125131051-https-www-eia-gov-todayinenergy.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250224133330-https-ftp-puc-texas-gov-public-puct.md
+    relationship: cites
+  - target: ../../catalog/wayback-20231024232755-https-dps-ny-gov-system-files.md
     relationship: cites
   - target: ../../catalog/wayback-20250813131803-https-www-eia-gov-todayinenergy.md
     relationship: cites
