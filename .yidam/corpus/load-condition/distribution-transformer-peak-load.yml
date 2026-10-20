@@ -23,6 +23,19 @@ description: |
   [verified]. For dry-type units DOE assumes a peak uniform between 60% and 90% of nameplate at
   low voltage and between 70% and 100% at medium voltage (p. 7-12) [verified]. After installation,
   load grows 0.5% a year up to 50% (p. 10-13) [verified].
+  The April 2024 final rule kept the distribution. It describes it as "a triangular distribution
+  between 50 and 130 percent of a transformer's capacity, with a mean of 85 percent". It was kept
+  because "the comments received did not provide data or evidence beyond anecdotal statements"
+  ([DOE final rule 2024](../../catalog/wayback-20250519120828-https-www-govinfo-gov-content-pkg-fr.md)
+  89 FR 29927) [verified]. The 2021 document calls the 85% a median and the rule calls it a mean.
+  A triangle on 50–130 with a mean of 85 peaks at 75, which matches the 2021 figure's peak at
+  75–80%. Its median is then about 83, so the two descriptions cannot both be exact, though they
+  differ by only a couple of points [inference]. The comments the rule summarises pull both ways.
+  Central Hudson Gas & Electric "attempts to size its transformers at 80-percent of their nameplate
+  capacity on new installations", with some "loaded at almost 200-percent". Metglas reports the
+  IEEE task force finding "less than a 20-percent load on most transformers". DOE answers that
+  overloading "is the exception and not the rule" (p. 29927) [verified]. Metglas's 20% reads as an
+  average load, not a peak, but the rule does not say [inference].
   The annual average load is far lower than the peak. DOE's 2021 per-unit loads run 0.27–0.32 of
   nameplate across five representative units, down from 0.34–0.44 in 2013. They rest on hourly
   loads from more than 60,000 transformers in Virginia and parts of North Carolina (Table 2.8.1;
@@ -57,6 +70,8 @@ links:
   - target: ../../catalog/wayback-20230112050545-https-downloads-regulations-gov-eere.md
     relationship: cites
   - target: ../../catalog/wayback-20211205140745-https-grouper-ieee-org-groups.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250519120828-https-www-govinfo-gov-content-pkg-fr.md
     relationship: cites
   - target: ../load-condition.ont.yml
     relationship: instance-of
