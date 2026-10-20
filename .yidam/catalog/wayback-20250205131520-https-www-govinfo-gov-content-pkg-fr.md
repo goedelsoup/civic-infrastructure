@@ -1,6 +1,6 @@
 ---
 name: "DOE 2024 — Distribution transformer final rule, printed PDF edition (89 FR 29834)"
-description: Printed edition of DOE's April 2024 distribution transformer final rule, read for Table IV.27: utilities serving low populations, class 1B, mean IPL 0.60 and mean PUL 0.16.
+description: "Printed edition of DOE's April 2024 distribution transformer final rule, read for Table IV.27: utilities serving low populations, class 1B, mean IPL 0.60 and mean PUL 0.16."
 type: statute
 obtained: true
 retrieved: 2026-10-19
