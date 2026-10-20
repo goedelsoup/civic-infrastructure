@@ -37,7 +37,7 @@ The whole article text. Its two charts were not read, because their data sit beh
 ## What it does not establish
 
 - The 2023 figure. The article gives only the 2014–2023 major-event average.
-- Which method the national figures use. The Electric Power Annual's any-method table gives 611.3 minutes (about 10.2 hours) for 2024, not 11 hours ([EPA Table 11.3](wayback-20260504233406-https-www-eia-gov-electricity-annual.md)).
+- Which method the national figures use. The article does not say. Its figures match the IEEE-method series of [EPA Table 11.1](wayback-20260904171312-https-www-eia-gov-electricity-annual.md): 662.6 minutes in 2024, 531 of them on major event days. They do not match the any-method series of [Table 11.3](wayback-20260504233406-https-www-eia-gov-electricity-annual.md), 611.3 minutes.
 
 ## What else it holds, unread
 
