@@ -29,17 +29,34 @@ description: |
   p. 7-6) [verified].
   The peak distribution is an input DOE selected, not a published tabulation of measured peaks,
   and the average loads come from one utility region [inference]. So the figure is a regulator's
-  modelling assumption, not a representative measured peak. How peak loading varies by utility,
-  feeder or climate stays [open].
+  modelling assumption, not a representative measured peak.
+  One measured distribution is held, from the data DOE cites. Dominion Energy's 2018 30-minute
+  meter loads on 60,725 transformer banks give a peak kW to nameplate kVA ratio with a mode of
+  0.46, and a spread of 0.24–0.93 at half the mode's count. The modes are 0.51 for residential
+  banks, 0.53 for mixed use, and 0.41 for commercial banks with zero loads set aside. Small
+  samples give 0.9 at Toronto Hydro (residential) and 0.7 at Duke Energy, the latter from 36
+  transformers
+  ([Mulkey 2020](../../catalog/wayback-20211205140745-https-grouper-ieee-org-groups.md)
+  slides 24–26) [verified]. The summary reads "Commercial 0.4, Residential 0.5" and asks for
+  "more data" (slide 34) [verified]. The figures are read from the text layer of a truncated
+  capture, whose rendered slides lose their labels.
+  The measured mode is well below DOE's assumed median of 85%, yet DOE calls its assumption
+  consistent with these data. The two are not the same statistic. One is a mode and the other a
+  median, of a right-skewed distribution. One takes kW and the other rated load, so power factor
+  separates them. One covers banks of every age and the other first-year loading only. So
+  whether they agree cannot be judged from what is held, and is [open] [inference]. How peak
+  loading varies by utility, feeder or climate stays [open].
 properties:
   load_kind: electrical-demand
-  magnitude: "[open] Peak loading as a fraction of nameplate varies by utility and feeder; no representative measured figure is held. DOE's rulemaking assumes, for liquid-immersed units, a first-year peak of 50–130% of nameplate with a median of 85% (DOE TSD 2021) [verified]."
+  magnitude: "[open] Peak loading as a fraction of nameplate varies by utility and feeder; no representative figure is held. DOE's rulemaking assumes, for liquid-immersed units, a first-year peak of 50–130% of nameplate with a median of 85% (DOE TSD 2021). One utility's 2018 meter data give peak kW / nameplate kVA with a mode of 0.46 across 60,725 banks (Mulkey 2020) [verified]."
   owned_by: land-use-activity (customer demand); civic-infrastructure (loading against rating)
 links:
   - target: ../standard/ieee-c57-91-transformer-loading-guide.yml
     relationship: defined-by
     claim_tag: inference
   - target: ../../catalog/wayback-20230112050545-https-downloads-regulations-gov-eere.md
+    relationship: cites
+  - target: ../../catalog/wayback-20211205140745-https-grouper-ieee-org-groups.md
     relationship: cites
   - target: ../load-condition.ont.yml
     relationship: instance-of
