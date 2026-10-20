@@ -20,13 +20,13 @@ artifacts:
 # DOE 2024 — Distribution transformer final rule, printed PDF edition (89 FR 29834)
 ## What it is
 
-The printed (PDF) edition of DOE's distribution transformer final rule, 89 FR 29834 (April 22, 2024), FR Doc. 2024-07480. It is 210 pages, read from the Wayback capture of 2025-02-05, with sha256 a3126a89…. The same rule's HTML edition is catalogued separately ([HTML edition](wayback-20250519120828-https-www-govinfo-gov-content-pkg-fr.md)), but it omits the tables, which are graphics there.
+The printed (PDF) edition of DOE's distribution transformer final rule, 89 FR 29834 (April 22, 2024), FR Doc. 2024-07480. It is 210 pages, read from the Wayback capture of 2025-02-05, with sha256 a3126a89…. The same rule's HTML edition is catalogued separately ([HTML edition](wayback-20250519120828-https-www-govinfo-gov-content-pkg-fr.md)), but most of the preamble's tables are graphics omitted there. The amended regulatory tables (Tables 2–10 of § 431.196) are printed as text in both editions.
 
 ## What was read
 
 PDF page 122 (p. 29955), checked on the page image, for Table IV.27, the one table the HTML edition left out that was needed. The page was located through the text layer.
 
-PDF page 208 (p. 30041), checked on the page image, for Tables 5–7 of the amended 10 CFR 431.196(b). The HTML edition's regulatory text omits Tables 3–9 and prints only Table 10.
+PDF pages 207–208 (pp. 30040–30041), checked on the page images, for Tables 2–3 (low-voltage dry-type) and 5–7 (liquid-immersed) of the amended 10 CFR 431.196. Tables 9–10 (medium-voltage dry-type) were read in the HTML edition's text rendering instead.
 
 ## What it establishes
 
@@ -57,6 +57,21 @@ The text on p. 29954 explains that DOE "reduced the PUL by adjusting the distrib
 
 Table 6 also covers three-phase 3750 and 5000 kVA, which the 2016 table does not. Its three-phase 500 kVA level (99.38) is lower than its 300 kVA level (99.42). The other rows were read too and are not reproduced here.
 
+**Dry-type minimum efficiency.** The low-voltage rows were checked on p. 30040. The medium-voltage rows were read from the HTML edition's text of § 431.196(c), Tables 9–10, whose page in print was not checked. Low-voltage units are rated at 35% of nameplate load and medium-voltage units at 50%. The medium-voltage figures are for the 20–45 kV BIL column (basic impulse insulation level).
+
+| Rating | 2016 | 2029 |
+|---|---|---|
+| LV single-phase 15 kVA | 97.70 | 98.39 |
+| LV single-phase 333 kVA | 98.90 | 99.23 |
+| LV three-phase 15 kVA | 97.89 | 98.31 |
+| LV three-phase 1000 kVA | 99.28 | 99.42 |
+| MV single-phase 15 kVA | 98.10 | 98.29 |
+| MV single-phase 833 kVA | 99.31 | 99.38 |
+| MV three-phase 15 kVA | 97.50 | 97.75 |
+| MV three-phase 2500 kVA | 99.47 | 99.52 |
+
+The 2029 medium-voltage table adds three-phase 3750 and 5000 kVA ratings (99.50 and 99.48 at 20–45 kV).
+
 ## What it does not establish
 
 - The shape or range of the subgroup's IPL distribution. Only the mean is printed.
@@ -64,11 +79,13 @@ Table 6 also covers three-phase 3750 and 5000 kVA, which the 2016 table does not
 
 ## What else it holds, unread
 
-The rest of the rule. Its text is the same as the HTML edition, but the cost and impact tables, and the dry-type efficiency tables (Tables 2–4 and 8–9), are legible only here. The rows of Table 7 beyond those on p. 30041 were not read.
+The rest of the rule. Its text is the same as the HTML edition, but the preamble's cost and impact tables are legible only here. The rows of Table 7 beyond those on p. 30041 were not read.
 
 ## Defects
 
 The three-column layout scrambles `pdftotext -layout` output, so plain mode or page images are needed.
+
+The amended § 431.196(a)(2) points to its table as "Table 2 to paragraph (a)(1)", and that table's efficiency column has no heading.
 
 ## Access constraints
 

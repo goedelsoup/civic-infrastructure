@@ -50,7 +50,7 @@ The engineering, LCC, shipment, national-impact and manufacturer-impact sections
 
 ## Defects
 
-Tables and figures are TIFF graphics omitted from the HTML edition.
+Most of the preamble's tables and figures are TIFF graphics omitted from the HTML edition (137 such placeholders). The amended regulatory tables of § 431.196 (Tables 2–10) are printed as preformatted text. A tag-stripping extraction can swallow them, because their "<=" and ">=" headings read as markup.
 
 ## Access constraints
 
