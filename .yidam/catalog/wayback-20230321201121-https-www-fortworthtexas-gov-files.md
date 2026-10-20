@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20230321201121/https://www.fortworthtexas.gov/files/assets/public/planning-data-analytics/documents/budget-analysis/fy2023-budget/cfw-fy2023-adopted-budget.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 628fd1f7276ad2596446af90b9a5cf88ede6d186214ee41ba33af283ee0a728c
+    bytes: 23376305
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20230321201121/https://www.fortworthtexas.gov/files/assets/public/planning-data-analytics/documents/budget-analysis/fy2023-budget/cfw-fy2023-adopted-budget.pdf
