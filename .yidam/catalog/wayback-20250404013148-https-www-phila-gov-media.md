@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250404013148/https://www.phila.gov/media/20250311151821/PWD-Statement-5-Direct-Testimony-and-Schedules-of-the-Water-Revenue-Bureau-2023.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 615526a3504f8683450850d06761ae9024f780d589af460c214db8737e8b0c7f
+    bytes: 422249
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20250404013148/https://www.phila.gov/media/20250311151821/PWD-Statement-5-Direct-Testimony-and-Schedules-of-the-Water-Revenue-Bureau-2023.pdf
