@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260207062029/https://www.eweb.org/documents/board-meetings/2025/07-08-25/cc14_no_2514_eweb_billing_and_collection_services.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: a5fe92bd41ea2d9900701d136750f5c586a1584dfa12b23f1543c9813587e8ca
+    bytes: 264258
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20260207062029/https://www.eweb.org/documents/board-meetings/2025/07-08-25/cc14_no_2514_eweb_billing_and_collection_services.pdf
