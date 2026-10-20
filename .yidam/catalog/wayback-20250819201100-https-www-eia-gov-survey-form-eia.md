@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250819201100/https://www.eia.gov/survey/form/eia_861/instructions.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 876b792267a04f58993be033f7c952d364a7a529714376a6f71fbbb79cc386e9
+    bytes: 439530
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20250819201100/https://www.eia.gov/survey/form/eia_861/instructions.pdf
