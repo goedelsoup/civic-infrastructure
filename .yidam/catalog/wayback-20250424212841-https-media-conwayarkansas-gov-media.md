@@ -1,7 +1,9 @@
 ---
-name: wayback-20250424212841-https-media-conwayarkansas-gov-media
+name: "ARDOT 2020 — Preliminary cost estimate, Hwy. 64/Hogan Lane, Conway: signal vs roundabout"
+description: "ARDOT planning estimate (Aug 2020) for one Conway intersection: roundabout construction $2,000,000 and total $2,731,000, against $1,210,000 and $1,729,300 for a signal."
 type: document
-obtained: false
+obtained: true
+retrieved: 2026-10-20
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,49 @@ artifacts:
     from: 0
 ---
 
-# wayback:20250424212841/https://media.conwayarkansas.gov/media/documents/project/43/08182020_ARDOT_Hwy_64__Hogan_Lane_Roundabout.pdf
-
+# ARDOT 2020 — Preliminary cost estimate, Hwy. 64/Hogan Lane, Conway: signal vs roundabout
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+A letter of August 5, 2020 from the Arkansas Department of Transportation (Emanuel Banks, Deputy Director and Chief Engineer) to the Mayor of Conway, with an enclosed "Preliminary Cost Estimate". It covers Job 080634, Hwy. 64/Hogan Ln. Signal (Conway), Faulkner County. The city had asked for the cost of a roundabout in place of the planned signal. It is a two-page scan, posted by the City of Conway and read from the Wayback capture of 2025-04-24.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+Both pages, through the OCR text layer. Page 2's figures were checked on the page image.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+| Line | Signal alternative | Roundabout alternative |
+|---|---|---|
+| Preliminary engineering | $191,300 | $254,500 |
+| Right-of-way | $50,000 | $80,000 |
+| Utilities | $96,500 | $96,500 |
+| Construction | $1,210,000 | $2,000,000 |
+| Construction engineering (15% of construction) | $181,500 | $300,000 |
+| **Total** | **$1,729,300** | **$2,731,000** |
+
+- The letter puts the roundabout's extra cost at "an additional $1,000,000".
+- Both alternatives are labelled "80/10/10", but the federal share is capped at $350,000 and the state share at $43,750 in each. The city carries the rest: $1,335,550 for the signal and $2,337,250 for the roundabout.
+- The city is responsible for "100% of the cost for any necessary right-of-way acquisition or utility relocation".
+- The disclaimer calls it "a planning estimate only, which is based on historical data for similar type projects". It is "not based on engineering data such as surveys, hydraulics, geotechnical information" or on utility companies' estimates.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- The roundabout's lane configuration or size.
+- The price year. That it is August 2020 prices is an inference from the letter's date.
+- Whether either alternative was built.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+Nothing; both pages were read.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+The OCR text layer garbles some characters ("Conwa~", "Cit~"); the page image is clean.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A public letter posted by the City of Conway, read from the Wayback capture.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+August 2020.
