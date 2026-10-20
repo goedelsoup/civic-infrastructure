@@ -30,7 +30,19 @@ description: |
   Tables 5–7, p. 30041) [verified]. Losses are 100% less efficiency. So a 50 kVA unit's losses
   fall from 0.89% to 0.85% of its load, about a twentieth, and a 167 kVA unit's from 0.67% to
   0.54%, about a fifth [inference]. The three-phase 2029 floor is lower at 500 kVA (99.38%) than
-  at 300 kVA (99.42%), as printed [verified]. Dry-type levels for 2029 are not held, and are [open].
+  at 300 kVA (99.42%), as printed [verified].
+  The 2029 dry-type levels are held too. Low-voltage units are rated at 35% of nameplate load.
+  Single-phase levels rise from 97.70% to 98.39% at 15 kVA and from 98.90% to 99.23% at 333 kVA.
+  Three-phase levels rise from 97.89% to 98.31% at 15 kVA and from 99.28% to 99.42% at 1000 kVA
+  ([DOE final rule 2024, printed edition](../../catalog/wayback-20250205131520-https-www-govinfo-gov-content-pkg-fr.md)
+  Tables 2–3, p. 30040) [verified]. Medium-voltage units are rated at 50% load and graded by
+  basic impulse insulation level (BIL). In the 20–45 kV column, single-phase levels rise from
+  98.10% to 98.29% at 15 kVA and from 99.31% to 99.38% at 833 kVA. Three-phase levels rise from
+  97.50% to 97.75% at 15 kVA and from 99.47% to 99.52% at 2500 kVA. The 2029 table adds three-phase
+  3750 and 5000 kVA ratings
+  ([DOE final rule 2024](../../catalog/wayback-20250519120828-https-www-govinfo-gov-content-pkg-fr.md)
+  § 431.196(c), Tables 9–10) [verified]. In both voltage classes the rise is larger at the small
+  ratings than at the large ones [inference].
   DOE says that for certain classes, meeting them would mean moving to amorphous-core designs,
   where most units now use grain-oriented electrical steel cores (p. 35904) [verified].
   The 2029 standard is under review. A June 2026 request for information followed a Presidential
@@ -41,7 +53,7 @@ description: |
   hold is [open].
 properties:
   issuer: US Department of Energy
-  edition: "10 CFR 431.192 and 431.196 as revised to 1 January 2023 (standards from 1 January 2016). Amended by the April 2024 final rule for units manufactured from 23 April 2029 (liquid-immersed levels held, dry-type not); that amendment was opened to a request for information in June 2026, and whether it stands is [open]"
+  edition: "10 CFR 431.192 and 431.196 as revised to 1 January 2023 (standards from 1 January 2016). Amended by the April 2024 final rule for units manufactured from 23 April 2029 (liquid-immersed and dry-type levels held); that amendment was opened to a request for information in June 2026, and whether it stands is [open]"
   scope: Minimum efficiency, by kVA rating, of low-voltage dry-type, liquid-immersed and medium-voltage dry-type distribution transformers manufactured for the US market; testing per appendix A to subpart K.
 links:
   - target: ../jurisdiction/united-states.yml
