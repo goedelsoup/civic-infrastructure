@@ -23,7 +23,7 @@ Sorted by: kind, then alphabetically.
 | [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 12 | 9v / 7i / 1o | 1v / 5i / 0o | 77 |
 | [ductile-iron-water-main.yml](asset/ductile-iron-water-main.yml) | asset | Ductile-Iron Water Main | 10 | 7v / 5i / 1o | 2v / 4i / 0o | 56 |
 | [flexible-asphalt-pavement.yml](asset/flexible-asphalt-pavement.yml) | asset | Flexible Asphalt Pavement | 8 | 4v / 6i / 1o | 1v / 3i / 0o | 35 |
-| [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 18 | 14v / 8i / 3o | 10v / 1i / 0o | 123 |
+| [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 21 | 16v / 9i / 3o | 12v / 1i / 0o | 141 |
 | [pole-mounted-distribution-transformer.yml](asset/pole-mounted-distribution-transformer.yml) | asset | Pole-Mounted Distribution Transformer | 7 | 3v / 7i / 2o | 0v / 4i / 0o | 42 |
 | [pvc-water-main.yml](asset/pvc-water-main.yml) | asset | PVC Water Main | 13 | 9v / 4i / 3o | 5v / 3i / 0o | 67 |
 | [flexible-pavement-serviceability-loss.yml](failure-mode/flexible-pavement-serviceability-loss.yml) | failure-mode | Flexible Pavement Serviceability Loss | 5 | 3v / 8i / 1o | 0v / 2i / 0o | 54 |
@@ -33,9 +33,11 @@ Sorted by: kind, then alphabetically.
 | [folkman-2018-us-canada-main-break-rates.yml](finding/folkman-2018-us-canada-main-break-rates.yml) | finding | US and Canada Water Main Break Rates, 2018 Survey (Folkman, Utah State University) | 6 | 13v / 1i / 0o | 3v / 1i / 0o | 62 |
 | [arkansas.yml](jurisdiction/arkansas.yml) | jurisdiction | Arkansas | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 1v / 1i / 0o | — | 20 |
+| [florida.yml](jurisdiction/florida.yml) | jurisdiction | Florida | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
 | [fort-worth.yml](jurisdiction/fort-worth.yml) | jurisdiction | Fort Worth, Texas | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 23 |
 | [iowa.yml](jurisdiction/iowa.yml) | jurisdiction | Iowa | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 21 |
 | [kentucky.yml](jurisdiction/kentucky.yml) | jurisdiction | Kentucky | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
+| [lee-county-florida.yml](jurisdiction/lee-county-florida.yml) | jurisdiction | Lee County, Florida | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 24 |
 | [lubbock.yml](jurisdiction/lubbock.yml) | jurisdiction | Lubbock, Texas | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 22 |
 | [maryland.yml](jurisdiction/maryland.yml) | jurisdiction | Maryland | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
 | [pennsylvania.yml](jurisdiction/pennsylvania.yml) | jurisdiction | Pennsylvania | 3 | 1v / 0i / 0o | 0v / 1i / 0o | 20 |
@@ -47,6 +49,8 @@ Sorted by: kind, then alphabetically.
 | [iowa-multilane-roundabout-expected-cost-2024.yml](lifecycle-cost/iowa-multilane-roundabout-expected-cost-2024.yml) | lifecycle-cost | Multilane Roundabout, Iowa DOT Range of Expected Cost (2024 dollars) | 3 | 3v / 1i / 0o | 1v / 0i / 0o | 30 |
 | [iowa-single-lane-roundabout-expected-cost-2024.yml](lifecycle-cost/iowa-single-lane-roundabout-expected-cost-2024.yml) | lifecycle-cost | Single-Lane Roundabout, Iowa DOT Range of Expected Cost (2024 dollars) | 3 | 3v / 0i / 0o | 1v / 0i / 0o | 32 |
 | [kentucky-london-roundabout-construction-contract-2014.yml](lifecycle-cost/kentucky-london-roundabout-construction-contract-2014.yml) | lifecycle-cost | Roundabout Construction Contract, KY 363 at KY 1006, London, Kentucky (let 2014) | 3 | 4v / 2i / 0o | 1v / 0i / 0o | 33 |
+| [lee-county-multilane-roundabout-construction-estimate-2016.yml](lifecycle-cost/lee-county-multilane-roundabout-construction-estimate-2016.yml) | lifecycle-cost | Multilane Roundabout Construction, Lee County MPO Concept Estimates, Florida (2016) | 3 | 2v / 2i / 0o | 1v / 0i / 0o | 35 |
+| [lee-county-single-lane-roundabout-construction-estimate-2016.yml](lifecycle-cost/lee-county-single-lane-roundabout-construction-estimate-2016.yml) | lifecycle-cost | Single-Lane Roundabout Construction, Lee County MPO Concept Estimates, Florida (2016) | 3 | 5v / 2i / 0o | 1v / 0i / 0o | 38 |
 | [lubbock-10-inch-water-main-aggregate-cost-2022.yml](lifecycle-cost/lubbock-10-inch-water-main-aggregate-cost-2022.yml) | lifecycle-cost | 10-Inch Water Main, Lubbock Aggregate Cost per Foot (December 2022) | 3 | 2v / 2i / 0o | 1v / 0i / 0o | 32 |
 | [lubbock-12-inch-water-main-aggregate-cost-2022.yml](lifecycle-cost/lubbock-12-inch-water-main-aggregate-cost-2022.yml) | lifecycle-cost | 12-Inch Water Main, Lubbock Aggregate Cost per Foot (December 2022) | 3 | 2v / 2i / 0o | 1v / 0i / 0o | 32 |
 | [lubbock-4-inch-water-main-aggregate-cost-2022.yml](lifecycle-cost/lubbock-4-inch-water-main-aggregate-cost-2022.yml) | lifecycle-cost | 4-Inch Water Main, Lubbock Aggregate Cost per Foot (December 2022) | 3 | 2v / 2i / 0o | 1v / 0i / 0o | 32 |
