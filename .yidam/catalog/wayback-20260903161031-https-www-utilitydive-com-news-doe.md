@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260903161031/https://www.utilitydive.com/news/doe-mulls-changes-to-biden-era-transformer-rule-raising-utility-concerns/826440/
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 28fe5eb451d4d72d0236e39f1346e86a34b0b0755c74ee75ef5c59b8bff6bdde
+    bytes: 77916
+    media_type: text/html
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20260903161031/https://www.utilitydive.com/news/doe-mulls-changes-to-biden-era-transformer-rule-raising-utility-concerns/826440/
