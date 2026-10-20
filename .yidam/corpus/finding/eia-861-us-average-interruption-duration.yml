@@ -84,7 +84,14 @@ description: |
   either one [verified]. Both test a share of a region's customers, where Tmed tests a day's
   system SAIDI against its own history [inference]. Neither source says the utility uses the
   same definition when it files Form EIA-861, though that is the likely reading, so Oncor's and
-  Con Edison's EIA method stays [open] [inference]. New York's regulator measures chiefly by
+  Con Edison's EIA method stays [open] [inference].
+  Texas's annual Service Quality Report form asks for monthly system SAIFI and SAIDI under four
+  interruption classes, forced, scheduled, outside causes and major events. Its feeder indices
+  cover forced interruptions only
+  ([PUCT SQR form](../../catalog/wayback-20250306051011-https-ftp-puc-texas-gov-public-puct.md))
+  [verified]. So Oncor's state report keeps scheduled and outside-cause interruptions apart from
+  major events. Which of those classes it counts in EIA's "without major events" figure is [open]
+  [inference]. New York's regulator measures chiefly by
   SAIFI and CAIDI, with SAIDI as their product. Con Edison's 2022 duration per customer served
   was 0.36 hours excluding major storms and 0.39 including them (appendix) [verified].
   The split barely moves from 2023. That year 734 rows reported under IEEE, with 126.8 million
@@ -127,6 +134,8 @@ links:
   - target: ../../catalog/wayback-20250224133330-https-ftp-puc-texas-gov-public-puct.md
     relationship: cites
   - target: ../../catalog/wayback-20231024232755-https-dps-ny-gov-system-files.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250306051011-https-ftp-puc-texas-gov-public-puct.md
     relationship: cites
   - target: ../../catalog/wayback-20250813131803-https-www-eia-gov-todayinenergy.md
     relationship: cites
