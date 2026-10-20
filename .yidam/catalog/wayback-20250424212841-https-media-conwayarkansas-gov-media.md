@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250424212841/https://media.conwayarkansas.gov/media/documents/project/43/08182020_ARDOT_Hwy_64__Hogan_Lane_Roundabout.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: f060506aba85739036d4c1ae06461ecc250d544452d53b2d6df6d4f0cf9ed08a
+    bytes: 830142
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20250424212841/https://media.conwayarkansas.gov/media/documents/project/43/08182020_ARDOT_Hwy_64__Hogan_Lane_Roundabout.pdf
