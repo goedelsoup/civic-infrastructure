@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250614143711/https://www.phila.gov/media/20250411163145/PWD-Statement-2A-Direct-Testimony-and-Schedules-of-the-Financial-Panel.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: a1ec3e61bc207ab529a46744ad4fc73650117d4181996493e94ea5f78806e1a6
+    bytes: 5112996
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20250614143711/https://www.phila.gov/media/20250411163145/PWD-Statement-2A-Direct-Testimony-and-Schedules-of-the-Financial-Panel.pdf
