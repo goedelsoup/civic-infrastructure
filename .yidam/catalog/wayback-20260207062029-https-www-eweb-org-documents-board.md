@@ -1,7 +1,9 @@
 ---
-name: wayback-20260207062029-https-www-eweb-org-documents-board
+name: "EWEB Resolution No. 2514 memo, July 2025"
+description: "EWEB memo and proposed Resolution No. 2514, July 2025: limits EWEB billing and collection to utility and charter-required charges through June 2029, citing the separate collection process a non-utility fee would need outside the disconnection process."
 type: document
-obtained: false
+obtained: true
+retrieved: 2026-10-20
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,43 @@ artifacts:
     from: 0
 ---
 
-# wayback:20260207062029/https://www.eweb.org/documents/board-meetings/2025/07-08-25/cc14_no_2514_eweb_billing_and_collection_services.pdf
-
+# EWEB Resolution No. 2514 memo, July 2025
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+EWEB board memorandum of July 1, 2025, for the July 8, 2025 meeting, with the text of Resolution No. 2514, *EWEB Billing and Collection Services*, 3 pages. It was presented for approval on the Consent Calendar. This is a Wayback snapshot of the copy on eweb.org, captured February 7, 2026.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The whole text layer, extracted with `pdftotext -layout`. Page numbers below are PDF pages.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- **The memo** (p. 1). The resolution would limit EWEB's billing and collection services to electricity, drinking water, and services required by City Charter or applicable law through June 30, 2029. It follows board deliberation in April, May and June 2025 on using EWEB's billing system "for non-utility and/or non-charter-required fees, including recent inquiries from the City of Eugene". The reasons given are EWEB's modernization efforts and "the near-term opportunity costs".
+- **The resolution's recitals** (pp. 2–3):
+  - "the Eugene City Council may require EWEB to bill and collect the city service charges for collecting and disposing of liquid and solid wastes (otherwise known as stormwater and wastewater charges)";
+  - EWEB is not required to bill for third-party services not specified by law or Charter;
+  - "billing and collection of a non-utility fee requires a separate collection system and process to exclude said fee from the utility disconnection process for non-payment";
+  - implementing it "requires significant information technology and financial resources, as well as opportunity costs".
+- **The operative clause** (p. 3) limits the services to EWEB-related business and/or services required by City Charter or law through June 30, 2029, unless repealed.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- **Adoption.** The signature and certification lines are blank, and this is the version presented for approval. Whether the board adopted it on July 8, 2025 is not in this document.
+- **The cost of a separate collection process.** No figure is given.
+- **Which non-utility fees the City asked about.** They are not named.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+Nothing; the whole text was read.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+- The memo's last line calls it "Resolution No. 1524", though everywhere else it is Resolution No. 2514.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+Public board material of a municipal utility. The Wayback copy is an archive copy, not a licence to redistribute.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+A snapshot never changes. The resolution, if adopted, runs to June 30, 2029.
