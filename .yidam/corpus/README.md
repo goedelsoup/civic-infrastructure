@@ -25,7 +25,7 @@ Sorted by: kind, then alphabetically.
 | [flexible-asphalt-pavement.yml](asset/flexible-asphalt-pavement.yml) | asset | Flexible Asphalt Pavement | 8 | 4v / 6i / 1o | 1v / 3i / 0o | 35 |
 | [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 21 | 16v / 9i / 3o | 12v / 1i / 0o | 141 |
 | [pole-mounted-distribution-transformer.yml](asset/pole-mounted-distribution-transformer.yml) | asset | Pole-Mounted Distribution Transformer | 7 | 3v / 7i / 2o | 0v / 4i / 0o | 42 |
-| [pvc-water-main.yml](asset/pvc-water-main.yml) | asset | PVC Water Main | 13 | 9v / 4i / 3o | 5v / 3i / 0o | 67 |
+| [pvc-water-main.yml](asset/pvc-water-main.yml) | asset | PVC Water Main | 13 | 14v / 8i / 4o | 5v / 3i / 0o | 83 |
 | [flexible-pavement-serviceability-loss.yml](failure-mode/flexible-pavement-serviceability-loss.yml) | failure-mode | Flexible Pavement Serviceability Loss | 5 | 3v / 8i / 1o | 0v / 2i / 0o | 54 |
 | [transformer-insulation-thermal-aging.yml](failure-mode/transformer-insulation-thermal-aging.yml) | failure-mode | Transformer Insulation Thermal Aging | 4 | 2v / 4i / 1o | 0v / 2i / 0o | 36 |
 | [water-main-break.yml](failure-mode/water-main-break.yml) | failure-mode | Water Main Break | 3 | 3v / 7i / 2o | 0v / 1i / 0o | 53 |
