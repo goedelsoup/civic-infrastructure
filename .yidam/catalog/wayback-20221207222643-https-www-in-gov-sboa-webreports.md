@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20221207222643/https://www.in.gov/sboa/WebReports/B41371.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 93fa95b0559d72caab6a080a81785dae57052c49bf0a8dc37f28012a409c7549
+    bytes: 1490386
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20221207222643/https://www.in.gov/sboa/WebReports/B41371.pdf
