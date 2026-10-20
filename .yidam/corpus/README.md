@@ -29,7 +29,7 @@ Sorted by: kind, then alphabetically.
 | [flexible-pavement-serviceability-loss.yml](failure-mode/flexible-pavement-serviceability-loss.yml) | failure-mode | Flexible Pavement Serviceability Loss | 5 | 3v / 8i / 1o | 0v / 2i / 0o | 54 |
 | [transformer-insulation-thermal-aging.yml](failure-mode/transformer-insulation-thermal-aging.yml) | failure-mode | Transformer Insulation Thermal Aging | 4 | 2v / 4i / 1o | 0v / 2i / 0o | 36 |
 | [water-main-break.yml](failure-mode/water-main-break.yml) | failure-mode | Water Main Break | 3 | 3v / 7i / 2o | 0v / 1i / 0o | 53 |
-| [eia-861-us-average-interruption-duration.yml](finding/eia-861-us-average-interruption-duration.yml) | finding | US Average Customer Interruption Duration from EIA Form 861 | 11 | 25v / 9i / 3o | 2v / 0i / 0o | 127 |
+| [eia-861-us-average-interruption-duration.yml](finding/eia-861-us-average-interruption-duration.yml) | finding | US Average Customer Interruption Duration from EIA Form 861 | 13 | 30v / 11i / 4o | 2v / 0i / 0o | 146 |
 | [folkman-2018-us-canada-main-break-rates.yml](finding/folkman-2018-us-canada-main-break-rates.yml) | finding | US and Canada Water Main Break Rates, 2018 Survey (Folkman, Utah State University) | 6 | 13v / 1i / 0o | 3v / 1i / 0o | 62 |
 | [arkansas.yml](jurisdiction/arkansas.yml) | jurisdiction | Arkansas | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
 | [california.yml](jurisdiction/california.yml) | jurisdiction | California | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
