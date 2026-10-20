@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20240413175432/https://handbook.geospatial.psu.edu/sites/default/files/capstone/Panton_Geog596Bpaper_20210401.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 9fb3dfc3f065ba8a31d8a451a67c9cea194333c251918c71f43fe20de3f4339a
+    bytes: 1568887
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20240413175432/https://handbook.geospatial.psu.edu/sites/default/files/capstone/Panton_Geog596Bpaper_20210401.pdf
