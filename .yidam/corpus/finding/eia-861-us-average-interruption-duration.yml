@@ -27,11 +27,26 @@ description: |
   against "nearly four hours per year in 2014 through 2023", and names Hurricanes Beryl, Helene
   and Milton
   ([EIA 2025b](../../catalog/wayback-20261007233123-https-www-eia-gov-todayinenergy.md))
-  [verified]. In the table, major events are 485 of 611 minutes, or 79%, which matches the 80%
-  share. But that is 8.1 hours, not nearly nine, and the total is 10.2 hours, not 11. The summary
-  does not say which of EIA's tables it draws on, so the gap is [open] [inference].
-  2024's spread between states was wider than 2022's. South Carolina's SAIDI was 3136.5 minutes,
-  about 52 hours, against 32.6 minutes in the District of Columbia [verified]. Without major
+  [verified]. The summary's figures are the IEEE-method series, not the any-method one. Under the
+  IEEE method, national SAIDI was 662.6 minutes in 2024 with major event days and 131.6 without
+  them, and 366.6 and 123.9 in 2023
+  ([EIA Electric Power Annual 2024, Table 11.1](../../catalog/wayback-20260904171312-https-www-eia-gov-electricity-annual.md))
+  [verified]. 662.6 minutes is 11.0 hours. The 531 minutes on major event days are 8.9 hours and
+  80% of the total. Over 2014–2023 they average 229 minutes, or 3.8 hours, and all events average
+  5.8 hours, which 2024 nearly doubles. Each of these matches the summary's wording, which the
+  any-method figures do not [inference]. The IEEE figures cover 79.3% of customers in 2024
+  against 95.0% for any method
+  ([Table 11.2](../../catalog/wayback-20260626151954-https-www-eia-gov-electricity-annual.md))
+  [verified]. So EIA's headline describes the IEEE reporters, a fifth fewer customers than the
+  any-method total [inference].
+  Table 11.1 also gives 2020, which the finding had held open. SAIDI was 456.1 minutes under the
+  IEEE method and 491.9 under any method, and 116 and 119 minutes without major events [verified].
+  Without major events, IEEE SAIDI stayed between 114.2 and 131.6 minutes a year over 2014–2024,
+  while the all-events figure ranged from 209 to 662.6 [verified]. That is the "about two hours"
+  EIA gives, and it confirms that the year-to-year variation is major-event variation
+  [inference].
+  2024's spread between states was wider than 2022's. South Carolina's SAIDI was 3136.5 minutes
+  under any method and 3155 minutes, about 53 hours, under IEEE, against 32.6 minutes in the District of Columbia [verified]. Without major
   events, South Carolina's 117.8 minutes is below the national 126 [verified]. So the state
   ranking with major events is a ranking of storm exposure, as the 2022 figures also suggest
   [inference].
@@ -47,8 +62,8 @@ description: |
   The result is a reported national value of SAIDI, so it evidences that measure directly,
   with no model in between [verified].
 properties:
-  result: "[verified] National average SAIDI about 5.5 h per customer in 2022 including major events (almost 2 h below 2021); about 2 h a year excluding major events, 2013–2022. EIA also states a 'U.S. average' of 5.6 h and 1.4 interruptions per customer, unreconciled with the 5.5. In EIA's any-method table: 342 min in 2023 and 611.3 min in 2024 including major events; 118.4 and 126 min excluding them (EPA 2024 Table 11.3). EIA's summary of 2024 states 11 h, unreconciled with the table's 611.3 min."
-  period: "[verified] Data year 2022, with the 2013–2022 trend for the no-major-event figure. Data years 2023 and 2024 from the Electric Power Annual. Values for 2020 and for 2025 onward are [open]."
+  result: "[verified] National average SAIDI about 5.5 h per customer in 2022 including major events (almost 2 h below 2021); about 2 h a year excluding major events, 2013–2022. EIA also states a 'U.S. average' of 5.6 h and 1.4 interruptions per customer, unreconciled with the 5.5. In EIA's any-method table: 342 min in 2023 and 611.3 min in 2024 including major events; 118.4 and 126 min excluding them (EPA 2024 Table 11.3). EIA's summary of 2024 states 11 h, which matches the IEEE-method 662.6 min (EPA 2024 Table 11.1), not the any-method 611.3. IEEE SAIDI without major event days stayed 114–132 min a year, 2014–2024."
+  period: "[verified] Data year 2022, with the 2013–2022 trend for the no-major-event figure. Data years 2014–2024 from the Electric Power Annual, 2020 included. Values for 2025 onward are [open]."
   method: |
     Utility self-reporting on Form EIA-861, aggregated by EIA. It is reported with and
     without major events, which EIA describes as weather, vegetation interference and
@@ -75,6 +90,10 @@ links:
   - target: ../../catalog/wayback-20260504233406-https-www-eia-gov-electricity-annual.md
     relationship: cites
   - target: ../../catalog/wayback-20261007233123-https-www-eia-gov-todayinenergy.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260904171312-https-www-eia-gov-electricity-annual.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260626151954-https-www-eia-gov-electricity-annual.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
