@@ -8,13 +8,38 @@ description: |
   land-use-activity; the transformer's loading against its rating is owned here.
 
   IEEE C57.91 defines how a load above nameplate is expressed and what it costs in insulation life, so it defines this load [inference].
+
+  One nationally used figure is held, as an analysis assumption. For its efficiency rulemaking,
+  DOE defines initial peak loading as "the ratio of the transformer's peak load in the first year
+  of operation to the transformer's rated load". For liquid-immersed units it "selected a
+  distribution of initial peak loadings that had a median of 85 percent, a minimum of 50 percent,
+  and a maximum of 130 percent". It kept this in 2021, finding it "consistent with peak load in the
+  supplied utility load data"
+  ([DOE TSD 2021](../../catalog/wayback-20230112050545-https-downloads-regulations-gov-eere.md)
+  pp. 2-61, 7-5) [verified]. DOE gives the reasons for the spread. Peak loading "usually is less
+  than 100 percent" because of provision for growth. It can reach 130% because ratings come in
+  discrete steps, on average 50% apart, and the peak is estimated imperfectly. It adds that these
+  assumptions "are determined to satisfy the operations requirements on a per utility basis"
+  [verified]. For dry-type units DOE assumes a peak uniform between 60% and 90% of nameplate at
+  low voltage and between 70% and 100% at medium voltage (p. 7-12) [verified]. After installation,
+  load grows 0.5% a year up to 50% (p. 10-13) [verified].
+  The annual average load is far lower than the peak. DOE's 2021 per-unit loads run 0.27–0.32 of
+  nameplate across five representative units, down from 0.34–0.44 in 2013. They rest on hourly
+  loads from more than 60,000 transformers in Virginia and parts of North Carolina (Table 2.8.1;
+  p. 7-6) [verified].
+  The peak distribution is an input DOE selected, not a published tabulation of measured peaks,
+  and the average loads come from one utility region [inference]. So the figure is a regulator's
+  modelling assumption, not a representative measured peak. How peak loading varies by utility,
+  feeder or climate stays [open].
 properties:
   load_kind: electrical-demand
-  magnitude: "[open] Peak loading as a fraction of nameplate varies by utility and feeder; no representative figure is held yet."
+  magnitude: "[open] Peak loading as a fraction of nameplate varies by utility and feeder; no representative measured figure is held. DOE's rulemaking assumes, for liquid-immersed units, a first-year peak of 50–130% of nameplate with a median of 85% (DOE TSD 2021) [verified]."
   owned_by: land-use-activity (customer demand); civic-infrastructure (loading against rating)
 links:
   - target: ../standard/ieee-c57-91-transformer-loading-guide.yml
     relationship: defined-by
     claim_tag: inference
+  - target: ../../catalog/wayback-20230112050545-https-downloads-regulations-gov-eere.md
+    relationship: cites
   - target: ../load-condition.ont.yml
     relationship: instance-of
