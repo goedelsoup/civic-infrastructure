@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250819210541/https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/rates/2025-rate-report.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: b2e5424f18c4ca17d867273da3a84d12236b455ec0f3e78724c0162bfe779b33
+    bytes: 2728357
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20250819210541/https://www.fortworthtexas.gov/files/assets/public/v/1/water/documents/rates/2025-rate-report.pdf
