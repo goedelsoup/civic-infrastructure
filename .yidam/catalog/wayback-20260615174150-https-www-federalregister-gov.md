@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260615174150/https://www.federalregister.gov/documents/2026/06/15/2026-11971/energy-conservation-program-energy-conservation-standards-for-distribution-transformers
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 73b6b69ff0116e3d882f7fe783f7d19b61b4e58af636095264aac397a7148594
+    bytes: 30819
+    media_type: text/html
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20260615174150/https://www.federalregister.gov/documents/2026/06/15/2026-11971/energy-conservation-program-energy-conservation-standards-for-distribution-transformers
