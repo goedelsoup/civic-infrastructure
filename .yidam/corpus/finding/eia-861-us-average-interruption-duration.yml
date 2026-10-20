@@ -17,17 +17,47 @@ description: |
   [verified]. Puerto Rico is outside the mainland average, and the corpus holds no
   jurisdiction for it [inference].
 
+  Two later years are held. In EIA's any-method table, the US total SAIDI was 342 minutes in
+  2023 and 611.3 minutes in 2024 with major events. Without them it was 118.4 and 126 minutes.
+  SAIFI was 1.333 and 1.521 with major events
+  ([EIA Electric Power Annual 2024](../../catalog/wayback-20260504233406-https-www-eia-gov-electricity-annual.md)
+  Table 11.3) [verified]. That is about 5.7 hours in 2023 and 10.2 hours in 2024, and about two
+  hours a year without major events [inference]. EIA's own summary of 2024 gives 11 hours, "nearly
+  twice" the decade's average. It puts 80% of those hours on major events, at "nearly nine hours"
+  against "nearly four hours per year in 2014 through 2023", and names Hurricanes Beryl, Helene
+  and Milton
+  ([EIA 2025b](../../catalog/wayback-20261007233123-https-www-eia-gov-todayinenergy.md))
+  [verified]. In the table, major events are 485 of 611 minutes, or 79%, which matches the 80%
+  share. But that is 8.1 hours, not nearly nine, and the total is 10.2 hours, not 11. The summary
+  does not say which of EIA's tables it draws on, so the gap is [open] [inference].
+  2024's spread between states was wider than 2022's. South Carolina's SAIDI was 3136.5 minutes,
+  about 52 hours, against 32.6 minutes in the District of Columbia [verified]. Without major
+  events, South Carolina's 117.8 minutes is below the national 126 [verified]. So the state
+  ranking with major events is a ranking of storm exposure, as the 2022 figures also suggest
+  [inference].
+
+  The table settles how major events are set apart, and they are not set apart uniformly. "Any
+  method combines data from utilities that use IEEE standard with data from utilities that do
+  not." For IEEE utilities a major event day is one whose SAIDI exceeds Tmed, computed from five
+  years of daily SAIDI. Otherwise "Major Events are self-determined by the reporting utility". The
+  metrics cover 95.0% of customers in 2024 and 94.8% in 2023 [verified]. So the no-major-event
+  figure is a mix of two definitions, and the national value is not strictly an IEEE 1366
+  quantity [inference].
+
   The result is a reported national value of SAIDI, so it evidences that measure directly,
   with no model in between [verified].
 properties:
-  result: "[verified] National average SAIDI about 5.5 h per customer in 2022 including major events (almost 2 h below 2021); about 2 h a year excluding major events, 2013–2022. EIA also states a 'U.S. average' of 5.6 h and 1.4 interruptions per customer, unreconciled with the 5.5."
-  period: "[verified] Data year 2022, with the 2013–2022 trend for the no-major-event figure. Values for 2020 and for 2023 onward are [open]."
+  result: "[verified] National average SAIDI about 5.5 h per customer in 2022 including major events (almost 2 h below 2021); about 2 h a year excluding major events, 2013–2022. EIA also states a 'U.S. average' of 5.6 h and 1.4 interruptions per customer, unreconciled with the 5.5. In EIA's any-method table: 342 min in 2023 and 611.3 min in 2024 including major events; 118.4 and 126 min excluding them (EPA 2024 Table 11.3). EIA's summary of 2024 states 11 h, unreconciled with the table's 611.3 min."
+  period: "[verified] Data year 2022, with the 2013–2022 trend for the no-major-event figure. Data years 2023 and 2024 from the Electric Power Annual. Values for 2020 and for 2025 onward are [open]."
   method: |
     Utility self-reporting on Form EIA-861, aggregated by EIA. It is reported with and
     without major events, which EIA describes as weather, vegetation interference and
     utility practices outside normal operation [verified]. EIA reports SAIDI in hours,
-    while IEEE 1366 practice uses minutes [verified]. Which utilities report, and whether
-    all of them apply the IEEE 1366 major-event-day test, are [open].
+    while IEEE 1366 practice uses minutes; the Electric Power Annual tables use minutes [verified].
+    Not all reporting utilities apply the IEEE 1366 major-event-day test. The any-method table
+    combines IEEE utilities, which use the Tmed threshold, with utilities whose major events are
+    "self-determined", and it covers about 95% of customers [verified]. Which utilities fall in
+    each group is [open].
   claim_tag: verified
 links:
   - target: ../service-level-measure/saidi.yml
@@ -41,6 +71,10 @@ links:
   - target: ../../catalog/wayback-20240125131051-https-www-eia-gov-todayinenergy.md
     relationship: cites
   - target: ../../catalog/wayback-20250813131803-https-www-eia-gov-todayinenergy.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260504233406-https-www-eia-gov-electricity-annual.md
+    relationship: cites
+  - target: ../../catalog/wayback-20261007233123-https-www-eia-gov-todayinenergy.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
