@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20211205140745/https://grouper.ieee.org/groups/transformers/subcommittees/distr/EnergyEfficiency/F20-DistrTransfLoading-Mulkey.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: b48851023daa36f367e9d0f67720f029c28697c6ebb0b72e3616845013c34e22
+    bytes: 1048576
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20211205140745/https://grouper.ieee.org/groups/transformers/subcommittees/distr/EnergyEfficiency/F20-DistrTransfLoading-Mulkey.pdf
