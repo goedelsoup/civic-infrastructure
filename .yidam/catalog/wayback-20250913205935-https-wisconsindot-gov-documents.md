@@ -1,7 +1,9 @@
 ---
-name: wayback-20250913205935-https-wisconsindot-gov-documents
+name: "WisDOT 2020 — WIS 76/School Road Project Update (presentation)"
+description: "WisDOT public presentation, Aug 2020: roundabout $2 million against signal $2.4 million estimated cost, with annual maintenance of $1,500 for each."
 type: document
-obtained: false
+obtained: true
+retrieved: 2026-10-20
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,47 @@ artifacts:
     from: 0
 ---
 
-# wayback:20250913205935/https://wisconsindot.gov/Documents/projects/by-region/ne/wis76schoolroad/Presentation.pdf
+# WisDOT 2020 — WIS 76/School Road Project Update (presentation)
 
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+The WIS 76/School Road Project Update, a 16-slide WisDOT public presentation dated August 2020. The project is in WisDOT's Northeast Region, per the project page's path. It concerns reconstructing the WIS 76 and School Road intersection for safety (13 crashes from January 2013 to March 2018) and peak-hour delay. Read from the Wayback capture of 2025-09-13 (sha256 016ffb6b…).
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+All slides, through the text layer.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+**Alternative comparison summary:**
+
+| | Roundabout | Signal |
+|---|---|---|
+| Estimated cost | $2 million | $2.4 million |
+| Annual maintenance | $1500 | $1500 |
+| Real estate needs | 0.48 acres | 0.26 acres |
+
+The slides call the two options' maintenance costs "similar". The roundabout's preliminary cost estimate is "$2 million" and the signal's "$2.4 million". The schedule shows alternative selection in fall 2020 and construction in 2024.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- What "annual maintenance" covers, or how the $1,500 was derived.
+- Whether "estimated cost" is construction alone or includes design and real estate.
+- The roundabout's lane configuration.
+- Which alternative was chosen.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+Nothing beyond the slides' maps and photographs.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+None found in the text read. The slides' maps carry no scale.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A public WisDOT document, read from the Wayback capture.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+As of August 2020.
