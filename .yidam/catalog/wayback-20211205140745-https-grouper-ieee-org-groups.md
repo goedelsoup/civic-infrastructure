@@ -1,6 +1,6 @@
 ---
 name: "Mulkey 2020 — Distribution Transformer Loading (IEEE PES T&D panel PS31 slides)"
-description: Slides summarising 2018 Dominion Energy AMI loads on about 60,000 distribution transformer banks: peak kW / nameplate kVA mode 0.46 overall (0.51 residential, 0.41 commercial without zeros), annual load factor about 0.3; truncated Wayback capture.
+description: "Slides summarising 2018 Dominion Energy AMI loads on about 60,000 distribution transformer banks: peak kW / nameplate kVA mode 0.46 overall (0.51 residential, 0.41 commercial without zeros), annual load factor about 0.3; truncated Wayback capture."
 type: document
 obtained: true
 retrieved: 2026-10-19
