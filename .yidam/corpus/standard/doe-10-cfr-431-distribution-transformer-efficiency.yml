@@ -18,9 +18,22 @@ description: |
   per-unit load [verified]. It governs losses, not loading, life or cost: an efficiency floor
   sets a unit's purchase price and running losses, and does not lengthen its life
   [inference].
+  The 2016 levels are amended. A final rule of April 22, 2024 adopted new standards for
+  transformers manufactured on or after April 23, 2029
+  ([DOE final rule 2024](../../catalog/wayback-20250519120828-https-www-govinfo-gov-content-pkg-fr.md);
+  [DOE RFI 2026](../../catalog/wayback-20260615174150-https-www-federalregister-gov.md)
+  p. 35904) [verified]. The 2029 efficiency levels are not held here, and are [open].
+  DOE says that for certain classes, meeting them would mean moving to amorphous-core designs,
+  where most units now use grain-oriented electrical steel cores (p. 35904) [verified].
+  The 2029 standard is under review. A June 2026 request for information followed a Presidential
+  determination that transformer and core-steel supply chains are essential to national defense.
+  It asks whether the 2024 standards deepen foreign dependence, cut domestic steel capacity, or
+  burden cooperatives and small utilities, and what "regulatory flexibilities" DOE might use
+  (Issues 1, 2, 14–16) [verified]. It proposes no change. Whether the 2029 date or levels will
+  hold is [open].
 properties:
   issuer: US Department of Energy
-  edition: "10 CFR 431.192 and 431.196 as revised to 1 January 2023 (standards from 1 January 2016); any later amendment is [open]"
+  edition: "10 CFR 431.192 and 431.196 as revised to 1 January 2023 (standards from 1 January 2016). Amended by the April 2024 final rule for units manufactured from 23 April 2029, whose levels are not held; that amendment was opened to a request for information in June 2026, and whether it stands is [open]"
   scope: Minimum efficiency, by kVA rating, of low-voltage dry-type, liquid-immersed and medium-voltage dry-type distribution transformers manufactured for the US market; testing per appendix A to subpart K.
 links:
   - target: ../jurisdiction/united-states.yml
@@ -30,6 +43,10 @@ links:
   - target: ../../catalog/wayback-20250203023810-https-www-govinfo-gov-content-pkg.md
     relationship: cites
   - target: ../../catalog/wayback-20250203171052-https-www-govinfo-gov-content-pkg.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250519120828-https-www-govinfo-gov-content-pkg-fr.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260615174150-https-www-federalregister-gov.md
     relationship: cites
   - target: ../standard.ont.yml
     relationship: instance-of
