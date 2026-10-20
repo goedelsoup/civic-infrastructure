@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20230120172815/https://www.swflroads.com/project-files/131/SR%2070%20lorraine%20to%20cr%20675%20-%20Intersection%20Control%20Evaluation%20%28Del%20Webb%20Blvd%29%20%28draft%29.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: cad2715361fadf8f65e14301a0f0843dbe24922b923776f261545347cd3fbbcb
+    bytes: 4971844
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20230120172815/https://www.swflroads.com/project-files/131/SR%2070%20lorraine%20to%20cr%20675%20-%20Intersection%20Control%20Evaluation%20%28Del%20Webb%20Blvd%29%20%28draft%29.pdf
