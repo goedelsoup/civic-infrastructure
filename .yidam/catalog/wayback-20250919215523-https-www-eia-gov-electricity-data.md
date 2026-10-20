@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250919215523/https://www.eia.gov/electricity/data/eia861/zip/f8612023.zip
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 0acd67ab84cdaef09fd47b4449f2c944f8731c2b3c695ec3a97bb6c0690a4d61
+    bytes: 4604583
+    media_type: application/x-zip-compressed
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20250919215523/https://www.eia.gov/electricity/data/eia861/zip/f8612023.zip
