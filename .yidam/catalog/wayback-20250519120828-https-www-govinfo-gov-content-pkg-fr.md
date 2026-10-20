@@ -1,7 +1,9 @@
 ---
-name: wayback-20250519120828-https-www-govinfo-gov-content-pkg-fr
-type: document
-obtained: false
+name: "DOE 2024 — Energy Conservation Standards for Distribution Transformers, final rule (89 FR 29834)"
+description: DOE's April 2024 final rule amending distribution transformer efficiency standards; keeps the initial peak load assumption, a triangular distribution of 50 to 130 percent of capacity with a mean of 85 percent, for lack of data from commenters.
+type: statute
+obtained: true
+retrieved: 2026-10-19
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,45 @@ artifacts:
     from: 0
 ---
 
-# wayback:20250519120828/https://www.govinfo.gov/content/pkg/FR-2024-04-22/html/2024-07480.htm
-
+# DOE 2024 — Energy Conservation Standards for Distribution Transformers, final rule (89 FR 29834)
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+U.S. Department of Energy, "Energy Conservation Program: Energy Conservation Standards for Distribution Transformers", final rule, 89 FR 29834 (April 22, 2024), FR Doc. 2024-07480, docket EERE-2019-BT-STD-0018. The rule takes effect July 8, 2024, and compliance is required from April 23, 2029. Read as the govinfo HTML edition, Wayback capture of 2025-05-19.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The loading discussion in §IV.E.2.a (p. 29927), the future-load-growth comments (p. 29928), and the cooperative-utility subgroup passage (pp. 29954–55). The rest was searched for loading terms.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- **The initial peak load assumption (p. 29927).** Simulated loads are scaled by "a scaling factor selected from the distribution of Initial Peak Loads (IPLs)". "In the August 2021 Preliminary Analysis, DOE defined the IPL as a triangular distribution between 50 and 130 percent of a transformer's capacity, with a mean of 85 percent." Because "the comments received did not provide data or evidence beyond anecdotal statements", the distribution "was maintained from the NOPR in this final rule".
+- **Where the load data came from (p. 29927).** Hourly transformer loads were built as the sum of all connected meters, using data "made available through the IEEE Distribution Transformer Subcommittee Task Force". FERC Form 714 system loads were used per census division.
+- **Comments on loading (p. 29927).**
+  - Central Hudson Gas & Electric "attempts to size its transformers at 80-percent of their nameplate capacity on new installations", and some of its transformers are "loaded at almost 200-percent of their nameplate rating".
+  - Metglas says the IEEE task force found "less than a 20-percent load on most transformers".
+  - DOE replies that overloading "is the exception and not the rule", citing insulation life and IEEE C57.91-2011.
+- **Load growth (p. 29928).** Commenters, among them Mulkey Engineering, raised electrification-driven growth, but "no single commenter provided data or projections".
+- **Cooperatives (p. 29954).** DOE "reduced the PUL by adjusting the distribution of IPLs" for cooperatives, as in 2013 and the NOPR. The resulting Table IV.27 is a graphic omitted from the HTML.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- No measured peak loading is printed.
+- The IPL is still an assumption, unchanged since 2013 in its range.
+- Whether "mean" (here) or "median" (the 2021 TSD) describes the 85% is not reconciled.
+- Table IV.27 and the cooperative IPL adjustment are not legible in this edition.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+The engineering, LCC, shipment, national-impact and manufacturer-impact sections, and the amended efficiency tables.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+Tables and figures are TIFF graphics omitted from the HTML edition.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+Public Federal Register text, read from the Wayback capture.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+Final as of April 2024. DOE has since opened RFI docket EERE-2026-BT-STD-0133, which is not read here.
