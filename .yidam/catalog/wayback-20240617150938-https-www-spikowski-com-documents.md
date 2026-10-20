@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20240617150938/https://www.spikowski.com/documents-FortMyers/13_Lee-County-MPO-Roundabout-Study_David-Plummer-Associates_2017.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: c889b347af8874c172800a2509ba1319ea4f93e6cffc0b6ad8a4e1f81a2e0b4a
+    bytes: 38663677
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20240617150938/https://www.spikowski.com/documents-FortMyers/13_Lee-County-MPO-Roundabout-Study_David-Plummer-Associates_2017.pdf
