@@ -1,7 +1,9 @@
 ---
-name: wayback-20240622030825-https-legis-wisconsin-gov-senate-17
+name: "Marklein 2015 — Capitol Update, Roundabouts in Wisconsin (e-newsletter)"
+description: "A state senator's newsletter, Sept 2015, relaying WisDOT figures: estimated annualized cost of $7,500 for a single-lane roundabout, $13,500 for a multilane one, $13,100 and $24,500 for four- and eight-signal intersections."
 type: document
-obtained: false
+obtained: true
+retrieved: 2026-10-20
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,50 @@ artifacts:
     from: 0
 ---
 
-# wayback:20240622030825/https://legis.wisconsin.gov/senate/17/marklein/media/1124/e-update-9-11-2015.htm
+# Marklein 2015 — Capitol Update, Roundabouts in Wisconsin (e-newsletter)
 
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+Wisconsin State Senator Howard Marklein's "Capitol Update" e-newsletter of September 11, 2015, an HTML page on the Wisconsin Legislature's site. Its feature, "Roundabouts in Wisconsin", promotes his Senate Bill 242. Read from the Wayback capture of 2024-06-22 (sha256 ebbecff3…).
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The whole page.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+It reports what the senator says WisDOT told him, which makes it a secondhand account of WisDOT's figures:
+- There were 7 roundabouts on State Trunk Highways in 2005 and 223 in 2015.
+- WisDOT "estimates it costs anywhere from $750,000 to $1.5 million to install roundabouts or signalized intersections", and "installation costs are similar".
+- A table, "Estimated Annualized Cost of Roundabouts and Signalized Intersections", credited "*Source: WI Department of Transportation":
+
+| Type | Estimated annualized cost |
+|---|---|
+| Single lane roundabout | $7,500 |
+| Multilane roundabout | $13,500 |
+| Four signal intersection | $13,100 |
+| Eight signal intersection | $24,500 |
+
+The text introduces the table as figures on "what it costs to maintain both of these intersections".
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- WisDOT's own document, method or price year.
+- What "annualized" includes. It could be maintenance alone, or maintenance with capital or renewal spread over a life.
+- What "four signal" and "eight signal" intersections are. Read literally they are counts of signals, perhaps signal heads or poles, not intersection legs, but the page does not say.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+Nothing; the page was read whole.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+None in the text.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A public legislative web page, read from the Wayback capture.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+As of September 2015. It is advocacy material for a bill.
