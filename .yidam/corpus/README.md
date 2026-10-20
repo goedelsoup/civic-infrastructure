@@ -102,7 +102,7 @@ Sorted by: kind, then alphabetically.
 | [ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml](parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml) | parameter | IEEE C57.91 reference hottest-spot temperature θ_H,ref | 3 | 1v / 0i / 0o | — | 24 |
 | [shamir-howard-exponential-break-model-a.yml](parameter/shamir-howard-exponential-break-model-a.yml) | parameter | Shamir–Howard break-rate growth coefficient A | 9 | 13v / 10i / 4o | — | 114 |
 | [shamir-howard-exponential-break-model-n-t0.yml](parameter/shamir-howard-exponential-break-model-n-t0.yml) | parameter | Shamir–Howard base-year break rate N(t0) | 7 | 7v / 6i / 2o | — | 69 |
-| [water-volumetric-user-charge.yml](revenue-instrument/water-volumetric-user-charge.yml) | revenue-instrument | Water Utility User Charge | 16 | 30v / 19i / 4o | 0v / 1i / 0o | 80 |
+| [water-volumetric-user-charge.yml](revenue-instrument/water-volumetric-user-charge.yml) | revenue-instrument | Water Utility User Charge | 17 | 32v / 20i / 4o | 0v / 1i / 0o | 82 |
 | [main-break-rate.yml](service-level-measure/main-break-rate.yml) | service-level-measure | Water Main Break Rate | 7 | 9v / 8i / 2o | 0v / 1i / 0o | 66 |
 | [pavement-condition-index.yml](service-level-measure/pavement-condition-index.yml) | service-level-measure | Pavement Condition Index (PCI) | 4 | 7v / 3i / 0o | 0v / 1i / 0o | 45 |
 | [saidi.yml](service-level-measure/saidi.yml) | service-level-measure | System Average Interruption Duration Index (SAIDI) | 3 | 1v / 4i / 0o | 0v / 1i / 0o | 23 |
