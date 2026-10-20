@@ -1,7 +1,9 @@
 ---
-name: wayback-20250919215523-https-www-eia-gov-electricity-data
-type: document
-obtained: false
+name: "EIA Form EIA-861 detailed data files, 2023 — reliability workbook read"
+description: "Utility-level 2023 reliability by state: 734 utility-state rows under IEEE 1366 (126.8M customers) and 233 under another standard (26.5M); 18 of 953 pairs changed method by 2024."
+type: dataset
+obtained: true
+retrieved: 2026-10-20
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,43 @@ artifacts:
     from: 0
 ---
 
-# wayback:20250919215523/https://www.eia.gov/electricity/data/eia861/zip/f8612023.zip
-
+# EIA Form EIA-861 detailed data files, 2023 — reliability workbook read
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+EIA's Form EIA-861 detailed data files for data year 2023. Read from the Wayback capture of 2025-09-19; the archive passes a zip integrity test. The 2024 release is catalogued separately ([EIA-861 2024](wayback-20261008171134-https-www-eia-gov-electricity-data.md)).
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+`Reliability_2023.xlsx` only, converted from its sheet XML with the Python standard library. It has the same three sheets and the same columns as the 2024 workbook. Its Reliability_States sheet has 967 utility–state rows.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- **2023 split:** 734 utility–state rows report under the IEEE standard, covering 126,842,514 customers. 233 report under another standard, covering 26,455,787. No row reports under both.
+- **Matched against 2024:** 953 utility–state pairs appear in both years. 18 changed method:
+  - 13 moved from another standard to IEEE, among them United Illuminating (CT, 345,159 customers in 2024), Central Hudson Gas & Electric (NY, 321,537), Chugach Electric (AK, 113,704) and Montana-Dakota Utilities in three states.
+  - 5 moved the other way, the largest being the City of Homestead, FL (26,961).
+  - The utilities that changed method held 1,244,631 customers in 2024.
+- 14 pairs appear only in 2023 and 18 only in 2024.
+- The largest non-IEEE reporters of 2024 reported the same way in 2023: Oncor, Consolidated Edison, Virginia Electric & Power (VA and NC) and Alabama Power.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- What method each non-IEEE utility uses.
+- Why a utility changed method.
+- Years before 2023.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+The other workbooks, the instructions, and the State Totals and Territories sheets.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+None found beyond those of the 2024 workbook, whose layout it shares.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A public EIA data release, read from the Wayback capture.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+Data year 2023.
