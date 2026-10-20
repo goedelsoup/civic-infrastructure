@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20231024232755/https://dps.ny.gov/system/files/documents/2023/08/electric-service-reliability-report-2022.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 49862af07256021a7b705dd35ac6174e5a5aa450c18c3445f0bc20d0496a2979
+    bytes: 1993370
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20231024232755/https://dps.ny.gov/system/files/documents/2023/08/electric-service-reliability-report-2022.pdf
