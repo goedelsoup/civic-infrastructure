@@ -1,7 +1,9 @@
 ---
-name: wayback-20260626151954-https-www-eia-gov-electricity-annual
-type: document
-obtained: false
+name: "EIA Electric Power Annual 2024 — Table 11.2, reliability metrics using IEEE, by state, 2024 and 2023"
+description: "State SAIDI, SAIFI and CAIDI under the IEEE 1366 method, 2023–2024; covers 79.3% of US customers in 2024."
+type: dataset
+obtained: true
+retrieved: 2026-10-20
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,38 @@ artifacts:
     from: 0
 ---
 
-# wayback:20260626151954/https://www.eia.gov/electricity/annual/table.php?t=epa_11_02.html
-
+# EIA Electric Power Annual 2024 — Table 11.2, reliability metrics using IEEE, by state, 2024 and 2023
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+EIA Electric Power Annual, Table 11.2, "Reliability Metrics Using IEEE of U.S. Distribution System by State, 2024 and 2023". It is from the edition with data for 2024, and its source is Form EIA-861. Read from the Wayback capture of 2026-06-26.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The notes, and the US total and South Carolina rows, extracted cell by cell.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- The IEEE-method figures cover 79.3% of customers in 2024 and 78.4% in 2023, by EIA's estimate.
+- US total SAIDI under the IEEE method is 662.6 minutes in 2024 and 366.6 in 2023 with major event days, and 131.6 and 123.9 without them. These match [Table 11.1](wayback-20260904171312-https-www-eia-gov-electricity-annual.md).
+- South Carolina's 2024 IEEE SAIDI is 3155 minutes with major event days and 115.9 without, from 92.6% of its customers.
+- The notes say "A Major Event Day is any day that exceeds a daily SAIDI threshold called Tmed", computed from five years of daily SAIDI.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- Which utilities report under IEEE. The table is aggregated by state.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+The other state and census-division rows, and the loss-of-supply-removed columns for states.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+The capture is gzip-compressed; `gunzip -c` reads it.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A public EIA page, read from the Wayback capture.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+Data years 2023 and 2024, from the edition released October 2025.
