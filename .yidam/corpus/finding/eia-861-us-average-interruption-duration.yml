@@ -45,8 +45,10 @@ description: |
   while the all-events figure ranged from 209 to 662.6 [verified]. That is the "about two hours"
   EIA gives, and it confirms that the year-to-year variation is major-event variation
   [inference].
-  2024's spread between states was wider than 2022's. South Carolina's SAIDI was 3136.5 minutes
-  under any method and 3155 minutes, about 53 hours, under IEEE, against 32.6 minutes in the District of Columbia [verified]. Without major
+  2024's spread between states was wider than 2022's. Under any method, South Carolina's SAIDI
+  was 3136.5 minutes, about 52 hours, against 32.6 minutes in the District of Columbia
+  [verified]. Under the IEEE method it was 3155 minutes, about 53 hours, the figure EIA's summary
+  gives [verified]. Without major
   events, South Carolina's 117.8 minutes is below the national 126 [verified]. So the state
   ranking with major events is a ranking of storm exposure, as the 2022 figures also suggest
   [inference].
