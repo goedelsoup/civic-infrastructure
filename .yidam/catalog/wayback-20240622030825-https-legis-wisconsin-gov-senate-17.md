@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20240622030825/https://legis.wisconsin.gov/senate/17/marklein/media/1124/e-update-9-11-2015.htm
     description: the identifier this entry was added by
+artifacts:
+  - sha256: ebbecff37f90623f847d500ff3d1fe1237ef57d895593e97e4dc14cf42938eb6
+    bytes: 20415
+    media_type: text/html
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20240622030825/https://legis.wisconsin.gov/senate/17/marklein/media/1124/e-update-9-11-2015.htm
