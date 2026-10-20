@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250312125332/https://www.phila.gov/media/20250219102257/PWD-Exhibit-5-Official-Statement-Series-2024C.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: ece071470660741eb047b4dd4166831d8f41f2bf4944fb71fb75b4b773e309f5
+    bytes: 6349713
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20250312125332/https://www.phila.gov/media/20250219102257/PWD-Exhibit-5-Official-Statement-Series-2024C.pdf
