@@ -1,0 +1,47 @@
+class: lifecycle-cost
+label: Multilane Roundabout Construction, FDOT District 1 SR 70 ICE Estimates, Florida (2019)
+description: |
+  The range of construction cost across the roundabouts FDOT District 1's draft Intersection
+  Control Evaluations priced for four intersections on SR 70 between Lorraine Road and CR 675,
+  Manatee County, in June 2019. Each has two lanes on both SR 70 approaches. The estimates are
+  $1,030,000 at CR 675
+  ([ICE CR 675](../../catalog/wayback-20230120172812-https-www-swflroads-com-project.md)),
+  $2,110,000 at Del Webb Boulevard
+  ([ICE Del Webb](../../catalog/wayback-20230120172815-https-www-swflroads-com-project.md)),
+  $2,760,000 at Bourneside Boulevard
+  ([ICE Bourneside](../../catalog/wayback-20230120172840-https-www-swflroads-com-project.md))
+  and $1,750,000 at Uihlein Road, which adds $30,000 of right-of-way
+  ([ICE Uihlein](../../catalog/wayback-20230120172803-https-www-swflroads-com-project.md)),
+  each from its Stage 2 cost table [verified]. The other three need no right-of-way [verified].
+
+  The signal each draft prices as its base case at the same intersection costs $1,080,000,
+  $2,340,000, $2,890,000 and $2,090,000 to construct [verified]. So each roundabout comes to
+  0.84–0.95 of its signal, about 5–16% less [inference]. Both are priced the same way, from FDOT LRE
+  cost-per-mile pay items over the intersection's area of influence. Mobilization and
+  maintenance of traffic are 10% each, and a contingency is added [verified]. So the
+  comparison holds scope and method fixed, and only the control differs [inference]. The
+  roundabout is the recommended option in all four [verified].
+properties:
+  cost_component: capital
+  amount_low: 1030000
+  amount_high: 2760000
+  currency: USD
+  per_unit: one multilane roundabout installation, two lanes on each SR 70 approach (construction only, right-of-way excluded; four intersections)
+  price_year: "2019-06"
+  cost_basis: "Planning-level construction estimates in draft FDOT Intersection Control Evaluations (Stantec for FDOT District 1, FPN 414506-2, June 2019), built from FDOT LRE Cost per Mile model WUUA24-U-19-BB pay items at weighted average unit prices, with 10% mobilization, 10% maintenance of traffic and an initial contingency. Low end CR 675, high end Bourneside Blvd. No price year is printed; mid-2019 is taken from the documents' date and the model's designation [inference]. Not a bid or an outturn."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/florida.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20230120172812-https-www-swflroads-com-project
+  - target: ../../catalog/wayback-20230120172812-https-www-swflroads-com-project.md
+    relationship: cites
+  - target: ../../catalog/wayback-20230120172815-https-www-swflroads-com-project.md
+    relationship: cites
+  - target: ../../catalog/wayback-20230120172840-https-www-swflroads-com-project.md
+    relationship: cites
+  - target: ../../catalog/wayback-20230120172803-https-www-swflroads-com-project.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

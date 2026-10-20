@@ -64,6 +64,20 @@ description: |
   "order of magnitude" estimates for comparing sites, and no signal is priced beside them
   [verified]. The single-lane and multilane ranges overlap almost entirely, so within one
   county the site matters at least as much as the lane count [inference].
+  A Florida comparison with a signal does price both. In June 2019, FDOT District 1's draft
+  intersection control evaluations for four SR 70 intersections in Manatee County priced
+  multilane roundabouts at $1,030,000–2,760,000 to construct. The signals at the same four
+  sites came to $1,080,000–2,890,000, with the same pay-item method for both
+  ([ICE CR 675](../../catalog/wayback-20230120172812-https-www-swflroads-com-project.md),
+  [Del Webb](../../catalog/wayback-20230120172815-https-www-swflroads-com-project.md),
+  [Bourneside](../../catalog/wayback-20230120172840-https-www-swflroads-com-project.md),
+  [Uihlein](../../catalog/wayback-20230120172803-https-www-swflroads-com-project.md)
+  Stage 2) [verified]. At every site the roundabout cost about 5–16% less than the signal
+  [inference]. That is near parity, as NCHRP 672 describes, here for multilane roundabouts on
+  a state road being widened to four lanes. Iowa's ranges put a roundabout at several times a
+  signal, and the Arkansas site at 1.65 times [inference]. These are draft planning estimates,
+  and no maintenance cost is given
+  [verified].
   A typical cost for the US as a whole, and any renewal cost, remain [open].
 properties:
   material: asphalt concrete for most circulatory roadways, portland cement concrete in some; truck apron commonly concrete or concrete with brick pavers; contrasting curbs; central island landscaped or hardscaped (NCHRP 672 §6.8.8) [verified]
@@ -120,6 +134,10 @@ links:
     relationship: incurs
     claim_tag: verified
     source: wayback-20240617150938-https-www-spikowski-com-documents
+  - target: ../lifecycle-cost/florida-sr70-multilane-roundabout-construction-estimate-2019.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20230120172812-https-www-swflroads-com-project
   - target: ../service-network/street-right-of-way.yml
     relationship: part-of
     claim_tag: inference
@@ -136,6 +154,14 @@ links:
   - target: ../../catalog/wayback-20250331220909-https-transportation-wv-gov-highways.md
     relationship: cites
   - target: ../../catalog/wayback-20240617150938-https-www-spikowski-com-documents.md
+    relationship: cites
+  - target: ../../catalog/wayback-20230120172812-https-www-swflroads-com-project.md
+    relationship: cites
+  - target: ../../catalog/wayback-20230120172815-https-www-swflroads-com-project.md
+    relationship: cites
+  - target: ../../catalog/wayback-20230120172840-https-www-swflroads-com-project.md
+    relationship: cites
+  - target: ../../catalog/wayback-20230120172803-https-www-swflroads-com-project.md
     relationship: cites
   - target: ../asset.ont.yml
     relationship: instance-of
