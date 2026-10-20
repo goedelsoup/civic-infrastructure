@@ -15,21 +15,43 @@ description: |
   fixed". So falling per-capita use, which is now at mid-1950s levels across North America,
   erodes revenue unless rates rise or more is recovered through fixed charges [verified].
 
+  Philadelphia shows the erosion on a filed record. The Philadelphia Water Department's combined
+  water, wastewater and stormwater system took in $837.7 million in FY 2024, preliminary, against
+  $871.9 million projected when its rates were set, a shortfall of 3.93%. The department puts this
+  down to "increased TAP enrollment and associated credits, lower collections and reduced billed
+  volume"
+  ([PWD Statement 2A 2025](../../catalog/wayback-20250614143711-https-www-phila-gov-media.md)
+  Q19, Schedule FP-1 p. 44) [verified]. TAP is its income-based assistance programme. So the
+  shortfall had three causes, of which falling use is only one, and the record read does not
+  apportion them [inference]. Collection is a separate leak. The billing-year collection factor
+  fell from 87.12% in FY 2018 to 83.64% in FY 2023 and 84.16% in FY 2024 (p. 64) [verified]. The
+  Rate Board then approved settled increases of $60.920 million in FY 2026 and $54.000 million
+  more in FY 2027, against $73.630 million and $58.858 million requested
+  ([Rate Board 2025](../../catalog/wayback-20250901160653-https-www-phila-gov-media.md)) [verified].
+
   Whether finance should stay subordinate to asset in this corpus is [open]. The trigger for
   revisiting it is the first Assessment phase: split it out only if finance grows its own hub
   — budget, debt or transfer pathways that no asset is party to. Incidence and
   capitalization of these charges belong to urban-land-markets, not here.
 properties:
   instrument_type: user-charge
-  yield: "[open] Not yet held for any jurisdiction: AWE 2014 gives no rate or revenue figures."
-  collection_cost: "[open] Billing and collection cost as a share of revenue is not yet held. AWE 2014 names billing as a cost recovered through service charges, but gives no figure."
-  yield_dynamics: "Volumetric revenue falls with conservation and long-run sales decline, and rises in hot, dry years with outdoor use. Use restrictions under a declared drought cut it (AWE 2014) [verified]. Its net direction in any given drought is [inference]."
+  yield: "Philadelphia (Philadelphia Water Department, fiscal years to June 30): combined water, wastewater and stormwater system revenue $837.7M in FY 2024, preliminary, against $871.9M projected (PWD Statement 2A 2025) [verified]. Moody's puts operating revenue at $817.1M in 2023 [verified]. Water service alone is projected at $372.1M of $918.1M of FY 2025 service revenue at existing rates [verified], about 41% [inference]. A measured water-only yield, and any yield outside Philadelphia, are [open]."
+  collection_cost: "[open] Philadelphia's Water Revenue Bureau, part of the City Department of Revenue, bills and collects for the water department, with about 220 employees funded by it. Its deputy commissioner's résumé, filed in January 2023, gives it an operating budget of $16.85M for billing about 500,000 customers (PWD Statement 5 2023) [verified]. Against the $817.1M operating revenue of 2023 that is about 2% [inference]. The budget's fiscal year is not stated, and whether it holds meter reading, postage and bank fees is not either, so a measured share is still [open]. Uncollected billings are a larger loss: the billing-year collection factor was 84.16% in FY 2024 (PWD Statement 2A 2025) [verified]."
+  yield_dynamics: "Volumetric revenue falls with conservation and long-run sales decline, and rises in hot, dry years with outdoor use. Use restrictions under a declared drought cut it (AWE 2014) [verified]. Its net direction in any given drought is [inference]. In Philadelphia, FY 2024 revenue fell 3.93% short of projection through reduced billed volume, assistance credits and lower collections together (PWD Statement 2A 2025) [verified]."
   claim_tag: inference
 links:
   - target: ../jurisdiction/united-states.yml
     relationship: levied-in
     claim_tag: inference
   - target: ../../catalog/wayback-20251115051559-https-www-canr-msu-edu-ipu-uploads.md
+    relationship: cites
+  - target: ../jurisdiction/philadelphia.yml
+    relationship: levied-in
+  - target: ../../catalog/wayback-20250614143711-https-www-phila-gov-media.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250404013148-https-www-phila-gov-media.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250901160653-https-www-phila-gov-media.md
     relationship: cites
   - target: ../revenue-instrument.ont.yml
     relationship: instance-of
