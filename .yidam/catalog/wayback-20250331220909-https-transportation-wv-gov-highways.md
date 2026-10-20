@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250331220909/https://transportation.wv.gov/highways/Planning/plan_conf/Documents/2013PC/Evaluation_of_Fairmont_Gateway_Connector_Roundabouts.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 79dcd4c0b4f451f15dc50c28cec6e37af0520723a83fab9acedd8239903352bf
+    bytes: 4203361
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20250331220909/https://transportation.wv.gov/highways/Planning/plan_conf/Documents/2013PC/Evaluation_of_Fairmont_Gateway_Connector_Roundabouts.pdf
