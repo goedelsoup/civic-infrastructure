@@ -97,7 +97,7 @@ Sorted by: kind, then alphabetically.
 | [street-right-of-way.yml](service-network/street-right-of-way.yml) | service-network | Street Right-of-Way Network | 3 | 3v / 4i / 0o | 0v / 1i / 0o | 27 |
 | [water-distribution.yml](service-network/water-distribution.yml) | service-network | Drinking-Water Distribution Network | 10 | 10v / 10i / 2o | 1v / 0i / 0o | 81 |
 | [aashto-1993-pavement-design-guide.yml](standard/aashto-1993-pavement-design-guide.yml) | standard | AASHTO Guide for Design of Pavement Structures (1993) | 3 | 2v / 2i / 1o | 0v / 1i / 0o | 25 |
-| [doe-10-cfr-431-distribution-transformer-efficiency.yml](standard/doe-10-cfr-431-distribution-transformer-efficiency.yml) | standard | DOE Energy Conservation Standards for Distribution Transformers (10 CFR 431 Subpart K) | 4 | 3v / 1i / 1o | 1v / 0i / 0o | 35 |
+| [doe-10-cfr-431-distribution-transformer-efficiency.yml](standard/doe-10-cfr-431-distribution-transformer-efficiency.yml) | standard | DOE Energy Conservation Standards for Distribution Transformers (10 CFR 431 Subpart K) | 6 | 6v / 1i / 3o | 1v / 0i / 0o | 52 |
 | [ieee-c57-91-transformer-loading-guide.yml](standard/ieee-c57-91-transformer-loading-guide.yml) | standard | IEEE C57.91 Guide for Loading Mineral-Oil-Immersed Transformers | 3 | 2v / 3i / 1o | 0v / 1i / 0o | 29 |
 | [iso-needed-fire-flow-guide.yml](standard/iso-needed-fire-flow-guide.yml) | standard | ISO Guide for Determination of Needed Fire Flow | 4 | 3v / 1i / 1o | 0v / 1i / 0o | 33 |
 | [ten-states-recommended-standards-water-works.yml](standard/ten-states-recommended-standards-water-works.yml) | standard | Recommended Standards for Water Works (Ten States Standards) | 4 | 3v / 0i / 0o | 2v / 0i / 0o | 35 |
