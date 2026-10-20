@@ -1,7 +1,9 @@
 ---
-name: wayback-20261007233123-https-www-eia-gov-todayinenergy
-type: document
-obtained: false
+name: "EIA Today in Energy (2025-12-01) — Hurricanes in 2024 led to the most hours without power in 10 years"
+description: "EIA in-brief analysis of 2024 distribution reliability: about 11 hours of interruptions per customer, 80% from major events; about 2 hours a year without them."
+type: report
+obtained: true
+retrieved: 2026-10-20
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,40 @@ artifacts:
     from: 0
 ---
 
-# wayback:20261007233123/https://www.eia.gov/todayinenergy/detail.php?id=66744
-
+# EIA Today in Energy (2025-12-01) — Hurricanes in 2024 led to the most hours without power in 10 years
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+EIA, "Hurricanes in 2024 led to the most hours without power in the United States in 10 years", Today in Energy, December 1, 2025. Principal contributors: Kimberly Peterson and Lindsay Aramayo. It summarises the Electric Power Annual 2024 reliability tables, built from Form EIA-861. Read from the Wayback capture of 2026-10-07.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The whole article text. Its two charts were not read, because their data sit behind EIA's chart scripts.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- US customers averaged 11 hours of interruptions in 2024, "nearly twice as many as the annual average experienced in the decade before".
+- Major events accounted for 80% of the hours. They averaged "nearly nine hours" in 2024, against "nearly four hours per year in 2014 through 2023".
+- Interruptions not triggered by major events "routinely average about two hours per year".
+- South Carolina customers averaged nearly 53 hours in 2024, the most of any state, after Hurricane Helene. Arizona, South Dakota, North Dakota and Massachusetts averaged under two hours.
+- The US average frequency was 1.5 interruptions in 2024. Hawaii's 4.4 was the most of any state.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- The 2023 figure. The article gives only the 2014–2023 major-event average.
+- Which method the national figures use. The Electric Power Annual's any-method table gives 611.3 minutes (about 10.2 hours) for 2024, not 11 hours ([EPA Table 11.3](wayback-20260504233406-https-www-eia-gov-electricity-annual.md)).
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+The two charts' series.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+The capture is gzip-compressed, though catalogued as text/html; `gunzip -c` reads it.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A public EIA page, read from the Wayback capture.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+Data year 2024, published December 2025.
