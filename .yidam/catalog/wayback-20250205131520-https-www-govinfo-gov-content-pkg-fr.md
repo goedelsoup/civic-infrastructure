@@ -1,7 +1,9 @@
 ---
-name: wayback-20250205131520-https-www-govinfo-gov-content-pkg-fr
-type: document
-obtained: false
+name: "DOE 2024 — Distribution transformer final rule, printed PDF edition (89 FR 29834)"
+description: Printed edition of DOE's April 2024 distribution transformer final rule, read for Table IV.27: utilities serving low populations, class 1B, mean IPL 0.60 and mean PUL 0.16.
+type: statute
+obtained: true
+retrieved: 2026-10-19
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,38 @@ artifacts:
     from: 0
 ---
 
-# wayback:20250205131520/https://www.govinfo.gov/content/pkg/FR-2024-04-22/pdf/2024-07480.pdf
-
+# DOE 2024 — Distribution transformer final rule, printed PDF edition (89 FR 29834)
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+The printed (PDF) edition of DOE's distribution transformer final rule, 89 FR 29834 (April 22, 2024), FR Doc. 2024-07480. It is 210 pages, read from the Wayback capture of 2025-02-05, with sha256 a3126a89…. The same rule's HTML edition is catalogued separately ([HTML edition](wayback-20250519120828-https-www-govinfo-gov-content-pkg-fr.md)), but it omits the tables, which are graphics there.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+PDF page 122 (p. 29955), checked on the page image, for Table IV.27, the one table the HTML edition left out that was needed. The page was located through the text layer.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+Table IV.27 is the "Distribution of Per-Unit-Load for Liquid-Immersed Distribution Transformers Owned by Utilities Serving Low Populations" (p. 29955). For equipment class 1B (small single-phase liquid-immersed), it gives a mean RMS of 0.27, a mean IPL (initial peak load) of 0.60, and a mean PUL (per-unit load) of 0.16.
+
+The text on p. 29954 explains that DOE "reduced the PUL by adjusting the distribution of IPLs" for this cooperative subgroup, as in the NOPR and the 2013 final rule.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- The shape or range of the subgroup's IPL distribution. Only the mean is printed.
+- Any measured data for cooperatives.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+The rest of the rule. Its text is the same as the HTML edition, but the efficiency, cost and impact tables are legible only here.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+The three-column layout scrambles `pdftotext -layout` output, so plain mode or page images are needed.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A public Federal Register document, read from the Wayback capture.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+As of April 2024.
