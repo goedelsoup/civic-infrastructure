@@ -72,6 +72,15 @@ description: |
   Oncor's SAIDI falls from 532 minutes to 67 when its own major events are set aside [verified].
   Whether its definition removes more or fewer minutes than a Tmed test would is not knowable from
   the file, which records only that the method is not IEEE [inference].
+  The split barely moves from 2023. That year 734 rows reported under IEEE, with 126.8 million
+  customers, and 233 under another standard, with 26.5 million. Of 953 utility–state pairs in
+  both years, 18 changed method: 13 to IEEE and 5 away from it. Together they held 1.2 million
+  customers in 2024. Oncor, Consolidated Edison, Virginia Electric & Power and Alabama Power
+  reported outside IEEE in both years
+  ([EIA-861 2023](../../catalog/wayback-20250919215523-https-www-eia-gov-electricity-data.md)
+  Reliability_2023) [verified]. So a change between the two years in the any-method or IEEE
+  totals is not mainly a change in who reports which way [inference]. Two years do not show a
+  trend, and earlier years are [open].
 
   The result is a reported national value of SAIDI, so it evidences that measure directly,
   with no model in between [verified].
@@ -111,6 +120,8 @@ links:
   - target: ../../catalog/wayback-20260626151954-https-www-eia-gov-electricity-annual.md
     relationship: cites
   - target: ../../catalog/wayback-20261008171134-https-www-eia-gov-electricity-data.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250919215523-https-www-eia-gov-electricity-data.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
