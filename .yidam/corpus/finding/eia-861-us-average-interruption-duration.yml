@@ -94,6 +94,16 @@ description: |
   [inference]. New York's regulator measures chiefly by
   SAIFI and CAIDI, with SAIDI as their product. Con Edison's 2022 duration per customer served
   was 0.36 hours excluding major storms and 0.39 including them (appendix) [verified].
+  EIA's own instructions leave the definition with the utility. A utility using IEEE 1366-2003
+  or 1366-2012 Major Event Days completes Schedule 3 Part B, and one using "another method"
+  completes Part C. Part C, "SAIDI and SAIFI calculations via other methods, calculated by
+  state", asks for each index including and excluding "major events" and gives no test for one
+  ([EIA-861 instructions](../../catalog/wayback-20250819201100-https-www-eia-gov-survey-form-eia.md)
+  p. 10) [verified]. It asks instead for the utility's momentary-outage threshold, whether it
+  counts inactive accounts as customers, and the voltage at which it separates distribution
+  from supply [verified]. So nothing in the form ties a Part C figure to any one definition,
+  and "self-determined" is literal. Whether "calculated by state" means per state served or as
+  a state regulator prescribes is not said [inference].
   The split barely moves from 2023. That year 734 rows reported under IEEE, with 126.8 million
   customers, and 233 under another standard, with 26.5 million. Of 953 utility–state pairs in
   both years, 18 changed method: 13 to IEEE and 5 away from it. Together they held 1.2 million
@@ -116,7 +126,7 @@ properties:
     while IEEE 1366 practice uses minutes; the Electric Power Annual tables use minutes [verified].
     Not all reporting utilities apply the IEEE 1366 major-event-day test. The any-method table
     combines IEEE utilities, which use the Tmed threshold, with utilities whose major events are
-    "self-determined", and it covers about 95% of customers [verified]. For 2024 the utility file
+    "self-determined", and it covers about 95% of customers [verified]. EIA's instructions give a non-IEEE reporter no major-event test. Its Schedule 3 Part C asks for SAIDI and SAIFI including and excluding "major events" without defining them [verified]. For 2024 the utility file
     names them: 747 IEEE utility–state rows and 224 others, including Oncor, Consolidated Edison
     and Virginia Electric & Power [verified]. Texas and New York define major events by a share of a region's customers with a 24-hour condition (PUCT §25.52; 16 NYCRR 97.1) [verified]. Whether Oncor and Con Edison report to EIA on those definitions, and the method of each other non-IEEE utility, are [open].
   claim_tag: verified
@@ -136,6 +146,8 @@ links:
   - target: ../../catalog/wayback-20231024232755-https-dps-ny-gov-system-files.md
     relationship: cites
   - target: ../../catalog/wayback-20250306051011-https-ftp-puc-texas-gov-public-puct.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250819201100-https-www-eia-gov-survey-form-eia.md
     relationship: cites
   - target: ../../catalog/wayback-20250813131803-https-www-eia-gov-todayinenergy.md
     relationship: cites
