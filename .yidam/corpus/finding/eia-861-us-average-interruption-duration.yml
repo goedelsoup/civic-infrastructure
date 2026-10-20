@@ -60,6 +60,18 @@ description: |
   metrics cover 95.0% of customers in 2024 and 94.8% in 2023 [verified]. So the no-major-event
   figure is a mix of two definitions, and the national value is not strictly an IEEE 1366
   quantity [inference].
+  The 2024 utility file shows who falls on each side. Of 971 utility–state rows, 747 report
+  under the IEEE standard, with 129.9 million customers, and 224 under another standard, with
+  25.7 million. None reports both
+  ([EIA-861 2024](../../catalog/wayback-20261008171134-https-www-eia-gov-electricity-data.md)
+  Reliability_2024) [verified]. Cooperatives and municipal utilities make up most of the
+  non-IEEE rows. Most of the non-IEEE customers are with 28 investor-owned utilities, 17.7 million
+  in all. They include Oncor in Texas (4.0 million), Consolidated Edison in New York (3.7 million),
+  Virginia Electric & Power (2.6 million) and Alabama Power (1.5 million) [verified]. So the
+  any-method total adds a few large utilities more than it adds many small ones [inference].
+  Oncor's SAIDI falls from 532 minutes to 67 when its own major events are set aside [verified].
+  Whether its definition removes more or fewer minutes than a Tmed test would is not knowable from
+  the file, which records only that the method is not IEEE [inference].
 
   The result is a reported national value of SAIDI, so it evidences that measure directly,
   with no model in between [verified].
@@ -73,8 +85,9 @@ properties:
     while IEEE 1366 practice uses minutes; the Electric Power Annual tables use minutes [verified].
     Not all reporting utilities apply the IEEE 1366 major-event-day test. The any-method table
     combines IEEE utilities, which use the Tmed threshold, with utilities whose major events are
-    "self-determined", and it covers about 95% of customers [verified]. Which utilities fall in
-    each group is [open].
+    "self-determined", and it covers about 95% of customers [verified]. For 2024 the utility file
+    names them: 747 IEEE utility–state rows and 224 others, including Oncor, Consolidated Edison
+    and Virginia Electric & Power [verified]. What method each non-IEEE utility uses is [open].
   claim_tag: verified
 links:
   - target: ../service-level-measure/saidi.yml
@@ -96,6 +109,8 @@ links:
   - target: ../../catalog/wayback-20260904171312-https-www-eia-gov-electricity-annual.md
     relationship: cites
   - target: ../../catalog/wayback-20260626151954-https-www-eia-gov-electricity-annual.md
+    relationship: cites
+  - target: ../../catalog/wayback-20261008171134-https-www-eia-gov-electricity-data.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
