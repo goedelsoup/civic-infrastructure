@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20230210010959/https://www.phila.gov/media/20230124163844/PWD-Statement-7-Direct-Testimony-and-Schedules-of-Black-and-Veatch.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: c900c32165e2c2172bbc5ede9d655a573b7e3381baa682f2c64468eb336f86d6
+    bytes: 10688154
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20230210010959/https://www.phila.gov/media/20230124163844/PWD-Statement-7-Direct-Testimony-and-Schedules-of-Black-and-Veatch.pdf
