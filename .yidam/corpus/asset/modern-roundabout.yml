@@ -37,8 +37,26 @@ description: |
   ([Iowa DOT ICE cost ranges](../../catalog/wayback-20261019150338-https-iowadot-gov-media-12696.md)) [verified]. The same table puts a signalized intersection at
   $300,000–500,000 [verified]. So in Iowa's current practice a roundabout costs several times
   a signal to build, unlike NCHRP 672's single-lane, unbuilt-setting case of rough parity
-  [inference]. What Iowa's ranges include beyond construction is not stated. A typical cost
-  outside Iowa, and any renewal cost, remain [open].
+  [inference]. What Iowa's ranges include beyond construction is not stated.
+
+  An Arkansas estimate for one site points the same way. In 2020, ARDOT priced a roundabout
+  at Highway 64 and Hogan Lane, Conway, at $2,000,000 for construction, against $1,210,000
+  for the planned signal, from "historical data for similar type projects". The totals,
+  with engineering, right-of-way and utilities, are $2,731,000 and $1,729,300
+  ([ARDOT 2020](../../catalog/wayback-20250424212841-https-media-conwayarkansas-gov-media.md))
+  [verified]. The lane configuration is not stated [verified]. At that site the roundabout's
+  construction is about 1.65 times the signal's, which is less than Iowa's ratio. The Arkansas
+  signal is a larger job than Iowa's signal range describes [inference].
+  A built West Virginia roundabout is costed only in part. Student slides from WVDOH research
+  project RP-275 cost the Fairmont roundabout at Pleasant Valley Road and Rt. 273, opened in
+  2010, from bid sheets. Its signs, markings, pavement structure and lighting come to
+  $587,776.58, and the same items for a hypothetical signal at the site come to $617,091.44
+  ([James and Frosch 2013](../../catalog/wayback-20250331220909-https-transportation-wv-gov-highways.md)
+  slide 42) [verified]. Pavement is $462,584.33 of the roundabout's figure. Earthwork, curbs,
+  drainage, right-of-way and engineering are not costed, and the slides' subtotals disagree
+  with their own item lists [verified]. So it shows near parity for these items only, and is
+  not a project cost [inference].
+  A typical cost for the US as a whole, and any renewal cost, remain [open].
 properties:
   material: asphalt concrete for most circulatory roadways, portland cement concrete in some; truck apron commonly concrete or concrete with brick pavers; contrasting curbs; central island landscaped or hardscaped (NCHRP 672 §6.8.8) [verified]
   typical_capacity: "Sized by inscribed circle diameter and lane count. Typical diameters: mini-roundabout 45–90 ft, single-lane 90–180 ft, multilane 150–300 ft (NCHRP 672 Exhibit 1-9) [verified]. No structural capacity measure distinguishes it from the street pavement [inference]."
@@ -82,6 +100,10 @@ links:
     relationship: incurs
     claim_tag: verified
     source: wayback-20261019150338-https-iowadot-gov-media-12696
+  - target: ../lifecycle-cost/arkansas-conway-roundabout-construction-estimate-2020.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20250424212841-https-media-conwayarkansas-gov-media
   - target: ../service-network/street-right-of-way.yml
     relationship: part-of
     claim_tag: inference
@@ -92,6 +114,10 @@ links:
   - target: ../../catalog/wayback-20250813070553-https-rosap-ntl-bts-gov-view-dot.md
     relationship: cites
   - target: ../../catalog/wayback-20261019150338-https-iowadot-gov-media-12696.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250424212841-https-media-conwayarkansas-gov-media.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250331220909-https-transportation-wv-gov-highways.md
     relationship: cites
   - target: ../asset.ont.yml
     relationship: instance-of

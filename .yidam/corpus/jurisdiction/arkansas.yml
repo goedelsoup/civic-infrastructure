@@ -1,0 +1,22 @@
+class: jurisdiction
+label: Arkansas
+description: |
+  The State of Arkansas as a state jurisdiction within the United States. It enters this corpus
+  through the Arkansas Department of Transportation, whose 2020 planning estimate prices a
+  roundabout against a signal at one intersection outside Conway
+  ([ARDOT 2020](../../catalog/wayback-20250424212841-https-media-conwayarkansas-gov-media.md)) [verified].
+  The estimate rests on "historical data for similar type projects" in ARDOT's own practice, so
+  it does not stand for the US as a whole [inference]. Costs are in USD with their own
+  price-year; by the ontology decision, nothing here converts them.
+properties:
+  level: state
+  country: US
+  currency: USD
+links:
+  - target: united-states.yml
+    relationship: within
+    claim_tag: inference
+  - target: ../../catalog/wayback-20250424212841-https-media-conwayarkansas-gov-media.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

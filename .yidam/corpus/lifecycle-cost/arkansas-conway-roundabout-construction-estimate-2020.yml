@@ -1,0 +1,39 @@
+class: lifecycle-cost
+label: Roundabout Construction, ARDOT Planning Estimate, Hwy. 64 at Hogan Lane, Conway, Arkansas (2020)
+description: |
+  ARDOT's planning estimate for building a roundabout in place of a planned signal at Highway 64
+  and Hogan Lane, just outside Conway: $2,000,000 for construction. With preliminary engineering
+  ($254,500), right-of-way ($80,000), utilities ($96,500) and construction engineering at 15%
+  ($300,000), the total is $2,731,000
+  ([ARDOT 2020](../../catalog/wayback-20250424212841-https-media-conwayarkansas-gov-media.md)
+  enclosure) [verified]. The signal alternative's construction is $1,210,000, and its total is
+  $1,729,300. The letter puts the difference at "an additional $1,000,000" [verified].
+  So at this site the roundabout's construction is estimated at about 1.65 times the signal's
+  [inference].
+
+  It is "a planning estimate only, which is based on historical data for similar type
+  projects", made without surveys, hydraulics or geotechnical data [verified]. The lane
+  configuration and size are not stated, so it cannot be set beside Iowa's single-lane or
+  multilane ranges by category [verified]. Its construction figure falls inside Iowa's 2024
+  single-lane range of $2.0–3.0 million, but the price years differ and nothing here converts
+  them [inference]. The signal here costs more than twice Iowa's $300,000–500,000 for a
+  signalized intersection, so the two agencies' signal figures cover different scopes or sites
+  [inference].
+properties:
+  cost_component: capital
+  amount_low: 2000000
+  amount_high: 2000000
+  currency: USD
+  per_unit: one roundabout installation at one intersection (construction only; lane configuration not stated)
+  price_year: "2020-08"
+  cost_basis: "ARDOT preliminary (planning-level) estimate, Job 080634, enclosed with a letter of 5 August 2020; based on historical data for similar projects. Construction line only; excludes preliminary engineering, right-of-way, utilities and construction engineering, which the estimate lists separately. Price year taken from the letter's date [inference]. Not a bid or an outturn."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/arkansas.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20250424212841-https-media-conwayarkansas-gov-media
+  - target: ../../catalog/wayback-20250424212841-https-media-conwayarkansas-gov-media.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of
