@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20221001011324/https://www.eweb.org/documents/board-meetings/2020/11-02-20/rs-110220-approved.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: d3fb10bfabbdbed71cd66be7d29986fdd09eb1654115ba9fe91cafaab5170181
+    bytes: 63737
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20221001011324/https://www.eweb.org/documents/board-meetings/2020/11-02-20/rs-110220-approved.pdf
