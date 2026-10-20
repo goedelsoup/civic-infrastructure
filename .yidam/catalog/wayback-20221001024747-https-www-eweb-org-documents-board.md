@@ -1,7 +1,9 @@
 ---
-name: wayback-20221001024747-https-www-eweb-org-documents-board
+name: "EWEB pre-meeting questions, November 2, 2020"
+description: "Commissioners' questions and staff answers before EWEB's November 2, 2020 meeting: the City of Eugene billing rate was $1.59 a bill, proposed to rise to $1.62."
 type: document
-obtained: false
+obtained: true
+retrieved: 2026-10-20
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,36 @@ artifacts:
     from: 0
 ---
 
-# wayback:20221001024747/https://www.eweb.org/documents/board-meetings/2020/11-02-20/pre-meeting-questions-agenda-110220.pdf
-
+# EWEB pre-meeting questions, November 2, 2020
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+EWEB's *Pre-Meeting Questions* for the board meeting of November 2, 2020, 7 pages. It holds commissioners' written questions with staff answers, sorted by agenda topic. This is a Wayback snapshot of the copy on eweb.org, captured October 1, 2022.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The whole text layer, extracted with `pdftotext -layout`. Page numbers below are PDF pages.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+The question on the City of Eugene agreement "for collection of City stormwater and wastewater service charges" (p. 6) asked what the current rate is. Staff answered: "The current rate is $1.59/bill. The new, proposed rate is $1.62/bill."
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- How either rate was set, or what EWEB's billing costs.
+- When the $1.59 rate took effect.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+Nothing; the whole text was read. The other questions cover budgets, power planning and park policy.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+None noted.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+Public board material of a municipal utility. The Wayback copy is an archive copy, not a licence to redistribute.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+A snapshot never changes.
