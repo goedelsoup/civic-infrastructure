@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260626151954/https://www.eia.gov/electricity/annual/table.php?t=epa_11_02.html
     description: the identifier this entry was added by
+artifacts:
+  - sha256: b6a0053805e2dbd54019188af417c35413568b8a0433a3597d20bfdad8456fba
+    bytes: 21397
+    media_type: text/html
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20260626151954/https://www.eia.gov/electricity/annual/table.php?t=epa_11_02.html
