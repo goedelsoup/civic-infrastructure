@@ -36,7 +36,7 @@ description: |
 properties:
   instrument_type: user-charge
   yield: "Philadelphia (Philadelphia Water Department, fiscal years to June 30): combined water, wastewater and stormwater system revenue $837.7M in FY 2024, preliminary, against $871.9M projected (PWD Statement 2A 2025) [verified]. Moody's puts operating revenue at $817.1M in 2023 [verified]. Water service alone is projected at $372.1M of $918.1M of FY 2025 service revenue at existing rates [verified], about 41% [inference]. A measured water-only yield, and any yield outside Philadelphia, are [open]."
-  collection_cost: "[open] Philadelphia's Water Revenue Bureau, part of the City Department of Revenue, bills and collects for the water department, with about 220 employees funded by it. Its deputy commissioner's résumé, filed in January 2023, gives it an operating budget of $16.85M for billing about 500,000 customers (PWD Statement 5 2023) [verified]. Against the $817.1M operating revenue of 2023 that is about 2% [inference]. The budget's fiscal year is not stated, and whether it holds meter reading, postage and bank fees is not either, so a measured share is still [open]. Uncollected billings are a larger loss: the billing-year collection factor was 84.16% in FY 2024 (PWD Statement 2A 2025) [verified]."
+  collection_cost: "Philadelphia, FY 2024, as projected in the 2023 cost of service study: water customer accounting and collection of $23.52M, against $305.1M of water service billings under existing rates (PWD Statement 7 2023, Tables 4-5 and 3-6) [verified]. That is about 7.7% of billings, or about 9.3% with its share of administrative and general expense ($28.41M) [inference]. Stormwater billing and collection is $12.54M of $202.4M of stormwater revenue requirements (Table 7-19) [verified], about 6.2% [inference]. Billing is done by the Water Revenue Bureau of the City's Revenue Department, with customer care and delinquent enforcement shared with the water department [verified]. Its deputy commissioner's résumé gives the bureau an operating budget of $16.85M, year not stated (PWD Statement 5 2023) [verified]. That is below the $23.52M water line alone, though the bureau bills sewer and stormwater too, so the line likely holds costs beyond the bureau's budget; the study does not split them, and the two figures may be for different years [inference]. An actual, audited collection-cost share, and any outside Philadelphia, are [open]. Uncollected billings are a separate loss: the billing-year collection factor was 84.16% in FY 2024 (PWD Statement 2A 2025) [verified]."
   yield_dynamics: "Volumetric revenue falls with conservation and long-run sales decline, and rises in hot, dry years with outdoor use. Use restrictions under a declared drought cut it (AWE 2014) [verified]. Its net direction in any given drought is [inference]. In Philadelphia, FY 2024 revenue fell 3.93% short of projection through reduced billed volume, assistance credits and lower collections together (PWD Statement 2A 2025) [verified]."
   claim_tag: inference
 links:
@@ -52,6 +52,8 @@ links:
   - target: ../../catalog/wayback-20250404013148-https-www-phila-gov-media.md
     relationship: cites
   - target: ../../catalog/wayback-20250901160653-https-www-phila-gov-media.md
+    relationship: cites
+  - target: ../../catalog/wayback-20230210010959-https-www-phila-gov-media.md
     relationship: cites
   - target: ../revenue-instrument.ont.yml
     relationship: instance-of
