@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260207062050/https://www.eweb.org/documents/board-meetings/2025/12-02-25/corr_2025_q3_strategic_and_operational_report.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 84fcb0ccdd035ade67094d0617fdf8ca81cf4d1a4efdbe95e0918f59042964b1
+    bytes: 3973438
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20260207062050/https://www.eweb.org/documents/board-meetings/2025/12-02-25/corr_2025_q3_strategic_and_operational_report.pdf
