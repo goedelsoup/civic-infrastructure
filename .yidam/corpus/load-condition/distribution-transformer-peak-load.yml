@@ -36,6 +36,14 @@ description: |
   IEEE task force finding "less than a 20-percent load on most transformers". DOE answers that
   overloading "is the exception and not the rule" (p. 29927) [verified]. Metglas's 20% reads as an
   average load, not a peak, but the rule does not say [inference].
+  For utilities serving low populations, DOE "reduced the PUL by adjusting the distribution of
+  IPLs" (p. 29954). For small single-phase liquid-immersed units (class 1B) its table gives a mean
+  initial peak load of 0.60, a mean RMS of 0.27 and a mean per-unit load of 0.16
+  ([DOE final rule 2024, printed edition](../../catalog/wayback-20250205131520-https-www-govinfo-gov-content-pkg-fr.md)
+  Table IV.27, p. 29955) [verified]. 0.27 times 0.60 is about 0.16, so the per-unit load is the
+  RMS factor scaled by the peak [inference]. Rural cooperatives' units are thus assumed to peak
+  at about 60% of nameplate, against the 85% of the general case. Only the mean is printed, and
+  it is still an assumption [inference].
   The annual average load is far lower than the peak. DOE's 2021 per-unit loads run 0.27–0.32 of
   nameplate across five representative units, down from 0.34–0.44 in 2013. They rest on hourly
   loads from more than 60,000 transformers in Virginia and parts of North Carolina (Table 2.8.1;
@@ -72,6 +80,8 @@ links:
   - target: ../../catalog/wayback-20211205140745-https-grouper-ieee-org-groups.md
     relationship: cites
   - target: ../../catalog/wayback-20250519120828-https-www-govinfo-gov-content-pkg-fr.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250205131520-https-www-govinfo-gov-content-pkg-fr.md
     relationship: cites
   - target: ../load-condition.ont.yml
     relationship: instance-of
