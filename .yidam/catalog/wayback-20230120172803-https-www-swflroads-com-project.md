@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20230120172803/https://www.swflroads.com/project-files/131/SR%2070%20lorraine%20to%20cr%20675%20-%20Intersection%20Control%20Evaluation%20%28Uihlein%20Road%29%20%28draft%29.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: d81f6cc6cf2cf02df8c7a134ac77c1d62d5a2bfc2bc41526f88f8046d29878a5
+    bytes: 4477195
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20230120172803/https://www.swflroads.com/project-files/131/SR%2070%20lorraine%20to%20cr%20675%20-%20Intersection%20Control%20Evaluation%20%28Uihlein%20Road%29%20%28draft%29.pdf
