@@ -49,8 +49,17 @@ description: |
   determination that transformer and core-steel supply chains are essential to national defense.
   It asks whether the 2024 standards deepen foreign dependence, cut domestic steel capacity, or
   burden cooperatives and small utilities, and what "regulatory flexibilities" DOE might use
-  (Issues 1, 2, 14–16) [verified]. It proposes no change. Whether the 2029 date or levels will
-  hold is [open].
+  (Issues 1, 2, 14–16) [verified]. It proposes no change.
+  The comments, as reported, split utilities and manufacturers from the GOES producer. EEI,
+  APPA, NRECA and NEMA opposed repeal. EEI asked instead for longer compliance times, citing
+  supply-chain and cost pressures, and APPA asked for monitoring of amorphous-steel supply ahead
+  of "the April 2029 transition". Cleveland-Cliffs, described as North America's sole maker of
+  GOES for distribution transformers, urged keeping the 2016 standards "indefinitely" or adopting
+  another standard
+  ([Walton 2026](../../catalog/wayback-20260903161031-https-www-utilitydive-com-news-doe.md))
+  [verified]. That rests on a trade-press report, not on the filings, which are not held
+  [inference]. Of the commenters reported, only EEI asked for a later compliance date and only
+  Cleveland-Cliffs for different levels [verified]. No DOE proposal is held. Whether the 2029 date or levels will hold is [open].
 properties:
   issuer: US Department of Energy
   edition: "10 CFR 431.192 and 431.196 as revised to 1 January 2023 (standards from 1 January 2016). Amended by the April 2024 final rule for units manufactured from 23 April 2029 (liquid-immersed and dry-type levels held); that amendment was opened to a request for information in June 2026, and whether it stands is [open]"
@@ -67,6 +76,8 @@ links:
   - target: ../../catalog/wayback-20250519120828-https-www-govinfo-gov-content-pkg-fr.md
     relationship: cites
   - target: ../../catalog/wayback-20260615174150-https-www-federalregister-gov.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260903161031-https-www-utilitydive-com-news-doe.md
     relationship: cites
   - target: ../../catalog/wayback-20250205131520-https-www-govinfo-gov-content-pkg-fr.md
     relationship: cites
