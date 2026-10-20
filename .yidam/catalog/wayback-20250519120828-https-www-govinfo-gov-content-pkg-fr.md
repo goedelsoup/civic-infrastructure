@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250519120828/https://www.govinfo.gov/content/pkg/FR-2024-04-22/html/2024-07480.htm
     description: the identifier this entry was added by
+artifacts:
+  - sha256: d00c163c4d29e654f822e6b53081a1824961cebcfc052e577db6d1f89a99607f
+    bytes: 988504
+    media_type: text/html
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20250519120828/https://www.govinfo.gov/content/pkg/FR-2024-04-22/html/2024-07480.htm
