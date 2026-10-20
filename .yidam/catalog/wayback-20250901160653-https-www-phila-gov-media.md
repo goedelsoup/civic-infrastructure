@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250901160653/https://www.phila.gov/media/20250723172348/7.23.25-General-Rate-Determination.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 1604bb6147e3fcc59030ef06e30cc194ead6eadeeb1dd17a0b84fe111c491555
+    bytes: 630338
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20250901160653/https://www.phila.gov/media/20250723172348/7.23.25-General-Rate-Determination.pdf
