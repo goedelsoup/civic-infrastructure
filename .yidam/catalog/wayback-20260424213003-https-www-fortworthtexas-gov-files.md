@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260424213003/https://www.fortworthtexas.gov/files/assets/public/v/1/finance/documents/financial-reporting/fy2025-acfr-digital-copy.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 5b32024af4c1b6698b52453eedca9580821cae4cdfafea2af93d3b3b70c7181a
+    bytes: 14384301
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20260424213003/https://www.fortworthtexas.gov/files/assets/public/v/1/finance/documents/financial-reporting/fy2025-acfr-digital-copy.pdf
