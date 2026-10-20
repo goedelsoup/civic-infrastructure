@@ -1,0 +1,24 @@
+class: jurisdiction
+label: Lee County, Florida
+description: |
+  Lee County, Florida, as the planning area of the Lee County Metropolitan Planning
+  Organization, which includes Fort Myers and Sanibel. It enters this corpus through the MPO's
+  roundabout study, which estimates construction and right-of-way costs for 18 roundabout
+  concepts across the county
+  ([Lee County MPO 2017](../../catalog/wayback-20240617150938-https-www-spikowski-com-documents.md)) [verified]. Its unit prices are FDOT's
+  statewide item averages, but its quantities, right-of-way values and sites are local, so a
+  cost estimated here does not stand for Florida or the US [inference]. Costs are in USD with
+  their own price-year; by the ontology decision, nothing here converts them.
+properties:
+  level: regional
+  country: US
+  currency: USD
+links:
+  - target: florida.yml
+    relationship: within
+    claim_tag: verified
+    source: wayback-20240617150938-https-www-spikowski-com-documents
+  - target: ../../catalog/wayback-20240617150938-https-www-spikowski-com-documents.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

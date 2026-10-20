@@ -56,6 +56,14 @@ description: |
   drainage, right-of-way and engineering are not costed, and the slides' subtotals disagree
   with their own item lists [verified]. So it shows near parity for these items only, and is
   not a project cost [inference].
+  Florida concept estimates sit lower. A 2016 Lee County MPO study priced 18 roundabout
+  concepts at FDOT item average unit prices. Construction, without right-of-way, runs
+  $300,000–1,200,000 across ten single-lane concepts, $450,000–1,600,000 across seven with two
+  or more lanes on some approach, and $250,000–300,000 for one mini roundabout
+  ([Lee County MPO 2017](../../catalog/wayback-20240617150938-https-www-spikowski-com-documents.md) Exhibit 5) [verified]. These are
+  "order of magnitude" estimates for comparing sites, and no signal is priced beside them
+  [verified]. The single-lane and multilane ranges overlap almost entirely, so within one
+  county the site matters at least as much as the lane count [inference].
   A typical cost for the US as a whole, and any renewal cost, remain [open].
 properties:
   material: asphalt concrete for most circulatory roadways, portland cement concrete in some; truck apron commonly concrete or concrete with brick pavers; contrasting curbs; central island landscaped or hardscaped (NCHRP 672 §6.8.8) [verified]
@@ -104,6 +112,14 @@ links:
     relationship: incurs
     claim_tag: verified
     source: wayback-20250424212841-https-media-conwayarkansas-gov-media
+  - target: ../lifecycle-cost/lee-county-single-lane-roundabout-construction-estimate-2016.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20240617150938-https-www-spikowski-com-documents
+  - target: ../lifecycle-cost/lee-county-multilane-roundabout-construction-estimate-2016.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20240617150938-https-www-spikowski-com-documents
   - target: ../service-network/street-right-of-way.yml
     relationship: part-of
     claim_tag: inference
@@ -118,6 +134,8 @@ links:
   - target: ../../catalog/wayback-20250424212841-https-media-conwayarkansas-gov-media.md
     relationship: cites
   - target: ../../catalog/wayback-20250331220909-https-transportation-wv-gov-highways.md
+    relationship: cites
+  - target: ../../catalog/wayback-20240617150938-https-www-spikowski-com-documents.md
     relationship: cites
   - target: ../asset.ont.yml
     relationship: instance-of

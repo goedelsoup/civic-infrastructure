@@ -1,0 +1,38 @@
+class: lifecycle-cost
+label: Single-Lane Roundabout Construction, Lee County MPO Concept Estimates, Florida (2016)
+description: |
+  The range of construction cost across the ten single-lane roundabout concepts of the Lee
+  County MPO study: $300,000–350,000 at Broadway and Carrell Road at the low end, and
+  $1,100,000–1,200,000 at McGregor Boulevard, Barcelona and Alcazar, an elliptical roundabout
+  merging two intersections, at the high end
+  ([Lee County MPO 2017](../../catalog/wayback-20240617150938-https-www-spikowski-com-documents.md) Exhibit 5, §5) [verified]. Construction covers
+  earthwork, roadway, drainage, signing and marking, lighting, utilities, landscaping,
+  maintenance of traffic, mobilization and contingencies, priced at FDOT item average unit
+  prices. Right-of-way is listed separately and is excluded here [verified]. These are
+  concept-level, "order of magnitude" estimates for comparing sites, not bids or outturns
+  [verified]. That a concept is single-lane is read from each site's §5 description, and some
+  carry right-turn bypass lanes [verified]. The mini roundabout at MLK Boulevard and Lee
+  Street ($250,000–300,000) is left out of this range [verified].
+
+  The whole range lies below Iowa's 2024 single-lane range of $2.0–3.0 million, and its low
+  half overlaps Maryland's real costs of 1995–2001. Price years, scope and setting all differ,
+  and nothing here converts them [inference]. The spread within one county, about fourfold,
+  is itself wide, and site geometry drives it rather than lane count alone [inference].
+properties:
+  cost_component: capital
+  amount_low: 300000
+  amount_high: 1200000
+  currency: USD
+  per_unit: one single-lane roundabout installation (construction only, right-of-way excluded; ten concepts)
+  price_year: "2016-05"
+  cost_basis: "Concept-level Engineer's Opinion of Probable Construction Cost, Lee County MPO Roundabout Study (cost report dated 26 May 2016, final report accepted Feb 2017); FDOT item average unit prices with adjustments. The low end is the lowest concept's low estimate, the high end the highest concept's high estimate. Price year taken from the cost report's date; the unit prices' year is not stated [inference]. Not a bid or an outturn."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/lee-county-florida.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20240617150938-https-www-spikowski-com-documents
+  - target: ../../catalog/wayback-20240617150938-https-www-spikowski-com-documents.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

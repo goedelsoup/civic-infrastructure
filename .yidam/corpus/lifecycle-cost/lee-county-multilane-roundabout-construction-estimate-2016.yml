@@ -1,0 +1,35 @@
+class: lifecycle-cost
+label: Multilane Roundabout Construction, Lee County MPO Concept Estimates, Florida (2016)
+description: |
+  The range of construction cost across the seven Lee County MPO roundabout concepts with two
+  or more lanes on at least one approach: $450,000–500,000 at Periwinkle Way, Causeway
+  Boulevard and Lindgren on Sanibel at the low end, and $1,500,000–1,600,000 at the
+  five-legged US 41, McGregor Boulevard and MLK intersection, with up to three lanes, at the
+  high end ([Lee County MPO 2017](../../catalog/wayback-20240617150938-https-www-spikowski-com-documents.md) Exhibit 5, §5) [verified]. The
+  scope and pricing are as for the single-lane concepts, and right-of-way is excluded
+  [verified]. Only Winkler Avenue and Challenger Boulevard is called a two-lane roundabout
+  outright. The others are described by their approach lanes, so their circulatory lane count
+  is not stated [verified].
+
+  The range overlaps the single-lane concepts' $300,000–1,200,000 almost entirely. In these
+  estimates, lane count does not by itself set the cost [inference]. It lies below Iowa's 2024
+  multilane range of $2.5–4.0 million, with price years, scope and setting all differing, and
+  nothing here converts them [inference].
+properties:
+  cost_component: capital
+  amount_low: 450000
+  amount_high: 1600000
+  currency: USD
+  per_unit: one roundabout installation with two or more lanes on at least one approach (construction only, right-of-way excluded; seven concepts)
+  price_year: "2016-05"
+  cost_basis: "Concept-level Engineer's Opinion of Probable Construction Cost, Lee County MPO Roundabout Study (cost report dated 26 May 2016, final report accepted Feb 2017); FDOT item average unit prices with adjustments. The low end is the lowest concept's low estimate, the high end the highest concept's high estimate. Price year taken from the cost report's date; the unit prices' year is not stated [inference]. Not a bid or an outturn."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/lee-county-florida.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20240617150938-https-www-spikowski-com-documents
+  - target: ../../catalog/wayback-20240617150938-https-www-spikowski-com-documents.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

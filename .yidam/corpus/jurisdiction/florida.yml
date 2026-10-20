@@ -1,0 +1,22 @@
+class: jurisdiction
+label: Florida
+description: |
+  The State of Florida as a state jurisdiction within the United States. It enters this corpus
+  through a Lee County MPO roundabout study, whose construction estimates are priced at the
+  Florida Department of Transportation's item average unit prices
+  ([Lee County MPO 2017](../../catalog/wayback-20240617150938-https-www-spikowski-com-documents.md) §6) [verified].
+  Florida holds no cost directly here; its costs are held at the Lee County level [inference].
+  Costs are in USD with their own price-year; by the ontology decision, nothing here converts
+  them.
+properties:
+  level: state
+  country: US
+  currency: USD
+links:
+  - target: united-states.yml
+    relationship: within
+    claim_tag: inference
+  - target: ../../catalog/wayback-20240617150938-https-www-spikowski-com-documents.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
