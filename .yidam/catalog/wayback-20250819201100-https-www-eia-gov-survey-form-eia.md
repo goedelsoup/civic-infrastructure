@@ -1,7 +1,9 @@
 ---
-name: wayback-20250819201100-https-www-eia-gov-survey-form-eia
+name: "EIA-861 Annual Electric Power Industry Report — Instructions (form expiring 07/31/2026)"
+description: "EIA's instructions for Form EIA-861: IEEE 1366 reporters give SAIDI and SAIFI including and excluding Major Event Days on Schedule 3 Part B, while other-method reporters give them including and excluding major events on Part C, which defines no major-event test."
 type: document
-obtained: false
+obtained: true
+retrieved: 2026-10-20
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,35 @@ artifacts:
     from: 0
 ---
 
-# wayback:20250819201100/https://www.eia.gov/survey/form/eia_861/instructions.pdf
-
+# EIA-861 Annual Electric Power Industry Report — Instructions (form expiring 07/31/2026)
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+The US Energy Information Administration's instructions for Form EIA-861, the Annual Electric Power Industry Report. The form is under OMB No. 1905-0129, with an expiration date of 07/31/2026. The PDF is 20 pages, created September 2023 and modified 19 August 2025 [verified].
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The whole text, read with `pdftotext`. Close attention went to Schedule 3 Parts B and C, the distribution system reliability schedules (PDF pp. 9–10).
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+A respondent that calculates SAIDI and SAIFI and determines Major Event Days under IEEE 1366-2003 or 1366-2012 completes Part B. One that calculates them "via another method" skips Part B and completes Part C [verified]. Part B asks for SAIDI and SAIFI including and excluding Major Event Days, and again excluding loss-of-supply events. It defines SAIDI as customer minutes of interruptions over 5 minutes divided by customers served [verified]. Part C, "SAIDI and SAIFI calculations via other methods, calculated by state", asks for SAIDI and SAIFI including and excluding "major events". It gives no definition or test for a major event [verified]. Part C also asks whether inactive accounts count as customers, the minutes below which an outage is momentary, and the voltage at which distribution is told apart from supply [verified]. A utility that calculates only the excluding figure reports only that figure (Part B text) [verified].
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+It holds no utility's data. It does not say whether "calculated by state" means per state of operation or as a state regulator calculates it [inference]. It does not require a Part C utility to use its state's definition.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+The other schedules (sales, demand-side management, net metering, distributed generation, advanced metering), read only in passing.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+Part B's list mislabels lines. It gives line 3 for both the including and excluding SAIDI, line 5 for both SAIFI, and has a typo, "Excluding t Major Event Days".
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+None. A public form.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+The form version expires 07/31/2026. The 2024 data year was collected under it [inference]. Later revisions (a capture of October 2026 exists) are [open].
