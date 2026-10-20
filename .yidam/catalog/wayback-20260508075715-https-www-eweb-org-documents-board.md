@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260508075715/https://www.eweb.org/documents/board-meetings/2025/09-02-25/rs_20250902_approved.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 373126c96a7d076298d16c3ac5f7fd375b1c9d5c2a637ccd1bf58565f0fb28bb
+    bytes: 203201
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20260508075715/https://www.eweb.org/documents/board-meetings/2025/09-02-25/rs_20250902_approved.pdf
