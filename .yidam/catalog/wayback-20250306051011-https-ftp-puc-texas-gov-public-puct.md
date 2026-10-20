@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250306051011/https://ftp.puc.texas.gov/public/puct-info/industry/electric/forms/sqr/ES_SQR.xls
     description: the identifier this entry was added by
+artifacts:
+  - sha256: bf443d4c458acf2abb192849551bd397b9cc8ea8cc50609826681b540d9b8160
+    bytes: 85504
+    media_type: application/vnd.ms-excel
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20250306051011/https://ftp.puc.texas.gov/public/puct-info/industry/electric/forms/sqr/ES_SQR.xls
