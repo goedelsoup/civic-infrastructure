@@ -23,7 +23,7 @@ Sorted by: kind, then alphabetically.
 | [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 12 | 9v / 7i / 1o | 1v / 5i / 0o | 77 |
 | [ductile-iron-water-main.yml](asset/ductile-iron-water-main.yml) | asset | Ductile-Iron Water Main | 10 | 7v / 5i / 1o | 2v / 4i / 0o | 56 |
 | [flexible-asphalt-pavement.yml](asset/flexible-asphalt-pavement.yml) | asset | Flexible Asphalt Pavement | 8 | 4v / 6i / 1o | 1v / 3i / 0o | 35 |
-| [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 21 | 16v / 9i / 3o | 12v / 1i / 0o | 141 |
+| [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 26 | 18v / 11i / 3o | 13v / 1i / 0o | 167 |
 | [pole-mounted-distribution-transformer.yml](asset/pole-mounted-distribution-transformer.yml) | asset | Pole-Mounted Distribution Transformer | 7 | 3v / 7i / 2o | 0v / 4i / 0o | 42 |
 | [pvc-water-main.yml](asset/pvc-water-main.yml) | asset | PVC Water Main | 13 | 14v / 8i / 4o | 5v / 3i / 0o | 83 |
 | [flexible-pavement-serviceability-loss.yml](failure-mode/flexible-pavement-serviceability-loss.yml) | failure-mode | Flexible Pavement Serviceability Loss | 5 | 3v / 8i / 1o | 0v / 2i / 0o | 54 |
@@ -45,6 +45,7 @@ Sorted by: kind, then alphabetically.
 | [texas.yml](jurisdiction/texas.yml) | jurisdiction | Texas | 3 | 1v / 0i / 0o | 0v / 1i / 0o | 20 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 3 | 1v / 1i / 0o | — | 22 |
 | [arkansas-conway-roundabout-construction-estimate-2020.yml](lifecycle-cost/arkansas-conway-roundabout-construction-estimate-2020.yml) | lifecycle-cost | Roundabout Construction, ARDOT Planning Estimate, Hwy. 64 at Hogan Lane, Conway, Arkansas (2020) | 3 | 4v / 4i / 0o | 1v / 0i / 0o | 39 |
+| [florida-sr70-multilane-roundabout-construction-estimate-2019.yml](lifecycle-cost/florida-sr70-multilane-roundabout-construction-estimate-2019.yml) | lifecycle-cost | Multilane Roundabout Construction, FDOT District 1 SR 70 ICE Estimates, Florida (2019) | 6 | 4v / 3i / 0o | 1v / 0i / 0o | 47 |
 | [fort-worth-cast-iron-water-main-replacement-estimate-2023.yml](lifecycle-cost/fort-worth-cast-iron-water-main-replacement-estimate-2023.yml) | lifecycle-cost | Cast Iron Water Main Replacement, Fort Worth Estimate per Foot (2023 dollars) | 3 | 4v / 5i / 1o | 1v / 0i / 0o | 56 |
 | [iowa-multilane-roundabout-expected-cost-2024.yml](lifecycle-cost/iowa-multilane-roundabout-expected-cost-2024.yml) | lifecycle-cost | Multilane Roundabout, Iowa DOT Range of Expected Cost (2024 dollars) | 3 | 3v / 1i / 0o | 1v / 0i / 0o | 30 |
 | [iowa-single-lane-roundabout-expected-cost-2024.yml](lifecycle-cost/iowa-single-lane-roundabout-expected-cost-2024.yml) | lifecycle-cost | Single-Lane Roundabout, Iowa DOT Range of Expected Cost (2024 dollars) | 3 | 3v / 0i / 0o | 1v / 0i / 0o | 32 |
