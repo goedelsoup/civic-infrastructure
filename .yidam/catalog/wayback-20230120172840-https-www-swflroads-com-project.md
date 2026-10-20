@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20230120172840/https://www.swflroads.com/project-files/131/SR%2070%20lorraine%20to%20cr%20675%20-%20Intersection%20Control%20Evaluation%20%28Bourneside%20Blvd%29%20%28draft%29.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 03f3e6d32e4a829c50a48d78b3843c1968a9d55a01982db87ea8d4ab277cf9d8
+    bytes: 4690542
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20230120172840/https://www.swflroads.com/project-files/131/SR%2070%20lorraine%20to%20cr%20675%20-%20Intersection%20Control%20Evaluation%20%28Bourneside%20Blvd%29%20%28draft%29.pdf
