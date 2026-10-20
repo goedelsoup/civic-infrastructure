@@ -75,6 +75,21 @@ In the report's own terms:
   attributes Canada's high iron rates to very corrosive soils, citing Edmonton's move from
   cast iron to AC (1966) and then PVC (1977). No all-material rate is given for either
   country alone.
+- **Length by material (§3, Figures 9–10).** Of the basic survey's main, by length:
+  cast iron 28%, ductile iron 28%, PVC 22% (37,704 mi), asbestos cement 13%, concrete steel
+  cylinder 3%, steel 3%, HDPE 0.5%, PVCO 0.05% (83 mi), other 0.8% and unknown 2%. Over 91%
+  is AC, CI, DI or PVC. Materials were not tracked by subcategory, so PVC is not split by
+  class or pressure rating.
+- **Regions (Figure 1, Table 1).** Nine regions. Region 9 is all of Canada; Regions 1–8 are
+  US. Region 1 is AK, WA, OR, ID; 2 is CA, NV, HI; 3 is MT, WY, UT, CO; 4 is ND, SD, NE, KS,
+  IA, MO; 5 is AZ, NM, OK, TX, AR, LA; 6 is MN, WI, MI, IL, IN, OH; 7 is KY, TN, NC, SC, MS,
+  AL, GA, FL; 8 is the Northeast from ME to VA, with WV and DC (read from the map). Basic-survey
+  miles by region: 10,395; 28,096; 9,676; 11,039; 28,649; 24,220; 20,291; 21,064; and 17,138
+  for Canada, totalling 170,569.
+- **PVC share by region (Figure 11, read from the rendered page 18).** 13%, 29%, 33%, 13%,
+  37%, 7%, 13%, 12% for Regions 1–8, and 36% for Canada. PVC leads in Regions 3, 5 and 9 and
+  is second to AC (35%) in Region 2.
+- **PVC approval (§11, Figure 40).** Utilities allowing PVC rose from 60% in 2012 to 74% in 2018.
 - **Target replacement rate (§5.3).** Only 28% of detailed-survey respondents had a target
   break rate for replacement. Their average was 11 breaks/(100 mi·yr).
 
@@ -82,8 +97,9 @@ In the report's own terms:
 
 - That US break rates are 14.0. That figure pools US and Canadian utilities. The report
   separates the two countries only by material (Figure 25), and gives no all-material rate
-  for either. Neither the US/Canada split of mileage nor the respondent counts per material
-  are given with the figure.
+  for either. The respondent counts per material are not given with the figure. The
+  US/Canada split of mileage is given only as Table 1's regional totals, Region 9 being
+  Canada, and of materials only as Figure 11's rounded regional percentages.
 - A national rate from a random sample. Respondents self-selected from an email
   campaign. The 12.9% coverage figure measures size, not representativeness.
 - A consistent definition of "break" across utilities, beyond the exclusions stated.
@@ -95,13 +111,12 @@ In the report's own terms:
 
 ## What else it holds, unread
 
-§§3–4 (materials, age and diameter, pressure and demand); §5.2 and §5.5 (age effects,
+§3 beyond Figures 9–11; §4 (age and diameter, pressure and demand); §5.2 and §5.5 (age effects,
 cohorts), with §§5.3–5.4 read only in their opening paragraphs; §6 beyond Table 7,
 including the regression fits; §§7–13 (construction failures, condition assessment,
 leakage, replacement plans, approved materials, installation, asset management including
 §13.1 on life-cycle cost); Table 9 (aggregate investment needs through 2035 and 2050);
-the regional breakdown of Figure 24 (whose nine regions are defined in a map and Table 1 not
-read); and the references. The
+the regional breakdown of Figure 24; and the references. The
 2023 capture of the same address has a different digest and a smaller size. It is a
 different file and was not compared.
 
@@ -109,7 +124,9 @@ different file and was not compared.
 
 Chart values exist only as glyphs in extracted text and cannot be relied on for figures.
 Figure 25 was therefore read from page 27 rendered as an image, where the bars carry printed
-data labels and a US/Canada legend.
+data labels and a US/Canada legend. Figure 11 was likewise read from page 18.
+Figure 9 gives HDPE as 867 miles where the text says 859, and its bars sum to 170,571 miles
+against Table 1's 170,569.
 The two-column layout interleaves text when extracted; each figure above was checked
 against its own table row or sentence.
 
