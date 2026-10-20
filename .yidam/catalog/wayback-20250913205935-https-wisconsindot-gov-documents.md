@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250913205935/https://wisconsindot.gov/Documents/projects/by-region/ne/wis76schoolroad/Presentation.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 016ffb6bdacc00783e598e09ffffe2a1e2ad06e1c878145fc5deee20cfa6d321
+    bytes: 934005
+    media_type: application/pdf
+    retrieved: 2026-10-20
+    from: 0
 ---
 
 # wayback:20250913205935/https://wisconsindot.gov/Documents/projects/by-region/ne/wis76schoolroad/Presentation.pdf
