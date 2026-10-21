@@ -1,7 +1,9 @@
 ---
-name: wayback-20240814053822-https-duckettcreek-com-wp-content
+name: "Duckett Creek Sanitary District 2024 Budget"
+description: "The district's 2024 operational and capital budget. Administration handles billing and collections for about 45,000 customers, and its separated collections lines (printing, billing service, lock box, merchant processing) came to $53,528 in 2022 actuals."
 type: document
-obtained: false
+obtained: true
+retrieved: 2026-10-21
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,39 @@ artifacts:
     from: 0
 ---
 
-# wayback:20240814053822/https://duckettcreek.com/wp-content/uploads/2024-Budget-Book-Duckett-Creek-Sanitary-District-Final.pdf
-
+# Duckett Creek Sanitary District 2024 Budget
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+Duckett Creek Sanitary District's operational and capital budget for January 1 to December 31, 2024, approved November 28, 2023. It is an 85-page PDF posted on duckettcreek.com. Each department's table shows 2022 actuals, the 2023 budget and estimate, and the 2024 budget. This is a Wayback snapshot captured August 14, 2024.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The text layer, extracted with `pdftotext -layout`, searched for billing, postage, collection, lien and merchant terms. The Executive Director's budget message on administration (p. 12) and the Department of Administration's description and expense budget (pp. 28, 32) were read closely. Page numbers are PDF pages.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- **Billing is administration's work** (p. 28). The Department of Administration handles "Billing and collections for approximately 43,794 residential and 1,324 commercial customers (as of November 2023)", along with accounting, human resources, purchasing and the information systems. It has 13 budgeted employees.
+- **Collections accounts** (p. 12). In fiscal 2022 the customer-service collections account was split into separate accounts for printing, billing, lock box, merchant processing and the Tyler web payment service. These had been bundled in account 10-2300, "offset by fee receipts for credit processing, water utility letter fees and delinquent fees". Credit card payments were about 30.27% of all payments from September 2022 to October 2023. Staff proposed passing most card-processing cost on to the customers who use it.
+- **Collections line items** (p. 32). For 2022 actuals: collecting $716, billing stock printing $6,739, billing service $11,348, lock box $13,293, merchant processing $21,225, and the Tyler billing service $208, totalling $53,528. The 2023 estimate was $92,043 and the 2024 budget $42,553. Postage, shared with other mailings, was $73,476 in 2022. The whole Administration department spent $1,441,131 in 2022.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- **The full cost of billing.** Billing staff, software, postage and office costs share lines with the department's other work.
+- **What "water utility letter fees" are.** The phrase is not explained.
+- **Audited figures.** The 2022 actuals are as the budget reports them.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+The other departments, the capital plan, debt service, the five-year cash flow projections and the personnel listing. The archived 2018, 2022 and 2023 budgets were not read.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+None found in the pages read.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A public budget of a Missouri political subdivision. The Wayback copy is an archive copy, not a licence to redistribute.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+A snapshot never changes. Later budgets restate the 2023 estimate and the 2024 budget as actuals.
