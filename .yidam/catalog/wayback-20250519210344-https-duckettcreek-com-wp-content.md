@@ -1,7 +1,9 @@
 ---
-name: wayback-20250519210344-https-duckettcreek-com-wp-content
+name: "Duckett Creek Sanitary District Board of Trustees minutes, April 23, 2024"
+description: "Approved minutes of Duckett Creek Sanitary District's April 2024 board meeting, reporting five Missouri American Water accounts scheduled for disconnects for nonpayment that would instead get a door hanger about increased disconnect and reconnect fees."
 type: document
-obtained: false
+obtained: true
+retrieved: 2026-10-21
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,39 @@ artifacts:
     from: 0
 ---
 
-# wayback:20250519210344/https://duckettcreek.com/wp-content/uploads/4-23-24-BOARD-MINUTES-APPROVED.pdf
-
+# Duckett Creek Sanitary District Board of Trustees minutes, April 23, 2024
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+The approved minutes of the regular monthly meeting of the Duckett Creek Sanitary District Board of Trustees on April 23, 2024. The minutes were approved as submitted on May 28, 2024. The PDF is 4 pages long, although its text layer splits into 5 pages, and it was retrieved through the Wayback Machine capture of 19 May 2025.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The whole text, with the finance report and staff updates read closely (text-layer pp. 2–3).
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- **Disconnects** (p. 3). The Director of Finance & Administration reported: "Five Missouri American Water accounts are scheduled for disconnects this week due to nonpayment. These customers will not be disconnected and will only receive a door hanger to alert them to the increase in Missouri American disconnect and reconnect fees."
+- **Receivables** (p. 2). Accounts receivable were higher "due to some large unpaid balances on several commercial and residential accounts".
+- **Pretreatment enforcement** (p. 2). The proposed Industrial Pretreatment Program would let the district "assess fines and enforce legal action in addition to disconnection for noncompliance". This concerns pretreatment compliance, not unpaid bills.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- It does not say whether all of the district's water-supplied customers are served by Missouri American Water.
+- It does not say whether disconnection is also available for customers of other water providers, such as Public Water Supply District No. 2.
+- It gives no annual count of disconnects or their cost.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+The engineering updates beyond pretreatment, intern and staffing notes, and the rate-tool training.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+None found.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+None beyond the archive. These are public minutes.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+It is a record of one meeting.
