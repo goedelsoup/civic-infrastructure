@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260906032921/https://michigancityin.gov/wp-content/uploads/2026/08/City-Council-2nd-Reading_Rev-0_080526.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 9dde8f6a8f242675bcc4a11cb845d7fd71ebaca382937c8a4606c54138ddda67
+    bytes: 3204790
+    media_type: application/pdf
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20260906032921/https://michigancityin.gov/wp-content/uploads/2026/08/City-Council-2nd-Reading_Rev-0_080526.pdf
