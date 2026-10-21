@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250128031920/https://unionsanitary.ca.gov/wp-content/uploads/2024/12/Union-Sanitary-District-ACFR-FY2024-FINAL.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 93487d4a161a3e5d757ffa8c6ae41ae57e1733675be97563855b7cfb57f6a167
+    bytes: 11726452
+    media_type: application/pdf
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20250128031920/https://unionsanitary.ca.gov/wp-content/uploads/2024/12/Union-Sanitary-District-ACFR-FY2024-FINAL.pdf
