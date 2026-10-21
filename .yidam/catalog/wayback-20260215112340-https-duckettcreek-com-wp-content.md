@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260215112340/https://duckettcreek.com/wp-content/uploads/04-22-25-BOARD-MINUTES-APPROVED.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 782591001bf28a1a94940c3ac34817ebe2be71bd8d53d1af6fc9cf578d5a6467
+    bytes: 278149
+    media_type: application/pdf
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20260215112340/https://duckettcreek.com/wp-content/uploads/04-22-25-BOARD-MINUTES-APPROVED.pdf
