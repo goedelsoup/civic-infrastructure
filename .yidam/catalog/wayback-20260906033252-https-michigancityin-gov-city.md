@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260906033252/https://michigancityin.gov/city-departments/water-works/
     description: the identifier this entry was added by
+artifacts:
+  - sha256: d4680374f53ec66bff8847e84ef18b0230058aae17fc649c65d957cfc8e35c47
+    bytes: 373396
+    media_type: text/html
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20260906033252/https://michigancityin.gov/city-departments/water-works/
