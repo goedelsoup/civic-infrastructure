@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250706000349/https://msdprojectclear.org/wp-content/uploads/2025/06/FY2026-Adopted-Budget.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 89926d7753b891a620294df240cef11069c09bd1d86911eb9d8320de3c10a1e6
+    bytes: 11436710
+    media_type: application/pdf
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20250706000349/https://msdprojectclear.org/wp-content/uploads/2025/06/FY2026-Adopted-Budget.pdf
