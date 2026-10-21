@@ -1,7 +1,9 @@
 ---
-name: wayback-20250120171013-https-www-amwater-com-moaw-resources
+name: "Missouri-American Water rules and regulations, P.S.C. MO No. 13"
+description: "Missouri-American Water's tariff rules as posted in January 2025, whose Rule 10A.8 lets it shut off water for a sewer bill unpaid under a contract with a sewer corporation, municipality or district, with notice under the sewer provider's rules and without the tariff's own reconnection charges."
 type: document
-obtained: false
+obtained: true
+retrieved: 2026-10-21
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,45 @@ artifacts:
     from: 0
 ---
 
-# wayback:20250120171013/https://www.amwater.com/moaw/resources/PDF/Customer-Service/Water-Sewer-Rates/MOAW-Rules.pdf
-
+# Missouri-American Water rules and regulations, P.S.C. MO No. 13
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+Missouri-American Water Company's *Rules and Regulations Governing the Rendering of Water Service*, P.S.C. MO No. 13, as posted on amwater.com. It is a 68-page PDF of tariff sheets filed with the Missouri Public Service Commission, whose table of contents is stamped filed 01/19/2024 under JW-2024-0090. Retrieved through the Wayback Machine capture of 20 January 2025.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+- The table of contents (PDF p. 1).
+- PDF p. 24: Sheet R 23, Rule 10, Discontinuance of Water Service. Issued August 26, 2011, effective October 2011, under JW-2012-0085.
+- PDF p. 28: Sheet R 27, Rule 11, Restoration of Water Service After Discontinuance.
+- PDF p. 32: 1st Revised Sheet R 31, Rule 14, Service Charges.
+- The text layer was searched for "sewer", "disconnect" and "reconnect".
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- **Grounds for shut-off** (Rule 10A.8). The company may discontinue water service for "Non-payment of a sewer bill issued by the Company or pursuant to a contract between the Company and a sewer corporation, municipality or sewer district and as authorized by state statute". When it does:
+  - the rules' own turn-on/off and disconnection/reconnection charges "shall not apply";
+  - the customer gets notice under the rules for the sewer service, in place of the company's notice.
+- **Sewer bills as grounds** (Rule 10B.1). Failure to pay for services outside the Commission's jurisdiction is not grounds for discontinuance, except for a sewer bill under 10A.8.
+- **Restoration** (Rule 11A and 11E). Service is restored on payment of the sewer bill and other charges due under such a contract, and the tariff's restoration charge does not apply to a sewer-bill shut-off.
+- **Ordinary turn-offs** (Rule 14B). A turn-off requested by the customer is free during business hours.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- Which sewer providers hold such contracts, or on what terms.
+- How many shut-offs are made.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+The remaining rules: deposits, meters, fire protection, main extensions, the economic development rider, and the critical needs program.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+None found on the pages read.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+None. Filed tariffs are public records.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+Rules sheets are revised through Commission filings. This compilation is as posted in January 2025.
