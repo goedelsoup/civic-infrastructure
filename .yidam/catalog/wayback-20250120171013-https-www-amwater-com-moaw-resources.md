@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250120171013/https://www.amwater.com/moaw/resources/PDF/Customer-Service/Water-Sewer-Rates/MOAW-Rules.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 9f93b81519eb458f2b7847226790fe23c4f00370dfe01dcbd93a1b863f60eb1c
+    bytes: 2229543
+    media_type: application/pdf
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20250120171013/https://www.amwater.com/moaw/resources/PDF/Customer-Service/Water-Sewer-Rates/MOAW-Rules.pdf
