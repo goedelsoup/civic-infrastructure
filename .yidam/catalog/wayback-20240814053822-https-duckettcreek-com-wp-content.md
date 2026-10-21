@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20240814053822/https://duckettcreek.com/wp-content/uploads/2024-Budget-Book-Duckett-Creek-Sanitary-District-Final.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: f73516fd4a6c14ebb7a939c0924ce55fb2a6c60338cdc07c22c9c4a32ac26c8c
+    bytes: 14451655
+    media_type: application/pdf
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20240814053822/https://duckettcreek.com/wp-content/uploads/2024-Budget-Book-Duckett-Creek-Sanitary-District-Final.pdf
