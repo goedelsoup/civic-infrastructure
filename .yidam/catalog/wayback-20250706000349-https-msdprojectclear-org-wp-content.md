@@ -20,7 +20,7 @@ artifacts:
 # Metropolitan St. Louis Sewer District FY2026 Adopted Budget
 ## What it is
 
-The Metropolitan St. Louis Sewer District's adopted budget for fiscal year 2026 (July 2025 to June 2026), a 355-page PDF posted on msdprojectclear.org. MSD is a political subdivision of Missouri that provides wastewater and stormwater service to the City of St. Louis and most of St. Louis County. The budget reports FY23 and FY24 actuals, the FY25 budget and forecast, the FY26 budget and FY27–28 projections. This is a Wayback snapshot captured July 6, 2025.
+The Metropolitan St. Louis Sewer District's adopted budget for fiscal year 2026 (July 2025 to June 2026), a 355-page PDF posted on msdprojectclear.org. MSD is a political subdivision of Missouri, limited to wastewater collection and treatment and stormwater management. It serves 520 square miles and about 1.3 million people in the City of St. Louis and St. Louis County (p. 2). The budget reports FY23 and FY24 actuals, the FY25 budget and forecast, the FY26 budget and FY27–28 projections. This is a Wayback snapshot captured July 6, 2025.
 
 ## What was read
 
