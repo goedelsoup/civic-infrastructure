@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20220513221910/https://www.acwd.org/DocumentCenter/View/4104/Annual-Comprehensive-Financial-Report---FY-Ended-2021-PDF
     description: the identifier this entry was added by
+artifacts:
+  - sha256: c821aa82d83502c142863de48150ee6a14b0d32c932143a50aecd0d0f2e55140
+    bytes: 3470667
+    media_type: application/pdf
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20220513221910/https://www.acwd.org/DocumentCenter/View/4104/Annual-Comprehensive-Financial-Report---FY-Ended-2021-PDF
