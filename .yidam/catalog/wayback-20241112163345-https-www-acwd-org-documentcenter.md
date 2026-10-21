@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20241112163345/https://www.acwd.org/DocumentCenter/View/7073/FY-23-24-ACFR
     description: the identifier this entry was added by
+artifacts:
+  - sha256: dbee43d84ce056b532bd2425d7d43562bd90b05d9209e6b61d56162d109d0b17
+    bytes: 3329912
+    media_type: application/pdf
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20241112163345/https://www.acwd.org/DocumentCenter/View/7073/FY-23-24-ACFR
