@@ -1,7 +1,9 @@
 ---
-name: wayback-20260906032924-https-michigancityin-gov-city
+name: "Michigan City Sanitary District web page (Sept 6, 2026)"
+description: "Michigan City Sanitary District department page, captured September 6, 2026: its stated duties are sewers, treatment, pretreatment, laboratory and drainage, with no billing function or bill-payment link, and it links the 2026 rate-plan documents."
 type: document
-obtained: false
+obtained: true
+retrieved: 2026-10-21
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,39 @@ artifacts:
     from: 0
 ---
 
-# wayback:20260906032924/https://michigancityin.gov/city-departments/sanitary-district/
-
+# Michigan City Sanitary District web page (Sept 6, 2026)
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+The Sanitary District page on the City of Michigan City's website, michigancityin.gov/city-departments/sanitary-district/. This is a Wayback snapshot captured September 6, 2026 at 03:29:24.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The HTML of the snapshot, reduced to text with scripts and styles stripped. The site navigation was skimmed. The department's own content was read in full: contact block, overview, rate-plan links and quick links.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- **The District's stated duties.** The Department Overview says the District builds and maintains the sanitary and storm sewers, maintains catch basins, treats the waters in the collection system, maintains court-assigned drainage ditches, runs an industrial pretreatment program and a wastewater laboratory, and operates Striebel Pond.
+- **No billing function is described.** Neither the overview nor the quick links name billing, customer accounts or bill payment, and the page carries no bill-payment link. The Water Works page, captured the same night, does carry one.
+- **The 2026 rate-plan documents are linked here.** They include the executive summary, two Council workshop decks, the proposed resolution, the public-hearing presentation and the Council second-reading deck of August 5, 2026.
+- **The office** is at 1100 E 8th Street, open Monday to Friday 7:00 AM–3:30 PM.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- **Who prepares or collects sewer bills.** A page that omits billing does not show that the District has no billing staff.
+- That the page said this on any date other than the capture date.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+The linked documents. The second-reading deck was read in full and has its own entry. The second workshop deck was searched for billing terms but is not registered. The others were not read. Two other captures of this address exist, from August 14 and earlier on September 6, 2026.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+None noticed in the department content.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A public page of the City of Michigan City. The Wayback copy is an archive copy, not a licence to redistribute.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+A snapshot never changes. The live page can change at any time.
