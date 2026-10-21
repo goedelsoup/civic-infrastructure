@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20251226132839/https://revisor.mo.gov/main/OneSection.aspx?section=393.015
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 586a41d9affa12346062420d2c0fd916a6c8e68f36a18b070af04afd56022436
+    bytes: 32797
+    media_type: text/html
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20251226132839/https://revisor.mo.gov/main/OneSection.aspx?section=393.015
