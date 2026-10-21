@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260513153256/https://michigancityin.gov/wp-content/uploads/2026/03/March-25-2026-Board-of-Sanitary-District-Commissioners-Regular-Meeting-Minutes-APPROVED.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: e9461f17ab24b6845399db22ffcea8d60633a32f5cc92f24c70bb974d0ace296
+    bytes: 139791
+    media_type: application/pdf
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20260513153256/https://michigancityin.gov/wp-content/uploads/2026/03/March-25-2026-Board-of-Sanitary-District-Commissioners-Regular-Meeting-Minutes-APPROVED.pdf
