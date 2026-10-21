@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20210506224731/https://msdprojectclear.org/wp-content/uploads/2020/12/August-16-2019-Rate-Recommendation-Report.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 48dd8ccb11d76f6f739fa8f90683a4b6195f76d3f0ef3ef9a60e746d65b54756
+    bytes: 702657
+    media_type: application/pdf
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20210506224731/https://msdprojectclear.org/wp-content/uploads/2020/12/August-16-2019-Rate-Recommendation-Report.pdf
