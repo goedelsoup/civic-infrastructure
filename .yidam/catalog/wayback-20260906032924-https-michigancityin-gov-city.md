@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260906032924/https://michigancityin.gov/city-departments/sanitary-district/
     description: the identifier this entry was added by
+artifacts:
+  - sha256: f7cdb30cb84b05fdd9808d658c4eec71d8c5253798e52c113639168ae954e31e
+    bytes: 410720
+    media_type: text/html
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20260906032924/https://michigancityin.gov/city-departments/sanitary-district/
