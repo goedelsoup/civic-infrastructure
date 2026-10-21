@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250805152158/https://duckettcreek.com/wp-content/uploads/FINAL-2024-ACFR-Duckett-Creek-Sanitary-Distr.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: f67fb2f1ac15e30f37d449cc807edd0c809ea77640ae5fef51548ce3ba4e17db
+    bytes: 3061207
+    media_type: application/pdf
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20250805152158/https://duckettcreek.com/wp-content/uploads/FINAL-2024-ACFR-Duckett-Creek-Sanitary-Distr.pdf
