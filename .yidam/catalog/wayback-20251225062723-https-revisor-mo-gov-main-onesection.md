@@ -1,7 +1,9 @@
 ---
-name: wayback-20251225062723-https-revisor-mo-gov-main-onesection
+name: "RSMo 393.016 — Compulsory water shut-off agreements for unpaid sewer bills"
+description: "Missouri statute obliging municipal water providers and water districts to contract on request to shut off water for unpaid sewer bills, with the sewer provider reimbursing all costs and lost revenue, and excluding any city not within a county and any charter county of over one million inhabitants."
 type: document
-obtained: false
+obtained: true
+retrieved: 2026-10-21
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,51 @@ artifacts:
     from: 0
 ---
 
-# wayback:20251225062723/https://revisor.mo.gov/main/OneSection.aspx?section=393.016
-
+# RSMo 393.016 — Compulsory water shut-off agreements for unpaid sewer bills
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+Section 393.016 of the Revised Statutes of Missouri, *Termination of water service for nonpayment of sewer bill, when — immunity from civil liability — procedure to establish agreement, contents of agreement — exceptions*. It was enacted by L. 2005 H.B. 58 and is effective from 28 August 2005, as published on the Missouri Revisor of Statutes' website. Retrieved through the Wayback Machine capture of 25 December 2025.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The whole section text and its history line, from the snapshot's HTML.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- **Duty to contract** (subsection 1). On request, any municipality providing water and any chapter 247 water district "shall" contract with a sewer provider to terminate water service for nonpayment of a delinquent sewer bill. A sewer provider is a municipality, a public sewer district under chapter 249 or 250 or sections 204.250 to 204.470, or a constitutional sewer district.
+- **Immunity** (subsection 2). The water provider and its contractors are exempt from civil liability for terminations made under such a contract.
+- **Court-drafted agreements** (subsections 3 and 5–8).
+  - If the parties don't agree within six months, the sewer provider may petition the circuit court for three commissioners to draft the agreement.
+  - The court approves the agreement if it is fair and reasonable.
+  - The requesting sewer provider pays all costs, including the commissioners' and the water provider's expert witnesses.
+- **Required terms** (subsection 4). Every agreement under the section must include these:
+  - the delinquency period before shut-off equals the water provider's own;
+  - the sewer provider gives written notice before each shut-off;
+  - the sewer provider insures the water provider;
+  - the sewer provider pays the water provider's lost revenue;
+  - delinquent amounts collected before restoration are shared between the two;
+  - costs are recalculated annually or indexed to CPI;
+  - the sewer provider reimburses "all expense and cost", listed as personnel, contractors, equipment, computers, office space, insurance and other expenses, monthly, bimonthly or quarterly;
+  - the term is twenty years.
+- **Exclusion** (subsection 9). The section does not apply to "any city not within a county or any county with a charter form of government and with more than one million inhabitants".
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- The duty to contract binds only municipal water providers and water districts. A private water corporation is not named among them.
+- The section does not say which places the exclusion covered on any date. Whether a charter county has more than one million inhabitants depends on a census count that the section does not give.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+Nothing beyond the section.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+None found.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+None. Missouri statutes are public law.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+The 2005 version was still current when the page was captured in December 2025. Later amendments would supersede it.
