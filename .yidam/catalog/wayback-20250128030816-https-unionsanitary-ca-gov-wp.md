@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250128030816/https://unionsanitary.ca.gov/wp-content/uploads/2024/11/USD-Cost-of-Service-Analysis-2024.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 89aa53d6fc8dadf86cdf889a834dee7c8a2541c12ec43c901041cf3c050a2f2d
+    bytes: 2406916
+    media_type: application/pdf
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20250128030816/https://unionsanitary.ca.gov/wp-content/uploads/2024/11/USD-Cost-of-Service-Analysis-2024.pdf
