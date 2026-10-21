@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260615095159/https://www.amwater.com/moaw/resources/PDF/Customer-Service/Water-Sewer-Rates/missouri-amwater-water-rates-schedule.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: da9d8fb72ba7c1aa8e92cb355ea25cffe9395992bee68b65f42d396b8e25d7c7
+    bytes: 2236462
+    media_type: application/pdf
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20260615095159/https://www.amwater.com/moaw/resources/PDF/Customer-Service/Water-Sewer-Rates/missouri-amwater-water-rates-schedule.pdf
