@@ -1,7 +1,9 @@
 ---
-name: wayback-20260207061845-https-www-eweb-org-documents-board
+name: "EWEB regular meeting minutes, November 4, 2025"
+description: "Minutes of the Eugene Water & Electric Board, November 4, 2025: the general manager reported a recent change in how much EWEB will charge the City of Eugene for utility bill collection, to take effect in July 2026, without stating the amount."
 type: document
-obtained: false
+obtained: true
+retrieved: 2026-10-21
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,40 @@ artifacts:
     from: 0
 ---
 
-# wayback:20260207061845/https://www.eweb.org/documents/board-meetings/2025/12-02-25/cc1c_rs_20251104.pdf
-
+# EWEB regular meeting minutes, November 4, 2025
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+Minutes of the Eugene Water & Electric Board's regular meeting of November 4, 2025, 11 PDF pages, in the consent packet of the December 2, 2025 board meeting (item cc1c). Bracketed times refer to the meeting recording. This is a Wayback snapshot captured February 7, 2026.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The text layer of every page, extracted with `pdftotext -layout`. Pages 1–3 were read closely and the rest skimmed. Page numbers below are PDF pages.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- **A change to the City billing charge** (p. 3). Under "City of Eugene Liaison Update", General Manager Lawson said "utility bill collection was also a topic of discussion and cited a recent change in how much EWEB will charge the City. He said the change will be implemented in July 2026."
+- **The October 7, 2025 regular-session minutes were approved** on consent calendar A, 5–0 (p. 2). That was the meeting expected to take up the billing agreement, but this document does not say what it decided.
+- **A correspondence item on disconnection** (p. 2). The item was titled "EWEB Role in City of Eugene Code Enforcement and Public Safety Disconnection Requests". It responded to a constituent concern.
+- **Bill assistance** (p. 1). The EWEB Customer Care bill assistance program stayed open. EWEB planned to apply its $280 credit to LIHEAP recipients who had not applied.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- **The amount of the new charge**, or whether it is the $3.48 per bill proposed in September 2025.
+- **Which body approved the change, or when.** The minutes are an informal summary of the general manager's remarks. They are not the agreement or a resolution.
+- **What the October 7 minutes say.** They are not attached.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+Pages 4–11 cover the 2026 budget and price update, the legislative agenda, the McKenzie Valley territory and adjournment. They were skimmed for billing terms and none were found. The December 2 packet also holds the October 21 work-session minutes (cc1a) and the November 4 executive-session minutes (cc1b), which were checked for the billing item and do not mention it.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+None noticed.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A public record of the Eugene Water & Electric Board. The Wayback copy is an archive copy, not a licence to redistribute.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+A snapshot never changes. Approved minutes are rarely revised. These were in the December 2 consent packet, and their approval was not checked.
