@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20231114021924/https://www.acwd.org/DocumentCenter/View/4705/FY22-ACFR
     description: the identifier this entry was added by
+artifacts:
+  - sha256: bb70e4ef0cb5d457af49368b2b09dd0e102a975e573f5dd9c0dfea4d1afd1cd3
+    bytes: 3873942
+    media_type: application/pdf
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20231114021924/https://www.acwd.org/DocumentCenter/View/4705/FY22-ACFR
