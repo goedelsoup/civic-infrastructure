@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20211111161125/https://www.acwd.org/DocumentCenter/View/3850/ACWD-Adopted-Budget-FY-2021-23
     description: the identifier this entry was added by
+artifacts:
+  - sha256: ff156e6219bb33e2ab031d4a7205548cda72b9d170b6547517d14f5a8649c8c9
+    bytes: 10491088
+    media_type: application/pdf
+    retrieved: 2026-10-21
+    from: 0
 ---
 
 # wayback:20211111161125/https://www.acwd.org/DocumentCenter/View/3850/ACWD-Adopted-Budget-FY-2021-23
