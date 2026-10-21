@@ -1,7 +1,9 @@
 ---
-name: wayback-20240424041224-https-duckettcreek-com-wp-content
+name: "Duckett Creek Sanitary District Board of Trustees minutes, October 24, 2023"
+description: "Approved minutes of Duckett Creek Sanitary District's October 2023 board meeting, reporting a new contract with MOAM for disconnects and reconnects with higher shut-off fees from January 2024, residential and commercial receivables, and rising card-processing fees."
 type: document
-obtained: false
+obtained: true
+retrieved: 2026-10-21
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,40 @@ artifacts:
     from: 0
 ---
 
-# wayback:20240424041224/https://duckettcreek.com/wp-content/uploads/10-24-23-BOARD-MINUTES-APPROVED.pdf
-
+# Duckett Creek Sanitary District Board of Trustees minutes, October 24, 2023
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+The approved minutes of the regular monthly meeting of the Duckett Creek Sanitary District Board of Trustees on October 24, 2023. The minutes were approved as submitted on November 28, 2023. The PDF is 5 pages long and was retrieved through the Wayback Machine capture of 24 April 2024.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The whole text, with p. 3 read closely: the finance report and the Executive Director's update.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+All on p. 3:
+
+- **Disconnection through the water provider.** The Executive Director reported: "The District received a new contract for MOAM disconnects and reconnects with significant increased shut off fees effective for January 2024." A legal representative from the Association of Missouri Cleanwater Agencies was investigating a possible reconsideration of the proposed fees.
+- **Receivables.** Residential delinquencies had "decreased slightly with $29,705 aging over 12 months", including well and condo accounts with continuing delinquency under review. Commercial receivables had risen 6%, or $1,594, to $24,368.
+- **Card processing.** Merchant processing services were "greatly over budget due to a recent increase in processing fees". The Director was seeking fee relief from Open Edge, the current processor.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- It does not expand "MOAM". Read with the April 23, 2024 minutes, which name "Missouri American Water accounts" scheduled for disconnects, it is presumably Missouri American Water.
+- It gives no contract terms, fee amounts, or number of disconnections.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+Engineering and operations updates, purchase approvals, and the medical-insurance memo, which was noted but not read.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+None found.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+None beyond the archive. These are public minutes.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+They are a record of one meeting. Later minutes and contracts supersede the fee position.
