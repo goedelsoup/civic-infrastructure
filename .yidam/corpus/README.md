@@ -90,7 +90,7 @@ Sorted by: kind, then alphabetically.
 | [traffic-loading-esal.yml](load-condition/traffic-loading-esal.yml) | load-condition | Cumulative Traffic Loading in Equivalent Single-Axle Loads | 9 | 27v / 5i / 2o | 1v / 0i / 0o | 114 |
 | [aashto-1993-flexible-structural-number.yml](model/aashto-1993-flexible-structural-number.yml) | model | AASHTO 1993 Flexible Pavement Design Equation | 5 | 6v / 3i / 1o | 0v / 2i / 0o | 62 |
 | [design-esal-accumulation.yml](model/design-esal-accumulation.yml) | model | Design ESALs from Traffic Volume and Truck Factors | 5 | 6v / 3i / 1o | 0v / 1i / 0o | 51 |
-| [hers-pavement-improvement.yml](model/hers-pavement-improvement.yml) | model | HERS Pavement Improvement Rule — Resurface or Reconstruct by PSR, and Its Effect on PSR and SN | 4 | 10v / 4i / 0o | 1v / 1i / 0o | 52 |
+| [hers-pavement-improvement.yml](model/hers-pavement-improvement.yml) | model | HERS Pavement Improvement Rule — Resurface or Reconstruct by PSR, and Its Effect on PSR and SN | 4 | 10v / 4i / 0o | 0v / 2i / 0o | 52 |
 | [ieee-c57-91-insulation-aging-acceleration.yml](model/ieee-c57-91-insulation-aging-acceleration.yml) | model | IEEE C57.91 Insulation Aging Acceleration Model | 4 | 1v / 1i / 0o | 0v / 2i / 0o | 35 |
 | [shamir-howard-exponential-break-model.yml](model/shamir-howard-exponential-break-model.yml) | model | Shamir–Howard Exponential Break-Rate Model | 6 | 4v / 3i / 1o | 0v / 3i / 0o | 50 |
 | [aashto-1993-flexible-structural-number-a1.yml](parameter/aashto-1993-flexible-structural-number-a1.yml) | parameter | AASHTO 1993 layer coefficient a1, asphalt concrete surface (AASHO Road Test) | 7 | 12v / 5i / 4o | — | 78 |
