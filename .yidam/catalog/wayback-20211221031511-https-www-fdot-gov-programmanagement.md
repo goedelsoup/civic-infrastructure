@@ -1,7 +1,9 @@
 ---
-name: wayback-20211221031511-https-www-fdot-gov-programmanagement
+name: "FDOT 2021 — Cost Per Mile Models for Long Range Estimating (index page)"
+description: Florida DOT's index of its Long Range Estimating cost-per-mile models as of December 2021, giving each model's title and cost per mile, and FDOT's disclaimer that the models are generic and not based on actual construction projects.
 type: document
-obtained: false
+obtained: true
+retrieved: 2026-11-04
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,48 @@ artifacts:
     from: 0
 ---
 
-# wayback:20211221031511/https://www.fdot.gov/programmanagement/estimates/lre/costpermilemodels/cpmsummary.shtm
+# FDOT 2021 — Cost Per Mile Models for Long Range Estimating (index page)
 
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+The Florida Department of Transportation's page "Cost Per Mile Models for Long Range
+Estimating", under Program Management / Estimates / LRE. It lists rural, urban, suburban, other
+and bridge models, each with its title, a cost per mile and a link to its composite report. The
+copy read is the Wayback capture of 2021-12-21; its footer reads "© 1996 ‐ 2021".
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The HTML, reduced to text: the disclaimer, and the rural and urban model lists.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- **The disclaimer, verbatim.** "These models are generic in nature, and not based on actual
+  construction projects. They are for reference purposes only, and are not intended to predict
+  or support future estimates."
+- **The title of U18.** "Mill and Resurface 1 Additional Lane Urban Arterial: U18 $277,126.24",
+  which is the total of the
+  [U18 composite report](wayback-20220211191900-https-fdotwww-blob-core-windows-net.md).
+- **Its neighbours.** U12 is mill and resurface of a 2-lane urban road with 4-ft bike lanes,
+  $553,956.74; U17 a 6-lane divided urban arterial with 4-ft bike lanes, $1,663,983.80; R20 one
+  additional lane of rural arterial, $240,698.62.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+What the models include or exclude beyond their pay items, the price basis of their unit prices,
+or the date of each model's last update.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+The other model groups and their composite reports.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+None noticed in the parts read.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A Florida state government web page. The Wayback copy is a reading copy.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+The snapshot is fixed; the live page is updated as models are revised.
