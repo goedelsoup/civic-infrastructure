@@ -1,0 +1,40 @@
+class: lifecycle-cost
+label: "Pavement Reconstruction Cost per Lane-Mile, Urban Other Principal Arterials, HERS-ST National Average (2002 Dollars)"
+description: |
+  The lane-mile cost HERS uses to reconstruct the pavement of urban other principal arterials, from
+  Table 6-1 column B, "Reconstruct Pavement", in thousands of 2002 dollars per lane-mile
+  ([HERS-ST 2005](../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md) §6.2, Eq. 6.15, p. 6-3) [verified]:
+
+  | Urban area | $ thousands per lane-mile |
+  |---|---|
+  | small urban | 1,169 |
+  | small urbanized | 1,183 |
+  | large urbanized | 1,734 |
+
+  HERS multiplies it by the improved length and the number of existing lanes [verified]. The
+  costs are national averages "expressed in 2002 dollars", and "include both improvement and
+  right-of-way (ROW) costs, but do not include costs such as unusual cut and fill operations,
+  excessive number of structures, or non-construction costs" [verified].
+
+  Reconstruction sets a high-type flexible pavement's PSR to 4.6 under the
+  [HERS pavement improvement rule](../model/hers-pavement-improvement.yml) [verified]. The
+  [resurfacing cost](us-hers-urban-other-principal-arterial-resurfacing-cost-2002.yml) of the same group is about a
+  quarter of this [inference].
+properties:
+  cost_component: renewal
+  amount_low: 1169000
+  amount_high: 1734000
+  currency: USD
+  per_unit: lane-mile of urban other principal arterials reconstructed, from small urban to large urbanized areas
+  price_year: "2002"
+  cost_basis: "Planning-model national average per lane-mile (FHWA HERS-ST 2005, Table 6-1 column B), including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

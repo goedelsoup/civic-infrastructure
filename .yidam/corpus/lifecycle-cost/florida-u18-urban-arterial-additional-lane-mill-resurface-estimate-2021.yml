@@ -1,0 +1,55 @@
+class: lifecycle-cost
+label: "Mill and Resurface One Additional Lane-Mile of Urban Arterial, FDOT Cost-Per-Mile Model U18 (October 2021)"
+description: |
+  FDOT's statewide long-range estimating model for milling and resurfacing one additional lane
+  of urban arterial over a mile: $277,126.24, version 16-P, "October 2021 Update"
+  ([FDOT U18](../../catalog/wayback-20220211191900-https-fdotwww-blob-core-windows-net.md);
+  [FDOT index](../../catalog/wayback-20211221031511-https-www-fdot-gov-programmanagement.md)) [verified]. Its pay items
+  come to that total [verified]:
+
+  | Item | Amount |
+  |---|---|
+  | milling, 1 in. average over 5,866.67 SY, and 3 in. average over 7,040 SY, at $2.40/SY | $30,976.01 |
+  | Superpave structural courses and FC-9.5 and FC-12.5 friction courses, 1,689.6 TN at $97–110 | $176,234.71 |
+  | maintenance of traffic and mobilization | $45,805.99 |
+  | sod, raised markers, thermoplastic striping | $10,913.04 |
+  | initial contingency | $13,196.49 |
+
+  FDOT says the models "are generic in nature, and not based on actual construction projects",
+  for reference only [verified]. So this is a priced recipe, not a cost anyone paid.
+
+  The sheet states no lane width or depth. 7,040 SY is a 12-ft lane over a mile and 5,866.67 SY
+  a 10-ft strip [inference]. On the 12-ft area the sheet mills 3 in. and places 580.8 TN each of
+  a traffic D structural course and an FC-12.5 friction course, 165 lb/SY each [inference]. At
+  the roughly 110 lb/SY per inch often used for dense asphalt, which no source held here
+  states, that is about 1.5 in. each, or 3 in. replaced [inference]. What the 1-in. milling and
+  lighter mixes on the 10-ft area are for is [open]. Asphalt is 64% of the total and milling
+  11% [inference]. Being the increment for one more lane, it may leave out costs a whole
+  project carries once, but the sheet does not say [open].
+
+  What it restores is not on the sheet. HERS's
+  [improvement rule](../model/hers-pavement-improvement.yml) is the corpus's statement of what a
+  resurfacing restores, and HERS prices an urban other principal arterial resurfacing at
+  $280,000–416,000 a lane-mile in 2002 dollars
+  ([HERS OPA](us-hers-urban-other-principal-arterial-resurfacing-cost-2002.yml)) [verified]. The
+  two differ in year, scope and kind of figure, and are not converted [inference].
+properties:
+  cost_component: renewal
+  amount_low: 277126.24
+  amount_high: 277126.24
+  currency: USD
+  per_unit: one additional lane-mile of urban arterial milled and resurfaced (FDOT model U18)
+  price_year: "2021-10"
+  cost_basis: "FDOT Long Range Estimating cost-per-mile model, statewide, version 16-P (October 2021 update): pay-item quantities × weighted average unit prices, with maintenance of traffic, mobilization and a contingency. Generic, not based on actual construction projects, by FDOT's own disclaimer. Not a bid or outturn."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/florida.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20220211191900-https-fdotwww-blob-core-windows-net
+  - target: ../../catalog/wayback-20220211191900-https-fdotwww-blob-core-windows-net.md
+    relationship: cites
+  - target: ../../catalog/wayback-20211221031511-https-www-fdot-gov-programmanagement.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of
