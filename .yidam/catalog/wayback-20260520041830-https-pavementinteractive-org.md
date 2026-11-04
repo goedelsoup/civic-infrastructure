@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260520041830/https://pavementinteractive.org/reference-desk/design/design-parameters/trucks-and-buses/
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 6b56076006440bd590f758bb3b583a623b1015a7b9d0ba35b592e2dd0c31d18c
+    bytes: 146919
+    media_type: text/html
+    retrieved: 2026-11-04
+    from: 0
 ---
 
 # wayback:20260520041830/https://pavementinteractive.org/reference-desk/design/design-parameters/trucks-and-buses/
