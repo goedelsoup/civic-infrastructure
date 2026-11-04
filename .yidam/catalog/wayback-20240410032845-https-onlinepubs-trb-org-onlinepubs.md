@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20240410032845/https://onlinepubs.trb.org/Onlinepubs/trr/1993/1388/1388-009.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: e291f46e7419db00ac708afec1641ce1064692cf31fff748edaa6800be74a289
+    bytes: 671224
+    media_type: application/pdf
+    retrieved: 2026-11-04
+    from: 0
 ---
 
 # wayback:20240410032845/https://onlinepubs.trb.org/Onlinepubs/trr/1993/1388/1388-009.pdf
