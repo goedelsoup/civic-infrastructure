@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "c1272101c64da0b3ddf032ea25bab7def35442c3",
+  "corpus_commit": "bb0f7f1151d23ca0bf952a94a061685bce804e54",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -148,6 +148,516 @@
                 "node": "parameter/aashto-1993-flexible-structural-number-sn-coefficient.yml",
                 "span": "value: 9.36",
                 "tier_span": "equation](../model/aashto-1993-flexible-structural-number.yml): 9.36. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/design-esal-accumulation.yml",
+      "label": "Design ESALs from Traffic Volume and Truck Factors",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/design-esal-accumulation.yml",
+        "span": "ESAL = ADT0 · T · Tf · G · D · L · 365 · Y [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "ts-w-working-paper-3-pdf-1998-loaded-flexible",
+          "label": "TS&W Working Paper 3 (PDF 1998), loaded, flexible (wayback-20260323184556-https-www-fhwa-dot-gov-reports)",
+          "parameters": [
+            {
+              "name": "tf_2_s1_2",
+              "symbol": "T_f",
+              "value": 4.05,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-2-s1-2-1998.yml",
+                "span": "value: 4.05",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_3_axle_single_unit",
+              "symbol": "T_f",
+              "value": 1.48,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-3-axle-single-unit-1998.yml",
+                "span": "value: 1.48",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_3_s2",
+              "symbol": "T_f",
+              "value": 2.37,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-3-s2-1998.yml",
+                "span": "value: 2.37",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_3_s2_2",
+              "symbol": "T_f",
+              "value": 2.57,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-3-s2-2-1998.yml",
+                "span": "value: 2.57",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_3_s2_4",
+              "symbol": "T_f",
+              "value": 2.66,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-3-s2-4-1998.yml",
+                "span": "value: 2.66",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_3_s3",
+              "symbol": "T_f",
+              "value": 1.88,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-3-s3-1998.yml",
+                "span": "value: 1.88",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_3_s3_2",
+              "symbol": "T_f",
+              "value": 2.97,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-3-s3-2-1998.yml",
+                "span": "value: 2.97",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_4_axle_single_unit",
+              "symbol": "T_f",
+              "value": 1.11,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-4-axle-single-unit-1998.yml",
+                "span": "value: 1.11",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            }
+          ]
+        },
+        {
+          "id": "king-county-metro-1987-50-full",
+          "label": "King County Metro 1987, 50% full (wayback-20260520041830-https-pavementinteractive-org)",
+          "parameters": [
+            {
+              "name": "tf_bus",
+              "symbol": "T_f",
+              "value": 1.6,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-bus-1987.yml",
+                "span": "value: 1.6",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            }
+          ]
+        },
+        {
+          "id": "fwa-ang-toh-and-goh-1993",
+          "label": "Fwa, Ang, Toh and Goh 1993 (wayback-20240410032845-https-onlinepubs-trb-org-onlinepubs)",
+          "parameters": [
+            {
+              "name": "tf_bus",
+              "symbol": "T_f",
+              "value": 0.39,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-bus-1993.yml",
+                "span": "value: 0.39",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_passenger_car",
+              "symbol": "T_f",
+              "value": 0.0004,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-passenger-car-1993.yml",
+                "span": "value: 0.0004",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_tractor_semitrailer",
+              "symbol": "T_f",
+              "value": 2.0,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-tractor-semitrailer-1993.yml",
+                "span": "value: 2.0",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            }
+          ]
+        },
+        {
+          "id": "pavement-interactive-table-2-fhwa-classes-2001",
+          "label": "Pavement Interactive Table 2, FHWA classes 2001 (wayback-20260520041830-https-pavementinteractive-org)",
+          "parameters": [
+            {
+              "name": "tf_class_10",
+              "symbol": "T_f",
+              "value": 0.93,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-10-2001.yml",
+                "span": "value: 0.93",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_11",
+              "symbol": "T_f",
+              "value": 0.82,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-11-2001.yml",
+                "span": "value: 0.82",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_12",
+              "symbol": "T_f",
+              "value": 1.06,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-12-2001.yml",
+                "span": "value: 1.06",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_13",
+              "symbol": "T_f",
+              "value": 1.39,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-13-2001.yml",
+                "span": "value: 1.39",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_4",
+              "symbol": "T_f",
+              "value": 0.57,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-4-2001.yml",
+                "span": "value: 0.57",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_5",
+              "symbol": "T_f",
+              "value": 0.26,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-5-2001.yml",
+                "span": "value: 0.26",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_6",
+              "symbol": "T_f",
+              "value": 0.42,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-6-2001.yml",
+                "span": "value: 0.42",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_7",
+              "symbol": "T_f",
+              "value": 0.42,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-7-2001.yml",
+                "span": "value: 0.42",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_8",
+              "symbol": "T_f",
+              "value": 0.3,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-8-2001.yml",
+                "span": "value: 0.3",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_9",
+              "symbol": "T_f",
+              "value": 1.2,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-9-2001.yml",
+                "span": "value: 1.2",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            }
+          ]
+        },
+        {
+          "id": "nhi-05-037-main-highway-2006",
+          "label": "NHI-05-037 Main Highway 2006 (wayback-20080922204929-http-www-fhwa-dot-gov-engineering)",
+          "parameters": [
+            {
+              "name": "tf_class_10",
+              "symbol": "T_f",
+              "value": 2.88,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-10-2006.yml",
+                "span": "value: 2.88",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_11",
+              "symbol": "T_f",
+              "value": 1.0,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-11-2006.yml",
+                "span": "value: 1.0",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_12",
+              "symbol": "T_f",
+              "value": 1.0,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-12-2006.yml",
+                "span": "value: 1.0",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_13",
+              "symbol": "T_f",
+              "value": 3.75,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-13-2006.yml",
+                "span": "value: 3.75",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_4",
+              "symbol": "T_f",
+              "value": 0.47,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-4-2006.yml",
+                "span": "value: 0.47",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_5",
+              "symbol": "T_f",
+              "value": 0.3,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-5-2006.yml",
+                "span": "value: 0.3",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_6",
+              "symbol": "T_f",
+              "value": 1.33,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-6-2006.yml",
+                "span": "value: 1.33",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_7",
+              "symbol": "T_f",
+              "value": 3.36,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-7-2006.yml",
+                "span": "value: 3.36",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_8",
+              "symbol": "T_f",
+              "value": 0.86,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-8-2006.yml",
+                "span": "value: 0.86",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_9",
+              "symbol": "T_f",
+              "value": 1.09,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-9-2006.yml",
+                "span": "value: 1.09",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_light_vehicles",
+              "symbol": "T_f",
+              "value": 0.0008,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-light-vehicles-2006.yml",
+                "span": "value: 0.0008",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            }
+          ]
+        },
+        {
+          "id": "florida-dot-1993-wim-flexible-sn-3",
+          "label": "Florida DOT 1993 WIM, flexible SN 3 (wayback-20251213023813-https-www-fhwa-dot-gov-publications)",
+          "parameters": [
+            {
+              "name": "tf_class_9",
+              "symbol": "T_f",
+              "value": 1.05,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-9-1993-sn-3.yml",
+                "span": "value: 1.05",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            }
+          ]
+        },
+        {
+          "id": "florida-dot-1993-wim-flexible-sn-5",
+          "label": "Florida DOT 1993 WIM, flexible SN 5 (wayback-20251213023813-https-www-fhwa-dot-gov-publications)",
+          "parameters": [
+            {
+              "name": "tf_class_9",
+              "symbol": "T_f",
+              "value": 0.99,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-9-1993-sn-5.yml",
+                "span": "value: 0.99",
+                "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
               }
             }
           ]
