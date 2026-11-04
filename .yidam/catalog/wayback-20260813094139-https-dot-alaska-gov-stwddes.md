@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260813094139/https://dot.alaska.gov/stwddes/desmaterials/assets/pdf/pvmtdesign/ch6.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: ee2197e161ace5059bb8f664b0c424f8b9ec3824c2990daff3feb5b7def6d1e2
+    bytes: 469107
+    media_type: application/pdf
+    retrieved: 2026-11-04
+    from: 0
 ---
 
 # wayback:20260813094139/https://dot.alaska.gov/stwddes/desmaterials/assets/pdf/pvmtdesign/ch6.pdf
