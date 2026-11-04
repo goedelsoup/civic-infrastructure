@@ -1,0 +1,51 @@
+class: model
+label: Design ESALs from Traffic Volume and Truck Factors
+description: |
+  The estimate of the cumulative 18-kip ESALs a pavement carries over its design period from
+  its traffic, as FHWA restates it beside the AASHTO 1993 design method: the starting average
+  daily traffic, times the share of trucks, times the truck factor, the growth, directional and
+  lane factors, 365 and the design years
+  ([FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)
+  Eq. C.4) [verified]. It supplies the W18 that the [AASHTO 1993 flexible
+  equation](aashto-1993-flexible-structural-number.yml) takes, and the manual leaves "detailed
+  traffic analysis" to AASHTO (1993) and Huang (2004) [verified]. The truck factor "will not in
+  general be the same for rigid and flexible pavements" [verified].
+
+  The manual's own exercise applies it class by class. Each row of its Table B-7 gives a
+  class's design ESALs per day as half its two-way AADT times its ESAL factor [verified]. So the
+  truck share times one truck factor becomes a sum over vehicle classes, and the half is D at
+  0.5 [inference]. Its parameter sets are truck factors by vehicle class, one set per source.
+  The other sources define the factor as Eq. C.4 does, the 18-kip ESALs one vehicle brings in
+  one pass
+  ([TS&W WP3](../../catalog/wayback-20260323184556-https-www-fhwa-dot-gov-reports.md);
+  [PI ESAL](../../catalog/wayback-20261011042457-https-pavementinteractive-org.md))
+  [verified]. Pairing their factors with FHWA's equation is this corpus's reading
+  [inference].
+
+  A truck factor holds for the structural number, terminal serviceability, pavement type and
+  loading it was computed at, and few sources state all four. Each parameter's `valid_over`
+  says what its source states. Which set fits a given street is not settled here [open]. The
+  sets for the AASHTO load-equivalency factors themselves are not held, because no source held
+  prints their equation [open].
+properties:
+  model_type: structural
+  formulation: |
+    ESAL = ADT0 · T · Tf · G · D · L · 365 · Y [verified]
+    ADT0 is the average daily traffic at the start of the design period; T the share of trucks
+    in it; Tf the truck factor, the 18-kip ESALs per truck; G the traffic growth factor; D and
+    L the directional and lane distribution factors; Y the design period in years.
+    Taken by vehicle class, T · Tf is the sum over classes of each class's share times its
+    own factor, as Table B-7 tabulates it [inference].
+  claim_tag: inference
+links:
+  - target: ../asset/flexible-asphalt-pavement.yml
+    relationship: applies-to
+    claim_tag: inference
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260323184556-https-www-fhwa-dot-gov-reports.md
+    relationship: cites
+  - target: ../../catalog/wayback-20261011042457-https-pavementinteractive-org.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
