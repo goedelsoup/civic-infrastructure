@@ -1,7 +1,9 @@
 ---
-name: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
-type: document
-obtained: false
+name: "FHWA 2005 — Highway Economic Requirements System, State Version: Technical Report"
+description: FHWA's August 2005 technical report for HERS-ST, the state version of the model behind the Conditions and Performance reports, giving its pavement improvement-selection rule, deficiency and reconstruction PSR levels, post-improvement PSR, thickness and SN defaults, and its lane-mile improvement costs in 2002 dollars.
+type: report
+obtained: true
+retrieved: 2026-11-04
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,103 @@ artifacts:
     from: 0
 ---
 
-# wayback:20260116150128/https://rosap.ntl.bts.gov/view/dot/72703/dot_72703_DS1.pdf
+# FHWA 2005 — Highway Economic Requirements System, State Version: Technical Report
 
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+*Highway Economic Requirements System – State Version: Technical Report*, U.S. Department of
+Transportation, Federal Highway Administration, August 2005. It is a 374-page report on the
+model's structure, its improvement-design rules, its deterioration and user-cost equations and
+its capital costs, with default deficiency tables in Appendix A. HERS is the model FHWA uses for
+the highway investment analysis in its Conditions and Performance reports; HERS-ST is the
+version a state runs on its own HPMS data. The copy read is the Wayback capture of 2026-01-16 of
+the PDF in the National Transportation Library's ROSA P repository (dot/72703). The PDF's
+metadata gives a 2009 creation date and a 2023 modification by Acrobat's Paper Capture plug-in.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The text layer, which is OCR of a scan. Read: the deficiency-level roles and defaults
+(§4.2.1–4.2.2, pp. 4-7–4-9); the pavement-option rule (§4.2.3.3, Figure 4-2); pavement
+thickness after improvement (Table 4-9, p. 4-24); the effect of improvements on SN and PSR
+(§4.2.4.2–4.2.4.3, Eq. 4.1, Tables 4-10 to 4-12, pp. 4-24–4-25); the pavement deterioration
+defaults (Table 5-3); the capital-cost section (§6.2, Eq. 6.3 and 6.15, Table 6-1, pp. 6-2–6-3);
+and Table A-1 (p. A-2). The pages holding Tables 4-9 to 4-12, 6-1 and A-1 were checked against
+the pages rendered as images, and every value quoted here matches.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- **The pavement option rule (Figure 4-2).** Reconstruct if PSR at the beginning of the funding
+  period is less than the reconstruction PSR (or for certain low-type and unpaved surfaces).
+  Otherwise resurface if PSR at the end of the funding period is deficient, or a widening option
+  is identified. The reconstruction level is set by the user.
+- **Deficiency levels (§4.2.1).** If the deficiency level (DL) of a characteristic is violated,
+  HERS analyses the benefits and costs of improvements that would correct it, and may select one
+  whose benefit/cost ratio is high enough. The unacceptable level (UL) makes an improvement
+  mandatory only if the user asks for that; mandatory improvements are not used for the C&P
+  report (§4.2.2.3). The levels sit in an external file (DLTBLS.DAT) the user can change.
+- **Default pavement criteria, PSR (Table A-1).** For urban sections, as UL / RL / DL:
+  Interstate 2.0 / 2.3 / 3.4; other freeway and expressway 1.8 / 2.3 / 3.2; other principal
+  arterial 1.6 / 2.3 / 3.0; minor arterial 1.0 / 2.0 / 2.6; collector 0.8 / 1.5 / 2.4. Rural rows
+  run by class, AADT and terrain, from 1.8 / 2.3 / 3.2 (Interstate) to 0.6 / 1.5 / 2.2 (collectors
+  under 400 AADT).
+- **Thickness after improvement (Table 4-9, inches, by forecast ESALs over design life).**
+  Flexible: 1.5 (≤ 50,000), 2.5 (50,001–150,000), 3.0 (150,001–500,000), 4.0 (500,001–2,000,000),
+  5.0 (2,000,001–7,000,000), 5.5 (> 7,000,000). Rigid: 6.5, 6.5, 6.5, 8.0, 9.5, 10.5. The
+  flexible column cites the 1986 AASHTO Guide; its thicknesses are also used for a flexible
+  overlay. HERS assumes resurfacing is always a flexible overlay (§4.2.4.1.2).
+- **SN after improvement (Eq. 4.1).** SN = NEWSNC1 + NEWSNC2 × D_f, defaults 1.5 and 0.75, with
+  D_f "Pavement thickness, in inches". The equation approximates the SN–thickness table of the
+  HPMS Field Manual. If the result is below the section's coded SN, SN keeps the coded value:
+  improvement never reduces SN.
+- **PSR after improvement (Tables 4-10 to 4-12).** After reconstruction PSR is set to 4.6 (high
+  flexible and high rigid), 4.4 (intermediate) or 4.2 (low), rural and urban alike. Resurfacing
+  adds 1.8 to the PSR at the time of the improvement, capped at 4.3 (high flexible and rigid),
+  4.2 (intermediate) or 4.0 (low). The user may change all three (PSRREC, PSRINC, PSRRMX).
+- **Default SN where none is coded (Table 5-3).** Flexible SN 5.3 (heavy section), 3.8 (medium),
+  2.3 (light).
+- **Capital costs (§6.2, Table 6-1).** "Elemental Capital Improvement Costs (Thousands of 2002
+  Dollars per Lane-Mile)", national averages that "include both improvement and right-of-way
+  (ROW) costs, but do not include costs such as unusual cut and fill operations, excessive number
+  of structures, or non-construction costs." Resurfacing costs IMPLEN × XLANES × column D
+  (Eq. 6.3); reconstruction uses column B. Urban rows, column D (resurface) and B (reconstruct):
+  - Interstate, other freeways and expressways: small urban 334 / 1,376; small urbanized
+    395 / 1,388; large urbanized 530 / 2,272.
+  - Other principal arterials: 280 / 1,169; 331 / 1,183; 416 / 1,734.
+  - Minor arterials and collectors: 205 / 883; 233 / 893; 286 / 1,194.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+- **What D_f is.** Whether Eq. 4.1's "pavement thickness" is the overlay or the whole pavement
+  after improvement. The text does not say. Under a total-thickness reading a 1.5-in. section
+  scores SN 2.6; the equation's intercept suggests it is not an overlay increment.
+- **That the costs are any project's.** They are scaled national averages for a planning model,
+  not bid prices, and not costs of resurfacing to any stated depth. Column D does not vary with
+  the Table 4-9 thickness.
+- **That PSR can stand in for PSI.** HERS runs the AASHTO deterioration equations on PSR. The
+  report does not argue that the two are interchangeable.
+- **Current defaults.** That a later HERS-ST release, or the HERS-NI used in later C&P reports,
+  keeps these values.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+The model outline and benefit-cost procedure (chapters 2–3); widening and alignment design
+(§4.3–4.4); travel-time, operating-cost, safety and emissions equations (chapter 5, except
+Table 5-3); the remaining columns and rural rows of Table 6-1 as used by Eq. 6.4–6.15; Tables
+A-2 to A-9.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+- **OCR.** The text layer misreads parts of equations (in Eq. 5.8 the radical is garbled) and
+  some words. Values here are checked against page images; equations not quoted here were not.
+- **A table number that disagrees with its footnote.** §4.2.4.2 says Eq. 4.1 approximates
+  Table IV-3 of the HPMS Field Manual; footnote 13 cites Table IV-2.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+A U.S. federal government work, published by FHWA and held by the National Transportation
+Library; not subject to copyright in the United States.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+The snapshot is fixed. HERS has been revised since 2005, and later C&P reports state their costs
+in later-year dollars. This report is the 2005 state version only.
