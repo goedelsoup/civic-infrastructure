@@ -1,7 +1,9 @@
 ---
-name: wayback-20240410032845-https-onlinepubs-trb-org-onlinepubs
+name: "Fwa, Ang, Toh and Goh — Estimation of Axle Loads of Heavy Vehicles for Pavement Studies, Transportation Research Record 1388 (1993)"
+description: "TRB paper modelling axle loads of 12,638 heavy vehicles weighed on Singapore roads, whose introduction states that in AASHTO ESALs a tractor-semitrailer is about 2.0, a bus about 0.39 and a passenger car only 0.0004."
 type: document
-obtained: false
+obtained: true
+retrieved: 2026-11-04
 ttl_days: 3650
 location:
   - kind: identifier
@@ -15,41 +17,48 @@ artifacts:
     from: 0
 ---
 
-# wayback:20240410032845/https://onlinepubs.trb.org/Onlinepubs/trr/1993/1388/1388-009.pdf
+# Fwa, Ang, Toh and Goh — Estimation of Axle Loads of Heavy Vehicles for Pavement Studies, Transportation Research Record 1388 (1993)
 
 ## What it is
 
-<!-- What the archived item is, who made it, and when. An Internet Archive item is an
-upload — say who uploaded it and from what original, if the metadata says. A Wayback
-snapshot is a page as one crawler saw it at one moment. -->
+T. F. Fwa, B. W. Ang, H. S. Toh and T. N. Goh, "Estimation of Axle Loads of Heavy Vehicles for
+Pavement Studies", *Transportation Research Record* 1388, pp. 70–, Transportation Research Board,
+1993. A peer-reviewed paper. The Wayback snapshot is of 10 April 2024, from TRB's online
+publications.
 
 ## What was read
 
-<!-- Which file of the item (the scan, the OCR text, a PDF), or which snapshot timestamp.
-OCR text is a machine reading of a scan; say so when a claim rests on it. -->
+The abstract and the introduction, as text extracted from the PDF. The extraction runs the two
+columns together; the passage quoted was read across the column break.
 
 ## What it establishes
 
-<!-- What the original document is the authority on, in its own terms. -->
+- **Order of magnitude by vehicle.** "In terms of the AASHTO equivalent single-axle load (ESAL)
+  (5), one tractor-semitrailer combination is equivalent to about 2.0 ESALs, one bus to about 0.39
+  ESAL, and one passenger car to only 0.0004 ESAL." Its reference 5 is AASHTO's guide.
+- **The study.** Axle loads of 12,638 vehicles were measured on Singapore roads by weigh-in-motion
+  and fitted by vehicle class.
 
 ## What it does not establish
 
-<!-- That the page said this on any date but the snapshot's, or that the OCR text is what
-the printed page says. -->
+The structural number, serviceability or axle loads behind the three figures in its introduction,
+which it does not state there. That Singapore's vehicles load like U.S. ones; the paper says
+Singapore's actual ESALs ran much lower than U.S. and U.K. volume-based methods predict.
 
 ## What else it holds, unread
 
-<!-- Other files in the item, other snapshots of the same address. -->
+The vehicle classes, Weibull weight models, axle-load regressions, and Tables 7–9 comparing ESAL
+methods.
 
 ## Defects
 
-<!-- OCR errors, missing pages, a snapshot that captured an error page or a partial load. -->
+The text layer has scanning errors in the author line ("FwA", "Tott", "Gott") and interleaves the
+columns.
 
 ## Access constraints
 
-<!-- The item's `rights` or `licenseurl`, if it names one; otherwise the original
-publisher's terms. An archive holding a copy is not a licence to redistribute it. -->
+TRB copyright.
 
 ## Currency
 
-<!-- A snapshot never changes. An item can be revised, re-derived or taken down. -->
+Fixed; published 1993.
