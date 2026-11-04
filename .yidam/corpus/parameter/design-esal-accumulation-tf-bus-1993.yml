@@ -1,0 +1,24 @@
+class: parameter
+label: "Truck factor, bus, Fwa et al. 1993 (tf_bus)"
+description: |
+  The truck factor T_f, in 18-kip ESALs per vehicle, of the [design ESAL
+  equation](../model/design-esal-accumulation.yml). In AASHTO ESALs, "one bus to about 0.39 ESAL". [verified]
+  The source gives it per vehicle; read as standard-axle passes per vehicle pass it is a
+  ratio of counts, and the pack carries it as dimensionless [inference].
+  Source: [TRR 1388](../../catalog/wayback-20240410032845-https-onlinepubs-trb-org-onlinepubs.md) the introduction, p. 70.
+properties:
+  symbol: "T_f"
+  parameter_set: "Fwa, Ang, Toh and Goh 1993"
+  value: 0.39
+  unit: "ESALs per vehicle"
+  distribution: point
+  basis: derived
+  valid_over: "the AASHTO ESAL as the paper's introduction states it, citing AASHTO's guide; no structural number, serviceability or axle loads are stated there"
+  standing: verified
+links:
+  - target: ../model/design-esal-accumulation.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20240410032845-https-onlinepubs-trb-org-onlinepubs.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,24 @@
+class: parameter
+label: "Truck factor, bus at 50% full, King County Metro (tf_bus)"
+description: |
+  The truck factor T_f, in 18-kip ESALs per vehicle, of the [design ESAL
+  equation](../model/design-esal-accumulation.yml). "If no other information is known about a bus route other than the volume of buses, use an ESAL/bus corresponding to 50 percent full. This results in an average ESAL/bus @ 1.60." [verified]
+  The source gives it per vehicle; read as standard-axle passes per vehicle pass it is a
+  ratio of counts, and the pack carries it as dimensionless [inference].
+  Source: [PI Trucks and Buses](../../catalog/wayback-20260520041830-https-pavementinteractive-org.md) the notes on buses under Table 3 (Metro, 1987; DeBoldt, 1993).
+properties:
+  symbol: "T_f"
+  parameter_set: "King County Metro 1987, 50% full"
+  value: 1.6
+  unit: "ESALs per vehicle"
+  distribution: point
+  basis: derived
+  valid_over: "King County Metro's bus fleet of 1987–93 at half load, single-axle LEFs at SN 5 and terminal serviceability 2.5; the same table runs 0.57–2.53 empty and 1.46–5.11 full"
+  standing: verified
+links:
+  - target: ../model/design-esal-accumulation.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20260520041830-https-pavementinteractive-org.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
