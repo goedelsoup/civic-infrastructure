@@ -1,0 +1,30 @@
+class: parameter
+label: "AASHTO 1993 layer coefficient a2, A-1-a granular base at 40,000 psi (FHWA NHI baseline design)"
+description: |
+  The base layer coefficient FHWA's baseline flexible design takes in the [AASHTO 1993 flexible
+  pavement design equation](../model/aashto-1993-flexible-structural-number.yml), for an AASHTO A-1-a
+  granular base: a2 = 0.18. [verified]
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)
+  §6.2.1, Table 6-2, note 6: it "Corresponds to an MR value of 40,000 psi".
+  The pack reads it per inch (1/in), so that SN is a pure number [inference], as for the
+  [Road Test a2](aashto-1993-flexible-structural-number-a2.yml); the source prints no unit.
+  With a1 = 0.44, m2 = 1.0 and the design's 5.3 in of asphalt over 12.7 in of base it gives
+  SN = 0.44 × 5.3 + 0.18 × 12.7 × 1.0 = 4.62 [inference], the structure Table 6-1 prices at
+  $180,000 per lane-mile ([Maryland 2002](../lifecycle-cost/maryland-flexible-pavement-baseline-initial-construction-2002.yml)).
+  It is a design value for one base material, not a Road Test fit; the Appendix C example
+  takes 0.17 [verified].
+properties:
+  symbol: "a2"
+  value: 0.18
+  unit: "unstated"
+  distribution: point
+  basis: chosen
+  valid_over: "an AASHTO A-1-a granular base of resilient modulus 40,000 psi, as in FHWA's College Park baseline design"
+  standing: verified
+links:
+  - target: ../model/aashto-1993-flexible-structural-number.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
