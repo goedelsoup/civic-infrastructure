@@ -40,7 +40,10 @@ its notes (flexible inputs), the paragraph on initial service life, and the §6.
 and the passage in §4 on Finnish layer-life practice. A third reading took in the rest of
 Appendix C §C.2 (Tables C-1 and C-3, the serviceability and resilient-modulus guidance, Figure
 C-1's caption and the worked flexible design), the §6.2.1 flexible design outputs and Table
-6-2's notes, and the opening of §5.4.5 on what a structural layer coefficient is.
+6-2's notes, and the opening of §5.4.5 on what a structural layer coefficient is. A fourth
+reading took in Appendix B §§B.1, B.3–B.4 and Table B-7 (the Main Highway project's design
+traffic), Appendix C's traffic passage with Eq. C.4, and the rigid section's note on the truck
+factor.
 
 ## What it establishes
 
@@ -110,6 +113,21 @@ C-1's caption and the worked flexible design), the §6.2.1 flexible design outpu
   years, base and subbase 30–50, and surface 15–20.
 - **Adoption.** About 80% of states used a 1972, 1986 or 1993 AASHTO Guide (FHWA review,
   1995–97). 65% of 35 states surveyed in 1999 used the 1993 Guide.
+- **ESAL factors by vehicle class for one exercise project (Table B-7).** The Main Highway is
+  the manual's hypothetical design-exercise project, the reconstruction of a county road "in the
+  upper northeastern United States", in "a cold and wet climate" (§§B.1, B.3). Est. two-way
+  AADT, ESAL factor and design ESALs per day, by FHWA class: 4, 90, 0.47, 21.15; 5, 297, 0.30,
+  44.55; 6, 361, 1.33, 240.7; 7, 111, 3.36, 186.48; 8, 118, 0.86, 50.74; 9, 127, 1.09, 69.22;
+  10, 79, 2.88, 113.76; 11–13, 0, 1.00 / 1.00 / 3.75, 0; light vehicles 4,727, 0.0008, 1.89. All
+  vehicles 5,910 and 727.85. Each row's design ESALs is half its AADT times its factor. §B.4
+  rounds the total to "approximately 750 ESALs per day".
+- **ESALs from traffic (Eq. C.4).** "ESAL = (ADT₀)(T)(T_f)(G)(D)(L)(365)(Y)", with ADT₀ the
+  average daily traffic at the start of the design period, T the percentage of trucks, T_f the
+  "truck factor, or the number of 18 kip ESALs per truck", G a growth factor, D and L the
+  directional and lane distribution factors and Y the design period in years. "Detailed traffic
+  analysis is beyond the scope of this reference manual". It refers to AASHTO (1993) and Huang
+  (2004) for the parameters. For rigid pavements, "the truck factor T_f will not in general be
+  the same for rigid and flexible pavements."
 
 ## What it does not establish
 
@@ -118,13 +136,16 @@ restatement. It also does not establish current practice: the manual predates AA
 mechanistic-empirical guide (MEPDG). Nor does it give a calibration of the equation to any particular state. Its costs are
 material costs for a worked example, from one state's 2002 unit prices. They do not
 establish what any agency paid for a pavement, and they include no excavation, subgrade
-preparation, drainage, traffic control or engineering.
+preparation, drainage, traffic control or engineering. Table B-7's ESAL factors are for an
+exercise project. The table gives no axle loads, structural number, terminal serviceability or
+data source for them, and classes 11–13 carry no traffic, so their factors do no work in it.
 
 ## What else it holds, unread
 
 Chapters 1–2, 4–5 and 7–8 and most of 6 (site investigation, materials testing, resilient modulus,
 drainage, ground improvement, sensitivity studies); the rigid pavement equations, except as
-glimpsed; Appendix C §C.3 onward (rigid design and the rest); and the other appendices.
+glimpsed; Appendix C §C.3 onward (rigid design and the rest), save its note on the truck
+factor; Appendix B's other sections and tables (B.2, Tables B-1 to B-6); and the other appendices.
 
 ## Defects
 
@@ -139,6 +160,9 @@ passage notes the difference, and which a₂ the 30-year §6.2.1 section used is
 
 Equations are typeset across several lines in the extracted text. Each term above was
 reassembled and checked against both Eq. 3.8 and Eq. C.2, which agree.
+
+Table B-7's percentage column does not quite match its counts: light vehicles are 4,727 of
+5,910, which is 79.98%, against the 80.19% printed. The column still sums to 100%.
 
 ## Access constraints
 
