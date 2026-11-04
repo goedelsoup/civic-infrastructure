@@ -2,20 +2,113 @@ class: load-condition
 label: Cumulative Traffic Loading in Equivalent Single-Axle Loads
 description: |
   Design traffic expressed as the cumulative number of 18-kip (80 kN) equivalent single-axle
-  loads a pavement carries over its design period [inference]. Axle loads are converted by
-  load-equivalency factors that rise roughly with the fourth power of axle load — the AASHO
-  Road Test's "fourth-power law" — so heavy vehicles dominate the total and passenger cars
-  contribute almost nothing [inference]. Vehicle volumes and mix come from travel-demand and
-  traffic-design; their conversion into pavement damage is owned here.
+  loads a pavement carries over its design period. FHWA's restatement of the AASHTO method
+  estimates it as the product of the starting ADT, the truck share, a truck factor (the 18-kip
+  ESALs per truck), growth, the directional and lane splits, 365 and the design years
+  ([NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md))
+  [verified]. One pass of a vehicle "is 3.0 ESALs" if it does what three passes of an
+  18,000-lb single axle do, and its figure is the sum of its axles' load-equivalency factors
+  ([TS&W WP3](../../catalog/wayback-20260323184556-https-www-fhwa-dot-gov-reports.md))
+  [verified]. Vehicle volumes and mix come from travel-demand and traffic-design; their
+  conversion into pavement damage is owned here.
 
-  The ESAL and its load-equivalency factors are defined by the AASHTO pavement design method, so that guide defines this load [inference].
+  **The factor turns on the pavement as well as the axle.** AASHTO 1993's factors depend on
+  pavement type, structural number (or slab depth) and terminal serviceability
+  ([PI ESAL](../../catalog/wayback-20261011042457-https-pavementinteractive-org.md))
+  [verified]. At terminal serviceability 2.5 and SN 3.0, a flexible single axle carries 0.0003
+  ESAL at 2,000 lb, 0.118 at 10,000, 0.399 at 14,000, 1.000 at 18,000, 1.4 at 20,000 and 7.9 at
+  30,000 lb. A tandem carries 0.109 at 18,000 lb, 1.11 at 34,000, 2.06 at 40,000 and 5.03 at
+  50,000 lb [verified]. For flexible pavements, LEFs move ±5–10% with SN, 10–20% with terminal
+  serviceability and ±2–4% with initial serviceability. The pavement type moves a single axle's
+  factor 0%, a tandem's 40% and a tridem's 140%
+  ([FHWA-RD-00-054](../../catalog/wayback-20251213023813-https-www-fhwa-dot-gov-publications.md))
+  [verified]. Below about 36,000 lb, (W/18,000)^3.8 tracks AASHTO's flexible single-axle factor
+  at SN 5 and pt 2.5 to within about 0.05 [verified]. Alaska computes its ESALs with
+  (W₁/W₂)^4.3 and no pavement term, so its factors are not AASHTO's
+  ([Alaska Ch. 6](../../catalog/wayback-20260813094139-https-dot-alaska-gov-stwddes.md))
+  [verified]. A factor for a vehicle class is only comparable with another once both are
+  stated at the same SN, pt and pavement type [inference].
+
+  **ESALs per pass, by class.**
+  - *Passenger car.* 0.0008 for "light vehicles" in FHWA's design exercise (no basis stated)
+    [verified]. 0.0004 "in terms of the AASHTO" ESAL
+    ([TRR 1388](../../catalog/wayback-20240410032845-https-onlinepubs-trb-org-onlinepubs.md))
+    [verified]. About 0.003 for a fully loaded large passenger van (PI ESAL) [verified]. A car
+    on two 2,000-lb axles comes to about 0.0006 at SN 3 from the single-axle factor above
+    [inference]. Alaska assigns cars, pickups and other small vehicles no ESALs at all.
+    Its rule of thumb is that one large truck does the damage of about 9,000 automobiles
+    [verified].
+  - *Bus.* 0.57 typical for FHWA class 4
+    ([PI Trucks and Buses](../../catalog/wayback-20260520041830-https-pavementinteractive-org.md))
+    [verified]. 0.47 in FHWA's exercise [verified]. About 0.39 (TRR 1388) [verified]. King
+    County Metro's buses, at SN 5 and pt 2.5, carry 0.57–2.53 ESALs empty, 0.94–3.63 half full
+    and 1.46–5.11 full; the articulated Breda 60′ is the high end throughout. Where nothing but
+    the bus volume is known, the guidance is 1.60, the average at 50% full [verified].
+  - *Single-unit truck.* Two-axle six-tire (class 5): 0.26 typical (PI), 0.30 (NHI), 0.50
+    (Alaska). Three-axle (class 6): 0.42 typical (PI), 1.33 (NHI), 0.85 (Alaska); 1.48
+    flexible and 2.10 rigid loaded to 16 + 32 kip (TS&W). Four or more axles (class 7): 0.42
+    (PI), 3.36 (NHI), 1.20 (Alaska); 1.11 flexible loaded to 16 kip plus a 40-kip tridem
+    (TS&W) [verified].
+  - *Tractor-semitrailer.* Five-axle (class 9): 1.20 typical (PI), 1.09 (NHI), 1.55 (Alaska,
+    classes 9 and 11), about 2.0 (TRR 1388). Weighed in Florida on urban Interstates, the
+    class averages 1.05 at SN 3 and 0.99 at SN 5 flexible, and 1.53 at D 9 in and 1.62 at
+    D 12 in rigid (FHWA-RD-00-054). Loaded to 80,000 lb on 12/34/34 kip, one carries 2.37
+    flexible and 4.07 rigid (TS&W). "Up to about 3" fully loaded (PI ESAL) [verified]. Six or
+    more axles (class 10): 0.93 (PI), 2.88 (NHI), 2.24 (Alaska, classes 10, 12, 13); a
+    six-axle at 88,000 lb carries 1.88 flexible (TS&W) [verified].
+  - *Multi-trailer.* Classes 11–13 typical 0.82, 1.06, 1.39 (PI). Loaded doubles at 80,000 to
+    129,000 lb carry 2.57–4.05 flexible (TS&W) [verified].
+
+  Of these, only FHWA-RD-00-054, the King County bus table and AASHTO's own axle factors state
+  their SN and pt. TS&W states its axle loads but not its SN or pt. Pavement Interactive's
+  "typical" column and FHWA's exercise table state neither, and no source gives a class's
+  axle spectrum [verified]. The spread within each class (class 6 runs from 0.42 to 1.48) is
+  mostly load and partly basis. Typical and fleet-average factors fold empty and partly loaded
+  trips into one figure, and the TS&W figures are single trucks at their stated loads
+  [inference].
+
+  **The factor turns on the load.** Each bus in the King County table carries more ESALs as
+  it fills, for example 1.14, 1.67, 2.34 and 2.85 at empty, half, full and 130% for the AM
+  General diesel [verified]. Across the nine buses, full runs 2.0–2.6 times empty [inference].
+  Lacking a load, the rule is the 50% figure (1.60) [verified]. For trucks no source held gives
+  one vehicle's ESALs empty against full. The tare weights of 28,000 lb (five-axle) and 29,500
+  lb (six-axle) are stated against the 80,000-lb and 88,000-lb gross (TS&W) [verified]. An
+  empty five-axle weighs about a third of its loaded gross, and under a power near four it
+  carries well under a tenth of its loaded ESALs, but how its tare divides among axles is not
+  held [inference]. An empty
+  truck's factor at a stated SN and pt is [open].
+
+  Whether a fleet's truck factor fits a given street is not guaranteed. Agencies average LEFs
+  statewide or by region (PI ESAL), and States' class-9 averages differ for reasons that
+  cannot be put down to traffic alone (FHWA-RD-00-054) [verified]. Many residential streets see
+  only one or two heavy trucks a week, and buses are often their only major loading (PI Trucks
+  and Buses) [verified]. The AASHTO load-equivalency equation is not held, so a factor at any
+  SN or pt besides those tabulated cannot be derived here [open].
+
+  The ESAL and its load-equivalency factors are defined by the AASHTO pavement design method
+  (PI ESAL; TS&W WP3) [verified]. Alaska's 4.3-power method is a state's departure from it.
 properties:
   load_kind: traffic-loading
-  magnitude: "[open] Design-period ESALs depend on truck volume and axle spectra; no representative figure is held yet."
+  magnitude: "Per pass [verified]: passenger car 0.0004–0.0008; bus 0.39–0.57 typical, 0.57–2.53 empty to 1.46–5.11 full (King County, SN 5, pt 2.5); single-unit truck 0.26–3.36 by class and source; five-axle tractor-semitrailer 0.99–1.55 typical or fleet average (about 2.0 in one paper), 2.37 flexible at 80,000 lb. Design-period totals depend on volume and mix and are not held [open]."
   owned_by: travel-demand and traffic-design (volumes and vehicle mix); civic-infrastructure (conversion to ESALs)
 links:
   - target: ../standard/aashto-1993-pavement-design-guide.yml
     relationship: defined-by
-    claim_tag: inference
+    claim_tag: verified
+    source: wayback-20261011042457-https-pavementinteractive-org
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260323184556-https-www-fhwa-dot-gov-reports.md
+    relationship: cites
+  - target: ../../catalog/wayback-20251213023813-https-www-fhwa-dot-gov-publications.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260520041830-https-pavementinteractive-org.md
+    relationship: cites
+  - target: ../../catalog/wayback-20261011042457-https-pavementinteractive-org.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260813094139-https-dot-alaska-gov-stwddes.md
+    relationship: cites
+  - target: ../../catalog/wayback-20240410032845-https-onlinepubs-trb-org-onlinepubs.md
+    relationship: cites
   - target: ../load-condition.ont.yml
     relationship: instance-of

@@ -1,0 +1,24 @@
+class: parameter
+label: "Truck factor, FHWA class 7, NHI-05-037 Main Highway (tf_class_7)"
+description: |
+  The truck factor T_f, in 18-kip ESALs per vehicle, of the [design ESAL
+  equation](../model/design-esal-accumulation.yml). The ESAL factor of FHWA class 7 in the Main Highway exercise: 3.3600. [verified]
+  The source gives it per vehicle; read as standard-axle passes per vehicle pass it is a
+  ratio of counts, and the pack carries it as dimensionless [inference].
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md) Appendix B, Table B-7, "Design traffic".
+properties:
+  symbol: "T_f"
+  parameter_set: "NHI-05-037 Main Highway 2006"
+  value: 3.36
+  unit: "ESALs per vehicle"
+  distribution: point
+  basis: chosen
+  valid_over: "the manual's hypothetical Main Highway exercise, a county road in a cold, wet climate in the northern United States; the table states no axle loads, structural number, terminal serviceability or data source"
+  standing: verified
+links:
+  - target: ../model/design-esal-accumulation.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

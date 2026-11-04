@@ -1,16 +1,18 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: c1272101c64da0b3ddf032ea25bab7def35442c3
+input_commit: bb0f7f1151d23ca0bf952a94a061685bce804e54
 exported:
-  models: 3
-  parameter_sets: 3
-  parameters: 16
+  models: 4
+  parameter_sets: 10
+  parameters: 51
   scenarios: 0
   fixtures: 0
   effects: 2
 models:
   - model: model/aashto-1993-flexible-structural-number.yml
     sets: [wayback-20080922204929-http-www-fhwa-dot-gov-engineering]
+  - model: model/design-esal-accumulation.yml
+    sets: [ts-w-working-paper-3-pdf-1998-loaded-flexible, king-county-metro-1987-50-full, fwa-ang-toh-and-goh-1993, pavement-interactive-table-2-fhwa-classes-2001, nhi-05-037-main-highway-2006, florida-dot-1993-wim-flexible-sn-3, florida-dot-1993-wim-flexible-sn-5]
   - model: model/ieee-c57-91-insulation-aging-acceleration.yml
     sets: [wayback-20260115191652-https-arxiv-org-pdf-1805-00630]
   - model: model/shamir-howard-exponential-break-model.yml

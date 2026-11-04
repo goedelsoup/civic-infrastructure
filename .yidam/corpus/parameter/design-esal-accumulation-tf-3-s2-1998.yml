@@ -1,0 +1,24 @@
+class: parameter
+label: "Truck factor, loaded five-axle tractor-semitrailer (3-S2), TS&W (tf_3_s2)"
+description: |
+  The truck factor T_f, in 18-kip ESALs per vehicle, of the [design ESAL
+  equation](../model/design-esal-accumulation.yml). Flexible ESALs of a five-axle tractor-semitrailer (3-S2) loaded to 12 / 34 / 34 kip, 80,000 lb: 2.37. [verified]
+  The source gives it per vehicle; read as standard-axle passes per vehicle pass it is a
+  ratio of counts, and the pack carries it as dimensionless [inference].
+  Source: [TS&W WP3](../../catalog/wayback-20260323184556-https-www-fhwa-dot-gov-reports.md) Exhibit 2, read from a rendering of the sideways scan.
+properties:
+  symbol: "T_f"
+  parameter_set: "TS&W Working Paper 3 (PDF 1998), loaded, flexible"
+  value: 2.37
+  unit: "ESALs per vehicle"
+  distribution: point
+  basis: derived
+  valid_over: "one truck loaded to 12 / 34 / 34 kip, 80,000 lb on flexible pavement; the source states no structural number or terminal serviceability; not a fleet average"
+  standing: verified
+links:
+  - target: ../model/design-esal-accumulation.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20260323184556-https-www-fhwa-dot-gov-reports.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

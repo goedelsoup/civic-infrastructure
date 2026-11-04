@@ -1,0 +1,24 @@
+class: parameter
+label: "Truck factor, FHWA class 9, Florida WIM, flexible SN 5 (tf_class_9)"
+description: |
+  The truck factor T_f, in 18-kip ESALs per vehicle, of the [design ESAL
+  equation](../model/design-esal-accumulation.yml). Average ESALs per FHWA class 9 vehicle (predominantly five-axle tractor-semitrailers) on urban Interstates, flexible pavement at SN = 5: 0.99. [verified]
+  The source gives it per vehicle; read as standard-axle passes per vehicle pass it is a
+  ratio of counts, and the pack carries it as dimensionless [inference].
+  Source: [FHWA-RD-00-054](../../catalog/wayback-20251213023813-https-www-fhwa-dot-gov-publications.md) Table 42, from Florida DOT weigh-in-motion data (its reference 20, December 1993).
+properties:
+  symbol: "T_f"
+  parameter_set: "Florida DOT 1993 WIM, flexible SN 5"
+  value: 0.99
+  unit: "ESALs per vehicle"
+  distribution: point
+  basis: derived
+  valid_over: "class 9 as weighed on Florida urban Interstates around 1993, flexible pavement at SN 5; an average over the class as weighed; terminal serviceability not stated"
+  standing: verified
+links:
+  - target: ../model/design-esal-accumulation.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20251213023813-https-www-fhwa-dot-gov-publications.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

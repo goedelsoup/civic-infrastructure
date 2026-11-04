@@ -177,6 +177,49 @@ decision: |
     governing text is the node's sentence reading the unit from t in years, and its note names
     each claim with its tag. This is the rule B already follows, extended to a unit the node
     states but no source states for this value.
+  **On city-engine's draft question about the ESALs a vehicle brings** (its
+  `docs/open-questions/civic-infrastructure-esal-per-vehicle.md`, at `d4055774`; checked in a
+  throwaway worktree before this revision was written). The engine counts a link's ESALs as its
+  vehicle passes times the ESALs one pass brings, and has only gameplay defaults for the second
+  factor. The corpus now holds FHWA's design-ESAL equation (NHI-05-037 Eq. C.4) as
+  `model/design-esal-accumulation.yml`. Its parameters are 35 truck factors in seven sets, one for
+  each source.
+  - **Fidelity.** Its `model_type` is `structural`, which maps to macro, as for AASHTO 1993. It is a
+    closed-form product per pavement section, with no network loading and no agents.
+  - **Formulation.** The model's first formulation line carries its own [verified], so the
+    generated rule reads it, and no curated source is added.
+  - **A unit spelling read by inference.** Every source gives the factor in 18-kip ESALs per
+    vehicle, and the schema has no ESAL unit. A new table maps `ESALs per vehicle` to `1`: a count
+    of standard-axle passes per vehicle pass, which is how city-engine's own defaults carry it.
+    The reading is this corpus's, and each node states it with [inference]. So every parameter in
+    that spelling is carried at tier inference, governed by that sentence, whatever its value's
+    own standing. The mapping goes by spelling, because the reading belongs to the unit, not to
+    one node. A spelling enters the table only where its nodes state the reading.
+  - **One name in several sets.** A stem may run on past its year with words of its set, and the
+    name stops at the year: `tf-class-9-1993-sn-5`, in the `Florida DOT 1993 WIM, flexible SN 5`
+    set, is its `tf_class_9`. The words after the year must all be words of the set's slug, or
+    nothing is cut. The rule this replaces cut only a final year, and every name it produced is
+    unchanged.
+  - **Which sources.**
+    - In: NHI-05-037 Table B-7, Pavement Interactive's Table 2, Fwa et al. 1993, Florida's
+      class-9 averages at SN 3 and at SN 5, King County's 50%-full bus, and TS&W's loaded trucks.
+    - Out: Alaska's load factors. Its 4.3-power equation has no pavement term, so its factors are
+      not AASHTO ESALs, and the engine feeds these into the AASHTO equation.
+    - Out: rigid factors. The model applies to flexible pavement, and the engine runs only the
+      flexible equation.
+  - **No set is preferred.** Few sources state the structural number, serviceability and loading
+    behind their factors, and each parameter's `valid_over` says what its source does state. Which
+    set fits a street is held [open] by the model. Choosing among sets is the engine's, as with
+    any model that has several.
+  - **Names follow the source.** FHWA class numbers where a source tabulates by class
+    (`tf_class_9`, `tf_light_vehicles`), TS&W's configurations (`tf_3_s2`), and Fwa's words
+    (`tf_passenger_car`, `tf_bus`, `tf_tractor_semitrailer`). No engine binding fixes the names
+    yet.
+  - **No new effect.** The cause in `axle-loading-lowers-pci` is already cumulative ESAL loading.
+  - **Exported:** 4 models, 10 parameter sets, 51 parameters and 2 effects. All 35 truck factors
+    are in, at inference. The pack validates against the schema at city-engine `7a2ca34f`, and the
+    step's own span check holds every source.
+  - **Omitted:** unchanged. AASHTO a1–a3 and Shamir–Howard N(t0).
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
     changes. A revision that breaks a quoted span fails this repository's run, not the engine's
@@ -200,6 +243,10 @@ rationale: |
     so the generated rule finds them would be editing nodes to fit a reader. Each description
     already states, with a tag, where the form comes from, and that is the claim the source
     records.
+  - **A reading of a unit is a claim, and is tiered like one.** Mapping `ESALs per vehicle` to `1`
+    converts nothing. The figure is the node's, and only the spelling changes. That the spelling
+    is dimensionless is still this corpus's reading, not a source's, so the pack's tier drops to
+    inference. That is the rule B and A already follow.
   - **No fixture rather than an invented one.** Each candidate needs a parameter the corpus
     does not export or a unit the engine lacks. A fixture run without them would test a
     gameplay default against a finding. These are candidate questions for later passes, not

@@ -135,6 +135,22 @@ UNIT_READINGS = {
     },
 }
 
+# Unit spellings a node states but the schema has no unit for, read onto a schema unit by an
+# [inference] the node itself states. Unlike UNIT_READINGS, these go by spelling, not by node:
+# every parameter in the spelling is carried at tier inference, governed by the first
+# [inference] within reach of its value, which is the node's own reading of the unit.
+SPELLING_READINGS = {
+    # A truck factor counts 18-kip standard-axle passes per vehicle pass (FHWA NHI-05-037 Eq. C.4:
+    # "the number of 18 kip ESALs per truck"). Read as a ratio of counts it is dimensionless,
+    # which is also how city-engine's own defaults carry it.
+    "ESALs per vehicle": {
+        "unit": "1",
+        "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as "
+                "dimensionless, a count of standard-axle passes per vehicle pass, which is the node's "
+                "reading [inference]; the value itself is as its source prints it.",
+    },
+}
+
 # model_type → the levels the model serves. Both types held here are closed-form relations
 # evaluated per asset or pavement section, with no network loading and no agents, so the engine
 # runs them citywide and analytically. hydraulic, hydrologic, electrical and statistical have no
@@ -361,7 +377,7 @@ def parameter(path, node):
     if tier not in ("verified", "inference"):
         reasons.append(f"standing is {tier or 'unstated'}")
     unit = UNITS.get(props.get("unit"))
-    reading = UNIT_READINGS.get(path)
+    reading = UNIT_READINGS.get(path) or SPELLING_READINGS.get(props.get("unit"))
     if reading is not None:
         if unit is None:
             unit = reading.get("unit")
@@ -377,9 +393,13 @@ def parameter(path, node):
     stem = os.path.splitext(os.path.basename(path))[0]
     model_stem = os.path.splitext(os.path.basename(model))[0]
     name = stem[len(model_stem) + 1:] if stem.startswith(model_stem + "-") else stem
-    year = re.search(r"-((?:19|20)\d\d)$", name)
-    if year and year.group(1) in str(props.get("parameter_set", "")):
-        name = name[:year.start()]  # `tau-2000` in the `2000 body-force` set is its `tau`
+    # `tau-2000` in the `2000 body-force` set is its `tau`. A stem may run on past the year with
+    # words of its set, so two sets of one source and year can name one parameter alike:
+    # `tf-class-9-1993-sn-5` in the `Florida DOT 1993 WIM, flexible SN 5` set is its `tf_class_9`.
+    set_words = set(slug(str(props.get("parameter_set", ""))).split("-"))
+    year = re.search(r"-((?:19|20)\d\d)((?:-[a-z0-9]+)*)$", name)
+    if year and year.group(1) in set_words and set(year.group(2).split("-")[1:]) <= set_words:
+        name = name[:year.start()]
     name = name.replace("-", "_")
     if not re.fullmatch(r"[a-z][a-z0-9_]*", name):
         return None, f"name {name!r} does not fit the schema's pattern"

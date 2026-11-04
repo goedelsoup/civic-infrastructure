@@ -1,0 +1,24 @@
+class: parameter
+label: "Truck factor, FHWA class 5, Pavement Interactive typical (tf_class_5)"
+description: |
+  The truck factor T_f, in 18-kip ESALs per vehicle, of the [design ESAL
+  equation](../model/design-esal-accumulation.yml). The typical ESALs per vehicle of FHWA class 5, two-axle, six-tire single-unit trucks: 0.26. [verified]
+  The source gives it per vehicle; read as standard-axle passes per vehicle pass it is a
+  ratio of counts, and the pack carries it as dimensionless [inference].
+  Source: [PI Trucks and Buses](../../catalog/wayback-20260520041830-https-pavementinteractive-org.md) Table 2, "Typical ESALs per Vehicle".
+properties:
+  symbol: "T_f"
+  parameter_set: "Pavement Interactive Table 2, FHWA classes 2001"
+  value: 0.26
+  unit: "ESALs per vehicle"
+  distribution: point
+  basis: chosen
+  valid_over: "typical ESALs per vehicle of the FHWA class as Pavement Interactive tabulates it beside the FHWA 2001 classification; no structural number, serviceability, axle loads or data source is stated, and the column's footnote resolves to nothing"
+  standing: verified
+links:
+  - target: ../model/design-esal-accumulation.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20260520041830-https-pavementinteractive-org.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
