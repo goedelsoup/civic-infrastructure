@@ -78,7 +78,7 @@ Sorted by: kind, then alphabetically.
 | [wisconsin-wis76-roundabout-annual-maintenance-2020.yml](lifecycle-cost/wisconsin-wis76-roundabout-annual-maintenance-2020.yml) | lifecycle-cost | Roundabout Maintenance, Annual, WisDOT WIS 76 Project Estimate, Wisconsin (2020) | 3 | 2v / 1i / 0o | 1v / 0i / 0o | 27 |
 | [distribution-transformer-peak-load.yml](load-condition/distribution-transformer-peak-load.yml) | load-condition | Peak Load on a Distribution Transformer | 7 | 14v / 10i / 4o | 0v / 1i / 0o | 106 |
 | [fire-flow-demand.yml](load-condition/fire-flow-demand.yml) | load-condition | Fire-Flow Demand on a Distribution Main | 5 | 5v / 2i / 0o | 1v / 1i / 0o | 39 |
-| [traffic-loading-esal.yml](load-condition/traffic-loading-esal.yml) | load-condition | Cumulative Traffic Loading in Equivalent Single-Axle Loads | 2 | 0v / 2i / 1o | 0v / 1i / 0o | 21 |
+| [traffic-loading-esal.yml](load-condition/traffic-loading-esal.yml) | load-condition | Cumulative Traffic Loading in Equivalent Single-Axle Loads | 9 | 27v / 5i / 2o | 1v / 0i / 0o | 114 |
 | [aashto-1993-flexible-structural-number.yml](model/aashto-1993-flexible-structural-number.yml) | model | AASHTO 1993 Flexible Pavement Design Equation | 5 | 6v / 3i / 1o | 0v / 2i / 0o | 62 |
 | [ieee-c57-91-insulation-aging-acceleration.yml](model/ieee-c57-91-insulation-aging-acceleration.yml) | model | IEEE C57.91 Insulation Aging Acceleration Model | 4 | 1v / 1i / 0o | 0v / 2i / 0o | 35 |
 | [shamir-howard-exponential-break-model.yml](model/shamir-howard-exponential-break-model.yml) | model | Shamir–Howard Exponential Break-Rate Model | 6 | 4v / 3i / 1o | 0v / 3i / 0o | 50 |
