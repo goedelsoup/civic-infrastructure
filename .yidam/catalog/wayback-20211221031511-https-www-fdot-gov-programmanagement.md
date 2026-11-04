@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20211221031511/https://www.fdot.gov/programmanagement/estimates/lre/costpermilemodels/cpmsummary.shtm
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 3e072333b8afc8d1d0200c647c3054a55345933c61a2adb37f454bee8f8790b1
+    bytes: 54403
+    media_type: text/html
+    retrieved: 2026-11-04
+    from: 0
 ---
 
 # wayback:20211221031511/https://www.fdot.gov/programmanagement/estimates/lre/costpermilemodels/cpmsummary.shtm
