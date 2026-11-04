@@ -42,7 +42,7 @@ properties:
 links:
   - target: ../asset/flexible-asphalt-pavement.yml
     relationship: applies-to
-    claim_tag: verified
+    claim_tag: inference
   - target: ../failure-mode/flexible-pavement-serviceability-loss.yml
     relationship: describes
     claim_tag: inference
