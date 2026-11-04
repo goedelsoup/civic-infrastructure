@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20220211191900/https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/programmanagement/estimates/lre/costpermilemodels/u18.pdf?sfvrsn=2bb30c3b_8
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 8cc54a8c1c76db6f34818de168cee82fe2725a5c308b245ed6e81d89a608628c
+    bytes: 21223
+    media_type: application/pdf
+    retrieved: 2026-11-04
+    from: 0
 ---
 
 # wayback:20220211191900/https://fdotwww.blob.core.windows.net/sitefinity/docs/default-source/programmanagement/estimates/lre/costpermilemodels/u18.pdf?sfvrsn=2bb30c3b_8
