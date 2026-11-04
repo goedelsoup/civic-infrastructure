@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 5140749d926d7e2c4b4096235ee686c52310b4ec2a245fe29344d27a6fb20ab7
+input_state: 6413068fb5a65f0f0cabc00f511ce4a0cf9094304444cf899e8a455091e2885c
 input:
-  commit: 11211be41fad90cfece31ceb89eb0235330f7e77
+  commit: d2fbe7e2b5d9805b168b2e40d6ddd0021eb66ef0
   manifest_sha256: 18025fb99b047d07dbe5018449805e3176ca145003986d473c9a33f099d640a0
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -40,7 +40,7 @@ input:
   - path: .yidam/corpus/model/design-esal-accumulation.yml
     sha256: 0a09692e46455b25064a524bd31c01f458eff08a89723b57e326078d94ca032b
   - path: .yidam/corpus/model/hers-pavement-improvement.yml
-    sha256: 59851a748776fc06a46abb47e6158a7977b67513c2f2e1f4c4f2b578df89cb7b
+    sha256: cff07c3bd7dc52b26bc826a9c902ba08a920aff532a75f6a3935be1eecee37ce
   - path: .yidam/corpus/model/ieee-c57-91-insulation-aging-acceleration.yml
     sha256: 9914a3abc0433927e21f22c5174775d0b508d01d57ae87e70c0dda7bbda240e6
   - path: .yidam/corpus/model/shamir-howard-exponential-break-model.yml
@@ -215,6 +215,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 787bf4e09edcd0c7e4e4b5b652e9b18e479030dc8f46c24082263f29776c8577
+  sha256: 2c706629f4b3ce31d199c793345090d75283bc7447cd830dd7d8b856b2a272e2
 - path: .yidam/computed/engine-pack.json
-  sha256: 80bc1567fd491b07913920bf715070febcade241ed6eedfb79ba3afab6f02739
+  sha256: fb50295e2171a8eb1e42f39540f69bdd799939e1ea31f2e97d2c623524e5d039
