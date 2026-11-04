@@ -1,0 +1,23 @@
+class: parameter
+label: "HERS-ST 2005 deficiency PSR level, urban Interstate (DL)"
+description: |
+  The default deficiency level for pavement condition on an urban Interstate in the
+  [HERS pavement improvement rule](../model/hers-pavement-improvement.yml): 3.4. [verified]
+  Source: [HERS-ST 2005](../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md) Table A-1 ("Interstate"), p. A-2; §4.2.1.
+  A section below it is a candidate for improvement, selected if its benefit/cost ratio is
+  high enough [verified]. Resurfacing below it is the rule's reading as a policy [inference].
+properties:
+  symbol: "DL"
+  value: 3.4
+  unit: "dimensionless"
+  distribution: point
+  basis: chosen
+  valid_over: "urban Interstate sections; a HERS default the user may change; PSR on its 0–5 scale"
+  standing: verified
+links:
+  - target: ../model/hers-pavement-improvement.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

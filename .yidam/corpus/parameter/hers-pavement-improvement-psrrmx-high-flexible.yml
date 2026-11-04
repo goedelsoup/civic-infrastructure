@@ -1,0 +1,23 @@
+class: parameter
+label: "HERS-ST 2005 maximum PSR after resurfacing, high-type flexible (PSRRMX)"
+description: |
+  The cap the [HERS pavement improvement rule](../model/hers-pavement-improvement.yml) puts on a
+  resurfaced high-type flexible pavement's PSR: 4.3. [verified]
+  Source: [HERS-ST 2005](../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md) Table 4-12, p. 4-25.
+  Intermediate surfaces are capped at 4.2 and low-type at 4.0 [verified]. The cap sits below
+  the 4.6 of reconstruction, so resurfacing never restores a pavement fully [inference].
+properties:
+  symbol: "PSRRMX"
+  value: 4.3
+  unit: "dimensionless"
+  distribution: point
+  basis: chosen
+  valid_over: "high-type flexible surface, rural or urban; a HERS default the user may change"
+  standing: verified
+links:
+  - target: ../model/hers-pavement-improvement.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

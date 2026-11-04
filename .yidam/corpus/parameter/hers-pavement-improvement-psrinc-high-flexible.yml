@@ -1,0 +1,22 @@
+class: parameter
+label: "HERS-ST 2005 PSR increase from resurfacing, high-type flexible (PSRINC)"
+description: |
+  The increment the [HERS pavement improvement rule](../model/hers-pavement-improvement.yml) adds to
+  a high-type flexible pavement's PSR at the time it is resurfaced: 1.8. [verified]
+  Source: [HERS-ST 2005](../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md) Table 4-11, p. 4-25.
+  The result is capped at PSRRMX [verified].
+properties:
+  symbol: "PSRINC"
+  value: 1.8
+  unit: "dimensionless"
+  distribution: point
+  basis: chosen
+  valid_over: "high-type flexible surface, rural or urban; every surface type takes the same 1.8; a HERS default the user may change"
+  standing: verified
+links:
+  - target: ../model/hers-pavement-improvement.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

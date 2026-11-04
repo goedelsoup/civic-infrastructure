@@ -1,0 +1,52 @@
+class: model
+label: HERS Pavement Improvement Rule — Resurface or Reconstruct by PSR, and Its Effect on PSR and SN
+description: |
+  How FHWA's Highway Economic Requirements System chooses a pavement improvement for a section
+  and what the improvement does to it, as the 2005 state version documents it
+  ([HERS-ST 2005](../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md)
+  §4.2.3.3, Figure 4-2; §4.2.4; Tables 4-9 to 4-12 and A-1) [verified]. HERS reconstructs a
+  section whose PSR at the start of the funding period is below the reconstruction level, and
+  otherwise resurfaces one whose PSR at the end of the period is deficient [verified].
+  Resurfacing is always a flexible overlay, of the Table 4-9 thickness for the forecast
+  design-life ESALs; it adds a fixed increment to PSR, up to a cap; reconstruction sets PSR to
+  a fixed value; and neither lowers SN [verified]. The defaults are parameters of this node.
+
+  It is a condition-triggered rule, and the corpus's runnable resurfacing policy: unlike the
+  NCDOT treatment schedule held on the
+  [flexible pavement asset](../asset/flexible-asphalt-pavement.yml), it reads the pavement's
+  state rather than its age [inference]. As an engine policy it drops one step. In HERS a
+  violated deficiency level makes a section a candidate, and the improvement is selected only
+  if its benefit/cost ratio is high enough (§4.2.1) [verified]. Read without that test, the
+  rule resurfaces every deficient section, which is the most HERS would do, not what it does
+  under a budget [inference]. Reading "deficient" as PSR below the Table A-1 deficiency level
+  is [inference]: Figure 4-2 says deficient, and §4.2.1 defines deficiency by those levels.
+
+  HERS runs the AASHTO 1993 flexible equation on PSR, from 5.0 down (§5.1.2) [verified]. The
+  [serviceability-loss failure mode](../failure-mode/flexible-pavement-serviceability-loss.yml)
+  keeps open whether PSR may stand in for PSI; this node inherits that question.
+
+  Eq. 4.1 gives SN after improvement as NEWSNC1 + NEWSNC2 × D_f, D_f "pavement thickness, in
+  inches" [verified]. Whether D_f is the overlay or the pavement after improvement is not
+  stated [open]. Its costs are held as lifecycle-cost lines on the asset, from Table 6-1.
+properties:
+  model_type: deterioration
+  formulation: |
+    Reconstruct when PSR at the start of the period < RL; else resurface when PSR at the end of the period < DL [inference]
+    Reconstruction: PSR := PSRREC [verified]
+    Resurfacing: PSR := min(PSR + PSRINC, PSRRMX), a flexible overlay of thickness D_f [verified]
+    Either: SN := max(SN, NEWSNC1 + NEWSNC2 · D_f) [verified]
+    D_f from Table 4-9 by forecast ESALs over the design life, in inches [verified]
+    RL and DL by functional class from Table A-1; PSRREC, PSRINC and PSRRMX by surface type from Tables 4-10 to 4-12 [verified]
+    Cost: resurfacing = length × lanes × Table 6-1 column D; reconstruction column B, per lane-mile in 2002 dollars [verified]
+  claim_tag: inference
+links:
+  - target: ../asset/flexible-asphalt-pavement.yml
+    relationship: applies-to
+    claim_tag: verified
+  - target: ../failure-mode/flexible-pavement-serviceability-loss.yml
+    relationship: describes
+    claim_tag: inference
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
