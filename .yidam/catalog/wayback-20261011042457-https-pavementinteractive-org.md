@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20261011042457/https://pavementinteractive.org/reference-desk/design/design-parameters/equivalent-single-axle-load/
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 93a4eb98a081c375f0aa1ec25c1f90b621366748b962255e10094844742bde3d
+    bytes: 28996
+    media_type: text/html
+    retrieved: 2026-11-04
+    from: 0
 ---
 
 # wayback:20261011042457/https://pavementinteractive.org/reference-desk/design/design-parameters/equivalent-single-axle-load/
