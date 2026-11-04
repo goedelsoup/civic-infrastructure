@@ -1,0 +1,21 @@
+class: parameter
+label: "HERS-ST 2005 reconstruction PSR level, urban other freeway and expressway (RL)"
+description: |
+  The default reconstruction level for an urban other freeway and expressway in the [HERS pavement improvement rule](../model/hers-pavement-improvement.yml):
+  a section whose PSR at the start of the funding period is below it is reconstructed: 2.3. [verified]
+  Source: [HERS-ST 2005](../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md) Table A-1 ("other Freeway & Expressway"), p. A-2; Figure 4-2.
+properties:
+  symbol: "RL"
+  value: 2.3
+  unit: "dimensionless"
+  distribution: point
+  basis: chosen
+  valid_over: "urban other freeway and expressway sections; a HERS default the user may change; PSR on its 0–5 scale"
+  standing: verified
+links:
+  - target: ../model/hers-pavement-improvement.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

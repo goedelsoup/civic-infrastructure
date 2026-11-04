@@ -23,6 +23,15 @@ description: |
   loss maps to very different PCI losses at different starting conditions [inference]. How PSI loss relates to PCI loss for a
   PCI computed under ASTM D6433, and whether PSR can stand in for PSI in the AASHTO design
   equation, remain [open].
+
+  One federal model makes the substitution without arguing it. FHWA's HERS-ST runs the AASHTO
+  1993 equations on PSR, from 5.0 down, and resurfaces or reconstructs by PSR thresholds
+  ([HERS-ST 2005](../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md) §5.1.2, Table A-1) [verified],
+  as held on the [HERS pavement improvement rule](../model/hers-pavement-improvement.yml). That
+  is practice, not evidence that the two are interchangeable [inference]. Read through the
+  relation above, its urban collector levels, reconstruct below PSR 1.5 and deficient below
+  2.4, fall at a PCIadj of about 23 and 60, and its resurfacing cap of 4.3 at about 98
+  [inference]. Those PCI figures carry the relation's own limits, and are not HERS's.
 properties:
   consequence: Rougher ride and higher vehicle operating costs; water ingress through cracks accelerating base failure; eventual need for reconstruction rather than resurfacing [inference].
   drivers: Cumulative heavy-axle loading, in ESALs; freeze-thaw and moisture weakening of the base and subgrade; binder oxidation with age [inference].
@@ -49,6 +58,8 @@ links:
   - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
     relationship: cites
   - target: ../../catalog/wayback-20250317031712-https-www-fhwa-dot-gov-publications.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
     relationship: cites
   - target: ../failure-mode.ont.yml
     relationship: instance-of

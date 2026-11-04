@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: f7e79f271f84f2e893eb368759ec16fd6ff1b521dc2af7839f53f0faf6761d87
+input_state: 6413068fb5a65f0f0cabc00f511ce4a0cf9094304444cf899e8a455091e2885c
 input:
-  commit: bb0f7f1151d23ca0bf952a94a061685bce804e54
+  commit: d2fbe7e2b5d9805b168b2e40d6ddd0021eb66ef0
   manifest_sha256: 18025fb99b047d07dbe5018449805e3176ca145003986d473c9a33f099d640a0
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -22,9 +22,9 @@ input:
   - .yidam/corpus/service-level-measure/saidi.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: d2ba8b0be53016712ad97f257a80a05b5e734e70d8a9edfcf598454ab98764b8
+    sha256: c7f2c43b30a12a4fc28e151040009ca311c30bf5240469f47130cbf310ce35ae
   - path: .yidam/corpus/failure-mode/flexible-pavement-serviceability-loss.yml
-    sha256: 93d894638818abd4b900dcc166fd65a6e94f396be6f83c4faa01f3c181226285
+    sha256: bdfa778f0101763412fd2c6d609b5efa7f08e5bfc05eb81c441720f2a895859b
   - path: .yidam/corpus/failure-mode/transformer-insulation-thermal-aging.yml
     sha256: 928b0a54a8c830203ed2199ee0b32da1fbae4c1bea2851748501e44c9987d6b4
   - path: .yidam/corpus/load-condition/distribution-transformer-peak-load.yml
@@ -39,6 +39,8 @@ input:
     sha256: 5d08c4f07bf4effaba7b5e94d9e40609d5700b8eb3bd807965bcfa3de94a501b
   - path: .yidam/corpus/model/design-esal-accumulation.yml
     sha256: 0a09692e46455b25064a524bd31c01f458eff08a89723b57e326078d94ca032b
+  - path: .yidam/corpus/model/hers-pavement-improvement.yml
+    sha256: cff07c3bd7dc52b26bc826a9c902ba08a920aff532a75f6a3935be1eecee37ce
   - path: .yidam/corpus/model/ieee-c57-91-insulation-aging-acceleration.yml
     sha256: 9914a3abc0433927e21f22c5174775d0b508d01d57ae87e70c0dda7bbda240e6
   - path: .yidam/corpus/model/shamir-howard-exponential-break-model.yml
@@ -48,11 +50,13 @@ input:
   - path: .yidam/corpus/parameter/README.md
     sha256: 5d0ca6c237597ad67f068d973614b5ce0c06e9bf57a27fa02e311bad36c8f6fd
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-a1.yml
-    sha256: c18f0581bc5f23f587b6eaea96a2bda275f32cf8515e44023e1498a36864b707
+    sha256: 3cd9d9ba0538b497a6d8105afba9225bd43248e9073d794ad6372e4573374958
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-a2-base-40000-psi.yml
+    sha256: 1aa6b86c0313246c17221dba58624ffeb96e98da0089cb871019f0cea2eec417
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-a2.yml
-    sha256: ae9115344b1befa6d2b51273d3a06f56bce2d08c3c2e6b91ed81dbac953332b8
+    sha256: 0b95b205846097f482054852735f4453efee629050d5786ea58797b3a7e4496f
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-a3.yml
-    sha256: 7e883657f703af410ec9f4ce8751929f936f910f7705b86a5611815f6640f9fc
+    sha256: c6900d8eef81379aa1f7134dc0bd474ebe45beea94aa0c8c69b56119907fd5a9
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-constant-term.yml
     sha256: dcec59bd934740f5c3b19a26b5417a30ba0dedd44388994f7423d488eab890a7
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-denominator-coefficient.yml
@@ -61,6 +65,8 @@ input:
     sha256: f33edf8644fa8ea639ec5179c551f3dff5bc22536a5e46b4376940a306774d18
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-denominator-exponent.yml
     sha256: 652afd5c11a878a8e1c1c07fdba7d6aa7a7dbdc63c0a3bdfdac543f61585db7a
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-m2.yml
+    sha256: 90a6e563dfbb158384b78da4d4ad7f9cbf82afe3d521f988820c1e128d16fcaf
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-mr-coefficient.yml
     sha256: 862a38c4e568254da7d75471ae628f495403d68dd4daef6c7fb8c6d1ea36943b
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-mr-constant.yml
@@ -143,6 +149,48 @@ input:
     sha256: f5e87837ee96dc02ed8e38a71dcf4932f934445094a3c3bd4427ebdd5c781397
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-tractor-semitrailer-1993.yml
     sha256: 103f30826af515d96e3a073f04d7bef1a8269f9d2ab3f16fc071e5af6bf36ecb
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-df-flexible-150000-esal.yml
+    sha256: af43320a31e276751ebfa200430c11a8a53a28d5fba9d49d2b5512c86e1d1960
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-df-flexible-2000000-esal.yml
+    sha256: 1a787137f9cf6f265cd417dfa60dd1f2ad386f3c8ceb891550168211b5b31107
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-df-flexible-50000-esal.yml
+    sha256: b2c3aba988a0e411f73099a31131cbd09416baeb2e75a7a5b846f7bc15764360
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-df-flexible-500000-esal.yml
+    sha256: 0d3d7da6f25dc5e0601047ff753fcd59d92144f8ae4f3b81a56a5da95b023a9d
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-df-flexible-7000000-esal.yml
+    sha256: f11df516f12e346dc911265442ec9e2fcbd2537cd0fc2a20b354b7adbd8f5764
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-df-flexible-over-7000000-esal.yml
+    sha256: 8979ba3209261d0409c4ff86771383bb10df8eedd049497a8a90b87e520da6b4
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-dl-urban-collector.yml
+    sha256: 7d0670e2acb80ab606facaf52315f079602269d7c0f5e6e130a10ddf800b216f
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-dl-urban-interstate.yml
+    sha256: 80add611cf427666b2d8c85a2f1ac55ee14c0b7fdfaa682f5eb517e7a6a62bc5
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-dl-urban-minor-arterial.yml
+    sha256: 2db2cc540c956ed2502f1bc5055af17739a3c81ff044c8fc0a29ffe8a118a437
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-dl-urban-other-freeway-expressway.yml
+    sha256: 75e739a33167a6a424dc953f2023efead0b02b3bc942b3dee3d3bf500def857d
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-dl-urban-other-principal-arterial.yml
+    sha256: 7ff6834975142d065a80f367665176dc5ca508cb48f6f52676846fba06718eaf
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-newsnc1.yml
+    sha256: d98a32a0cb4169ff8ef3456b146f2e0e0bcaa0459091d3cb83413689f86006a0
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-newsnc2.yml
+    sha256: 1c99b6d935ae42edd9abf90954346b00cda5ff640cc38ca7bba2c1e1f6de4794
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-psrinc-high-flexible.yml
+    sha256: 95bf10f628df161fae749e2ad593ba5b1bb80e8bf4c6f4b1517d7b01bbe4c534
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-psrrec-high-flexible.yml
+    sha256: 14af5fd162b40609b05cb9d052657aa2450d5c189a9537feb61cd3600b6009d3
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-psrrmx-high-flexible.yml
+    sha256: 74f5ff856f2d3344ea02b938bfea300cc6f3f444f20841f9c755bbc33b739d9c
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-rl-urban-collector.yml
+    sha256: a0f2a9d518e264b5a78224f51645e9336f3ffe641f931fda36411739b4905357
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-rl-urban-interstate.yml
+    sha256: 5fcf357c81d35bdbfd8a4695699c676248b33a241cff3373aa37bb1a382aa773
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-rl-urban-minor-arterial.yml
+    sha256: 55e02674945424b15e388ca2ee42fb8e4a75d91c0bf3d7b61ebbd995633060f2
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-rl-urban-other-freeway-expressway.yml
+    sha256: fdaf691bea484743eea203fc43fc80bca516b71391097d7e6e84dc87f0cae7e5
+  - path: .yidam/corpus/parameter/hers-pavement-improvement-rl-urban-other-principal-arterial.yml
+    sha256: 19e550545fa7a1d4dbbc1e761fd8e583353fb0cd85ac36bd9b478c9517649eb1
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-b.yml
     sha256: 2bcf839045d3d2315ae557042c7403e0cc4dce2dffecd2b3a3674c17ebc27ce8
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-l-normal.yml
@@ -161,12 +209,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: 8bef940bb99882660898aeb6a528fc55afd30dc47dc437d3c0a948e6d0e6e5de
+  resolved_graph_sha256: 865746891c2930c76d34bca7721926ec8ec0b3a995bcc0b7b05a5fa7c3d9f53e
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: a90550481acb243e6464844bb8fc19e9f14c163ed14455e490406118c3187fa8
+  sha256: 2c706629f4b3ce31d199c793345090d75283bc7447cd830dd7d8b856b2a272e2
 - path: .yidam/computed/engine-pack.json
-  sha256: 326262e12192f91a3d35ca347632e97cba475c3e46ccbe72bcecd19287a9d84f
+  sha256: fb50295e2171a8eb1e42f39540f69bdd799939e1ea31f2e97d2c623524e5d039

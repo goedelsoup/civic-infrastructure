@@ -1,0 +1,32 @@
+class: lifecycle-cost
+label: "Graded Aggregate Base in Place, Typical Maryland Unit Price per Lane-Mile-Inch (MDSHA 2002)"
+description: |
+  The typical in-place initial construction price of graded aggregate base in Maryland, per lane-mile per inch
+  of thickness: $8,200, from a typical unit price of $42/cy, in a reasonable range of $24–60/cy
+  ([FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md) Table 6-1, p. 6-3, "(MDSHA, 2002)") [verified]. FHWA
+  gives it "for rough economic evaluations" of its example designs [verified].
+
+  It is one layer's term in the cost of a flexible section, cost = Σ price × thickness. At the
+  baseline's 12.7 in of GAB it comes to $104,140 a lane-mile, and with the other layer to the
+  [$180,000 baseline](maryland-flexible-pavement-baseline-initial-construction-2002.yml)
+  [inference]. The conversion from the unit price to lane-mile-inches assumes a lane width and
+  density the table does not state [open]. That the price level is 2002's rests on the table's
+  citation [inference].
+properties:
+  cost_component: capital
+  amount_low: 8200
+  amount_high: 8200
+  currency: USD
+  per_unit: lane-mile-inch of graded aggregate base placed
+  price_year: "2002"
+  cost_basis: "Typical in-place unit price in a design manual's worked examples (FHWA NHI-05-037 Table 6-1, after MDSHA 2002), converted by FHWA to a lane-mile-inch. Materials in place only. Not a bid tabulation or outturn."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/maryland.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20080922204929-http-www-fhwa-dot-gov-engineering
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

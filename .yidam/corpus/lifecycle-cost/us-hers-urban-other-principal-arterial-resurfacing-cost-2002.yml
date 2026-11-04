@@ -1,0 +1,44 @@
+class: lifecycle-cost
+label: "Pavement Resurfacing Cost per Lane-Mile, Urban Other Principal Arterials, HERS-ST National Average (2002 Dollars)"
+description: |
+  The lane-mile cost HERS uses to resurface the pavement of urban other principal arterials, from
+  Table 6-1 column D, "Resurface Pavement", in thousands of 2002 dollars per lane-mile
+  ([HERS-ST 2005](../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md) §6.2, Eq. 6.3, p. 6-3) [verified]:
+
+  | Urban area | $ thousands per lane-mile |
+  |---|---|
+  | small urban | 280 |
+  | small urbanized | 331 |
+  | large urbanized | 416 |
+
+  HERS multiplies it by the improved length and the number of existing lanes [verified]. The
+  costs are national averages "expressed in 2002 dollars", and "include both improvement and
+  right-of-way (ROW) costs, but do not include costs such as unusual cut and fill operations,
+  excessive number of structures, or non-construction costs" [verified].
+
+  The cost does not vary with overlay depth. HERS sizes a resurfacing overlay at 1.5 to 5.5 in.
+  by forecast ESALs (Table 4-9) but prices every resurfacing in a highway group at this one
+  rate [verified], so the rate is not a price per inch [inference]. What a resurfacing restores
+  is held on the [HERS pavement improvement rule](../model/hers-pavement-improvement.yml): PSR
+  up by 1.8 to at most 4.3 on high-type flexible pavement [verified]. A cost per lane-mile at a
+  stated mill-and-overlay depth is [open] here; FDOT's
+  [U18 model](florida-u18-urban-arterial-additional-lane-mill-resurface-estimate-2021.yml) is a
+  priced depth, but generic.
+properties:
+  cost_component: renewal
+  amount_low: 280000
+  amount_high: 416000
+  currency: USD
+  per_unit: lane-mile of urban other principal arterials resurfaced, from small urban to large urbanized areas
+  price_year: "2002"
+  cost_basis: "Planning-model national average per lane-mile (FHWA HERS-ST 2005, Table 6-1 column D), including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

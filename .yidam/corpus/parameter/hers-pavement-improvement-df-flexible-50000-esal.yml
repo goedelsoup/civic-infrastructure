@@ -1,0 +1,23 @@
+class: parameter
+label: "HERS-ST 2005 flexible thickness after improvement, up to 50,000 design-life ESALs (D_f)"
+description: |
+  The flexible pavement thickness, and resurfacing overlay thickness, the [HERS pavement improvement rule](../model/hers-pavement-improvement.yml)
+  uses for a section forecast to carry up to 50,000 ESALs over its design life: 1.5 in. [verified]
+  Source: [HERS-ST 2005](../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md) Table 4-9 and note b, p. 4-24.
+  Whether Eq. 4.1 takes this thickness as the overlay alone or as the pavement after
+  improvement is not stated [open].
+properties:
+  symbol: "D_f"
+  value: 1.5
+  unit: "in"
+  distribution: point
+  basis: standard
+  valid_over: "flexible pavement or a flexible overlay, up to 50,000 forecast ESALs over the design life; the table cites the 1986 AASHTO Guide"
+  standing: verified
+links:
+  - target: ../model/hers-pavement-improvement.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

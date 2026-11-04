@@ -85,24 +85,19 @@ UNITS = {
 # the source gives. The omission names the unit the node itself reads it as, and that reading's
 # standing, so city-engine sees which unit would be needed if the reading were settled. Each note
 # restates the node's own prose; none is a finding of this step. Shamir–Howard N(t0) is here for
-# the other case: its unit is stated, and the note names why the schema cannot carry it.
+# the other case: its unit is stated, and the note names why the schema cannot carry it. The
+# AASHTO layer coefficients a1–a3 left this table at the pavement-cost phase, for UNIT_READINGS.
 UNSTATED = {
-    "parameter/aashto-1993-flexible-structural-number-a1.yml":
-        "FHWA NHI-05-037 Eq. 3.2 gives the thickness in inches and the coefficient no unit; "
-        "dimensionless (a thickness substitution ratio, §5.4.5) or per inch (1/in) is held [open] by "
-        "the node, so neither is exported",
-    "parameter/aashto-1993-flexible-structural-number-a2.yml":
-        "FHWA NHI-05-037 Eq. 3.2 gives the thickness in inches and the coefficient no unit; "
-        "dimensionless (a thickness substitution ratio, §5.4.5) or per inch (1/in) is held [open] by "
-        "the node, so neither is exported",
-    "parameter/aashto-1993-flexible-structural-number-a3.yml":
-        "FHWA NHI-05-037 Eq. 3.2 gives the thickness in inches and the coefficient no unit; "
-        "dimensionless (a thickness substitution ratio, §5.4.5) or per inch (1/in) is held [open] by "
-        "the node, so neither is exported",
     "parameter/shamir-howard-exponential-break-model-n-t0.yml":
         "Kleiner and Rajani 2001 and 2002 give N in km-1 year-1, a break rate per length per time "
         "the schema has no unit for",
 }
+
+# The note on the AASHTO layer coefficients a1–a3, which all rest on the same reading.
+COEFFICIENT_NOTE = ("FHWA NHI-05-037 gives the coefficient no unit and the thickness in inches [verified]. "
+                    "Per inch is the node's reading for the pack, so that SN is a pure number as HERS-ST "
+                    "gives it [inference]; AASHTO's own reading is held open in the node. The node's unit "
+                    "property is `unstated`.")
 
 # Parameters whose unit, as paired with this value, rests on an [inference] in the node. The pack
 # carries them at tier inference whatever the value's own standing: a value is no firmer than the
@@ -114,6 +109,55 @@ UNSTATED = {
 #   first [inference] within reach;
 # - `note`: what the value and the unit each rest on, with their tags.
 UNIT_READINGS = {
+    # The AASHTO layer coefficients, read per inch at the pavement-cost phase (decision
+    # engine-pack, `pavement-cost`). The span is the value sentence and the governing text the
+    # node's reading, which follows it.
+    "parameter/aashto-1993-flexible-structural-number-a1.yml": {
+        "unit": "1/in",
+        "span": "flexible sections: a1 = 0.44.",
+        "tier_span": "How the engine pack reads it: per inch (1/in), so that SN is a pure number whose logarithm\n"
+                     "  the design equation takes [inference]",
+        "note": COEFFICIENT_NOTE,
+    },
+    "parameter/aashto-1993-flexible-structural-number-a2.yml": {
+        "unit": "1/in",
+        "span": "flexible sections: a2 = 0.14.",
+        "tier_span": "How the engine pack reads it: per inch (1/in), so that SN is a pure number whose logarithm\n"
+                     "  the design equation takes [inference]",
+        "note": COEFFICIENT_NOTE,
+    },
+    "parameter/aashto-1993-flexible-structural-number-a3.yml": {
+        "unit": "1/in",
+        "span": "flexible sections: a3 = 0.11.",
+        "tier_span": "How the engine pack reads it: per inch (1/in), so that SN is a pure number whose logarithm\n"
+                     "  the design equation takes [inference]",
+        "note": COEFFICIENT_NOTE,
+    },
+    # NHI's design a2, beside the Road Test's in the same set: with a1 and m2 it reproduces the
+    # baseline structure that Table 6-1 prices.
+    "parameter/aashto-1993-flexible-structural-number-a2-base-40000-psi.yml": {
+        "unit": "1/in",
+        "span": "granular base: a2 = 0.18.",
+        "tier_span": "The pack reads it per inch (1/in), so that SN is a pure number [inference]",
+        "note": "FHWA NHI-05-037 Table 6-2 gives 0.18 with no unit [verified]; per inch is the node's reading "
+                "for the pack [inference]. The node's unit property is `unstated`.",
+    },
+    # HERS's SN-after-improvement coefficients, in SN and SN per inch of D_f.
+    "parameter/hers-pavement-improvement-newsnc1.yml": {
+        "unit": "1",
+        "span": "SN = NEWSNC1 + NEWSNC2 × D_f, default 1.5.",
+        "tier_span": "to 6.0 (p. 5-1, note 1); read so, it is dimensionless [inference]",
+        "note": "HERS-ST 2005 Eq. 4.1 gives 1.5 with no unit [verified]; in the units of SN, read as a pure "
+                "number, it is dimensionless [inference]. The node's unit property is `unstated`.",
+    },
+    "parameter/hers-pavement-improvement-newsnc2.yml": {
+        "unit": "1/in",
+        "span": "SN = NEWSNC1 + NEWSNC2 × D_f, default 0.75.",
+        "tier_span": "The source gives it no unit, and D_f in inches. With SN a pure number it is per inch\n"
+                     "  [inference]",
+        "note": "HERS-ST 2005 Eq. 4.1 gives 0.75 with no unit and D_f in inches [verified]; per inch is the "
+                "node's reading [inference]. The node's unit property is `unstated`.",
+    },
     "parameter/ieee-c57-91-insulation-aging-acceleration-b.yml": {
         "unit": "K",
         "span": "The source prints 15000 with no unit. That it is in kelvin follows from its division by",

@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "bb0f7f1151d23ca0bf952a94a061685bce804e54",
+  "corpus_commit": "d2fbe7e2b5d9805b168b2e40d6ddd0021eb66ef0",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -25,6 +25,58 @@
           "id": "wayback-20080922204929-http-www-fhwa-dot-gov-engineering",
           "label": "wayback-20080922204929-http-www-fhwa-dot-gov-engineering",
           "parameters": [
+            {
+              "name": "a1",
+              "symbol": "a1",
+              "value": 0.44,
+              "unit": "1/in",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-a1.yml",
+                "span": "flexible sections: a1 = 0.44.",
+                "tier_span": "How the engine pack reads it: per inch (1/in), so that SN is a pure number whose logarithm\n  the design equation takes [inference]",
+                "note": "FHWA NHI-05-037 gives the coefficient no unit and the thickness in inches [verified]. Per inch is the node's reading for the pack, so that SN is a pure number as HERS-ST gives it [inference]; AASHTO's own reading is held open in the node. The node's unit property is `unstated`."
+              }
+            },
+            {
+              "name": "a2_base_40000_psi",
+              "symbol": "a2",
+              "value": 0.18,
+              "unit": "1/in",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-a2-base-40000-psi.yml",
+                "span": "granular base: a2 = 0.18.",
+                "tier_span": "The pack reads it per inch (1/in), so that SN is a pure number [inference]",
+                "note": "FHWA NHI-05-037 Table 6-2 gives 0.18 with no unit [verified]; per inch is the node's reading for the pack [inference]. The node's unit property is `unstated`."
+              }
+            },
+            {
+              "name": "a2",
+              "symbol": "a2",
+              "value": 0.14,
+              "unit": "1/in",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-a2.yml",
+                "span": "flexible sections: a2 = 0.14.",
+                "tier_span": "How the engine pack reads it: per inch (1/in), so that SN is a pure number whose logarithm\n  the design equation takes [inference]",
+                "note": "FHWA NHI-05-037 gives the coefficient no unit and the thickness in inches [verified]. Per inch is the node's reading for the pack, so that SN is a pure number as HERS-ST gives it [inference]; AASHTO's own reading is held open in the node. The node's unit property is `unstated`."
+              }
+            },
+            {
+              "name": "a3",
+              "symbol": "a3",
+              "value": 0.11,
+              "unit": "1/in",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-a3.yml",
+                "span": "flexible sections: a3 = 0.11.",
+                "tier_span": "How the engine pack reads it: per inch (1/in), so that SN is a pure number whose logarithm\n  the design equation takes [inference]",
+                "note": "FHWA NHI-05-037 gives the coefficient no unit and the thickness in inches [verified]. Per inch is the node's reading for the pack, so that SN is a pure number as HERS-ST gives it [inference]; AASHTO's own reading is held open in the node. The node's unit property is `unstated`."
+              }
+            },
             {
               "name": "constant_term",
               "symbol": "constant_term",
@@ -71,6 +123,18 @@
                 "node": "parameter/aashto-1993-flexible-structural-number-denominator-exponent.yml",
                 "span": "value: 5.19",
                 "tier_span": "equation](../model/aashto-1993-flexible-structural-number.yml): 5.19. [verified]"
+              }
+            },
+            {
+              "name": "m2",
+              "symbol": "m2",
+              "value": 1.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-m2.yml",
+                "span": "value: 1.0",
+                "tier_span": "where it multiplies a2·D2 in SN: m2 = 1.0. [verified]"
               }
             },
             {
@@ -658,6 +722,207 @@
                 "span": "value: 0.99",
                 "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
                 "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/hers-pavement-improvement.yml",
+      "label": "HERS Pavement Improvement Rule — Resurface or Reconstruct by PSR, and Its Effect on PSR and SN",
+      "fidelity": [
+        "macro"
+      ],
+      "formulation": {
+        "node": "model/hers-pavement-improvement.yml",
+        "span": "Reconstruct when PSR at the start of the period < RL; else resurface when PSR at the end of the period < DL [inference]"
+      },
+      "parameter_sets": [
+        {
+          "id": "wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot",
+          "label": "wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot",
+          "parameters": [
+            {
+              "name": "dl_urban_collector",
+              "symbol": "DL",
+              "value": 2.4,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-dl-urban-collector.yml",
+                "span": "value: 2.4",
+                "tier_span": "[HERS pavement improvement rule](../model/hers-pavement-improvement.yml): 2.4. [verified]"
+              }
+            },
+            {
+              "name": "dl_urban_interstate",
+              "symbol": "DL",
+              "value": 3.4,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-dl-urban-interstate.yml",
+                "span": "value: 3.4",
+                "tier_span": "[HERS pavement improvement rule](../model/hers-pavement-improvement.yml): 3.4. [verified]"
+              }
+            },
+            {
+              "name": "dl_urban_minor_arterial",
+              "symbol": "DL",
+              "value": 2.6,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-dl-urban-minor-arterial.yml",
+                "span": "value: 2.6",
+                "tier_span": "[HERS pavement improvement rule](../model/hers-pavement-improvement.yml): 2.6. [verified]"
+              }
+            },
+            {
+              "name": "dl_urban_other_freeway_expressway",
+              "symbol": "DL",
+              "value": 3.2,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-dl-urban-other-freeway-expressway.yml",
+                "span": "value: 3.2",
+                "tier_span": "[HERS pavement improvement rule](../model/hers-pavement-improvement.yml): 3.2. [verified]"
+              }
+            },
+            {
+              "name": "dl_urban_other_principal_arterial",
+              "symbol": "DL",
+              "value": 3.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-dl-urban-other-principal-arterial.yml",
+                "span": "value: 3.0",
+                "tier_span": "[HERS pavement improvement rule](../model/hers-pavement-improvement.yml): 3.0. [verified]"
+              }
+            },
+            {
+              "name": "newsnc1",
+              "symbol": "NEWSNC1",
+              "value": 1.5,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-newsnc1.yml",
+                "span": "SN = NEWSNC1 + NEWSNC2 × D_f, default 1.5.",
+                "tier_span": "to 6.0 (p. 5-1, note 1); read so, it is dimensionless [inference]",
+                "note": "HERS-ST 2005 Eq. 4.1 gives 1.5 with no unit [verified]; in the units of SN, read as a pure number, it is dimensionless [inference]. The node's unit property is `unstated`."
+              }
+            },
+            {
+              "name": "newsnc2",
+              "symbol": "NEWSNC2",
+              "value": 0.75,
+              "unit": "1/in",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-newsnc2.yml",
+                "span": "SN = NEWSNC1 + NEWSNC2 × D_f, default 0.75.",
+                "tier_span": "The source gives it no unit, and D_f in inches. With SN a pure number it is per inch\n  [inference]",
+                "note": "HERS-ST 2005 Eq. 4.1 gives 0.75 with no unit and D_f in inches [verified]; per inch is the node's reading [inference]. The node's unit property is `unstated`."
+              }
+            },
+            {
+              "name": "psrinc_high_flexible",
+              "symbol": "PSRINC",
+              "value": 1.8,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-psrinc-high-flexible.yml",
+                "span": "value: 1.8",
+                "tier_span": "a high-type flexible pavement's PSR at the time it is resurfaced: 1.8. [verified]"
+              }
+            },
+            {
+              "name": "psrrec_high_flexible",
+              "symbol": "PSRREC",
+              "value": 4.6,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-psrrec-high-flexible.yml",
+                "span": "value: 4.6",
+                "tier_span": "reconstructed high-type flexible pavement to, rural and urban alike: 4.6. [verified]"
+              }
+            },
+            {
+              "name": "psrrmx_high_flexible",
+              "symbol": "PSRRMX",
+              "value": 4.3,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-psrrmx-high-flexible.yml",
+                "span": "value: 4.3",
+                "tier_span": "resurfaced high-type flexible pavement's PSR: 4.3. [verified]"
+              }
+            },
+            {
+              "name": "rl_urban_collector",
+              "symbol": "RL",
+              "value": 1.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-rl-urban-collector.yml",
+                "span": "value: 1.5",
+                "tier_span": "a section whose PSR at the start of the funding period is below it is reconstructed: 1.5. [verified]"
+              }
+            },
+            {
+              "name": "rl_urban_interstate",
+              "symbol": "RL",
+              "value": 2.3,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-rl-urban-interstate.yml",
+                "span": "value: 2.3",
+                "tier_span": "a section whose PSR at the start of the funding period is below it is reconstructed: 2.3. [verified]"
+              }
+            },
+            {
+              "name": "rl_urban_minor_arterial",
+              "symbol": "RL",
+              "value": 2.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-rl-urban-minor-arterial.yml",
+                "span": "value: 2.0",
+                "tier_span": "a section whose PSR at the start of the funding period is below it is reconstructed: 2.0. [verified]"
+              }
+            },
+            {
+              "name": "rl_urban_other_freeway_expressway",
+              "symbol": "RL",
+              "value": 2.3,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-rl-urban-other-freeway-expressway.yml",
+                "span": "value: 2.3",
+                "tier_span": "a section whose PSR at the start of the funding period is below it is reconstructed: 2.3. [verified]"
+              }
+            },
+            {
+              "name": "rl_urban_other_principal_arterial",
+              "symbol": "RL",
+              "value": 2.3,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-rl-urban-other-principal-arterial.yml",
+                "span": "value: 2.3",
+                "tier_span": "a section whose PSR at the start of the funding period is below it is reconstructed: 2.3. [verified]"
               }
             }
           ]

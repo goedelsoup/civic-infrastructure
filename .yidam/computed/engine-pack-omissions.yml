@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: bb0f7f1151d23ca0bf952a94a061685bce804e54
+input_commit: d2fbe7e2b5d9805b168b2e40d6ddd0021eb66ef0
 exported:
-  models: 4
-  parameter_sets: 10
-  parameters: 51
+  models: 5
+  parameter_sets: 11
+  parameters: 71
   scenarios: 0
   fixtures: 0
   effects: 2
@@ -13,17 +13,25 @@ models:
     sets: [wayback-20080922204929-http-www-fhwa-dot-gov-engineering]
   - model: model/design-esal-accumulation.yml
     sets: [ts-w-working-paper-3-pdf-1998-loaded-flexible, king-county-metro-1987-50-full, fwa-ang-toh-and-goh-1993, pavement-interactive-table-2-fhwa-classes-2001, nhi-05-037-main-highway-2006, florida-dot-1993-wim-flexible-sn-3, florida-dot-1993-wim-flexible-sn-5]
+  - model: model/hers-pavement-improvement.yml
+    sets: [wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot]
   - model: model/ieee-c57-91-insulation-aging-acceleration.yml
     sets: [wayback-20260115191652-https-arxiv-org-pdf-1805-00630]
   - model: model/shamir-howard-exponential-break-model.yml
     sets: [wayback-20240415051830-https-pp-bme-hu-ci-article-download]
 omitted_models: []
 omitted_parameters:
-  - node: parameter/aashto-1993-flexible-structural-number-a1.yml
-    reason: "unit 'unstated' has no engine unit: FHWA NHI-05-037 Eq. 3.2 gives the thickness in inches and the coefficient no unit; dimensionless (a thickness substitution ratio, §5.4.5) or per inch (1/in) is held [open] by the node, so neither is exported"
-  - node: parameter/aashto-1993-flexible-structural-number-a2.yml
-    reason: "unit 'unstated' has no engine unit: FHWA NHI-05-037 Eq. 3.2 gives the thickness in inches and the coefficient no unit; dimensionless (a thickness substitution ratio, §5.4.5) or per inch (1/in) is held [open] by the node, so neither is exported"
-  - node: parameter/aashto-1993-flexible-structural-number-a3.yml
-    reason: "unit 'unstated' has no engine unit: FHWA NHI-05-037 Eq. 3.2 gives the thickness in inches and the coefficient no unit; dimensionless (a thickness substitution ratio, §5.4.5) or per inch (1/in) is held [open] by the node, so neither is exported"
+  - node: parameter/hers-pavement-improvement-df-flexible-150000-esal.yml
+    reason: "unit 'in' has no engine unit"
+  - node: parameter/hers-pavement-improvement-df-flexible-2000000-esal.yml
+    reason: "unit 'in' has no engine unit"
+  - node: parameter/hers-pavement-improvement-df-flexible-50000-esal.yml
+    reason: "unit 'in' has no engine unit"
+  - node: parameter/hers-pavement-improvement-df-flexible-500000-esal.yml
+    reason: "unit 'in' has no engine unit"
+  - node: parameter/hers-pavement-improvement-df-flexible-7000000-esal.yml
+    reason: "unit 'in' has no engine unit"
+  - node: parameter/hers-pavement-improvement-df-flexible-over-7000000-esal.yml
+    reason: "unit 'in' has no engine unit"
   - node: parameter/shamir-howard-exponential-break-model-n-t0.yml
     reason: "standing is open; unit 'per km per year' has no engine unit: Kleiner and Rajani 2001 and 2002 give N in km-1 year-1, a break rate per length per time the schema has no unit for"

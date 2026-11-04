@@ -6,6 +6,11 @@ description: |
   for the materials of most AASHO Road Test flexible sections: a2 = 0.14. [verified]
   Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)
   §3.5, the text after Eq. 3.2.
+  How the engine pack reads it: per inch (1/in), so that SN is a pure number whose logarithm
+  the design equation takes [inference]. FHWA's HERS-ST likewise gives SN as a number from
+  1.0 to 6.0, with no unit ([HERS-ST 2005](../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md) p. 5-1,
+  note 1) [verified]. That is a reading for the pack, not a settling of AASHTO's own; that
+  question is held below.
   The source gives no unit for the coefficient, only inches for the layer thickness it
   multiplies. Its §5.4.5 defines layer coefficients as "simple substitution ratios" of one
   layer's thickness for another's at equal surface deflection, and says they are not
@@ -69,6 +74,8 @@ links:
   - target: ../../catalog/wayback-20240411130749-https-onlinepubs-trb-org-onlinepubs.md
     relationship: cites
   - target: ../../catalog/wayback-20190819104951-http-onlinepubs-trb-org-80.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of

@@ -8,7 +8,7 @@ description: |
 properties:
   material: asphalt concrete surface over granular base and subbase
   typical_capacity: Design traffic in cumulative 18-kip ESALs, carried by a structural number (SN) [inference].
-  design_life: "A 15-year initial service life is typical for new flexible pavements and is the value in the 1993 AASHTO Guide's design examples; current trends are toward longer-life or perpetual designs, and a 30-year life adds about 0.7 in of AC and 1 in of base to FHWA's baseline section (FHWA NHI-05-037 §6.2.1) [verified]. Initial service life is to first rehabilitation, not to reconstruction [inference]. Finnish practice presumes 15–20 years for the surface, 30–50 for base and subbase (NHI-05-037 §4) [verified]. North Carolina DOT's 2019 procedure designs flexible pavement for 30 years, or 20 on secondary roads under 20,000 ADT. Its life-cycle cost analysis assumes surface mill-and-replace of 1.5 in at years 12 and 23 and a 3-in mill with added structure for 20 more years at year 34, over a 45-year analysis period (NCDOT 2019 pp. 1, 17–18) [verified]. That schedule is an analysis assumption, not observed performance [inference]."
+  design_life: "A 15-year initial service life is typical for new flexible pavements and is the value in the 1993 AASHTO Guide's design examples; current trends are toward longer-life or perpetual designs, and a 30-year life adds about 0.7 in of AC and 1 in of base to FHWA's baseline section (FHWA NHI-05-037 §6.2.1) [verified]. Initial service life is to first rehabilitation, not to reconstruction [inference]. Finnish practice presumes 15–20 years for the surface, 30–50 for base and subbase (NHI-05-037 §4) [verified]. North Carolina DOT's 2019 procedure designs flexible pavement for 30 years, or 20 on secondary roads under 20,000 ADT. Its life-cycle cost analysis assumes surface mill-and-replace of 1.5 in at years 12 and 23 and a 3-in mill with added structure for 20 more years at year 34, over a 45-year analysis period (NCDOT 2019 pp. 1, 17–18) [verified]. That schedule is an analysis assumption, not observed performance [inference]. It is held, not exported to city-engine: its treatment years are an age rule for one agency's cost analysis, while the HERS pavement improvement rule (model hers-pavement-improvement) resurfaces or reconstructs by condition, and is the corpus's runnable resurfacing policy [inference]."
   condition_scale: "PCI 0–100 (USACERL; Shahin & Walther 1990) [verified]; its standardisation as ASTM D6433 is [inference]"
   sibling_correspondence: "[open] traffic-design holds the street as a facility; the pavement structure under it is held here. The correspondence node has not been identified."
 links:
@@ -25,11 +25,51 @@ links:
     relationship: incurs
     claim_tag: verified
     source: wayback-20080922204929-http-www-fhwa-dot-gov-engineering
+  - target: ../lifecycle-cost/maryland-hot-mix-asphalt-in-place-unit-cost-2002.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20080922204929-http-www-fhwa-dot-gov-engineering
+  - target: ../lifecycle-cost/maryland-graded-aggregate-base-in-place-unit-cost-2002.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20080922204929-http-www-fhwa-dot-gov-engineering
+  - target: ../lifecycle-cost/us-hers-urban-interstate-freeway-resurfacing-cost-2002.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/us-hers-urban-interstate-freeway-reconstruction-cost-2002.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/us-hers-urban-other-principal-arterial-resurfacing-cost-2002.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/us-hers-urban-other-principal-arterial-reconstruction-cost-2002.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/us-hers-urban-minor-arterial-collector-resurfacing-cost-2002.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/us-hers-urban-minor-arterial-collector-reconstruction-cost-2002.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/florida-u18-urban-arterial-additional-lane-mill-resurface-estimate-2021.yml
+    relationship: incurs
+    claim_tag: verified
+    source: wayback-20220211191900-https-fdotwww-blob-core-windows-net
   - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
     relationship: cites
   - target: ../../catalog/wayback-20240507050149-https-apps-dtic-mil-sti-pdfs.md
     relationship: cites
   - target: ../../catalog/wayback-20250805175238-https-connect-ncdot-gov-resources.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../../catalog/wayback-20220211191900-https-fdotwww-blob-core-windows-net.md
     relationship: cites
   - target: ../asset.ont.yml
     relationship: instance-of

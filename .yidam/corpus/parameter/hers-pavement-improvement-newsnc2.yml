@@ -1,0 +1,23 @@
+class: parameter
+label: "HERS-ST 2005 SN-after-improvement slope per inch (NEWSNC2)"
+description: |
+  The second coefficient of Eq. 4.1 in the [HERS pavement improvement rule](../model/hers-pavement-improvement.yml),
+  SN = NEWSNC1 + NEWSNC2 × D_f, default 0.75. [verified]
+  Source: [HERS-ST 2005](../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md) §4.2.4.2, Eq. 4.1, pp. 4-24–4-25.
+  The source gives it no unit, and D_f in inches. With SN a pure number it is per inch
+  [inference], the same reading the pack makes of the AASHTO layer coefficients.
+properties:
+  symbol: "NEWSNC2"
+  value: 0.75
+  unit: "unstated"
+  distribution: point
+  basis: chosen
+  valid_over: "flexible pavement after resurfacing or reconstruction, D_f in inches; a HERS default (PARAMS.DAT)"
+  standing: verified
+links:
+  - target: ../model/hers-pavement-improvement.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

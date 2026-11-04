@@ -1,0 +1,32 @@
+class: lifecycle-cost
+label: "Hot Mix Asphalt Concrete (12.5 mm PG 64-22) in Place, Typical Maryland Unit Price per Lane-Mile-Inch (MDSHA 2002)"
+description: |
+  The typical in-place initial construction price of hot mix asphalt concrete (12.5 mm PG 64-22) in Maryland, per lane-mile per inch
+  of thickness: $14,250, from a typical unit price of $36/ton, in a reasonable range of $30–50/ton
+  ([FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md) Table 6-1, p. 6-3, "(MDSHA, 2002)") [verified]. FHWA
+  gives it "for rough economic evaluations" of its example designs [verified].
+
+  It is one layer's term in the cost of a flexible section, cost = Σ price × thickness. At the
+  baseline's 5.3 in of HMA it comes to $75,525 a lane-mile, and with the other layer to the
+  [$180,000 baseline](maryland-flexible-pavement-baseline-initial-construction-2002.yml)
+  [inference]. The conversion from the unit price to lane-mile-inches assumes a lane width and
+  density the table does not state [open]. That the price level is 2002's rests on the table's
+  citation [inference].
+properties:
+  cost_component: capital
+  amount_low: 14250
+  amount_high: 14250
+  currency: USD
+  per_unit: lane-mile-inch of hot mix asphalt concrete (12.5 mm PG 64-22) placed
+  price_year: "2002"
+  cost_basis: "Typical in-place unit price in a design manual's worked examples (FHWA NHI-05-037 Table 6-1, after MDSHA 2002), converted by FHWA to a lane-mile-inch. Materials in place only. Not a bid tabulation or outturn."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/maryland.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20080922204929-http-www-fhwa-dot-gov-engineering
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

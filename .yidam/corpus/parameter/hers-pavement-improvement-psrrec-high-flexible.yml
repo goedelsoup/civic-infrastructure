@@ -1,0 +1,22 @@
+class: parameter
+label: "HERS-ST 2005 PSR after reconstruction, high-type flexible (PSRREC)"
+description: |
+  The PSR the [HERS pavement improvement rule](../model/hers-pavement-improvement.yml) sets a
+  reconstructed high-type flexible pavement to, rural and urban alike: 4.6. [verified]
+  Source: [HERS-ST 2005](../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md) Table 4-10, p. 4-25.
+  Intermediate surfaces take 4.4 and low-type 4.2 [verified].
+properties:
+  symbol: "PSRREC"
+  value: 4.6
+  unit: "dimensionless"
+  distribution: point
+  basis: chosen
+  valid_over: "high-type flexible surface, rural or urban; a HERS default the user may change; PSR on its 0–5 scale"
+  standing: verified
+links:
+  - target: ../model/hers-pavement-improvement.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

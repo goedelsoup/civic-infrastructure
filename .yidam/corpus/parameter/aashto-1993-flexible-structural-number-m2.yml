@@ -1,0 +1,25 @@
+class: parameter
+label: "AASHTO 1993 base drainage coefficient m2, good drainage (FHWA NHI baseline design)"
+description: |
+  The granular base drainage coefficient FHWA's baseline flexible design takes in the [AASHTO
+  1993 flexible pavement design equation](../model/aashto-1993-flexible-structural-number.yml),
+  where it multiplies a2·D2 in SN: m2 = 1.0. [verified]
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md)
+  §6.2.1, Table 6-2, note 7: "Representative of good drainage and moderate (5-25%) saturation
+  conditions; matches value typically used by the Maryland State Highway Administration".
+  A factor on a layer's contribution, it has no unit [inference].
+properties:
+  symbol: "m2"
+  value: 1.0
+  unit: "dimensionless"
+  distribution: point
+  basis: chosen
+  valid_over: "a granular base with good drainage and 5–25% saturation, as in FHWA's baseline design"
+  standing: verified
+links:
+  - target: ../model/aashto-1993-flexible-structural-number.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

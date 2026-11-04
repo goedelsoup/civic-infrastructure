@@ -220,6 +220,50 @@ decision: |
     are in, at inference. The pack validates against the schema at city-engine `7a2ca34f`, and the
     step's own span check holds every source.
   - **Omitted:** unchanged. AASHTO a1–a3 and Shamir–Howard N(t0).
+  **On city-engine's prompt about what building and resurfacing a flexible pavement costs** (its
+  prompt at `bb0f7f11`; its finding that its streets carry SN 2.15–3.63 against FHWA's 4.61 is
+  engine output, and is read as a question, not as evidence about streets). It asked for four
+  things. The corpus answers them at the `pavement-cost` phase.
+  - **The layer coefficients, per inch at inference.** a1–a3 leave the unstated table for unit
+    readings, as `1/in`. Each node now states that reading with [inference]: per inch makes SN
+    the pure number whose logarithm the design equation takes, and that is how HERS-ST gives SN.
+    The value's span is its own sentence, and the reading, which follows it, governs the tier.
+    Which reading AASHTO itself intends stays [open] in each node, and the pack's tier says no
+    more. NHI-05-037's design a2 = 0.18 and m2 = 1.0 enter the same loose NHI set as
+    `a2_base_40000_psi` and `m2`. With a1 they reproduce the baseline section, SN 4.62, that
+    Maryland's prices are for. m2 is dimensionless as the source gives it. a2 = 0.18 is read
+    per inch as the others are.
+  - **The HERS pavement improvement rule is exported as a model.** `model/hers-pavement-improvement.yml`,
+    `model_type` deterioration, maps to macro: a threshold rule evaluated per section, with no
+    network and no agents. Its first formulation line carries its own [inference], so the
+    generated rule reads it at that tier. Its parameters form one set, keyed by the HERS-ST
+    catalog stem:
+    - RL and DL for the five urban functional classes, verified;
+    - PSRREC, PSRINC and PSRRMX for high-type flexible pavement, verified;
+    - NEWSNC1 as `1` and NEWSNC2 as `1/in`, each at inference. The source prints neither
+      unit, and the node reads them so that SN is a pure number.
+    The model's description says the engine reading drops HERS's benefit/cost test. Without
+    that test the rule resurfaces every deficient section, the most HERS would do, not what it
+    does under a budget.
+  - **The overlay thicknesses are omitted.** Table 4-9's D_f is in inches, and the schema has
+    no length unit of inches. The omission names the unit, so city-engine sees what it would
+    need. What D_f measures, overlay or pavement after improvement, is [open] in the model.
+    Even with an inch unit, NEWSNC2 · D_f would carry that question into the engine.
+  - **Costs are held, not exported.** Maryland's in-place prices per lane-mile-inch, HERS-ST's
+    Table 6-1 resurfacing and reconstruction costs per lane-mile, and FDOT's U18 estimate are
+    `lifecycle-cost` lines on the asset. The schema has no money unit and no cost section, and
+    a cost is not a model parameter: nothing in the pack would read it. Maryland's prices are
+    held as two cost lines, not as a section-cost model, because `model_type` has no cost kind
+    and the price of a section is their sum by thickness, which the lines already state.
+  - **NCDOT's treatment schedule is held, not exported.** Its years are an analysis assumption
+    in one agency's life-cycle cost procedure, an age rule. The HERS rule resurfaces by
+    condition, and is the corpus's runnable policy.
+  - **At the run** (checked in a throwaway worktree before this revision was written): 5 models,
+    11 parameter sets, 71 parameters and 2 effects. The AASHTO set gains a1, a2, a3,
+    a2_base_40000_psi and m2, all but m2 at inference.
+    The HERS set holds 15 parameters. The pack validates against the schema at city-engine
+    `e8d31595`. Omitted: the six D_f values, for inches, and
+    Shamir–Howard N(t0).
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
     changes. A revision that breaks a quoted span fails this repository's run, not the engine's
@@ -251,6 +295,7 @@ rationale: |
     does not export or a unit the engine lacks. A fixture run without them would test a
     gameplay default against a finding. These are candidate questions for later passes, not
     settled by this decision:
-    - the units of AASHTO's a1–a3 and of C57.91's B;
+    - what unit AASHTO itself gives a1–a3, which the pack reads per inch at inference, and
+      what unit C57.91 gives B;
     - a worked W18 figure;
     - whether the formulation properties should carry their own tags.
