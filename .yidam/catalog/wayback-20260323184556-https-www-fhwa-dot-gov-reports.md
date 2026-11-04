@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260323184556/https://www.fhwa.dot.gov/reports/tswstudy/TSWwp3.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 8beb1e00aae49c07239fd0bb2143daaa541f944e9ad97208c3ce058f221c5173
+    bytes: 450965
+    media_type: application/pdf
+    retrieved: 2026-11-04
+    from: 0
 ---
 
 # wayback:20260323184556/https://www.fhwa.dot.gov/reports/tswstudy/TSWwp3.pdf
