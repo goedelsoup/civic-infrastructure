@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 347d67805e10d8f11999eb187a77dd05dd920399
+input_commit: d43dee80916b104d47f76b51d40864deedd0e231
 exported:
   models: 5
   parameter_sets: 12
-  parameters: 76
+  parameters: 77
   scenarios: 0
   fixtures: 0
   effects: 2
@@ -33,7 +33,5 @@ omitted_parameters:
     reason: "unit 'in' has no engine unit"
   - node: parameter/hers-pavement-improvement-df-flexible-over-7000000-esal.yml
     reason: "unit 'in' has no engine unit"
-  - node: parameter/ieee-c57-91-insulation-aging-acceleration-tau-to.yml
-    reason: "standing is open"
   - node: parameter/shamir-howard-exponential-break-model-n-t0.yml
-    reason: "standing is open; unit 'per km per year' has no engine unit: Kleiner and Rajani 2001 and 2002 give N in km-1 year-1, a break rate per length per time the schema has no unit for"
+    reason: "standing is open"
