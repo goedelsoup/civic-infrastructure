@@ -1,0 +1,27 @@
+class: parameter
+label: "IEEE C57.91 reference ambient temperature θ_A,ref"
+description: |
+  The ambient temperature at which the [IEEE C57.91 insulation aging acceleration
+  model](../model/ieee-c57-91-insulation-aging-acceleration.yml) defines normal insulation life L_normal. It is a reference condition, not a
+  climate. In use the model takes θ_A hour by hour. [Dong, Nassif and Li
+  2019](../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md) feed it a 24-hour ambient profile. No hourly or monthly ambient series is held
+  here, for any place [open].
+  The source prints the figure with L_normal, "(equivalent to 20.55 years) in a constant 30 °C
+  ambient temperature" (§VI.D). Its attribution to C57.91 rests on the same secondary citation
+  as L_normal's.
+  Reference ambient for L_normal: 30 °C. [inference]
+properties:
+  symbol: "θ_A,ref"
+  value: 30
+  unit: "°C"
+  distribution: point
+  basis: standard
+  valid_over: "the reference condition of L_normal, constant ambient at continuous rated load; not an hourly ambient for any place"
+  standing: inference
+links:
+  - target: ../model/ieee-c57-91-insulation-aging-acceleration.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

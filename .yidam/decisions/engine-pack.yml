@@ -264,6 +264,57 @@ decision: |
     The HERS set holds 15 parameters. The pack validates against the schema at city-engine
     `e8d31595`. Omitted: the six D_f values, for inches, and
     Shamir–Howard N(t0).
+  **On city-engine's prompt about what a transformer's hot-spot needs, and where a main's break
+  rate starts** (its prompt read against `d2fbe7e2`). Its 6.2 breaks/km/yr at year 50, from a
+  gameplay N0 of 0.02, is engine output. It is read as a question, not as evidence about mains.
+  It asked five things. The corpus answers them at the `transformer-thermal-inputs` phase,
+  checked in a throwaway worktree before this revision was written.
+  - **Rated rises, R and time constants: four of five held, one open.** [Ross, Vuylsteke and
+    Mathieu 2018](../catalog/wayback-20241228130443-http-arxiv-org-pdf-1807-03225.md) Table 1
+    parameterises GridLAB-D's C57.91-1995 model for single-phase 5–175 kVA units. Its
+    parameters enter as a second set of the C57.91 model, keyed by that catalog stem:
+    - `delta_theta_to_r`, 60 degC, verified;
+    - `tau_w`, 5 min, verified;
+    - `delta_theta_h_r`, 20 degC, inference. The table prints 80 °C for a rise its text
+      defines over top oil. With L_normal's 30 °C rated-load condition and F_AA = 1 at 110 °C,
+      the node reads 80 as over ambient, so 20 over top oil. Read the other way, a rated-load
+      hot spot would sit at 170 °C;
+    - `r`, observed-range 2.67–3.57, dimensionless, inference. The loss ranges are paired end
+      for end, which the source does not state. The engine has bounds and no value for any one
+      rating.
+    `tau_to` is held with standing open and omitted. Ross computes it from C57.91's Eqs. 14–15,
+    which are not held, and no held source prints it for a small unit. The model's ultimate-rise
+    exponents in Ross, 1.6 and 0.8, are the `2m` and `n` already exported. A `min` spelling is
+    added to the unit table; the schema has `min`. The two sets are not merged, because each set
+    is one source's. Running F_AA needs both, plus a τ_TO from outside the corpus.
+  - **Ambient: the reference only.** `theta_a_ref`, 30 degC, inference, enters the Dong set
+    beside L_normal. It is L_normal's reference condition, printed with it and attributed to
+    C57.91 through the same secondary citation. No hourly or monthly series is held, for any
+    place, and the schema has no time-series section to carry one. That stays [open] in the
+    node.
+  - **Load: held, not exported.** DOE's initial peak load is held in
+    `load-condition/distribution-transformer-peak-load.yml`: a triangular 50–130% around 85%,
+    with 0.5%/yr growth capped at 50%. The schema has no triangular kind, and a load condition is
+    not a model parameter, so the pack has nothing that would read it. No hourly residential load
+    shape per kVA is held, and no held source prints one.
+  - **Aging to failure: no source.** No held source turns days of life consumed into a failure
+    rate, or gives thermal aging's share of transformer failures. Both stay [open] in the model
+    and in `failure-mode/transformer-insulation-thermal-aging.yml`. DOE's lifetime distribution
+    in its technical support document is a candidate for a later pass. It has not been read.
+  - **N(t0) and the held fits: neither exported.** N(t0) stays out for its unit. The schema has
+    `1/(h*km)` and no rate per length per year, and the node's standing is open. Its node
+    already holds what the prompt asks:
+    - the fits by material and vintage, Kleiner and Rajani's and Kleiner, Mailhot and Rajani's;
+    - that each fit's t0 is its fit year, so N0 is the network's rate then, not new pipe's
+      [inference].
+    The fits' own ageing coefficients sit in the A node beside Kutyłowska's 0.05–0.15, and the
+    A node holds them, not the pack. Each is the age term of a multicovariate fit, with freezing
+    index, rain deficit or cathodic protection beside it. Exported as Shamir–Howard's A it would
+    run outside the model it was fitted in [inference]. A stays the one observed range.
+  - **At the run:** 5 models, 12 parameter sets, 76 parameters and 2 effects. Five C57.91
+    parameters are new. Omitted: the six D_f values, Shamir–Howard N(t0) and C57.91 τ_TO.
+    The pack validates against the schema at city-engine `82728f01`, and the step's own span
+    check holds every source.
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
     changes. A revision that breaks a quoted span fails this repository's run, not the engine's

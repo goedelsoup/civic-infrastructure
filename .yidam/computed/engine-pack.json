@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "d2fbe7e2b5d9805b168b2e40d6ddd0021eb66ef0",
+  "corpus_commit": "347d67805e10d8f11999eb187a77dd05dd920399",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -996,6 +996,18 @@
               }
             },
             {
+              "name": "theta_a_ref",
+              "symbol": "θ_A,ref",
+              "value": 30,
+              "unit": "degC",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/ieee-c57-91-insulation-aging-acceleration-theta-a-ref.yml",
+                "span": "value: 30",
+                "tier_span": "Reference ambient for L_normal: 30 °C. [inference]"
+              }
+            },
+            {
               "name": "theta_h_ref",
               "symbol": "θ_H,ref",
               "value": 110,
@@ -1005,6 +1017,64 @@
                 "node": "parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml",
                 "span": "value: 110",
                 "tier_span": "model](../model/ieee-c57-91-insulation-aging-acceleration.yml), at which F_AA = 1: 110 °C. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "wayback-20241228130443-http-arxiv-org-pdf-1807-03225",
+          "label": "wayback-20241228130443-http-arxiv-org-pdf-1807-03225",
+          "parameters": [
+            {
+              "name": "delta_theta_h_r",
+              "symbol": "Δθ_H,R",
+              "value": 20,
+              "unit": "degC",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/ieee-c57-91-insulation-aging-acceleration-delta-theta-h-r.yml",
+                "span": "value: 20",
+                "tier_span": "Rated hottest-spot rise over top oil: 80 − 60 = 20 °C. [inference]"
+              }
+            },
+            {
+              "name": "delta_theta_to_r",
+              "symbol": "Δθ_TO,R",
+              "value": 60,
+              "unit": "degC",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ieee-c57-91-insulation-aging-acceleration-delta-theta-to-r.yml",
+                "span": "value: 60",
+                "tier_span": "Top-oil rise at rated load: 60 °C. [verified]"
+              }
+            },
+            {
+              "name": "r",
+              "symbol": "R",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 2.67,
+                "max": 3.57
+              },
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/ieee-c57-91-insulation-aging-acceleration-r.yml",
+                "span": "lower: 2.67\n  upper: 3.57",
+                "tier_span": "Loss ratio R from 2.67 to 3.57 across 5–175 kVA, pairing the printed range ends in order. [inference]"
+              }
+            },
+            {
+              "name": "tau_w",
+              "symbol": "τ_w",
+              "value": 5,
+              "unit": "min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/ieee-c57-91-insulation-aging-acceleration-tau-w.yml",
+                "span": "value: 5",
+                "tier_span": "Winding time constant: 5 minutes. [verified]"
               }
             }
           ]

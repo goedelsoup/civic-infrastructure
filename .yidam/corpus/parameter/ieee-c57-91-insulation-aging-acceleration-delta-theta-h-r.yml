@@ -1,0 +1,28 @@
+class: parameter
+label: "IEEE C57.91 rated hottest-spot rise over top oil Δθ_H,R, single-phase 5–175 kVA"
+description: |
+  The rated hottest-spot rise over top-oil temperature of the [IEEE C57.91 insulation aging
+  acceleration model](../model/ieee-c57-91-insulation-aging-acceleration.yml). The model's ultimate hottest-spot rise is Δθ_H,R·K^(2m).
+  [Ross, Vuylsteke and Mathieu 2018](../../catalog/wayback-20241228130443-http-arxiv-org-pdf-1807-03225.md) Table 1 prints "Winding hot-spot rise (θ̃w,R) 80 ◦C"
+  and cites it to C57.91-1995 [verified]. Their text defines θ̃w as the difference between the
+  hot-spot and top-oil temperatures. Read that way, 80 °C over the 60 °C oil rise of the same
+  table would put a rated-load hot spot at 170 °C in a 30 °C ambient, with F_AA near 200.
+  L_normal is defined at rated load in a 30 °C ambient, and F_AA is 1 at 110 °C. Those two
+  give 80 °C as the rise of the hot spot over ambient, so the printed 80 is read as over
+  ambient, not over oil.
+  Rated hottest-spot rise over top oil: 80 − 60 = 20 °C. [inference]
+properties:
+  symbol: "Δθ_H,R"
+  value: 20
+  unit: "°C"
+  distribution: point
+  basis: derived
+  valid_over: "single-phase distribution transformers 5–175 kVA with a 60 °C rated top-oil rise; derived from a printed 80 °C read as hot spot over ambient"
+  standing: inference
+links:
+  - target: ../model/ieee-c57-91-insulation-aging-acceleration.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20241228130443-http-arxiv-org-pdf-1807-03225.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

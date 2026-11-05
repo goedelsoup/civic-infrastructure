@@ -1,0 +1,27 @@
+class: parameter
+label: "IEEE C57.91 rated top-oil rise Δθ_TO,R, single-phase 5–175 kVA"
+description: |
+  The rated top-oil rise over ambient of the [IEEE C57.91 insulation aging acceleration
+  model](../model/ieee-c57-91-insulation-aging-acceleration.yml), the oil's rise at rated load once it has settled. The model's ultimate top-oil
+  rise scales it by [(K²R + 1)/(R + 1)]^n.
+  Ross, Vuylsteke and Mathieu run GridLAB-D's built-in C57.91-1995 model and give one value
+  for every single-phase rating from 5 to 175 kVA. They take it from an Australian utility's
+  pole-mount transformer specification, Ergon Energy/Energex 2012, not from the standard.
+  It is a purchase limit, not a measurement of any unit [inference].
+  Source: [Ross, Vuylsteke and Mathieu 2018](../../catalog/wayback-20241228130443-http-arxiv-org-pdf-1807-03225.md) Table 1, "Top-oil rise (θ̃oil,R) 60 ◦C [22]".
+  Top-oil rise at rated load: 60 °C. [verified]
+properties:
+  symbol: "Δθ_TO,R"
+  value: 60
+  unit: "°C"
+  distribution: point
+  basis: chosen
+  valid_over: "single-phase oil-filled distribution transformers 5–175 kVA, as one value for every rating; a utility purchase specification's figure"
+  standing: verified
+links:
+  - target: ../model/ieee-c57-91-insulation-aging-acceleration.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20241228130443-http-arxiv-org-pdf-1807-03225.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
