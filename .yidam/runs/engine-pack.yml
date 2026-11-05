@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 6413068fb5a65f0f0cabc00f511ce4a0cf9094304444cf899e8a455091e2885c
+input_state: 66446de11ab23b4e829b699ad686ca6ca8631c8032e57d2e07cf641c9f9101f3
 input:
-  commit: d2fbe7e2b5d9805b168b2e40d6ddd0021eb66ef0
+  commit: 347d67805e10d8f11999eb187a77dd05dd920399
   manifest_sha256: 18025fb99b047d07dbe5018449805e3176ca145003986d473c9a33f099d640a0
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -22,7 +22,7 @@ input:
   - .yidam/corpus/service-level-measure/saidi.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: c7f2c43b30a12a4fc28e151040009ca311c30bf5240469f47130cbf310ce35ae
+    sha256: 8b598dcd93bb381b155977ad39128323b1f5fb7c7e3b31ec29716fcd2f654dd8
   - path: .yidam/corpus/failure-mode/flexible-pavement-serviceability-loss.yml
     sha256: bdfa778f0101763412fd2c6d609b5efa7f08e5bfc05eb81c441720f2a895859b
   - path: .yidam/corpus/failure-mode/transformer-insulation-thermal-aging.yml
@@ -42,7 +42,7 @@ input:
   - path: .yidam/corpus/model/hers-pavement-improvement.yml
     sha256: cff07c3bd7dc52b26bc826a9c902ba08a920aff532a75f6a3935be1eecee37ce
   - path: .yidam/corpus/model/ieee-c57-91-insulation-aging-acceleration.yml
-    sha256: 9914a3abc0433927e21f22c5174775d0b508d01d57ae87e70c0dda7bbda240e6
+    sha256: 6969c475550d808b43ce7fa82b4608ff241590d92ea8b391ea06dc1524d0cb00
   - path: .yidam/corpus/model/shamir-howard-exponential-break-model.yml
     sha256: 573b03f5695255fc42a33c2c178daa7bebe07b5ef0ccea77e77209a3ff2c76fc
   - path: .yidam/corpus/parameter/ACTIONS.md
@@ -193,12 +193,24 @@ input:
     sha256: 19e550545fa7a1d4dbbc1e761fd8e583353fb0cd85ac36bd9b478c9517649eb1
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-b.yml
     sha256: 2bcf839045d3d2315ae557042c7403e0cc4dce2dffecd2b3a3674c17ebc27ce8
+  - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-delta-theta-h-r.yml
+    sha256: 6effde02af9a59a42b52c484ddfb1dc461047196655bac97442618af9bf9cc3d
+  - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-delta-theta-to-r.yml
+    sha256: 7554e6dad1c544e9377593a0944db85285335c707a295fb1524497c516414a11
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-l-normal.yml
     sha256: 9cb0f31c7544d725601355e4eef6a255855ea9a956bfaf1ef278695f2ffcb24a
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-m.yml
     sha256: c4abab5aa8ff15ed4aa7ddc2d22677986a33125b19020bd2fcc9d7f5e75ddae0
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-n.yml
     sha256: 298e0c46d2b8fdddd8f05cacf51acfa6c42c5676d69bd5025343904e8bf2ee36
+  - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-r.yml
+    sha256: c53b8d881796f8fb8469ba8bd6d44cd5babef3b97d462641c04a57838773c8f9
+  - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-tau-to.yml
+    sha256: 450e1bab00ad816a1254b736bdc66c99a33f63d41a7f6ab172e438e705e07e07
+  - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-tau-w.yml
+    sha256: 63ac6005751cbf7134c5c99439d2eaca66b264b2495787d7362131ab634d98e0
+  - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-theta-a-ref.yml
+    sha256: 60e9ac1962a7b304107ff4ec7821678b8bd7df36ab29497d199b57465a170bec
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml
     sha256: 8ce92ec0bc491906a011b86cedc98afc1aaaa0dbf93c62ee6f8abd75f7b8e413
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-a.yml
@@ -209,12 +221,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: 865746891c2930c76d34bca7721926ec8ec0b3a995bcc0b7b05a5fa7c3d9f53e
+  resolved_graph_sha256: 46b708950092532c3032179f00035dc59dd93f0f7404372931757385fa473c40
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 2c706629f4b3ce31d199c793345090d75283bc7447cd830dd7d8b856b2a272e2
+  sha256: 0ff179d04eb73a7b4ea17419fbe0c458df639c58a87ff50c132306d6f4580819
 - path: .yidam/computed/engine-pack.json
-  sha256: fb50295e2171a8eb1e42f39540f69bdd799939e1ea31f2e97d2c623524e5d039
+  sha256: 745d2812a12929cc01cc8b840c7758c33be0e8cf2803c886af0c1fdb73ea3784

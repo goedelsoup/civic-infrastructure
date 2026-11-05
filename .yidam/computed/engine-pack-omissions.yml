@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: d2fbe7e2b5d9805b168b2e40d6ddd0021eb66ef0
+input_commit: 347d67805e10d8f11999eb187a77dd05dd920399
 exported:
   models: 5
-  parameter_sets: 11
-  parameters: 71
+  parameter_sets: 12
+  parameters: 76
   scenarios: 0
   fixtures: 0
   effects: 2
@@ -16,7 +16,7 @@ models:
   - model: model/hers-pavement-improvement.yml
     sets: [wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot]
   - model: model/ieee-c57-91-insulation-aging-acceleration.yml
-    sets: [wayback-20260115191652-https-arxiv-org-pdf-1805-00630]
+    sets: [wayback-20260115191652-https-arxiv-org-pdf-1805-00630, wayback-20241228130443-http-arxiv-org-pdf-1807-03225]
   - model: model/shamir-howard-exponential-break-model.yml
     sets: [wayback-20240415051830-https-pp-bme-hu-ci-article-download]
 omitted_models: []
@@ -33,5 +33,7 @@ omitted_parameters:
     reason: "unit 'in' has no engine unit"
   - node: parameter/hers-pavement-improvement-df-flexible-over-7000000-esal.yml
     reason: "unit 'in' has no engine unit"
+  - node: parameter/ieee-c57-91-insulation-aging-acceleration-tau-to.yml
+    reason: "standing is open"
   - node: parameter/shamir-howard-exponential-break-model-n-t0.yml
     reason: "standing is open; unit 'per km per year' has no engine unit: Kleiner and Rajani 2001 and 2002 give N in km-1 year-1, a break rate per length per time the schema has no unit for"
