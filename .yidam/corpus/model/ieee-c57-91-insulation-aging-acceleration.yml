@@ -16,9 +16,13 @@ description: |
   60 °C top-oil rise, an 80 °C hot-spot rise, a 5-minute winding time constant and full-load
   and no-load losses by rating. Its ultimate-rise exponents, 1.6 and 0.8, are the 2m and n
   held here. The 80 °C is held as a rise over ambient, so 20 °C over top oil. R is read from
-  the loss ranges [inference]. The oil time constant is computed from C57.91's Eqs. 14–15,
-  which are not held, and an hourly ambient series for any place is not held either. Until
-  both are, θ_H can be run only with a τ_TO supplied from outside the corpus [open].
+  the loss ranges [inference]. The oil time constant is computed from the same table's weights,
+  oil volumes and losses by the thermal capacity and Tr = C·θor/Pr that [Zocholl and Guzman
+  1999](../../catalog/wayback-20260613154012-https-selinc-com-api-download-3678.md) restate
+  from C57.91-1995 [verified]. It comes to 181–332 minutes at rated load, a computation and not
+  a measurement [inference]. So θ_H can now be run from the corpus at a steady or stepped load
+  against a fixed ambient [inference]. An hourly ambient series for any place, and an hourly
+  load shape for any class of customer, are not held [open].
 properties:
   model_type: deterioration
   formulation: |
@@ -41,6 +45,8 @@ links:
   - target: ../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md
     relationship: cites
   - target: ../../catalog/wayback-20241228130443-http-arxiv-org-pdf-1807-03225.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260613154012-https-selinc-com-api-download-3678.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
