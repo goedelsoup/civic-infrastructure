@@ -82,19 +82,19 @@ UNITS = {
     "line-stops": "count",
     "thousand residents": "thousands",
     "thousand jobs": "thousands",
+    # Widened at city-engine e3b9628c for the Shamir–Howard base-year break rate, whose node gives
+    # Kleiner and Rajani's km-1 year-1. The spelling maps; N(t0) stays out for its open standing.
+    "per km per year": "1/(km*yr)",
 }
 
 # Parameters whose source prints no unit. The node's unit stays `unstated`, because that is what
 # the source gives. The omission names the unit the node itself reads it as, and that reading's
 # standing, so city-engine sees which unit would be needed if the reading were settled. Each note
-# restates the node's own prose; none is a finding of this step. Shamir–Howard N(t0) is here for
-# the other case: its unit is stated, and the note names why the schema cannot carry it. The
-# AASHTO layer coefficients a1–a3 left this table at the pavement-cost phase, for UNIT_READINGS.
-UNSTATED = {
-    "parameter/shamir-howard-exponential-break-model-n-t0.yml":
-        "Kleiner and Rajani 2001 and 2002 give N in km-1 year-1, a break rate per length per time "
-        "the schema has no unit for",
-}
+# restates the node's own prose; none is a finding of this step. The AASHTO layer coefficients
+# a1–a3 left this table at the pavement-cost phase, for UNIT_READINGS, and Shamir–Howard N(t0)
+# at the transformer-oil-time-constant phase, when the schema gained 1/(km*yr). It is empty, and
+# kept for the next node whose unit the schema lacks.
+UNSTATED = {}
 
 # The note on the AASHTO layer coefficients a1–a3, which all rest on the same reading.
 COEFFICIENT_NOTE = ("FHWA NHI-05-037 gives the coefficient no unit and the thickness in inches [verified]. "

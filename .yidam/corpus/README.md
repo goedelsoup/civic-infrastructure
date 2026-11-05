@@ -91,7 +91,7 @@ Sorted by: kind, then alphabetically.
 | [aashto-1993-flexible-structural-number.yml](model/aashto-1993-flexible-structural-number.yml) | model | AASHTO 1993 Flexible Pavement Design Equation | 5 | 6v / 3i / 1o | 0v / 2i / 0o | 62 |
 | [design-esal-accumulation.yml](model/design-esal-accumulation.yml) | model | Design ESALs from Traffic Volume and Truck Factors | 5 | 6v / 3i / 1o | 0v / 1i / 0o | 51 |
 | [hers-pavement-improvement.yml](model/hers-pavement-improvement.yml) | model | HERS Pavement Improvement Rule — Resurface or Reconstruct by PSR, and Its Effect on PSR and SN | 4 | 10v / 4i / 0o | 0v / 2i / 0o | 52 |
-| [ieee-c57-91-insulation-aging-acceleration.yml](model/ieee-c57-91-insulation-aging-acceleration.yml) | model | IEEE C57.91 Insulation Aging Acceleration Model | 5 | 2v / 2i / 1o | 0v / 2i / 0o | 46 |
+| [ieee-c57-91-insulation-aging-acceleration.yml](model/ieee-c57-91-insulation-aging-acceleration.yml) | model | IEEE C57.91 Insulation Aging Acceleration Model | 6 | 3v / 4i / 0o | 0v / 2i / 0o | 52 |
 | [shamir-howard-exponential-break-model.yml](model/shamir-howard-exponential-break-model.yml) | model | Shamir–Howard Exponential Break-Rate Model | 6 | 4v / 3i / 1o | 0v / 3i / 0o | 50 |
 | [aashto-1993-flexible-structural-number-a1.yml](parameter/aashto-1993-flexible-structural-number-a1.yml) | parameter | AASHTO 1993 layer coefficient a1, asphalt concrete surface (AASHO Road Test) | 7 | 12v / 5i / 4o | — | 78 |
 | [aashto-1993-flexible-structural-number-a2-base-40000-psi.yml](parameter/aashto-1993-flexible-structural-number-a2-base-40000-psi.yml) | parameter | AASHTO 1993 layer coefficient a2, A-1-a granular base at 40,000 psi (FHWA NHI baseline design) | 3 | 2v / 2i / 0o | — | 30 |
@@ -171,7 +171,7 @@ Sorted by: kind, then alphabetically.
 | [ieee-c57-91-insulation-aging-acceleration-m.yml](parameter/ieee-c57-91-insulation-aging-acceleration-m.yml) | parameter | IEEE C57.91 hottest-spot rise exponent m, ONAN | 3 | 1v / 0i / 0o | — | 23 |
 | [ieee-c57-91-insulation-aging-acceleration-n.yml](parameter/ieee-c57-91-insulation-aging-acceleration-n.yml) | parameter | IEEE C57.91 top-oil rise exponent n, ONAN | 3 | 1v / 0i / 0o | — | 23 |
 | [ieee-c57-91-insulation-aging-acceleration-r.yml](parameter/ieee-c57-91-insulation-aging-acceleration-r.yml) | parameter | IEEE C57.91 loss ratio R, single-phase 5–175 kVA | 3 | 1v / 1i / 0o | — | 29 |
-| [ieee-c57-91-insulation-aging-acceleration-tau-to.yml](parameter/ieee-c57-91-insulation-aging-acceleration-tau-to.yml) | parameter | IEEE C57.91 oil time constant τ_TO | 3 | 1v / 0i / 1o | — | 26 |
+| [ieee-c57-91-insulation-aging-acceleration-tau-to.yml](parameter/ieee-c57-91-insulation-aging-acceleration-tau-to.yml) | parameter | IEEE C57.91 oil time constant τ_TO, single-phase 5–175 kVA | 4 | 3v / 4i / 0o | — | 52 |
 | [ieee-c57-91-insulation-aging-acceleration-tau-w.yml](parameter/ieee-c57-91-insulation-aging-acceleration-tau-w.yml) | parameter | IEEE C57.91 winding time constant τ_w | 3 | 1v / 0i / 0o | — | 24 |
 | [ieee-c57-91-insulation-aging-acceleration-theta-a-ref.yml](parameter/ieee-c57-91-insulation-aging-acceleration-theta-a-ref.yml) | parameter | IEEE C57.91 reference ambient temperature θ_A,ref | 3 | 0v / 1i / 1o | — | 27 |
 | [ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml](parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml) | parameter | IEEE C57.91 reference hottest-spot temperature θ_H,ref | 3 | 1v / 0i / 0o | — | 24 |

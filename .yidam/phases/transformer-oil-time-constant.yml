@@ -1,0 +1,9 @@
+format_version: 1
+phase: transformer-oil-time-constant
+type: Investigation
+input:
+  commit: 0d15b8ab72cd0f190799a1026a5f8c0221800b0e
+  manifest_sha256: 18025fb99b047d07dbe5018449805e3176ca145003986d473c9a33f099d640a0
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2

@@ -315,6 +315,47 @@ decision: |
     parameters are new. Omitted: the six D_f values, Shamir–Howard N(t0) and C57.91 τ_TO.
     The pack validates against the schema at city-engine `82728f01`, and the step's own span
     check holds every source.
+  **On city-engine's follow-up at `f039593`**, its question 6 on the same prompt. It runs C57.91
+  at a steady 0.85 of rating, a gameplay default, and asks what would replace it: DOE's initial
+  peak loading as a distribution to draw from, a representative residential peak, an hourly load
+  shape, and τ_TO or C57.91's equations for it. Its lives of 96–104 years at 0.85 are engine
+  output, read as a question and not as evidence about transformers. The corpus answers at the
+  `transformer-oil-time-constant` phase, checked in a throwaway worktree before this revision
+  was written.
+  - **τ_TO: in, at inference.** [Zocholl and Guzman
+    1999](../catalog/wayback-20260613154012-https-selinc-com-api-download-3678.md) restate
+    C57.91-1995's thermal capacity and Tr = C·θor/Pr. Applied in the node to Ross's Table 1
+    weights, oil volumes and losses, paired end for end as R is, they give a rated oil time
+    constant of 181–332 minutes. `tau_to` enters the Ross set as observed-range 181–332 `min`,
+    inference. It is a computation from catalogue inputs, not an observation. Paired the other
+    way, the same table gives 94–640. The governing text is the node's summary sentence. The
+    pack carries the rated constant only. Eq. 8, which scales it with load and the exponent n,
+    is in the node as a source's form and is not a parameter.
+  - **DOE's initial peak loading: still held, not exported.** Two things stop it besides a
+    load condition not being a model parameter.
+    - The schema has no triangular kind. As uniform 50–130 it would be sampled flat, which DOE
+      does not say. As observed-range it would claim an observation, and it is a regulator's
+      assumption.
+    - The triangle's apex is not printed. DOE calls 85% a median in 2021 and a mean in 2024. The
+      node's apex of 75 follows only from the mean reading, and is [inference].
+    The 0.5%/yr growth to a 50% cap is a percent per year, which the schema lacks, and turning
+    it into `1/yr` would be a conversion. With a triangular kind (min, mode, max), the node
+    could give 50–130 with a mode of 75 at inference and the pack could carry it.
+  - **A representative residential peak: none held.** The node's magnitude stays [open].
+    Dominion's residential mode of 0.51 (0.46 over all banks) is the most common peak, with a
+    spread at half the mode's count. It is not a distribution the schema has, and a mode held all
+    day is not a peak load. KUA's are threshold counts. These stay findings in the node.
+  - **Hourly load shape: not held.** One search found no source printing a residential day
+    per unit of peak. The schema has no time-series section either. It stays [open] in the
+    model.
+  - **N(t0)'s unit maps; its standing does not.** The schema's new `1/(km*yr)` takes the node's
+    `per km per year`, and the UNSTATED note goes. N(t0) stays out because its standing is open.
+    The node holds Ottawa's fits and no general value. Exporting the fits as sets by material
+    and vintage would need a parameter node for each fit, an extraction this phase did not do.
+  - **At the run:** 5 models, 12 parameter sets, 77 parameters and 2 effects. `tau_to` is new.
+    Omitted: the six D_f values and Shamir–Howard N(t0), for standing alone. The pack loads
+    under city-engine's `pack-inspect` at `e3b9628c`, which validates against the embedded
+    schema, and the step's own span check holds every source.
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
     changes. A revision that breaks a quoted span fails this repository's run, not the engine's

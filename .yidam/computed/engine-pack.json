@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "347d67805e10d8f11999eb187a77dd05dd920399",
+  "corpus_commit": "d43dee80916b104d47f76b51d40864deedd0e231",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -1063,6 +1063,22 @@
                 "node": "parameter/ieee-c57-91-insulation-aging-acceleration-r.yml",
                 "span": "lower: 2.67\n  upper: 3.57",
                 "tier_span": "Loss ratio R from 2.67 to 3.57 across 5–175 kVA, pairing the printed range ends in order. [inference]"
+              }
+            },
+            {
+              "name": "tau_to",
+              "symbol": "τ_TO",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 181,
+                "max": 332
+              },
+              "unit": "min",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/ieee-c57-91-insulation-aging-acceleration-tau-to.yml",
+                "span": "lower: 181\n  upper: 332",
+                "tier_span": "Rated oil time constant from 181 to 332 minutes across 5–175 kVA, from Zocholl and Guzman's Eq. 9 on Ross's Table 1 paired end for end. [inference]"
               }
             },
             {

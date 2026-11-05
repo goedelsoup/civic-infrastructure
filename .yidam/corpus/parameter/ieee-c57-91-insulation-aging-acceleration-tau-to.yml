@@ -1,5 +1,5 @@
 class: parameter
-label: "IEEE C57.91 oil time constant τ_TO"
+label: "IEEE C57.91 oil time constant τ_TO, single-phase 5–175 kVA"
 description: |
   The oil time constant of the [IEEE C57.91 insulation aging acceleration model](../model/ieee-c57-91-insulation-aging-acceleration.yml): how
   fast the top-oil rise approaches its ultimate value. No held source prints a value for a
@@ -7,20 +7,46 @@ description: |
   [Ross, Vuylsteke and Mathieu 2018](../../catalog/wayback-20241228130443-http-arxiv-org-pdf-1807-03225.md) do not print it. "The oil time constant τoil is
   computed according to equations (14) and (15) in [21]", from the rating's oil volume,
   core-and-coil weight, tank-fittings weight and losses, which their Table 1 gives as ranges
-  over 5–175 kVA [verified]. Those equations of C57.91 are not held, so the value cannot be
-  derived here. It stays [open] until the standard, or a source printing τ_TO for a small unit,
-  is read.
+  over 5–175 kVA [verified]. Their [21] is C57.91-1995.
+  [Zocholl and Guzman 1999](../../catalog/wayback-20260613154012-https-selinc-com-api-download-3678.md)
+  restate C57.91-1995's model and print the computation. The rated time constant, with the
+  initial top-oil rise at zero, is Tr = C·θor/Pr in hours. C is the thermal capacity in
+  watt-hours per degree: 0.06 × core-and-coil weight in pounds, plus 0.04 × tank-and-fittings
+  weight in pounds, plus 1.33 × gallons of oil. Pr is the total loss at rated load in watts
+  (Eq. 9) [verified]. That this is what Ross et al. call Eqs. 14–15 is [inference]: the paper
+  numbers its equations its own way, and its C is the one weights-and-oil formula Ross's inputs
+  feed.
+  The figure is the rated constant Tr. At other loads Zocholl and Guzman's Eq. 8 scales it by
+  the initial and ultimate rises and the exponent n [verified], so an engine stepping hourly
+  over a changing load would need that step too [inference]. No source is held that measured
+  τ_TO on a small unit, so the range is a computation from catalogue inputs, not an observation.
+  The computation below rests on three readings, each [inference]. The table's ranges are
+  paired end for end with 5 kVA first, as the loss ratio R is; paired the other way, the same
+  table would give 94 and 640 minutes. A per-unit loss is taken as watts per volt-ampere of
+  rating. And the whole catalogue tank-and-fittings weight is taken to hold heat, which may
+  overstate C for a unit whose cabinet or base does not touch the oil.
+  Applied to Ross's Table 1, with θor = 60 °C and the total loss taken as the per-unit full-load
+  and no-load losses times the rating in watts:
+  - 5 kVA: C = 0.06 × 56.6 + 0.04 × 67.9 + 1.33 × 5.7 = 13.7 Wh/°C, Pr = (0.0232 + 0.0065) ×
+    5,000 = 148.5 W, so Tr = 5.53 h, or 332 minutes;
+  - 175 kVA: C = 0.06 × 484.9 + 0.04 × 581.9 + 1.33 × 62.7 = 135.8 Wh/°C, Pr = (0.0112 + 0.0042)
+    × 175,000 = 2,695 W, so Tr = 3.02 h, or 181 minutes.
+  Rated oil time constant from 181 to 332 minutes across 5–175 kVA, from Zocholl and Guzman's Eq. 9 on Ross's Table 1 paired end for end. [inference]
 properties:
   symbol: "τ_TO"
   unit: "min"
-  distribution: point
+  distribution: observed-range
+  lower: 181
+  upper: 332
   basis: derived
-  valid_over: "single-phase distribution transformers 5–175 kVA"
-  standing: open
+  valid_over: "single-phase distribution transformers 5–175 kVA at rated load; the bounds pair the printed weight, oil and loss ranges end for end, which the source does not state"
+  standing: inference
 links:
   - target: ../model/ieee-c57-91-insulation-aging-acceleration.yml
     relationship: parameter-of
   - target: ../../catalog/wayback-20241228130443-http-arxiv-org-pdf-1807-03225.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260613154012-https-selinc-com-api-download-3678.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
