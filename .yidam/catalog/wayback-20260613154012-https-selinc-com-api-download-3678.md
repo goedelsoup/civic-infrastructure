@@ -13,6 +13,10 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-05
     from: 0
+    readings:
+      - sha256: 2b900afc2d0defe59661bc54514bd49a1fe3799ea32049992213db5fb0fd8a81
+        media_type: text/plain
+        by: pdf-extract 0.12.1
 ---
 
 # wayback:20260613154012/https://selinc.com/api/download/3678/?lang=en
