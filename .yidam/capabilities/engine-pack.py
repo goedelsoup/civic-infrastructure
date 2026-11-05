@@ -61,6 +61,9 @@ UNITS = {
     "dB/°C": "dB/degC",
     "g km-1 vehicle-1": "g/(veh*km)",
     "minutes/week": "min/week",
+    # Widened at the transformer-thermal-inputs phase for C57.91's winding and oil time constants.
+    "min": "min",
+    "minutes": "min",
     # Widened at city-engine 1dcd837. What is counted (residents, jobs, line-stops) is the
     # parameter's name, not its unit. A compound unit built on these, such as `ln ratio per unit
     # SGF`, is not mapped.
