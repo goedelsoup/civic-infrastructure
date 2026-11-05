@@ -10,6 +10,15 @@ description: |
   they are small ONAN mineral-oil transformers of the same kind [inference]. It predicts
   insulation life consumed, not failure. Converting aging to a failure probability needs a
   failure-rate source not held here [open].
+  The rated inputs for small single-phase units come from [Ross, Vuylsteke and Mathieu
+  2018](../../catalog/wayback-20241228130443-http-arxiv-org-pdf-1807-03225.md) Table 1, which
+  parameterises GridLAB-D's model of C57.91-1995 for 5–175 kVA [verified]. The table gives a
+  60 °C top-oil rise, an 80 °C hot-spot rise, a 5-minute winding time constant and full-load
+  and no-load losses by rating. Its ultimate-rise exponents, 1.6 and 0.8, are the 2m and n
+  held here. The 80 °C is held as a rise over ambient, so 20 °C over top oil. R is read from
+  the loss ranges [inference]. The oil time constant is computed from C57.91's Eqs. 14–15,
+  which are not held, and an hourly ambient series for any place is not held either. Until
+  both are, θ_H can be run only with a τ_TO supplied from outside the corpus [open].
 properties:
   model_type: deterioration
   formulation: |
@@ -30,6 +39,8 @@ links:
     relationship: applies-to
     claim_tag: inference
   - target: ../../catalog/wayback-20260115191652-https-arxiv-org-pdf-1805-00630.md
+    relationship: cites
+  - target: ../../catalog/wayback-20241228130443-http-arxiv-org-pdf-1807-03225.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
