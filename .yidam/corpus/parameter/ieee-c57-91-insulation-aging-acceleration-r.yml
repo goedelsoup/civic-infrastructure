@@ -1,0 +1,29 @@
+class: parameter
+label: "IEEE C57.91 loss ratio R, single-phase 5–175 kVA"
+description: |
+  The ratio of load loss at rated load to no-load loss in the [IEEE C57.91 insulation aging
+  acceleration model](../model/ieee-c57-91-insulation-aging-acceleration.yml), the R in the ultimate top-oil rise Δθ_TO,R·[(K²R + 1)/(R + 1)]^n.
+  [Ross, Vuylsteke and Mathieu 2018](../../catalog/wayback-20241228130443-http-arxiv-org-pdf-1807-03225.md) write that term with lfl/lnl in its place. Their
+  Table 1 gives the full-load loss as "0.0232-0.0112 per unit" and the no-load loss as
+  "0.0065-0.0042 per unit", ranges that "depend on the rating of the transformer (5
+  kVA-175 kVA)" [verified]. The source is a 2010 KEMA study for the Pacific Power Association.
+  The table does not pair the range ends with ratings. Taking first end with first end gives
+  0.0232/0.0065 = 3.57 and 0.0112/0.0042 = 2.67. Pairing them the other way would give 5.52
+  and 1.72. No value is given for any single rating, such as 25 kVA.
+  Loss ratio R from 2.67 to 3.57 across 5–175 kVA, pairing the printed range ends in order. [inference]
+properties:
+  symbol: "R"
+  unit: "dimensionless"
+  distribution: observed-range
+  lower: 2.67
+  upper: 3.57
+  basis: derived
+  valid_over: "single-phase distribution transformers 5–175 kVA; the bounds pair the printed loss ranges end for end, which the source does not state"
+  standing: inference
+links:
+  - target: ../model/ieee-c57-91-insulation-aging-acceleration.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20241228130443-http-arxiv-org-pdf-1807-03225.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

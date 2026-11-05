@@ -1,0 +1,26 @@
+class: parameter
+label: "IEEE C57.91 oil time constant τ_TO"
+description: |
+  The oil time constant of the [IEEE C57.91 insulation aging acceleration model](../model/ieee-c57-91-insulation-aging-acceleration.yml): how
+  fast the top-oil rise approaches its ultimate value. No held source prints a value for a
+  small ONAN distribution transformer.
+  [Ross, Vuylsteke and Mathieu 2018](../../catalog/wayback-20241228130443-http-arxiv-org-pdf-1807-03225.md) do not print it. "The oil time constant τoil is
+  computed according to equations (14) and (15) in [21]", from the rating's oil volume,
+  core-and-coil weight, tank-fittings weight and losses, which their Table 1 gives as ranges
+  over 5–175 kVA [verified]. Those equations of C57.91 are not held, so the value cannot be
+  derived here. It stays [open] until the standard, or a source printing τ_TO for a small unit,
+  is read.
+properties:
+  symbol: "τ_TO"
+  unit: "min"
+  distribution: point
+  basis: derived
+  valid_over: "single-phase distribution transformers 5–175 kVA"
+  standing: open
+links:
+  - target: ../model/ieee-c57-91-insulation-aging-acceleration.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20241228130443-http-arxiv-org-pdf-1807-03225.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -1,0 +1,24 @@
+class: parameter
+label: "IEEE C57.91 winding time constant τ_w"
+description: |
+  The winding time constant of the [IEEE C57.91 insulation aging acceleration model](../model/ieee-c57-91-insulation-aging-acceleration.yml):
+  how fast the hottest-spot rise over top oil approaches its ultimate value after a change of
+  load. Ross, Vuylsteke and Mathieu give one value for every single-phase rating from 5 to
+  175 kVA and cite it to C57.91-1995. The standard itself is not read here.
+  Source: [Ross, Vuylsteke and Mathieu 2018](../../catalog/wayback-20241228130443-http-arxiv-org-pdf-1807-03225.md) Table 1, "Winding time-constant (τw) 5 min [21]".
+  Winding time constant: 5 minutes. [verified]
+properties:
+  symbol: "τ_w"
+  value: 5
+  unit: "min"
+  distribution: point
+  basis: standard
+  valid_over: "single-phase distribution transformers 5–175 kVA, as one value for every rating"
+  standing: verified
+links:
+  - target: ../model/ieee-c57-91-insulation-aging-acceleration.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20241228130443-http-arxiv-org-pdf-1807-03225.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
