@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260613154012/https://selinc.com/api/download/3678/?lang=en
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 4a2ee60c8a0324ea056ff5ec22bc56496189db4e3ccbe31560d7c4bcddfc961f
+    bytes: 122216
+    media_type: application/pdf
+    retrieved: 2026-11-05
+    from: 0
 ---
 
 # wayback:20260613154012/https://selinc.com/api/download/3678/?lang=en
