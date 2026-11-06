@@ -11,15 +11,16 @@ description: |
   | small urbanized | 1,388 |
   | large urbanized | 2,272 |
 
-  HERS multiplies it by the improved length and the number of existing lanes [verified]. The
-  costs are national averages "expressed in 2002 dollars", and "include both improvement and
-  right-of-way (ROW) costs, but do not include costs such as unusual cut and fill operations,
-  excessive number of structures, or non-construction costs" [verified].
+  HERS multiplies it by the improved length and the number of existing lanes [verified].
 
   Reconstruction sets a high-type flexible pavement's PSR to 4.6 under the
   [HERS pavement improvement rule](../model/hers-pavement-improvement.yml) [verified]. The
   [resurfacing cost](us-hers-urban-interstate-freeway-resurfacing-cost-2002.yml) of the same group is about a
   quarter of this [inference].
+
+  The costs are national averages "expressed in 2002 dollars", and "include both improvement and
+  right-of-way (ROW) costs, but do not include costs such as unusual cut and fill operations,
+  excessive number of structures, or non-construction costs" [verified].
 properties:
   cost_component: renewal
   amount_low: 1376000

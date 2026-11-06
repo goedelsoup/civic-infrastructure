@@ -15,9 +15,6 @@ description: |
   | sod, raised markers, thermoplastic striping | $10,913.04 |
   | initial contingency | $13,196.49 |
 
-  FDOT says the models "are generic in nature, and not based on actual construction projects",
-  for reference only [verified]. So this is a priced recipe, not a cost anyone paid.
-
   The sheet states no lane width or depth. 7,040 SY is a 12-ft lane over a mile and 5,866.67 SY
   a 10-ft strip [inference]. On the 12-ft area the sheet mills 3 in. and places 580.8 TN each of
   a traffic D structural course and an FC-12.5 friction course, 165 lb/SY each [inference]. At
@@ -33,6 +30,9 @@ description: |
   $280,000–416,000 a lane-mile in 2002 dollars
   ([HERS OPA](us-hers-urban-other-principal-arterial-resurfacing-cost-2002.yml)) [verified]. The
   two differ in year, scope and kind of figure, and are not converted [inference].
+
+  FDOT says the models "are generic in nature, and not based on actual construction projects",
+  for reference only [verified]. So this is a priced recipe, not a cost anyone paid.
 properties:
   cost_component: renewal
   amount_low: 277126.24

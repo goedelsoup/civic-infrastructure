@@ -11,10 +11,7 @@ description: |
   | small urbanized | 233 |
   | large urbanized | 286 |
 
-  HERS multiplies it by the improved length and the number of existing lanes [verified]. The
-  costs are national averages "expressed in 2002 dollars", and "include both improvement and
-  right-of-way (ROW) costs, but do not include costs such as unusual cut and fill operations,
-  excessive number of structures, or non-construction costs" [verified].
+  HERS multiplies it by the improved length and the number of existing lanes [verified].
 
   The cost does not vary with overlay depth. HERS sizes a resurfacing overlay at 1.5 to 5.5 in.
   by forecast ESALs (Table 4-9) but prices every resurfacing in a highway group at this one
@@ -24,6 +21,10 @@ description: |
   stated mill-and-overlay depth is [open] here; FDOT's
   [U18 model](florida-u18-urban-arterial-additional-lane-mill-resurface-estimate-2021.yml) is a
   priced depth, but generic.
+
+  The costs are national averages "expressed in 2002 dollars", and "include both improvement
+  and right-of-way (ROW) costs, but do not include costs such as unusual cut and fill
+  operations, excessive number of structures, or non-construction costs" [verified].
 properties:
   cost_component: renewal
   amount_low: 205000
