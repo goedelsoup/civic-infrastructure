@@ -1,9 +1,9 @@
-"""engine-pack: the corpus's models, parameters and effects, as city-engine reads them.
+"""engine-pack: the corpus's models, parameters, effects and lifecycle costs, as city-engine reads them.
 
 Writes $YIDAM_OUT/.yidam/computed/engine-pack.json against city-engine's
 schema/engine-pack.schema.json (pack_format 1), and
 $YIDAM_OUT/.yidam/computed/engine-pack-omissions.yml naming every parameter node and model left
-out, with the reason. Standard library only; deterministic for a given input tree.
+out, and every lifecycle-cost node or row left out, with the reason. Standard library only; deterministic for a given input tree.
 
 Two parts, held to one rule:
 - Models and parameter sets are generated from the `parameter` class: every parameter node at
@@ -14,6 +14,8 @@ Two parts, held to one rule:
   property, so each model's source is the tagged sentence of its description that states the
   form; and the corpus states its effects as prose. No scenario or fixture is curated: none of
   the figures the corpus reports can yet be run from exported parameters (see the decision).
+- Lifecycle costs are curated: which nodes, in which money unit and at which tier, and what to
+  quote. Each value is read from its node, and each scope is the node's cost_basis verbatim.
 Every source the pack records, generated or curated, is checked as city-engine's check-spans
 checks it: the span appears verbatim in the node file, a text carrying the tier's tag lies
 within 600 bytes of it, and no span carries [open]. A curated entry that fails stops the run; a
@@ -256,6 +258,88 @@ EFFECTS = [
 SCENARIOS = []
 FIXTURES = []
 
+# ── lifecycle costs ──────────────────────────────────────────────────────────
+# Curated, in the order the decision gives. Each entry names the node, its money unit, its tier
+# and what to quote; the value is read from the node — `amount_low`, or for `rows` the node's own
+# table rows, each `| key | value |` — never typed here. The scope is always the node's
+# `cost_basis` quoted verbatim, governed by `scope_tier_span`. Every lifecycle-cost node that is
+# not here has its reason in COSTS_LEFT_OUT, and a node in neither stops the run.
+
+LC = "lifecycle-cost/"
+HERS_CITE = {"resurfacing": "§6.2, Eq. 6.3, p. 6-3) [verified]", "reconstruction": "§6.2, Eq. 6.15, p. 6-3) [verified]"}
+HERS_SCOPE = 'or non-construction costs" [verified]'
+HERS_KEYS = ["small urban", "small urbanized", "large urbanized"]
+MD_YEAR = "That the price level is 2002's rests on the table's citation [inference]."
+MD_SCOPE = "baseline built from it [inference]"
+LUBBOCK_CITE = "mylubbock-us.md)) [verified]"
+LUBBOCK_SCOPE = "so it would likely cost more per foot [inference]"
+WALSKI_CITE = "fulltext.md) Table 5-1) [verified]"
+WALSKI_SCOPE = "and profit, without specifications or inspection [verified]"
+PHL = LC + "philadelphia-water-main-replacement-cost-per-mile-2018.yml"
+PHL_YEAR = "Taking July 2018 as the price-year is [inference]"
+FW = LC + "fort-worth-cast-iron-water-main-replacement-estimate-2023.yml"
+FW_CITE = "fortworthtexas-gov-files.md) p. 2) [verified]"
+
+COSTS = (
+    [{"node": LC + f"maryland-{m}-in-place-unit-cost-2002.yml", "unit": "USD2002/lane-mi*in", "tier": "inference",
+      "span": f"of thickness: ${v}", "tier_span": MD_YEAR, "scope_tier_span": MD_SCOPE,
+      "note": "The price is 2002's by the table's citation, \"(MDSHA, 2002)\", not by a stated price year: "
+              "the tier is held at inference for that reading.",
+      "scope_note": "Materials in place only: a section priced from these lines is below what building a street costs [inference]."}
+     for m, v in (("hot-mix-asphalt", "14,250"), ("graded-aggregate-base", "8,200"))]
+    + [{"node": LC + f"us-hers-urban-{g}-{w}-cost-2002.yml", "unit": "1000 USD2002/lane-mi", "tier": "verified",
+        "span": "in thousands of 2002 dollars per lane-mile", "tier_span": HERS_CITE[w],
+        "rows": HERS_KEYS, "row_tier_span": HERS_CITE[w], "scope_tier_span": HERS_SCOPE,
+        "note": "Table 6-1 gives each value in thousands of 2002 dollars, by urban area size; the values are the table's."}
+       for w in ("resurfacing", "reconstruction")
+       for g in ("interstate-freeway", "other-principal-arterial", "minor-arterial-collector")]
+    + [{"node": LC + "florida-u18-urban-arterial-additional-lane-mill-resurface-estimate-2021.yml",
+        "unit": "USD2021/lane-mi", "price_year_note": "October 2021, the model's \"October 2021 Update\"", "tier": "verified",
+        "span": "$277,126.24, version 16-P, \"October 2021 Update\"",
+        "tier_span": "programmanagement.md)) [verified]", "scope_tier_span": "for reference only [verified]",
+        "note": "One additional lane-mile, not a whole project's; generic, not a cost anyone paid."}]
+    + [{"node": LC + f"lubbock-{d}-inch-water-main-aggregate-cost-2022.yml", "unit": "USD2022/ft",
+        "price_year_note": "December 2022, the schedule's date of December 1, 2022", "tier": "verified",
+        "span": f"${v} per foot", "tier_span": LUBBOCK_CITE, "scope_tier_span": LUBBOCK_SCOPE,
+        "scope_note": "New main for pro rata charges, not renewal under built streets, which would likely "
+                      "cost more per foot [inference]."}
+       for d, v in (("4", "45.00"), ("6", "65.00"), ("8", "89.00"), ("10", "106.00"), ("12", "128.00"))]
+    + [{"node": FW, "unit": "USD2023/ft", "price_year_note": "September 2023, the estimate's date", "tier": "verified",
+        "span": "$350 to $900 per linear foot in September 2023, rising with diameter", "tier_span": FW_CITE,
+        "rows": ["under 6 in", "6–8 in", "10–12 in", "14–16 in", "18–24 in", "over 24 in"], "row_tier_span": FW_CITE,
+        "scope_tier_span": "that relaying costs more than new laying [inference]",
+        "scope_note": "What the estimate includes (engineering, paving, service reconnection) is held open "
+                      "in the node and is not quoted here."}]
+    + [{"node": PHL, "unit": "USD2018/mi",
+        "price_year_note": "July 2018, the article's date, read as the price year [inference]", "tier": "inference",
+        "span": "one mile of water main replaced", "tier_span": PHL_YEAR,
+        "keyed": [("distribution", "$1.75 million for 6–12 in. distribution mains", 1750000),
+                  ("transmission", "$4.25 million for 16–93 in. transmission mains", 4250000)],
+        "scope_tier_span": PHL_YEAR,
+        "note": "The 48-inch main's $6 million a mile is left out: it is one main, inside the transmission band."}]
+    + [{"node": LC + f"philadelphia-{d}-inch-water-main-relay-1982.yml", "unit": "USD1982/ft", "tier": "verified",
+        "span": f"${v} per foot", "tier_span": WALSKI_CITE, "scope_tier_span": WALSKI_SCOPE,
+        "note": "Walski's own adjustment to 1982 dollars with ENR for Philadelphia, not a conversion made here."}
+       for d, v in (("8", "96.6"), ("12", "115.5"))]
+)
+
+PER_PROJECT = "priced per project, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+PER_ROUNDABOUT = "priced per roundabout installation, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+PER_YEAR = "priced per roundabout per year, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+NATIONAL_NEED = "a national 20-year capital need, a total and not a per-unit cost"
+COSTS_LEFT_OUT = {
+    LC + "us-water-main-cleaning-and-lining-project-cost-1984.yml": PER_PROJECT,
+    LC + "maryland-flexible-pavement-baseline-initial-construction-2002.yml":
+        "the sum of the two layer prices at one structure; exported, it would carry the layer lines twice",
+    LC + "us-drinking-water-transmission-distribution-need-2015.yml": NATIONAL_NEED,
+    LC + "us-drinking-water-transmission-distribution-need-2021.yml": NATIONAL_NEED,
+    LC + "placer-county-roundabout-illumination-annual-2023.yml": PER_YEAR,
+    LC + "placer-county-roundabout-landscaping-annual-2023.yml": PER_YEAR,
+    LC + "wisconsin-wis76-roundabout-annual-maintenance-2020.yml": PER_YEAR,
+}
+ROUNDABOUT = re.compile(r"roundabout")
+PARTLY_LEFT_OUT = {PHL: "the 48-inch main's $6,000,000 a mile: one main, inside the 16–93 in. transmission band"}
+
 # ── the graph ─────────────────────────────────────────────────────────────────
 
 
@@ -344,6 +428,11 @@ def cited(pack):
             yield from cited_param(f"scenario/{s['id']}/{p['name']}", p)
     for e in pack["effects"]:
         yield f"effect/{e['id']}", e["source"], e["tier"]
+    for c in pack.get("costs", []):
+        yield f"cost/{c['node']}", c["source"], c["tier"]
+        yield f"cost/{c['node']}/scope", c["scope"], None
+        for r in c.get("by_key", []):
+            yield f"cost/{c['node']}/{r['key']}", r["source"], c["tier"]
     for f in pack["fixtures"]:
         t = f["target"]
         yield f"fixture/{f['id']}/target", t["source"], t["tier"]
@@ -598,6 +687,120 @@ def models(graph, omitted):
 # ── assembling and checking ───────────────────────────────────────────────────
 
 
+MONEY_UNIT = re.compile(r"^(1000 )?USD(19|20)[0-9]{2}/(lane-mi\*in|lane-mi|ft|mi)$")  # $defs/moneyUnit
+
+
+def number(v):
+    return int(v) if isinstance(v, float) and v.is_integer() else v
+
+
+def jurisdiction(path, node, graph):
+    names = []
+    for rel, raw, _, _ in node["links"]:
+        if rel == "measured-in":
+            target = os.path.normpath(os.path.join(os.path.dirname(path), raw))
+            if target in graph:
+                names.append(graph[target]["label"])
+    return names
+
+
+def cost_rows(path, keys, tier_span):
+    """The node's own `| key | value | …` rows, each value as the table prints it."""
+    text = body(path).decode("utf-8")
+    out = []
+    for key in keys:
+        m = re.search(r"^  \| " + re.escape(key) + r" \| ([0-9][0-9,]*(?:\.[0-9]+)?) \|", text, re.M)
+        if not m:
+            raise SystemExit(f"engine-pack: {path} has no table row for {key!r}")
+        row = m.group(0).strip()
+        out.append({"key": key, "value": float(m.group(1).replace(",", "")),
+                    "source": src(path, row, tier_span)})
+    return out
+
+
+def costs(graph, omitted):
+    out = []
+    for c in COSTS:
+        path = c["node"]
+        node = graph.get(path)
+        if node is None:
+            raise SystemExit(f"engine-pack: curated cost {path} is not in the input tree")
+        props = node["props"]
+        places = jurisdiction(path, node, graph)
+        if len(places) != 1:
+            raise SystemExit(f"engine-pack: {path} is measured-in {len(places)} jurisdictions in the input tree")
+        entry = {"node": path, "label": node["label"]}
+        if "rows" in c:
+            entry["by_key"] = cost_rows(path, c["rows"], c["row_tier_span"])
+        elif "keyed" in c:
+            entry["by_key"] = [{"key": k, "value": v, "source": src(path, span, c["tier_span"])}
+                               for k, span, v in c["keyed"]]
+        else:
+            entry["value"] = props["amount_low"]
+        entry["unit"] = c["unit"]
+        if "price_year_note" in c:
+            entry["price_year_note"] = c["price_year_note"]
+        entry["tier"] = c["tier"]
+        entry["source"] = src(path, c["span"], c["tier_span"], c.get("note"))
+        entry["scope"] = src(path, props["cost_basis"], c["scope_tier_span"], c.get("scope_note"))
+        entry["jurisdiction"] = places[0]
+        if "value" in entry:
+            entry["value"] = number(entry["value"])
+        for row in entry.get("by_key", []):
+            row["value"] = number(row["value"])
+        out.append(entry)
+    exported = {c["node"] for c in COSTS}
+    for path in sorted(p for p, n in graph.items() if n["class"] == "lifecycle-cost" and p not in exported):
+        reason = COSTS_LEFT_OUT.get(path) or (PER_ROUNDABOUT if ROUNDABOUT.search(path) else None)
+        if reason is None:
+            raise SystemExit(f"engine-pack: {path} is neither exported nor given a reason to leave it out")
+        omitted["costs"].append({"node": path, "reason": reason})
+    for path, what in PARTLY_LEFT_OUT.items():
+        omitted["cost_rows"].append({"node": path, "reason": what})
+    return out
+
+
+def check_costs(pack, graph):
+    problems = []
+    for c in pack.get("costs", []):
+        where = c["node"]
+        node = graph.get(where)
+        if node is None or node["class"] != "lifecycle-cost":
+            problems.append(f"{where}: not a lifecycle-cost node in the input tree")
+            continue
+        props = node["props"]
+        if not MONEY_UNIT.match(c["unit"]):
+            problems.append(f"{where}: unit {c['unit']!r} does not fit the schema's moneyUnit")
+        year = re.search(r"USD(\d{4})/", c["unit"]).group(1)
+        if not str(props.get("price_year", "")).startswith(year):
+            problems.append(f"{where}: unit year {year} is not the node's price_year {props.get('price_year')!r}")
+        if c["scope"]["span"] != props.get("cost_basis"):
+            problems.append(f"{where}: scope is not the node's cost_basis verbatim")
+        shapes = [k for k in ("value", "distribution", "by_key") if k in c]
+        if len(shapes) != 1:
+            problems.append(f"{where}: carries {shapes}, not exactly one of value, distribution, by_key")
+            continue
+        scale = 1000 if c["unit"].startswith("1000 ") else 1
+        values = [c["value"]] if "value" in c else [r["value"] for r in c["by_key"]]
+        if any(v < 0 for v in values):
+            problems.append(f"{where}: a value is below zero")
+        lo, hi = props["amount_low"], props["amount_high"]
+        if "value" in c and not (c["value"] * scale == lo == hi):
+            problems.append(f"{where}: value {c['value']} is not the node's amount {lo}–{hi}")
+        if "by_key" in c:
+            keys = [r["key"] for r in c["by_key"]]
+            if len(keys) < 2 or len(set(keys)) != len(keys):
+                problems.append(f"{where}: by_key needs two or more distinct keys")
+            scaled = [v * scale for v in values]
+            if min(scaled) != lo or not max(scaled) <= hi:
+                problems.append(f"{where}: by_key values {scaled} do not span the node's {lo}–{hi} from its low end")
+            if max(scaled) != hi and where not in PARTLY_LEFT_OUT:
+                problems.append(f"{where}: by_key leaves out the node's high {hi} without a reason")
+    nodes = [c["node"] for c in pack.get("costs", [])]
+    problems += [f"cost {n} appears twice" for n in sorted(set(nodes)) if nodes.count(n) > 1]
+    return problems
+
+
 def check(pack, graph):
     problems = []
     for location, source, tier in cited(pack):
@@ -634,7 +837,7 @@ def check(pack, graph):
                     problems.append(f"{m['node']}#{s['id']}/{p['name']}: value outside its valid range")
         ids = [s["id"] for s in m["parameter_sets"]]
         problems += [f"{m['node']}: set {i} appears twice" for i in sorted(set(ids)) if ids.count(i) > 1]
-    return problems
+    return problems + check_costs(pack, graph)
 
 
 def yaml_str(s):
@@ -646,7 +849,7 @@ def main():
     commit = os.environ.get("YIDAM_INPUT_COMMIT", "")
     if not re.fullmatch(r"[0-9a-f]{40}", commit):
         raise SystemExit("engine-pack: $YIDAM_INPUT_COMMIT is not a commit; run this step with `yidam run`")
-    omitted = {"parameters": [], "models": []}
+    omitted = {"parameters": [], "models": [], "costs": [], "cost_rows": []}
     pack = {
         "pack_format": 1,
         "corpus": CORPUS_NAME,
@@ -655,9 +858,10 @@ def main():
             "kind": "capability",
             "name": CORPUS_NAME + "/.yidam/capabilities/engine-pack.py",
             "note": (
-                "Models and parameter sets are generated from the parameter class; formulation sources "
-                "and effects are curated in the capability, and no scenario or fixture is yet supported "
-                "by the corpus. Every span is checked against the corpus at corpus_commit before the pack "
+                "Models and parameter sets are generated from the parameter class; formulation sources, "
+                "effects and which lifecycle costs to export are curated in the capability, each cost's "
+                "values read from its node, and no scenario or fixture is yet supported by the corpus. "
+                "Every span is checked against the corpus at corpus_commit before the pack "
                 "is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
             ),
         },
@@ -666,6 +870,7 @@ def main():
         "scenarios": SCENARIOS,
         "fixtures": FIXTURES,
     }
+    pack["costs"] = costs(graph, omitted)
     problems = check(pack, graph)
     if problems:
         raise SystemExit("engine-pack: refusing to write a pack whose sources do not hold:\n  " + "\n  ".join(problems))
@@ -688,11 +893,12 @@ def main():
         f"  scenarios: {len(pack['scenarios'])}",
         f"  fixtures: {len(pack['fixtures'])}",
         f"  effects: {len(pack['effects'])}",
+        f"  costs: {len(pack['costs'])}",
         "models:",
     ]
     lines += [f"  - model: {m['node']}\n    sets: [{', '.join(s['id'] for s in m['parameter_sets'])}]"
               for m in pack["models"]]
-    for kind in ("models", "parameters"):
+    for kind in ("models", "parameters", "costs", "cost_rows"):
         lines.append(f"omitted_{kind}:" + ("" if omitted[kind] else " []"))
         lines += [f"  - node: {o['node']}\n    reason: {yaml_str(o['reason'])}" for o in omitted[kind]]
     with open(os.path.join(out, "engine-pack-omissions.yml"), "w", encoding="utf-8") as fh:
