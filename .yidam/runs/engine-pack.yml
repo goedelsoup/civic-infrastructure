@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 59965aae3f93f6e00dd138a92ed03e0f2bfcd32b65152322f107159d005aff5d
+input_state: b482f56f3f950565a41684aa3b6df1c98358ed0672a9ceeade36d199a8475e03
 input:
-  commit: 17c6cc000696e41df12a43b58e43ebc3d75cbc3c
-  manifest_sha256: 2bd90ce93ff15f215f6dc95b1eac12ec6bf2a3bcd3ed05a2ba7c0411b2c6826f
+  commit: 1a28830aa76faa166badd854148b043b8a67a8d7
+  manifest_sha256: 6ca357ce1cf41cc8416503b42e4c7cac1d686a90ba62f8baaa2ca54b3aed67cf
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
   - .yidam/capabilities/engine-pack.py
@@ -22,9 +22,11 @@ input:
   - .yidam/corpus/service-level-measure/saidi.yml
   - .yidam/corpus/lifecycle-cost/**
   - .yidam/corpus/jurisdiction/**
+  - .yidam/corpus/revenue-rate/**
+  - .yidam/corpus/revenue-instrument/**
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: c33737b36a2d24d31401ec2c60575b67e4e9ebf0331bf5e058eb6c5dcfdcd5e7
+    sha256: f3092c07a57f9912583586887f947f88d41dcb142e566dc52767a1b2a4da6e34
   - path: .yidam/corpus/failure-mode/flexible-pavement-serviceability-loss.yml
     sha256: bdfa778f0101763412fd2c6d609b5efa7f08e5bfc05eb81c441720f2a895859b
   - path: .yidam/corpus/failure-mode/transformer-insulation-thermal-aging.yml
@@ -335,16 +337,34 @@ input:
     sha256: d2541a936fe4d7ef716ede3472c574abedcbd5c2573d1c37b2bb18f93c7d6739
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-n-t0.yml
     sha256: 0a1d5e76c58044031dc3c37c30d08a6c16d71cd4a4a05b428decbcc4a8ca13bf
+  - path: .yidam/corpus/revenue-instrument/ACTIONS.md
+    sha256: 0341b6bffd7cb42366a4313618a9552370237ffe1b2dcb11cdc76b6da291ad3e
+  - path: .yidam/corpus/revenue-instrument/README.md
+    sha256: 9b8443eb1be5c715d2a051faa5298dd139f8d650ba5d0f48c23380dbaa6374b6
+  - path: .yidam/corpus/revenue-instrument/fort-worth-property-tax.yml
+    sha256: 170e6a3817438e2f424d769432dc82bcdc13515ea68bd043ec9c5bd8099ce5e1
+  - path: .yidam/corpus/revenue-instrument/water-volumetric-user-charge.yml
+    sha256: 04e87b17ad037ce3b7496a7820da5bf55c97c0d28c4fa2df0a1aa92b4869b45a
+  - path: .yidam/corpus/revenue-rate/ACTIONS.md
+    sha256: bedb9f08ce4c38e8ae092279a7a34bc99e224efa38929e19bfba9b15a9cdd013
+  - path: .yidam/corpus/revenue-rate/README.md
+    sha256: 962e1ecfc45d63984045055a4742ef41f28d4ebf717cf82db105d63f951a0a62
+  - path: .yidam/corpus/revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml
+    sha256: 63697506de14f78cf4935cdd459cdbeab8967b77c310149c0d97d2bd5352c1b9
+  - path: .yidam/corpus/revenue-rate/fort-worth-water-service-charge-fixed-2025.yml
+    sha256: 3efefb4fe4afe8b824ef3a10683c8dd6b9eee8e66e44c16ff442bb97f932c92a
+  - path: .yidam/corpus/revenue-rate/fort-worth-water-volume-rate-residential-2025.yml
+    sha256: f6d54855dd3edf548c7087cac3d73b1b20f1d62d5a0edfad0b0f8744a27fbd07
   - path: .yidam/corpus/service-level-measure/pavement-condition-index.yml
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: 48b0287a74da1f0894019da84d57e6e65994d49630824bdc25a945bdb742c123
+  resolved_graph_sha256: 144373cdd1a7131ee504f2c7d5c7b0453fd5bc53b7b89dc5dd5b809b833297db
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: addff4c1fcb6f06efa618c8045e7e2ff2b19aacb79acb1de5fd8cd85ba1bb37f
+  sha256: 1391b871209e07e9975ec218ac25ad62fe2b6745113486964a24ad1002d911eb
 - path: .yidam/computed/engine-pack.json
-  sha256: 946f8db5d8d58b6fa0bf451d65819c964452f0dcb416b293803ae38aab2790a5
+  sha256: 5e3835764cfc78ee87c213cbbe52306c103784f7ab37aab8ee2988f4a935c775
