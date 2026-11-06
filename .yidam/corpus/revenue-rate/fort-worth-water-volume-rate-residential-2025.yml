@@ -46,7 +46,7 @@ properties:
   currency: USD
   per_unit: 100 cubic feet (CCF = 748.1 gallons) of water billed to a residential account in a month, in blocks of first 6 CCF ($2.28), >6 to 18 ($3.19), >18 to 30 ($4.29) and >30 ($5.37)
   price_year: "2025"
-  rate_basis: "Water Volume Rates, Residential, \"Current Rate\" column, Fort Worth Water & Wastewater FY2026 Proposed Budget and 2026 Rate Recommendations (August 2025), p. 10; the current rates are the actual 2025 rates (p. 16). Increasing blocks by monthly volume; values by block, each with its lower and upper bound, not a range. Billed residential average 10.09 CCF a month over the last three years (p. 9)."
+  rate_basis: 'Water Volume Rates, Residential, "Current Rate" column, Fort Worth Water & Wastewater FY2026 Proposed Budget and 2026 Rate Recommendations (August 2025), p. 10; the current rates are the actual 2025 rates (p. 16) [verified]. Increasing blocks by monthly volume, each applied to its slice of use [inference]; values by block, each with its lower and upper bound, not a range. Billed residential average 10.09 CCF a month over the last three years (p. 9) [verified].'
   claim_tag: verified
 links:
   - target: ../revenue-instrument/water-volumetric-user-charge.yml

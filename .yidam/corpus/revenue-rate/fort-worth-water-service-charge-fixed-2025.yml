@@ -43,7 +43,7 @@ properties:
   currency: USD
   per_unit: one water account per month, by meter size from 5/8" x 3/4" ($13.75) to 10" ($2,142.80)
   price_year: "2025"
-  rate_basis: "Water Monthly Service Charge, \"Current Rate\" column, Fort Worth Water & Wastewater FY2026 Proposed Budget and 2026 Rate Recommendations (August 2025), p. 10; the current rates are the actual 2025 rates (p. 16). Charged per account by meter size, all customer classes; the three smallest sizes are \"residential-sized meters\". Values by meter size, not a range."
+  rate_basis: 'Water Monthly Service Charge, "Current Rate" column, Fort Worth Water & Wastewater FY2026 Proposed Budget and 2026 Rate Recommendations (August 2025), p. 10; the current rates are the actual 2025 rates (p. 16) [verified]. Charged per account by meter size; the three smallest sizes are "residential-sized meters" (p. 8) [verified]. That the table applies to every customer class is read from its having no class column [inference]. Values by meter size, not a range.'
   claim_tag: verified
 links:
   - target: ../revenue-instrument/water-volumetric-user-charge.yml
