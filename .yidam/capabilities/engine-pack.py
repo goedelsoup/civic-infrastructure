@@ -340,6 +340,41 @@ COSTS_LEFT_OUT = {
 ROUNDABOUT = re.compile(r"roundabout")
 PARTLY_LEFT_OUT = {PHL: "the 48-inch main's $6,000,000 a mile: one main, inside the 16–93 in. transmission band"}
 
+# ── revenue rates ────────────────────────────────────────────────────────────
+# Curated like the costs: which nodes, in which unit and at which tier, and what to quote. Values
+# are read from the node — `amount_low` for a single rate, the node's own table rows for a lookup
+# or for blocks — never typed here. A block's bounds are curated with its row and checked against
+# the row's own text. The scope is the node's `rate_basis` verbatim, which carries its own tags.
+# Every revenue-rate node not here has its reason in REVENUES_LEFT_OUT, and a node in neither
+# stops the run.
+
+RR = "revenue-rate/"
+REVENUE_UNIT = re.compile(r"^(USD(19|20)[0-9]{2}/(account\*month|CCF)|USD/100 USD)$")
+REVENUE_PER = {"fixed": "account*month", "volumetric": "CCF", "ad-valorem": "100 USD"}
+FW_RATES_CITE = "fortworthtexas-gov-files.md) p. 10) [verified]"
+FW_BLOCKS = "which is [inference] from"
+
+REVENUES = [
+    {"node": RR + "fort-worth-water-service-charge-fixed-2025.yml", "unit": "USD2025/account*month", "tier": "verified",
+     "span": "Fort Worth bills every water account a monthly service charge set by the size of its",
+     "tier_span": FW_RATES_CITE,
+     "rows": ['5/8" x 3/4"', '3/4" x 3/4"', '1"', '1 1/2"', '2"', '3"', '4"', '6"', '8"', '10"'],
+     "row_tier_span": FW_RATES_CITE,
+     "note": "The 2025 column of the report's table, by meter size; the 2026 recommendations in the same rows are not carried."},
+    {"node": RR + "fort-worth-water-volume-rate-residential-2025.yml", "unit": "USD2025/CCF", "tier": "inference",
+     "span": "CCF at $2.28, the next 12 at $3.19 — which is [inference] from",
+     "blocks": [("first 6 CCF", 0, 6), (">6 to 18 CCF", 6, 18), (">18 to 30 CCF", 18, 30), (">30 CCF", 30, None)],
+     "row_tier_span": FW_BLOCKS,
+     "note": "Residential class only. The rates are the report's 2025 column [verified]; that each block applies to its "
+             "slice of a month's use is the node's reading [inference], and the line is held there."},
+    {"node": RR + "fort-worth-property-tax-ad-valorem-2025.yml", "unit": "USD/100 USD", "tier": "verified",
+     "year_note": "Fiscal year 2025, the year ended September 30, 2025, as levied",
+     "span": "\"The property tax rate levied in fiscal year 2025 was $0.6725 per $100 of valuation\"",
+     "tier_span": "fortworthtexas-gov-files.md) p. 50) [verified]",
+     "note": "$0.5250 general operating and $0.1475 debt service. The 7.25-cent PAYGo portion is not carried as a line."},
+]
+REVENUES_LEFT_OUT = {}
+
 # ── the graph ─────────────────────────────────────────────────────────────────
 
 
@@ -433,6 +468,13 @@ def cited(pack):
         yield f"cost/{c['node']}/scope", c["scope"], None
         for r in c.get("by_key", []):
             yield f"cost/{c['node']}/{r['key']}", r["source"], c["tier"]
+    for r in pack.get("revenues", []):
+        yield f"revenue/{r['node']}", r["source"], r["tier"]
+        yield f"revenue/{r['node']}/scope", r["scope"], None
+        for k in r.get("by_key", []):
+            yield f"revenue/{r['node']}/{k['key']}", k["source"], r["tier"]
+        for b in r.get("blocks", []):
+            yield f"revenue/{r['node']}/from {b['from']}", b["source"], r["tier"]
     for f in pack["fixtures"]:
         t = f["target"]
         yield f"fixture/{f['id']}/target", t["source"], t["tier"]
@@ -760,6 +802,123 @@ def costs(graph, omitted):
     return out
 
 
+def linked(path, node, graph, relationship):
+    out = []
+    for rel, raw, _, _ in node["links"]:
+        if rel == relationship:
+            target = os.path.normpath(os.path.join(os.path.dirname(path), raw))
+            if target in graph:
+                out.append(target)
+    return out
+
+
+def revenues(graph, omitted):
+    out = []
+    for c in REVENUES:
+        path = c["node"]
+        node = graph.get(path)
+        if node is None:
+            raise SystemExit(f"engine-pack: curated revenue {path} is not in the input tree")
+        props = node["props"]
+        places = jurisdiction(path, node, graph)
+        instruments = linked(path, node, graph, "rate-of")
+        if len(places) != 1 or len(instruments) != 1:
+            raise SystemExit(f"engine-pack: {path} needs one jurisdiction and one instrument in the input tree")
+        entry = {"node": path, "label": node["label"], "instrument": instruments[0],
+                 "component": props["charge_component"]}
+        if "rows" in c:
+            entry["by_key"] = cost_rows(path, c["rows"], c["row_tier_span"])
+        elif "blocks" in c:
+            rows = cost_rows(path, [k for k, _, _ in c["blocks"]], c["row_tier_span"])
+            entry["blocks"] = []
+            for (key, lo, hi), row in zip(c["blocks"], rows):
+                b = {"from": lo}
+                if hi is not None:
+                    b["to"] = hi
+                b["value"] = number(row["value"])
+                b["source"] = row["source"]
+                entry["blocks"].append(b)
+        else:
+            entry["value"] = number(props["amount_low"])
+        for row in entry.get("by_key", []):
+            row["value"] = number(row["value"])
+        entry["unit"] = c["unit"]
+        if "year_note" in c:
+            entry["year_note"] = c["year_note"]
+        entry["tier"] = c["tier"]
+        entry["source"] = src(path, c["span"], c.get("tier_span"), c.get("note"))
+        entry["scope"] = src(path, props["rate_basis"], c.get("scope_tier_span"), c.get("scope_note"))
+        entry["jurisdiction"] = places[0]
+        out.append(entry)
+    exported = {c["node"] for c in REVENUES}
+    for path in sorted(p for p, n in graph.items() if n["class"] == "revenue-rate" and p not in exported):
+        reason = REVENUES_LEFT_OUT.get(path)
+        if reason is None:
+            raise SystemExit(f"engine-pack: {path} is neither exported nor given a reason to leave it out")
+        omitted["revenues"].append({"node": path, "reason": reason})
+    return out
+
+
+def check_revenues(pack, graph):
+    problems = []
+    for r in pack.get("revenues", []):
+        where = r["node"]
+        node = graph.get(where)
+        if node is None or node["class"] != "revenue-rate":
+            problems.append(f"{where}: not a revenue-rate node in the input tree")
+            continue
+        props = node["props"]
+        inst = graph.get(r["instrument"])
+        if inst is None or inst["class"] != "revenue-instrument":
+            problems.append(f"{where}: instrument {r['instrument']} is not a revenue-instrument node")
+        if r["component"] != props.get("charge_component"):
+            problems.append(f"{where}: component is not the node's charge_component")
+        if not REVENUE_UNIT.match(r["unit"]):
+            problems.append(f"{where}: unit {r['unit']!r} does not fit the schema's revenueUnit")
+        if not r["unit"].endswith("/" + REVENUE_PER[r["component"]]):
+            problems.append(f"{where}: unit {r['unit']!r} does not fit a {r['component']} rate")
+        year = re.match(r"USD(\d{4})/", r["unit"])
+        if year and not str(props.get("price_year", "")).startswith(year.group(1)):
+            problems.append(f"{where}: unit year {year.group(1)} is not the node's price_year {props.get('price_year')!r}")
+        if r["component"] == "ad-valorem" and not r.get("year_note"):
+            problems.append(f"{where}: an ad-valorem rate needs a year_note")
+        if r["scope"]["span"] != props.get("rate_basis"):
+            problems.append(f"{where}: scope is not the node's rate_basis verbatim")
+        shapes = [k for k in ("value", "by_key", "blocks") if k in r]
+        if len(shapes) != 1:
+            problems.append(f"{where}: carries {shapes}, not exactly one of value, by_key, blocks")
+            continue
+        lo, hi = props["amount_low"], props["amount_high"]
+        values = [r["value"]] if "value" in r else [x["value"] for x in r[shapes[0]]]
+        if any(v < 0 for v in values):
+            problems.append(f"{where}: a rate is below zero")
+        if "value" in r and not (r["value"] == lo == hi):
+            problems.append(f"{where}: value {r['value']} is not the node's amount {lo}–{hi}")
+        if "value" not in r:
+            if len(values) < 2 or min(values) != lo or max(values) != hi:
+                problems.append(f"{where}: {shapes[0]} values {values} do not run from the node's {lo} to its {hi}")
+        if "by_key" in r:
+            keys = [x["key"] for x in r["by_key"]]
+            if len(set(keys)) != len(keys):
+                problems.append(f"{where}: a key appears twice")
+        if "blocks" in r:
+            if r["component"] != "volumetric":
+                problems.append(f"{where}: only a volumetric rate goes by blocks")
+            if r["tier"] != "inference":
+                problems.append(f"{where}: a rate by blocks rests on the slice-by-slice reading, so it is inference")
+            bs = r["blocks"]
+            joined = all("to" in b and b["to"] > b["from"] and b["to"] == n["from"] for b, n in zip(bs, bs[1:]))
+            if bs[0]["from"] != 0 or not joined or "to" in bs[-1]:
+                problems.append(f"{where}: blocks must start at 0, join end to start, and leave only the last open")
+            for b in bs:
+                bounds = [str(x) for x in (b["from"], b.get("to")) if x not in (None, 0)]
+                if not all(re.search(r"\b" + x + r"\b", b["source"]["span"]) for x in bounds):
+                    problems.append(f"{where}: block from {b['from']} has bounds its row does not print")
+    nodes = [r["node"] for r in pack.get("revenues", [])]
+    problems += [f"revenue {n} appears twice" for n in sorted(set(nodes)) if nodes.count(n) > 1]
+    return problems
+
+
 def check_costs(pack, graph):
     problems = []
     for c in pack.get("costs", []):
@@ -837,7 +996,7 @@ def check(pack, graph):
                     problems.append(f"{m['node']}#{s['id']}/{p['name']}: value outside its valid range")
         ids = [s["id"] for s in m["parameter_sets"]]
         problems += [f"{m['node']}: set {i} appears twice" for i in sorted(set(ids)) if ids.count(i) > 1]
-    return problems + check_costs(pack, graph)
+    return problems + check_costs(pack, graph) + check_revenues(pack, graph)
 
 
 def yaml_str(s):
@@ -849,7 +1008,7 @@ def main():
     commit = os.environ.get("YIDAM_INPUT_COMMIT", "")
     if not re.fullmatch(r"[0-9a-f]{40}", commit):
         raise SystemExit("engine-pack: $YIDAM_INPUT_COMMIT is not a commit; run this step with `yidam run`")
-    omitted = {"parameters": [], "models": [], "costs": [], "cost_rows": []}
+    omitted = {"parameters": [], "models": [], "costs": [], "cost_rows": [], "revenues": []}
     pack = {
         "pack_format": 1,
         "corpus": CORPUS_NAME,
@@ -859,8 +1018,8 @@ def main():
             "name": CORPUS_NAME + "/.yidam/capabilities/engine-pack.py",
             "note": (
                 "Models and parameter sets are generated from the parameter class; formulation sources, "
-                "effects and which lifecycle costs to export are curated in the capability, each cost's "
-                "values read from its node, and no scenario or fixture is yet supported by the corpus. "
+                "effects and which lifecycle costs and revenue rates to export are curated in the capability, "
+                "each cost's and rate's values read from its node, and no scenario or fixture is yet supported by the corpus. "
                 "Every span is checked against the corpus at corpus_commit before the pack "
                 "is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
             ),
@@ -871,6 +1030,7 @@ def main():
         "fixtures": FIXTURES,
     }
     pack["costs"] = costs(graph, omitted)
+    pack["revenues"] = revenues(graph, omitted)
     problems = check(pack, graph)
     if problems:
         raise SystemExit("engine-pack: refusing to write a pack whose sources do not hold:\n  " + "\n  ".join(problems))
@@ -894,11 +1054,12 @@ def main():
         f"  fixtures: {len(pack['fixtures'])}",
         f"  effects: {len(pack['effects'])}",
         f"  costs: {len(pack['costs'])}",
+        f"  revenues: {len(pack['revenues'])}",
         "models:",
     ]
     lines += [f"  - model: {m['node']}\n    sets: [{', '.join(s['id'] for s in m['parameter_sets'])}]"
               for m in pack["models"]]
-    for kind in ("models", "parameters", "costs", "cost_rows"):
+    for kind in ("models", "parameters", "costs", "cost_rows", "revenues"):
         lines.append(f"omitted_{kind}:" + ("" if omitted[kind] else " []"))
         lines += [f"  - node: {o['node']}\n    reason: {yaml_str(o['reason'])}" for o in omitted[kind]]
     with open(os.path.join(out, "engine-pack-omissions.yml"), "w", encoding="utf-8") as fh:
