@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, and no fixture is yet supported
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, costs stay held until the schema carries money with its price year and the cost's scope, and no fixture is yet supported
 context: |
   city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
   value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
@@ -356,6 +356,80 @@ decision: |
     Omitted: the six D_f values and Shamir–Howard N(t0), for standing alone. The pack loads
     under city-engine's `pack-inspect` at `e3b9628c`, which validates against the embedded
     schema, and the step's own span check holds every source.
+  **On city-engine's prompt about a money unit for the pack** (read against `d43dee8`). The
+  engine plans a city budget: building, resurfacing and replacing streets and mains. It asks
+  whether the pack would carry money tied to its price year in a cost section, whether a
+  deflator is held, and which costs would come first. It also repeats three questions left open
+  earlier. The corpus answers at the `cost-export` phase. The schema at city-engine `6015a8a8`
+  has no money unit and no cost section. Its one money unit is the coefficient
+  `1/(1000 USD1990)`. So nothing is exported yet, and the step does not change.
+  - **What a cost section would carry.** Each `lifecycle-cost` node already holds what the
+    engine asks for: `amount_low` and `amount_high`, `currency`, `per_unit`, `price_year` and
+    `cost_basis`. Every class instance must have a price year and a jurisdiction. With a cost
+    section, the step would carry:
+    - **the unit,** spelled as the schema spells `USD1990`: the currency and the year of
+      `price_year`, over the node's `per_unit` read onto `lane-mi*in`, `lane-mi`, `ft` or `mi`.
+      `per_unit` is free prose, so the reading goes by node, as `UNIT_READINGS` does, and not by
+      spelling. Where `price_year` gives a month (`2021-10`, `2022-12`, `2023-09`, `2018-07`),
+      the unit takes the year and a note keeps the month;
+    - **the scope and basis,** as `cost_basis` quoted verbatim. That is a span the engine's
+      check can hold. The engine's four kinds (bid tabulation, contract, outturn, estimate) do
+      not cover what is held. Maryland's lines are a design manual's typical unit prices.
+      HERS's are a planning model's national averages. FDOT's is a generic estimating model,
+      Lubbock's a charge schedule for new main, Fort Worth's a budget estimate and
+      Philadelphia's 2018 rates unattributed reporting. Only Walski's Philadelphia relays are
+      bid prices. A kind enum narrower than this would need a reading per node, so the corpus
+      would rather carry the basis as quoted text. A wider enum with these kinds would do too;
+    - **the tier,** the figure's `claim_tag`, capped at inference where the price year is
+      itself a reading. A value is no firmer than the unit it is read in, and once the year is
+      part of the unit, that holds for the price year too. Maryland's three lines rest 2002 on
+      the table's citation, and Philadelphia's 2018 rates rest July 2018 on the article's date.
+      Both readings are [inference];
+    - **values that vary by a key, not a range.** HERS's low and high are small urban and large
+      urbanized areas, and the middle row, small urbanized, is held only in a table in
+      thousands. Fort Worth's are diameter bands, and Philadelphia's are distribution and
+      transmission mains. None is an observed range. Carried as one, the engine would read a
+      spread of uncertainty where the source gives a lookup. Each would be carried as values by
+      key. That needs a unit in thousands of dollars, so the table rows are verbatim, or
+      parameter-like nodes per key.
+  - **Deflator: none held.** No price index series is in the catalog. The `bls-ppi` connector
+    and the `price-year-conversion` calculator were approved at genesis (decision `proposals`)
+    and neither is built. Walski's ENR adjustment to 1982 is his own, inside one source. The
+    engine's fallback, each cost in its own year's money and labelled so, is what the corpus
+    supports. Held costs run from 1982 to 2023 money. A budget that sums them without an index
+    adds different units [inference].
+  - **Which costs, in the engine's order.**
+    1. **Maryland's layer prices** come in first at inference, for the price year. The figures
+       are FHWA's printed $14,250 and $8,200 per lane-mile-inch. The conversion's lane width
+       and density are [open] in each node. Each node now holds, at inference, that it prices
+       the material placed only, with no excavation, subgrade, drainage, traffic control,
+       mobilization or engineering, and that an SN alone does not fix a price. The engine
+       would have to pick thicknesses. The baseline's $180,000 per lane-mile is that sum at
+       one structure.
+    2. **HERS's six urban costs** come in at verified, by area size. Their scope is verified:
+       right-of-way included, unusual earthwork, excess structures and non-construction costs
+       excluded. They pair with the exported HERS rule, which prices every resurfacing in a
+       group at one rate whatever the overlay depth [verified].
+    3. **FDOT's U18 estimate** would be carried as a cost, not as the price of a resurfacing an
+       engine applies. It is generic by FDOT's own disclaimer. It prices one additional lane,
+       and the sheet does not say what a whole project adds [open]. What it restores is not
+       on the sheet. HERS's resurfacing cost is the one the rule's +1.8 PSR belongs to.
+    4. **Mains.** Lubbock's five lines by diameter price new main for pro rata charges, not
+       replacement under built streets. Each node says so, and that renewal costs more per
+       foot [inference]. Four lines price replacement. A fifth renewal line, the 1984 cleaning
+       and lining projects, prices lining existing main per project, not replacing it per foot:
+       - Fort Worth's 2023 estimate by diameter band, its inclusions [open];
+       - Philadelphia's 2018 rates, reporting with no stated scope;
+       - Walski's 1982 Philadelphia relay means for 8- and 12-inch main, bid prices whose scope
+         is verified. The engine did not ask for these, and they are the best-scoped
+         replacement costs held, if the oldest.
+  - **Still out, unchanged.**
+    - Table 4-9's D_f still needs an inch unit, and what it measures is still [open] in the
+      HERS model.
+    - DOE's initial peak loading still needs a triangular kind. With one, it would come in at
+      inference with a mode of 75.
+    - No residential peak or hourly load shape is held, and this phase searched for none.
+    - N(t0) stays out for its open standing.
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
     changes. A revision that breaks a quoted span fails this repository's run, not the engine's
@@ -383,6 +457,10 @@ rationale: |
     converts nothing. The figure is the node's, and only the spelling changes. That the spelling
     is dimensionless is still this corpus's reading, not a source's, so the pack's tier drops to
     inference. That is the rule B and A already follow.
+  - **A cost leaves with its scope, or not at all.** A materials price read as a street's
+    cost is a wrong budget that cites a right number. The scope travels as the node's own
+    `cost_basis`, quoted, and the price year as part of the unit. An engine that cannot carry
+    both gets neither.
   - **No fixture rather than an invented one.** Each candidate needs a parameter the corpus
     does not export or a unit the engine lacks. A fixture run without them would test a
     gameplay default against a finding. These are candidate questions for later passes, not

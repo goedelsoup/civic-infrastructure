@@ -12,6 +12,14 @@ description: |
   [inference]. The conversion from the unit price to lane-mile-inches assumes a lane width and
   density the table does not state [open]. That the price level is 2002's rests on the table's
   citation [inference].
+
+  It prices the material placed and nothing else. Excavation, subgrade preparation, drainage,
+  traffic control, mobilization and engineering are not in it, as they are not in the
+  baseline built from it [inference]. A section priced from these lines is a materials
+  cost, below what building a street costs. Nor does a structural number fix the price: SN
+  is a sum of layer thicknesses times their coefficients, and many pairs of thicknesses give
+  the same SN at different costs, so pricing a section needs its thicknesses, not only its
+  SN [inference].
 properties:
   cost_component: capital
   amount_low: 8200
