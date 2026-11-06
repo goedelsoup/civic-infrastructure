@@ -1,0 +1,41 @@
+class: revenue-instrument
+label: Fort Worth Property Tax
+description: |
+  Fort Worth levies an ad-valorem tax on real and personal property, valued by the appraisal
+  districts of Tarrant, Denton, Parker and Wise counties, and splits its rate between
+  operations and maintenance (O&M), paid to the General Fund, and debt service
+  ([Fort Worth ACFR 2025](../../catalog/wayback-20260424213003-https-www-fortworthtexas-gov-files.md) pp. 18–19, 50) [verified]. The Texas
+  Constitution caps the rate at $2.50 per $100 of assessed value, and the City Charter at
+  $1.90, debt service included (p. 50) [verified]. Its rate line for fiscal 2025 is
+  [Fort Worth's 2025 property tax rate](../revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml).
+
+  It is held here as the instrument that funds Fort Worth's streets from local revenue. Part of
+  the rate is dedicated to pay-as-you-go capital "to continue providing funding for street
+  maintenance and other capital needs" (p. 18) [verified], and the FY2023 budget assigns the
+  Pavement Management Division the delivery of "contract street maintenance (PayGo) projects"
+  ([Fort Worth FY2023 budget](../../catalog/wayback-20230321201121-https-www-fortworthtexas-gov-files.md) p. 179 of 623) [verified]. What share of
+  street spending it carries, against bonds, transfers and fees, is [open].
+
+  Fort Worth's streets have other sources, none held as nodes. The Water and Sewer Fund paid
+  the General Fund $28,755,000 of street rental fees in FY2025, and the Solid Waste Fund
+  $7,519,000 "for Street Maintenance" (ACFR p. 87) [verified]. Street rental is a charge on
+  the utility for using the right of way, paid into the General Fund, so it is not tied to
+  street spending [inference]. Whether Texas distributes any state motor fuel tax to cities
+  for streets is not answered by any source held here [open].
+properties:
+  instrument_type: property-tax
+  yield: "FY2026, expected: about $638 million from the O&M rate of $0.5225 per $100 and about $180 million from the debt-service rate of $0.1475 (ACFR p. 19) [verified]. FY2025 total taxable value $121,923,036 thousand at a rate of $0.6725 (Table 5, p. 198) [verified]. At that value, each cent per $100 is about $12.2 million a year before collection losses [inference]."
+  collection_cost: "Not held [open]. The FY2026 budget lowered its assumed collection rate from 98.5% to 98%, after post-certification value loss \"attributed mostly to litigation on property values\" (ACFR p. 18) [verified]; that is collection loss, not the cost of collecting."
+  yield_dynamics: "The July 2025 certified rolls showed 5.9% growth in adjusted net taxable value over July 2024, and the FY2026 levy raises $25,704,172 (3.37%) more than FY2025's, $21,083,000 of it from new property, despite a quarter-cent rate cut (ACFR p. 18) [verified]. Yield grows with the base while the rate falls [inference]."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/fort-worth.yml
+    relationship: levied-in
+    claim_tag: verified
+    source: wayback-20260424213003-https-www-fortworthtexas-gov-files
+  - target: ../../catalog/wayback-20260424213003-https-www-fortworthtexas-gov-files.md
+    relationship: cites
+  - target: ../../catalog/wayback-20230321201121-https-www-fortworthtexas-gov-files.md
+    relationship: cites
+  - target: ../revenue-instrument.ont.yml
+    relationship: instance-of

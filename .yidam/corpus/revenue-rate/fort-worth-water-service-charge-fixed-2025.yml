@@ -1,0 +1,61 @@
+class: revenue-rate
+label: Fort Worth Water Monthly Service Charge by Meter Size (2025)
+description: |
+  Fort Worth bills every water account a monthly service charge set by the size of its
+  meter, before any water is used. The rates in force in 2025, as the utility's FY2026 rate
+  report prints them under "Current Rate"
+  ([Fort Worth Water 2025](../../catalog/wayback-20250819210541-https-www-fortworthtexas-gov-files.md) p. 10) [verified]:
+
+  | Meter size | $/month (2025) | Recommended for 2026 |
+  |---|---|---|
+  | 5/8" x 3/4" | 13.75 | 13.75 |
+  | 3/4" x 3/4" | 14.00 | 14.00 |
+  | 1" | 29.05 | 29.05 |
+  | 1 1/2" | 54.50 | 57.25 |
+  | 2" | 85.10 | 89.35 |
+  | 3" | 225.10 | 236.35 |
+  | 4" | 385.55 | 404.85 |
+  | 6" | 818.45 | 859.35 |
+  | 8" | 1,429.65 | 1,501.15 |
+  | 10" | 2,142.80 | 2,249.95 |
+
+  The report calls the three smallest "residential-sized meters" and recommends no change to
+  them (p. 8) [verified]. The current column is 2025's: the report's benchmarking exhibit
+  shows "both the actual 2025 and recommended 2026 rates" for Fort Worth (p. 16) [verified].
+  Whether the 2026 recommendations were adopted is not held [open].
+
+  Which meter a residential account carries is not stated. That most single-family accounts
+  sit on the 5/8" x 3/4" meter, and so pay $13.75, is [inference] from its being the smallest
+  size and named residential. The charge is per account, and an account is not a dwelling: a
+  master-metered apartment building is one account on a larger meter, and how many of Fort
+  Worth's dwellings are billed that way is [open]. The FY2025 ACFR counts 303 thousand water
+  accounts ([Fort Worth ACFR 2025](../../catalog/wayback-20260424213003-https-www-fortworthtexas-gov-files.md) Table 30, p. 239) [verified].
+
+  The fixed charge is one half of the user charge's design. The utility targets water revenue
+  "30 percent fixed to 70 percent variable" (p. 3) [verified]; the volumetric half is
+  [Fort Worth's residential blocks](fort-worth-water-volume-rate-residential-2025.yml). Wastewater
+  carries its own service charge, $7.50 a month on a 5/8" meter in 2025 (p. 11) [verified],
+  not held as a node here.
+properties:
+  charge_component: fixed
+  amount_low: 13.75
+  amount_high: 2142.80
+  currency: USD
+  per_unit: one water account per month, by meter size from 5/8" x 3/4" ($13.75) to 10" ($2,142.80)
+  price_year: "2025"
+  rate_basis: "Water Monthly Service Charge, \"Current Rate\" column, Fort Worth Water & Wastewater FY2026 Proposed Budget and 2026 Rate Recommendations (August 2025), p. 10; the current rates are the actual 2025 rates (p. 16). Charged per account by meter size, all customer classes; the three smallest sizes are \"residential-sized meters\". Values by meter size, not a range."
+  claim_tag: verified
+links:
+  - target: ../revenue-instrument/water-volumetric-user-charge.yml
+    relationship: rate-of
+    claim_tag: inference
+  - target: ../jurisdiction/fort-worth.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20250819210541-https-www-fortworthtexas-gov-files
+  - target: ../../catalog/wayback-20250819210541-https-www-fortworthtexas-gov-files.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260424213003-https-www-fortworthtexas-gov-files.md
+    relationship: cites
+  - target: ../revenue-rate.ont.yml
+    relationship: instance-of

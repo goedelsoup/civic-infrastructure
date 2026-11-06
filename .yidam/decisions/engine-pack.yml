@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, eighteen lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator held, while per-project, per-installation, per-year and national-total costs stay out, and no fixture is yet supported
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, eighteen lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator held, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water charge and property tax rate are held as revenue rates and not exported, for want of a revenue section, with blocks needing bounds rather than keys; and no fixture is yet supported
 context: |
   city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
   value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
@@ -492,6 +492,62 @@ decision: |
     `pack-inspect` lists the four inference costs, with Philadelphia's per key. No deflator is
     held, and each cost stays in its own year's money.
   - **Still out, unchanged:** the inch unit for Table 4-9's D_f, a triangular kind, and N(t0).
+  **On city-engine's prompt about what a city takes in to pay for its streets and water mains**
+  (read against `17c6cc0`). The engine prices streets from HERS's 2002 costs per lane-mile and
+  mains from Fort Worth's 2023 estimate per foot, and the pack exports no revenue. It asks four
+  things: whether a water charge an engine can apply would be held and exported, a fixed
+  charge per account a month and a volumetric rate per unit, Fort Worth's by preference; what
+  a residential account uses; what instrument funds the streets; and whether a revenue line
+  carried like a cost is the right shape. The figures it gives for its own city are evidence
+  about the engine, and none entered the corpus. The corpus answers at the `revenue-rates`
+  phase, which adds a `revenue-rate` class (decision `revenue-rate-class`). Nothing is
+  exported: the schema has no revenue section, so the step does not change.
+  - **1. A water charge: held, not exported, and not in the cost's year.** Two rate lines are
+    now held for Fort Worth from its August 2025 rate report, both at verified for 2025. One is
+    the monthly service charge by meter size, $13.75 on the 5/8" x 3/4" meter up to $2,142.80
+    on a 10-inch. The other is the residential volume rate in four rising blocks of $2.28,
+    $3.19, $4.29 and $5.37 per CCF. The preference for Fort Worth does not remove the
+    deflator. The main cost is September 2023 money and the rates are 2025's. The FY2023 budget
+    says "no retail rate increases occurred for FY2023" and points to the website for the
+    rates, so no 2023 schedule is held [open]. Fort Worth's revenue still sits beside its cost
+    in the same city, but not in the same year's dollars.
+  - **2. A residential account's use: held as billed, not by dwelling.** The rate report's
+    "typical residential customer was billed 10.09 CCF (7,545 gallons) monthly on average"
+    over three years, and 6.00 CCF of winter, indoor sewer volume [verified]. It is held in
+    the volume-rate node as the rates' design point. No split by dwelling type is printed
+    [open]. Domestic demand by household and activity is land-use-activity's, as the fire-flow
+    load already records. An account is not a dwelling. A master-metered building is one
+    account on a larger meter, and how many dwellings are billed that way is [open]. An engine
+    that bills dwellings needs its own reading of accounts per dwelling.
+  - **3. What funds the streets: the property tax, in part; the rest open.** Fort Worth's
+    property tax is now an instrument node, with fiscal 2025's levied rate as its line:
+    $0.6725 per $100 of assessed value, $0.5250 operating and $0.1475 debt [verified]. The
+    7.25-cent pay-go portion funds "street maintenance and other capital needs" [verified].
+    That is about $88 million a year at FY2025's taxable value, and at most about $10,000 a
+    maintained lane-mile if all of it went to streets [inference]. The streets' share is
+    [open]. No held source answers whether Texas distributes state fuel tax to cities [open],
+    and none was sought in this phase. The HERS costs the engine uses are national 2002
+    averages and name no instrument, so nothing held funds them as such [inference]. The
+    water utility's street rental fee, $28,755,000 in FY2025, goes to the General Fund and is
+    not tied to streets [inference]. Capitalization stays urban-land-markets'.
+  - **4. The shape: like a cost, with three differences.** A revenue line would leave the way
+    a cost does. Its money unit names the rate's year. Its scope is quoted from the node's
+    `rate_basis`. Its tier is its `claim_tag`. Where the source gives a lookup, its values go
+    by key. The differences:
+    - **The unit stays as printed.** That is `account*month`, `CCF` and `100 USD of assessed
+      value`, none of which the schema holds. Per thousand gallons would be a conversion. The
+      report prints 1 CCF = 748.1 gallons, and the node quotes it, but the pack would carry
+      CCF and leave any conversion to the engine.
+    - **The meter-size charge goes by key, but blocks are not keys.** A block applies to one
+      slice of a month's use, and a bill sums the slices. Carried by key, an engine would
+      price the whole month at one block's rate. A block needs its lower and upper bounds
+      carried with its rate. That the blocks apply slice by slice is the node's [inference],
+      so a block line goes out at inference.
+    - **An ad-valorem rate has no price level.** It is dollars per $100, a ratio. Its year is
+      the year levied, carried as a note, not as a money unit. It yields money only against a
+      taxable base, and this corpus holds that base for Fort Worth alone.
+    Recommended 2026 rates would not be carried. Their adoption is not held [open]. Wastewater
+    rates are printed in the same report and are not held as nodes.
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
     changes. A revision that breaks a quoted span fails this repository's run, not the engine's
