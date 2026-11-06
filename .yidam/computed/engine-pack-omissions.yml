@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: d43dee80916b104d47f76b51d40864deedd0e231
+input_commit: 17c6cc000696e41df12a43b58e43ebc3d75cbc3c
 exported:
   models: 5
   parameter_sets: 12
@@ -8,6 +8,7 @@ exported:
   scenarios: 0
   fixtures: 0
   effects: 2
+  costs: 18
 models:
   - model: model/aashto-1993-flexible-structural-number.yml
     sets: [wayback-20080922204929-http-www-fhwa-dot-gov-engineering]
@@ -35,3 +36,47 @@ omitted_parameters:
     reason: "unit 'in' has no engine unit"
   - node: parameter/shamir-howard-exponential-break-model-n-t0.yml
     reason: "standing is open"
+omitted_costs:
+  - node: lifecycle-cost/arkansas-conway-roundabout-construction-estimate-2020.yml
+    reason: "priced per roundabout installation, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+  - node: lifecycle-cost/florida-sr70-multilane-roundabout-construction-estimate-2019.yml
+    reason: "priced per roundabout installation, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+  - node: lifecycle-cost/iowa-multilane-roundabout-expected-cost-2024.yml
+    reason: "priced per roundabout installation, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+  - node: lifecycle-cost/iowa-single-lane-roundabout-expected-cost-2024.yml
+    reason: "priced per roundabout installation, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+  - node: lifecycle-cost/kentucky-london-roundabout-construction-contract-2014.yml
+    reason: "priced per roundabout installation, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+  - node: lifecycle-cost/lee-county-multilane-roundabout-construction-estimate-2016.yml
+    reason: "priced per roundabout installation, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+  - node: lifecycle-cost/lee-county-single-lane-roundabout-construction-estimate-2016.yml
+    reason: "priced per roundabout installation, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+  - node: lifecycle-cost/maryland-flexible-pavement-baseline-initial-construction-2002.yml
+    reason: "the sum of the two layer prices at one structure; exported, it would carry the layer lines twice"
+  - node: lifecycle-cost/maryland-single-lane-roundabout-construction-1995.yml
+    reason: "priced per roundabout installation, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+  - node: lifecycle-cost/maryland-single-lane-roundabout-construction-1996.yml
+    reason: "priced per roundabout installation, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+  - node: lifecycle-cost/maryland-single-lane-roundabout-construction-1998.yml
+    reason: "priced per roundabout installation, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+  - node: lifecycle-cost/maryland-single-lane-roundabout-construction-1999.yml
+    reason: "priced per roundabout installation, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+  - node: lifecycle-cost/maryland-single-lane-roundabout-construction-2000.yml
+    reason: "priced per roundabout installation, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+  - node: lifecycle-cost/maryland-single-lane-roundabout-construction-2001.yml
+    reason: "priced per roundabout installation, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+  - node: lifecycle-cost/placer-county-roundabout-illumination-annual-2023.yml
+    reason: "priced per roundabout per year, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+  - node: lifecycle-cost/placer-county-roundabout-landscaping-annual-2023.yml
+    reason: "priced per roundabout per year, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+  - node: lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml
+    reason: "a national 20-year capital need, a total and not a per-unit cost"
+  - node: lifecycle-cost/us-drinking-water-transmission-distribution-need-2021.yml
+    reason: "a national 20-year capital need, a total and not a per-unit cost"
+  - node: lifecycle-cost/us-water-main-cleaning-and-lining-project-cost-1984.yml
+    reason: "priced per project, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+  - node: lifecycle-cost/wisconsin-wis76-roundabout-annual-maintenance-2020.yml
+    reason: "priced per roundabout per year, which none of the schema's per-units (lane-mi*in, lane-mi, ft, mi) carries"
+omitted_cost_rows:
+  - node: lifecycle-cost/philadelphia-water-main-replacement-cost-per-mile-2018.yml
+    reason: "the 48-inch main's $6,000,000 a mile: one main, inside the 16–93 in. transmission band"
