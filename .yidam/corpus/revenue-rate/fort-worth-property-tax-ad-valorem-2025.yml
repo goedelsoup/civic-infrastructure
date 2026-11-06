@@ -1,0 +1,52 @@
+class: revenue-rate
+label: Fort Worth Property Tax Rate per $100 of Assessed Value (FY2025)
+description: |
+  "The property tax rate levied in fiscal year 2025 was $0.6725 per $100 of valuation"
+  ([Fort Worth ACFR 2025](../../catalog/wayback-20260424213003-https-www-fortworthtexas-gov-files.md) p. 50) [verified]. Table 6 splits it for the
+  fiscal year ended September 30, 2025 into $0.5250 for general operating and $0.1475 for
+  debt service (p. 199) [verified]. Table 16 prints 0.5225 and 0.1475 under "2025", which is
+  FY2026's rate; that column reads as a tax year, not a fiscal year [inference]. For FY2026
+  the rate was cut to $0.6700 (p. 18) [verified], not held as a node here.
+
+  Of the rate, "the portion of the tax rate dedicated to PAYGo remained at 7.25 cents
+  ($0.0725 per $100 of assessed value) to continue providing funding for street maintenance
+  and other capital needs" in FY2026 (p. 18) [verified]. That it was also 7.25 cents in FY2025
+  is [inference] from "remained". At FY2025's taxable value of $121.9 billion (Table 5, p.
+  198), 7.25 cents is about $88 million a year before collection losses [inference]. Spread
+  over the 8,622 lane-miles the city maintained in FY2025 (Table 30, p. 239) [verified], that
+  is at most about $10,000 a lane-mile a year, and only if all of it went to streets, which
+  the ACFR does not say [inference]. What share goes to streets is [open]. In FY2023 the
+  General Fund transferred $48,903,276 to the General Capital Fund as PAYGo, and the capital
+  appropriation carried Contract Street Maintenance at $25,980,460
+  ([Fort Worth FY2023 budget](../../catalog/wayback-20230321201121-https-www-fortworthtexas-gov-files.md) pp. 321, 343 of 623) [verified]. That the
+  street line drew on that transfer rests on Pavement Management's "contract street
+  maintenance (PayGo) projects" (p. 179) [inference]. Those are FY2023 dollars under a
+  71.25-cent rate (p. 24) [verified].
+
+  The rate is per $100 of assessed value, a stock, and yields a flow only when multiplied by
+  a taxable base. That base is land and buildings as appraised, and how a street or a main is
+  capitalized into it is urban-land-markets' [inference].
+properties:
+  charge_component: ad-valorem
+  amount_low: 0.6725
+  amount_high: 0.6725
+  currency: USD
+  per_unit: $100 of taxable assessed valuation, per fiscal year ($0.5250 general operating + $0.1475 debt service)
+  price_year: "2025"
+  rate_basis: "Rate levied in fiscal year 2025 (year ended September 30, 2025), City of Fort Worth ACFR FY2025, Notes p. 50 and Table 6 p. 199; a levied rate, not a recommendation. A tax rate is a ratio and carries no price level; its year is the year levied. The 7.25-cent PAYGo portion for street maintenance and other capital needs is stated for FY2026 (p. 18) and read back to FY2025 at inference."
+  claim_tag: verified
+links:
+  - target: ../revenue-instrument/fort-worth-property-tax.yml
+    relationship: rate-of
+    claim_tag: verified
+    source: wayback-20260424213003-https-www-fortworthtexas-gov-files
+  - target: ../jurisdiction/fort-worth.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20260424213003-https-www-fortworthtexas-gov-files
+  - target: ../../catalog/wayback-20260424213003-https-www-fortworthtexas-gov-files.md
+    relationship: cites
+  - target: ../../catalog/wayback-20230321201121-https-www-fortworthtexas-gov-files.md
+    relationship: cites
+  - target: ../revenue-rate.ont.yml
+    relationship: instance-of
