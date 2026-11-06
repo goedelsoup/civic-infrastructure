@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, costs stay held until the schema carries money with its price year and the cost's scope, and no fixture is yet supported
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, eighteen lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator held, while per-project, per-installation, per-year and national-total costs stay out, and no fixture is yet supported
 context: |
   city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
   value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
@@ -430,6 +430,68 @@ decision: |
       inference with a mode of 75.
     - No residential peak or hourly load shape is held, and this phase searched for none.
     - N(t0) stays out for its open standing.
+  **On city-engine's prompt to export lifecycle costs now that the schema carries money**
+  (read against `b50e047b`). The schema now has a top-level `costs` array. Each cost has a
+  `moneyUnit`: one year's US dollars, optionally in thousands, over `lane-mi*in`, `lane-mi`,
+  `ft` or `mi`. A cost also has a `price_year_note` for the month, a `scope` quoting the
+  node's `cost_basis`, a tier, a jurisdiction, and one of `value`, `distribution` or `by_key`.
+  The engine asks for the costs in the order given above, for lines that fit no per-unit to be
+  named and left out, and for the corpus commit the pack is written at. The corpus answers at
+  the `cost-pack` phase.
+  - **What is carried, and how.** Which nodes go out, in which unit and at which tier, and
+    what to quote, is curated in `COSTS`. Each value is read from its node: `amount_low`, or
+    the node's own table rows for a lookup. Each scope is the node's `cost_basis`, verbatim.
+    The run checks four things and stops if one fails:
+    - every lifecycle-cost node is either exported or given a reason in the omissions file;
+    - the unit's year is the node's `price_year`;
+    - a single value is the node's amount;
+    - a lookup's values run from the node's low to its high, unless a row is named as left
+      out.
+    The eighteen lines, in order:
+    1. **Maryland's two layer prices,** `USD2002/lane-mi*in`, at inference for the price year.
+       The value is FHWA's printed figure. The scope is held as materials in place only
+       [inference].
+    2. **HERS's six urban resurfacing and reconstruction costs,** `1000 USD2002/lane-mi`, at
+       verified. Each is by key (`small urban`, `small urbanized`, `large urbanized`), each row
+       quoted from the node's table in thousands. The unit in thousands keeps the rows verbatim.
+    3. **FDOT's U18 estimate,** `USD2021/lane-mi`, at verified, with October 2021 as the note.
+    4. **Lubbock's five lines,** `USD2022/ft`, at verified, with December 2022 as the note. The
+       scope's governing text is the node's statement that they price new main, not renewal
+       [inference].
+    5. **Fort Worth's estimate,** `USD2023/ft`, at verified, with September 2023 as the note.
+       It is by key over the six diameter bands, each row quoted. Its inclusions stay [open] in
+       the node, and the scope's note says so.
+    6. **Philadelphia's 2018 rates,** `USD2018/mi`, at inference for the price year. They are by
+       key: `distribution` at 1,750,000 and `transmission` at 4,250,000. Each key quotes the
+       node's `per_unit`, because the table lies beyond the check's reach of the price-year
+       reading. The 48-inch main's $6,000,000 is left out: it is one main inside the
+       transmission band, not a key of its own.
+    7. **Walski's 8- and 12-inch relays,** `USD1982/ft`, at verified. The 1982 basis is
+       Walski's own adjustment.
+  - **Nodes revised to fit the check, not the claims.** City-engine's check reaches 600 bytes
+    from a quoted figure to the tag governing it. Thirteen nodes held a price-year reading or a
+    scope statement farther than that from the figure it governs:
+    - Maryland's two layer lines;
+    - HERS's six;
+    - FDOT's U18;
+    - Fort Worth's estimate;
+    - Walski's two relays;
+    - Philadelphia's 2018 rates.
+    Sentences and paragraphs were moved within each node, and each keeps the same words. No
+    claim, tag, figure or link changed.
+  - **Left out, named in the omissions file.**
+    - The 1984 cleaning-and-lining line is priced per project.
+    - Thirteen roundabout lines are priced per installation, and three per roundabout per
+      year.
+    - The two drinking-water needs are national 20-year totals, not per-unit costs.
+    - Maryland's $180,000 baseline is the layer prices summed at one structure. Exported, it
+      would carry the layer lines twice.
+    None fits `lane-mi*in`, `lane-mi`, `ft` or `mi`.
+  - **Checked.** The internal check holds every span. City-engine's `check-spans` holds 146
+    spans across 106 nodes, and the pack validates against `schema/engine-pack.schema.json`.
+    `pack-inspect` lists the four inference costs, with Philadelphia's per key. No deflator is
+    held, and each cost stays in its own year's money.
+  - **Still out, unchanged:** the inch unit for Table 4-9's D_f, a triangular kind, and N(t0).
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
     changes. A revision that breaks a quoted span fails this repository's run, not the engine's
@@ -461,6 +523,10 @@ rationale: |
     cost is a wrong budget that cites a right number. The scope travels as the node's own
     `cost_basis`, quoted, and the price year as part of the unit. An engine that cannot carry
     both gets neither.
+  - **A sentence moves so its figure can be quoted; the claim does not.** The check that the
+    engine runs measures distance, not meaning. Where a figure's price-year reading or scope
+    statement sat out of reach, the statement moved beside the figure rather than being quoted
+    from a sentence that does not govern it. The node's words and tags stand as they were.
   - **No fixture rather than an invented one.** Each candidate needs a parameter the corpus
     does not export or a unit the engine lacks. A fixture run without them would test a
     gameplay default against a finding. These are candidate questions for later passes, not

@@ -47,6 +47,8 @@ reads  = [
   ".yidam/corpus/load-condition/distribution-transformer-peak-load.yml",
   ".yidam/corpus/service-level-measure/pavement-condition-index.yml",
   ".yidam/corpus/service-level-measure/saidi.yml",
+  ".yidam/corpus/lifecycle-cost/**",
+  ".yidam/corpus/jurisdiction/**",
 ]
 writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
 verb   = "compute"

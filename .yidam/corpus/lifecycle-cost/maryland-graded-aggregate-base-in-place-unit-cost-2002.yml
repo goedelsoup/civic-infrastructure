@@ -5,13 +5,13 @@ description: |
   of thickness: $8,200, from a typical unit price of $42/cy, in a reasonable range of $24–60/cy
   ([FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md) Table 6-1, p. 6-3, "(MDSHA, 2002)") [verified]. FHWA
   gives it "for rough economic evaluations" of its example designs [verified].
+  That the price level is 2002's rests on the table's citation [inference].
 
   It is one layer's term in the cost of a flexible section, cost = Σ price × thickness. At the
   baseline's 12.7 in of GAB it comes to $104,140 a lane-mile, and with the other layer to the
   [$180,000 baseline](maryland-flexible-pavement-baseline-initial-construction-2002.yml)
   [inference]. The conversion from the unit price to lane-mile-inches assumes a lane width and
-  density the table does not state [open]. That the price level is 2002's rests on the table's
-  citation [inference].
+  density the table does not state [open].
 
   It prices the material placed and nothing else. Excavation, subgrade preparation, drainage,
   traffic control, mobilization and engineering are not in it, as they are not in the

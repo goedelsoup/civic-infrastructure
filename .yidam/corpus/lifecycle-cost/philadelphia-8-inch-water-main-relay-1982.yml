@@ -13,13 +13,14 @@ description: |
   they averaged $91.1 over 6 years [verified]. In 1973–82 the city let about 32 8-inch relay
   contracts a year, averaging 580 ft [verified].
 
+  Walski puts new 8-inch pipe in an undeveloped area at $35–60/ft in 1982 dollars, against the
+  $96/ft average for 8-inch relays here [verified]. Relaying thus cost about 1.6 to 2.7 times as
+  much as new laying [inference]. That supports, for one city and era, this corpus's inference
+  that renewal costs more per foot than new main [inference].
+
   It is a renewal cost under built streets: excavation, abandoning the old main, new pipe,
   service reconnection, testing, disinfection, backfill, repaving, and contractor overhead
-  and profit, without specifications or inspection [verified]. Walski puts new 8-inch pipe
-  in an undeveloped area at $35–60/ft in 1982 dollars, against the $96/ft average for
-  8-inch relays here [verified]. Relaying thus cost about 1.6 to 2.7 times as much as new
-  laying [inference]. That supports, for one city and era, this corpus's inference that
-  renewal costs more per foot than new main [inference].
+  and profit, without specifications or inspection [verified].
 properties:
   cost_component: renewal
   amount_low: 96.6

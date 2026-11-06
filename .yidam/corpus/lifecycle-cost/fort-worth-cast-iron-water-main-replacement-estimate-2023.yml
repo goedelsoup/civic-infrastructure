@@ -19,16 +19,6 @@ description: |
   Two thirds of the inventory is 6–8 in., which is why the average sits near the small-pipe
   rate [inference].
 
-  This is renewal under built streets. The city's own estimate for 6–8 in. is about four times
-  Lubbock's December 2022 schedule price of $89/ft for new 8-inch main
-  ([Lubbock 8-inch](lubbock-8-inch-water-main-aggregate-cost-2022.yml)) [inference]. The two
-  are different cities and different kinds of figure (a planning estimate against a pro rata
-  charge), so the ratio is indicative only. It agrees in direction with Walski's 1982 finding
-  that relaying costs more than new laying [inference].
-
-  It is an estimate for budgeting, not a bid or outturn. What it includes (engineering,
-  paving, service reconnection) and what it is based on are not stated, and are [open].
-
   How fast the inventory is renewed: since the February 2021 winter storm, the utility has
   aimed to replace 20 miles of cast iron a year, and in September 2023 expected it "may
   reach" that rate that year [verified]. At 20 miles a year, the 805 miles would take about 40
@@ -36,6 +26,16 @@ description: |
   $84.5 million of pay-go capital recommended for FY2024 for all water and sewer line work
   and facilities [inference]. The utility put the rate impact of an extra $10 million of
   pay-go at a 7.8% water rate increase in FY2024 instead of 3.5% [verified].
+
+  It is an estimate for budgeting, not a bid or outturn. What it includes (engineering,
+  paving, service reconnection) and what it is based on are not stated, and are [open].
+
+  This is renewal under built streets. The city's own estimate for 6–8 in. is about four times
+  Lubbock's December 2022 schedule price of $89/ft for new 8-inch main
+  ([Lubbock 8-inch](lubbock-8-inch-water-main-aggregate-cost-2022.yml)) [inference]. The two
+  are different cities and different kinds of figure (a planning estimate against a pro rata
+  charge), so the ratio is indicative only. It agrees in direction with Walski's 1982 finding
+  that relaying costs more than new laying [inference].
 properties:
   cost_component: renewal
   amount_low: 350

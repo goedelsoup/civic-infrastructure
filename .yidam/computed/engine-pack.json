@@ -1,11 +1,11 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "d43dee80916b104d47f76b51d40864deedd0e231",
+  "corpus_commit": "17c6cc000696e41df12a43b58e43ebc3d75cbc3c",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
-    "note": "Models and parameter sets are generated from the parameter class; formulation sources and effects are curated in the capability, and no scenario or fixture is yet supported by the corpus. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
+    "note": "Models and parameter sets are generated from the parameter class; formulation sources, effects and which lifecycle costs to export are curated in the capability, each cost's values read from its node, and no scenario or fixture is yet supported by the corpus. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
   },
   "models": [
     {
@@ -1166,5 +1166,601 @@
     }
   ],
   "scenarios": [],
-  "fixtures": []
+  "fixtures": [],
+  "costs": [
+    {
+      "node": "lifecycle-cost/maryland-hot-mix-asphalt-in-place-unit-cost-2002.yml",
+      "label": "Hot Mix Asphalt Concrete (12.5 mm PG 64-22) in Place, Typical Maryland Unit Price per Lane-Mile-Inch (MDSHA 2002)",
+      "value": 14250,
+      "unit": "USD2002/lane-mi*in",
+      "tier": "inference",
+      "source": {
+        "node": "lifecycle-cost/maryland-hot-mix-asphalt-in-place-unit-cost-2002.yml",
+        "span": "of thickness: $14,250",
+        "tier_span": "That the price level is 2002's rests on the table's citation [inference].",
+        "note": "The price is 2002's by the table's citation, \"(MDSHA, 2002)\", not by a stated price year: the tier is held at inference for that reading."
+      },
+      "scope": {
+        "node": "lifecycle-cost/maryland-hot-mix-asphalt-in-place-unit-cost-2002.yml",
+        "span": "Typical in-place unit price in a design manual's worked examples (FHWA NHI-05-037 Table 6-1, after MDSHA 2002), converted by FHWA to a lane-mile-inch. Materials in place only. Not a bid tabulation or outturn.",
+        "tier_span": "baseline built from it [inference]",
+        "note": "Materials in place only: a section priced from these lines is below what building a street costs [inference]."
+      },
+      "jurisdiction": "Maryland"
+    },
+    {
+      "node": "lifecycle-cost/maryland-graded-aggregate-base-in-place-unit-cost-2002.yml",
+      "label": "Graded Aggregate Base in Place, Typical Maryland Unit Price per Lane-Mile-Inch (MDSHA 2002)",
+      "value": 8200,
+      "unit": "USD2002/lane-mi*in",
+      "tier": "inference",
+      "source": {
+        "node": "lifecycle-cost/maryland-graded-aggregate-base-in-place-unit-cost-2002.yml",
+        "span": "of thickness: $8,200",
+        "tier_span": "That the price level is 2002's rests on the table's citation [inference].",
+        "note": "The price is 2002's by the table's citation, \"(MDSHA, 2002)\", not by a stated price year: the tier is held at inference for that reading."
+      },
+      "scope": {
+        "node": "lifecycle-cost/maryland-graded-aggregate-base-in-place-unit-cost-2002.yml",
+        "span": "Typical in-place unit price in a design manual's worked examples (FHWA NHI-05-037 Table 6-1, after MDSHA 2002), converted by FHWA to a lane-mile-inch. Materials in place only. Not a bid tabulation or outturn.",
+        "tier_span": "baseline built from it [inference]",
+        "note": "Materials in place only: a section priced from these lines is below what building a street costs [inference]."
+      },
+      "jurisdiction": "Maryland"
+    },
+    {
+      "node": "lifecycle-cost/us-hers-urban-interstate-freeway-resurfacing-cost-2002.yml",
+      "label": "Pavement Resurfacing Cost per Lane-Mile, Urban Interstate, Other Freeways and Expressways, HERS-ST National Average (2002 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 334,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-interstate-freeway-resurfacing-cost-2002.yml",
+            "span": "| small urban | 334 |",
+            "tier_span": "§6.2, Eq. 6.3, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 395,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-interstate-freeway-resurfacing-cost-2002.yml",
+            "span": "| small urbanized | 395 |",
+            "tier_span": "§6.2, Eq. 6.3, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 530,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-interstate-freeway-resurfacing-cost-2002.yml",
+            "span": "| large urbanized | 530 |",
+            "tier_span": "§6.2, Eq. 6.3, p. 6-3) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2002/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-hers-urban-interstate-freeway-resurfacing-cost-2002.yml",
+        "span": "in thousands of 2002 dollars per lane-mile",
+        "tier_span": "§6.2, Eq. 6.3, p. 6-3) [verified]",
+        "note": "Table 6-1 gives each value in thousands of 2002 dollars, by urban area size; the values are the table's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-hers-urban-interstate-freeway-resurfacing-cost-2002.yml",
+        "span": "Planning-model national average per lane-mile (FHWA HERS-ST 2005, Table 6-1 column D), including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project.",
+        "tier_span": "or non-construction costs\" [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-resurfacing-cost-2002.yml",
+      "label": "Pavement Resurfacing Cost per Lane-Mile, Urban Other Principal Arterials, HERS-ST National Average (2002 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 280,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-resurfacing-cost-2002.yml",
+            "span": "| small urban | 280 |",
+            "tier_span": "§6.2, Eq. 6.3, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 331,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-resurfacing-cost-2002.yml",
+            "span": "| small urbanized | 331 |",
+            "tier_span": "§6.2, Eq. 6.3, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 416,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-resurfacing-cost-2002.yml",
+            "span": "| large urbanized | 416 |",
+            "tier_span": "§6.2, Eq. 6.3, p. 6-3) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2002/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-resurfacing-cost-2002.yml",
+        "span": "in thousands of 2002 dollars per lane-mile",
+        "tier_span": "§6.2, Eq. 6.3, p. 6-3) [verified]",
+        "note": "Table 6-1 gives each value in thousands of 2002 dollars, by urban area size; the values are the table's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-resurfacing-cost-2002.yml",
+        "span": "Planning-model national average per lane-mile (FHWA HERS-ST 2005, Table 6-1 column D), including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project.",
+        "tier_span": "or non-construction costs\" [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-resurfacing-cost-2002.yml",
+      "label": "Pavement Resurfacing Cost per Lane-Mile, Urban Minor Arterials and Collectors, HERS-ST National Average (2002 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 205,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-resurfacing-cost-2002.yml",
+            "span": "| small urban | 205 |",
+            "tier_span": "§6.2, Eq. 6.3, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 233,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-resurfacing-cost-2002.yml",
+            "span": "| small urbanized | 233 |",
+            "tier_span": "§6.2, Eq. 6.3, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 286,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-resurfacing-cost-2002.yml",
+            "span": "| large urbanized | 286 |",
+            "tier_span": "§6.2, Eq. 6.3, p. 6-3) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2002/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-resurfacing-cost-2002.yml",
+        "span": "in thousands of 2002 dollars per lane-mile",
+        "tier_span": "§6.2, Eq. 6.3, p. 6-3) [verified]",
+        "note": "Table 6-1 gives each value in thousands of 2002 dollars, by urban area size; the values are the table's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-resurfacing-cost-2002.yml",
+        "span": "Planning-model national average per lane-mile (FHWA HERS-ST 2005, Table 6-1 column D), including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project.",
+        "tier_span": "or non-construction costs\" [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-hers-urban-interstate-freeway-reconstruction-cost-2002.yml",
+      "label": "Pavement Reconstruction Cost per Lane-Mile, Urban Interstate, Other Freeways and Expressways, HERS-ST National Average (2002 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 1376,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-interstate-freeway-reconstruction-cost-2002.yml",
+            "span": "| small urban | 1,376 |",
+            "tier_span": "§6.2, Eq. 6.15, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 1388,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-interstate-freeway-reconstruction-cost-2002.yml",
+            "span": "| small urbanized | 1,388 |",
+            "tier_span": "§6.2, Eq. 6.15, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 2272,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-interstate-freeway-reconstruction-cost-2002.yml",
+            "span": "| large urbanized | 2,272 |",
+            "tier_span": "§6.2, Eq. 6.15, p. 6-3) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2002/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-hers-urban-interstate-freeway-reconstruction-cost-2002.yml",
+        "span": "in thousands of 2002 dollars per lane-mile",
+        "tier_span": "§6.2, Eq. 6.15, p. 6-3) [verified]",
+        "note": "Table 6-1 gives each value in thousands of 2002 dollars, by urban area size; the values are the table's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-hers-urban-interstate-freeway-reconstruction-cost-2002.yml",
+        "span": "Planning-model national average per lane-mile (FHWA HERS-ST 2005, Table 6-1 column B), including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project.",
+        "tier_span": "or non-construction costs\" [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-reconstruction-cost-2002.yml",
+      "label": "Pavement Reconstruction Cost per Lane-Mile, Urban Other Principal Arterials, HERS-ST National Average (2002 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 1169,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-reconstruction-cost-2002.yml",
+            "span": "| small urban | 1,169 |",
+            "tier_span": "§6.2, Eq. 6.15, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 1183,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-reconstruction-cost-2002.yml",
+            "span": "| small urbanized | 1,183 |",
+            "tier_span": "§6.2, Eq. 6.15, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 1734,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-reconstruction-cost-2002.yml",
+            "span": "| large urbanized | 1,734 |",
+            "tier_span": "§6.2, Eq. 6.15, p. 6-3) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2002/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-reconstruction-cost-2002.yml",
+        "span": "in thousands of 2002 dollars per lane-mile",
+        "tier_span": "§6.2, Eq. 6.15, p. 6-3) [verified]",
+        "note": "Table 6-1 gives each value in thousands of 2002 dollars, by urban area size; the values are the table's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-reconstruction-cost-2002.yml",
+        "span": "Planning-model national average per lane-mile (FHWA HERS-ST 2005, Table 6-1 column B), including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project.",
+        "tier_span": "or non-construction costs\" [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-reconstruction-cost-2002.yml",
+      "label": "Pavement Reconstruction Cost per Lane-Mile, Urban Minor Arterials and Collectors, HERS-ST National Average (2002 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 883,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-reconstruction-cost-2002.yml",
+            "span": "| small urban | 883 |",
+            "tier_span": "§6.2, Eq. 6.15, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 893,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-reconstruction-cost-2002.yml",
+            "span": "| small urbanized | 893 |",
+            "tier_span": "§6.2, Eq. 6.15, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 1194,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-reconstruction-cost-2002.yml",
+            "span": "| large urbanized | 1,194 |",
+            "tier_span": "§6.2, Eq. 6.15, p. 6-3) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2002/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-reconstruction-cost-2002.yml",
+        "span": "in thousands of 2002 dollars per lane-mile",
+        "tier_span": "§6.2, Eq. 6.15, p. 6-3) [verified]",
+        "note": "Table 6-1 gives each value in thousands of 2002 dollars, by urban area size; the values are the table's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-reconstruction-cost-2002.yml",
+        "span": "Planning-model national average per lane-mile (FHWA HERS-ST 2005, Table 6-1 column B), including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project.",
+        "tier_span": "or non-construction costs\" [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/florida-u18-urban-arterial-additional-lane-mill-resurface-estimate-2021.yml",
+      "label": "Mill and Resurface One Additional Lane-Mile of Urban Arterial, FDOT Cost-Per-Mile Model U18 (October 2021)",
+      "value": 277126.24,
+      "unit": "USD2021/lane-mi",
+      "price_year_note": "October 2021, the model's \"October 2021 Update\"",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/florida-u18-urban-arterial-additional-lane-mill-resurface-estimate-2021.yml",
+        "span": "$277,126.24, version 16-P, \"October 2021 Update\"",
+        "tier_span": "programmanagement.md)) [verified]",
+        "note": "One additional lane-mile, not a whole project's; generic, not a cost anyone paid."
+      },
+      "scope": {
+        "node": "lifecycle-cost/florida-u18-urban-arterial-additional-lane-mill-resurface-estimate-2021.yml",
+        "span": "FDOT Long Range Estimating cost-per-mile model, statewide, version 16-P (October 2021 update): pay-item quantities × weighted average unit prices, with maintenance of traffic, mobilization and a contingency. Generic, not based on actual construction projects, by FDOT's own disclaimer. Not a bid or outturn.",
+        "tier_span": "for reference only [verified]"
+      },
+      "jurisdiction": "Florida"
+    },
+    {
+      "node": "lifecycle-cost/lubbock-4-inch-water-main-aggregate-cost-2022.yml",
+      "label": "4-Inch Water Main, Lubbock Aggregate Cost per Foot (December 2022)",
+      "value": 45,
+      "unit": "USD2022/ft",
+      "price_year_note": "December 2022, the schedule's date of December 1, 2022",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/lubbock-4-inch-water-main-aggregate-cost-2022.yml",
+        "span": "$45.00 per foot",
+        "tier_span": "mylubbock-us.md)) [verified]"
+      },
+      "scope": {
+        "node": "lifecycle-cost/lubbock-4-inch-water-main-aggregate-cost-2022.yml",
+        "span": "City of Lubbock pro rata unit cost schedule dated December 1, 2022 (column 'PRORATA 2022'). Installed, materials included, engineering excluded. Pipe priced as C900 PVC DR18. A charge schedule, not a bid or outturn; new main, not renewal.",
+        "tier_span": "so it would likely cost more per foot [inference]",
+        "note": "New main for pro rata charges, not renewal under built streets, which would likely cost more per foot [inference]."
+      },
+      "jurisdiction": "Lubbock, Texas"
+    },
+    {
+      "node": "lifecycle-cost/lubbock-6-inch-water-main-aggregate-cost-2022.yml",
+      "label": "6-Inch Water Main, Lubbock Aggregate Cost per Foot (December 2022)",
+      "value": 65,
+      "unit": "USD2022/ft",
+      "price_year_note": "December 2022, the schedule's date of December 1, 2022",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/lubbock-6-inch-water-main-aggregate-cost-2022.yml",
+        "span": "$65.00 per foot",
+        "tier_span": "mylubbock-us.md)) [verified]"
+      },
+      "scope": {
+        "node": "lifecycle-cost/lubbock-6-inch-water-main-aggregate-cost-2022.yml",
+        "span": "City of Lubbock pro rata unit cost schedule dated December 1, 2022 (column 'PRORATA 2022'). Installed, materials included, engineering excluded. Pipe priced as C900 PVC DR18. A charge schedule, not a bid or outturn; new main, not renewal.",
+        "tier_span": "so it would likely cost more per foot [inference]",
+        "note": "New main for pro rata charges, not renewal under built streets, which would likely cost more per foot [inference]."
+      },
+      "jurisdiction": "Lubbock, Texas"
+    },
+    {
+      "node": "lifecycle-cost/lubbock-8-inch-water-main-aggregate-cost-2022.yml",
+      "label": "8-Inch Water Main, Lubbock Aggregate Cost per Foot (December 2022)",
+      "value": 89,
+      "unit": "USD2022/ft",
+      "price_year_note": "December 2022, the schedule's date of December 1, 2022",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/lubbock-8-inch-water-main-aggregate-cost-2022.yml",
+        "span": "$89.00 per foot",
+        "tier_span": "mylubbock-us.md)) [verified]"
+      },
+      "scope": {
+        "node": "lifecycle-cost/lubbock-8-inch-water-main-aggregate-cost-2022.yml",
+        "span": "City of Lubbock pro rata unit cost schedule dated December 1, 2022 (column 'PRORATA 2022'). Installed, materials included, engineering excluded. Pipe priced as C900 PVC DR18. A charge schedule, not a bid or outturn; new main, not renewal.",
+        "tier_span": "so it would likely cost more per foot [inference]",
+        "note": "New main for pro rata charges, not renewal under built streets, which would likely cost more per foot [inference]."
+      },
+      "jurisdiction": "Lubbock, Texas"
+    },
+    {
+      "node": "lifecycle-cost/lubbock-10-inch-water-main-aggregate-cost-2022.yml",
+      "label": "10-Inch Water Main, Lubbock Aggregate Cost per Foot (December 2022)",
+      "value": 106,
+      "unit": "USD2022/ft",
+      "price_year_note": "December 2022, the schedule's date of December 1, 2022",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/lubbock-10-inch-water-main-aggregate-cost-2022.yml",
+        "span": "$106.00 per foot",
+        "tier_span": "mylubbock-us.md)) [verified]"
+      },
+      "scope": {
+        "node": "lifecycle-cost/lubbock-10-inch-water-main-aggregate-cost-2022.yml",
+        "span": "City of Lubbock pro rata unit cost schedule dated December 1, 2022 (column 'PRORATA 2022'). Installed, materials included, engineering excluded. Pipe priced as C900 PVC DR18. A charge schedule, not a bid or outturn; new main, not renewal.",
+        "tier_span": "so it would likely cost more per foot [inference]",
+        "note": "New main for pro rata charges, not renewal under built streets, which would likely cost more per foot [inference]."
+      },
+      "jurisdiction": "Lubbock, Texas"
+    },
+    {
+      "node": "lifecycle-cost/lubbock-12-inch-water-main-aggregate-cost-2022.yml",
+      "label": "12-Inch Water Main, Lubbock Aggregate Cost per Foot (December 2022)",
+      "value": 128,
+      "unit": "USD2022/ft",
+      "price_year_note": "December 2022, the schedule's date of December 1, 2022",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/lubbock-12-inch-water-main-aggregate-cost-2022.yml",
+        "span": "$128.00 per foot",
+        "tier_span": "mylubbock-us.md)) [verified]"
+      },
+      "scope": {
+        "node": "lifecycle-cost/lubbock-12-inch-water-main-aggregate-cost-2022.yml",
+        "span": "City of Lubbock pro rata unit cost schedule dated December 1, 2022 (column 'PRORATA 2022'). Installed, materials included, engineering excluded. Pipe priced as C900 PVC DR18. A charge schedule, not a bid or outturn; new main, not renewal.",
+        "tier_span": "so it would likely cost more per foot [inference]",
+        "note": "New main for pro rata charges, not renewal under built streets, which would likely cost more per foot [inference]."
+      },
+      "jurisdiction": "Lubbock, Texas"
+    },
+    {
+      "node": "lifecycle-cost/fort-worth-cast-iron-water-main-replacement-estimate-2023.yml",
+      "label": "Cast Iron Water Main Replacement, Fort Worth Estimate per Foot (2023 dollars)",
+      "by_key": [
+        {
+          "key": "under 6 in",
+          "value": 350,
+          "source": {
+            "node": "lifecycle-cost/fort-worth-cast-iron-water-main-replacement-estimate-2023.yml",
+            "span": "| under 6 in | 350 |",
+            "tier_span": "fortworthtexas-gov-files.md) p. 2) [verified]"
+          }
+        },
+        {
+          "key": "6–8 in",
+          "value": 350,
+          "source": {
+            "node": "lifecycle-cost/fort-worth-cast-iron-water-main-replacement-estimate-2023.yml",
+            "span": "| 6–8 in | 350 |",
+            "tier_span": "fortworthtexas-gov-files.md) p. 2) [verified]"
+          }
+        },
+        {
+          "key": "10–12 in",
+          "value": 400,
+          "source": {
+            "node": "lifecycle-cost/fort-worth-cast-iron-water-main-replacement-estimate-2023.yml",
+            "span": "| 10–12 in | 400 |",
+            "tier_span": "fortworthtexas-gov-files.md) p. 2) [verified]"
+          }
+        },
+        {
+          "key": "14–16 in",
+          "value": 500,
+          "source": {
+            "node": "lifecycle-cost/fort-worth-cast-iron-water-main-replacement-estimate-2023.yml",
+            "span": "| 14–16 in | 500 |",
+            "tier_span": "fortworthtexas-gov-files.md) p. 2) [verified]"
+          }
+        },
+        {
+          "key": "18–24 in",
+          "value": 650,
+          "source": {
+            "node": "lifecycle-cost/fort-worth-cast-iron-water-main-replacement-estimate-2023.yml",
+            "span": "| 18–24 in | 650 |",
+            "tier_span": "fortworthtexas-gov-files.md) p. 2) [verified]"
+          }
+        },
+        {
+          "key": "over 24 in",
+          "value": 900,
+          "source": {
+            "node": "lifecycle-cost/fort-worth-cast-iron-water-main-replacement-estimate-2023.yml",
+            "span": "| over 24 in | 900 |",
+            "tier_span": "fortworthtexas-gov-files.md) p. 2) [verified]"
+          }
+        }
+      ],
+      "unit": "USD2023/ft",
+      "price_year_note": "September 2023, the estimate's date",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/fort-worth-cast-iron-water-main-replacement-estimate-2023.yml",
+        "span": "$350 to $900 per linear foot in September 2023, rising with diameter",
+        "tier_span": "fortworthtexas-gov-files.md) p. 2) [verified]"
+      },
+      "scope": {
+        "node": "lifecycle-cost/fort-worth-cast-iron-water-main-replacement-estimate-2023.yml",
+        "span": "Water Utility planning estimate of replacement cost per linear foot by diameter, in the City Manager's FY2024 budget response No. 24-014 (September 7, 2023). Not a bid tabulation or outturn; inclusions (engineering, paving, services) not stated. Inventory-weighted average $2,013,303 per mile.",
+        "tier_span": "that relaying costs more than new laying [inference]",
+        "note": "What the estimate includes (engineering, paving, service reconnection) is held open in the node and is not quoted here."
+      },
+      "jurisdiction": "Fort Worth, Texas"
+    },
+    {
+      "node": "lifecycle-cost/philadelphia-water-main-replacement-cost-per-mile-2018.yml",
+      "label": "Philadelphia Water Main Replacement Cost per Mile, as Reported (July 2018)",
+      "by_key": [
+        {
+          "key": "distribution",
+          "value": 1750000,
+          "source": {
+            "node": "lifecycle-cost/philadelphia-water-main-replacement-cost-per-mile-2018.yml",
+            "span": "$1.75 million for 6–12 in. distribution mains",
+            "tier_span": "Taking July 2018 as the price-year is [inference]"
+          }
+        },
+        {
+          "key": "transmission",
+          "value": 4250000,
+          "source": {
+            "node": "lifecycle-cost/philadelphia-water-main-replacement-cost-per-mile-2018.yml",
+            "span": "$4.25 million for 16–93 in. transmission mains",
+            "tier_span": "Taking July 2018 as the price-year is [inference]"
+          }
+        }
+      ],
+      "unit": "USD2018/mi",
+      "price_year_note": "July 2018, the article's date, read as the price year [inference]",
+      "tier": "inference",
+      "source": {
+        "node": "lifecycle-cost/philadelphia-water-main-replacement-cost-per-mile-2018.yml",
+        "span": "one mile of water main replaced",
+        "tier_span": "Taking July 2018 as the price-year is [inference]",
+        "note": "The 48-inch main's $6 million a mile is left out: it is one main, inside the transmission band."
+      },
+      "scope": {
+        "node": "lifecycle-cost/philadelphia-water-main-replacement-cost-per-mile-2018.yml",
+        "span": "Per-mile replacement costs printed without attribution in a WHYY news explainer of July 13, 2018. No price-year, scope or source is stated. The date is the article's, and reading it as the price-year is inference. Not a sworn filing, bid or engineering estimate.",
+        "tier_span": "Taking July 2018 as the price-year is [inference]"
+      },
+      "jurisdiction": "Philadelphia, Pennsylvania"
+    },
+    {
+      "node": "lifecycle-cost/philadelphia-8-inch-water-main-relay-1982.yml",
+      "label": "8-Inch Water Main Relay, Philadelphia Mean Cost per Foot (1982 dollars)",
+      "value": 96.6,
+      "unit": "USD1982/ft",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/philadelphia-8-inch-water-main-relay-1982.yml",
+        "span": "$96.6 per foot",
+        "tier_span": "fulltext.md) Table 5-1) [verified]",
+        "note": "Walski's own adjustment to 1982 dollars with ENR for Philadelphia, not a conversion made here."
+      },
+      "scope": {
+        "node": "lifecycle-cost/philadelphia-8-inch-water-main-relay-1982.yml",
+        "span": "Mean of annual average bid prices paid to contractors by the Philadelphia Water Department, 1973–1982, each year adjusted to 1982 dollars by Walski with ENR for Philadelphia; SD $11.8 between years (10 years). Contractor cost only: excludes specifications and inspection. Relay-only contracts (water main alone), not relay/reconstruction with sewer.",
+        "tier_span": "and profit, without specifications or inspection [verified]"
+      },
+      "jurisdiction": "Philadelphia, Pennsylvania"
+    },
+    {
+      "node": "lifecycle-cost/philadelphia-12-inch-water-main-relay-1982.yml",
+      "label": "12-Inch Water Main Relay, Philadelphia Mean Cost per Foot (1982 dollars)",
+      "value": 115.5,
+      "unit": "USD1982/ft",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/philadelphia-12-inch-water-main-relay-1982.yml",
+        "span": "$115.5 per foot",
+        "tier_span": "fulltext.md) Table 5-1) [verified]",
+        "note": "Walski's own adjustment to 1982 dollars with ENR for Philadelphia, not a conversion made here."
+      },
+      "scope": {
+        "node": "lifecycle-cost/philadelphia-12-inch-water-main-relay-1982.yml",
+        "span": "Mean of annual average bid prices paid to contractors by the Philadelphia Water Department, 1973–1982, each year adjusted to 1982 dollars by Walski with ENR for Philadelphia; SD $32.4 between years (10 years). Contractor cost only: excludes specifications and inspection. Relay-only contracts (water main alone), not relay/reconstruction with sewer.",
+        "tier_span": "and profit, without specifications or inspection [verified]"
+      },
+      "jurisdiction": "Philadelphia, Pennsylvania"
+    }
+  ]
 }

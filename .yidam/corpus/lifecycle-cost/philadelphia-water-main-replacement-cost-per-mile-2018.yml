@@ -16,12 +16,8 @@ description: |
   the $7 billion is about the two rates times the two lengths, rounded up [inference].
   At $1.75 million a mile, a distribution main costs about $331 a foot [inference].
 
-  These figures are in the article's own prose, not in a quotation. It does not say who gave
-  them, what they include, or what price-year they are in [verified]. That they came from the
-  Water Department is likely, since the commissioners are the article's only sources on the
-  system, but it is [inference]. Taking July 2018 as the price-year is [inference] too. They
-  are journalism, not a sworn figure. PWD's February 2018 finance testimony gives the capital
-  program, $1.1 billion for FY19–FY21, but no cost per mile
+  PWD's February 2018 finance testimony gives the capital program, $1.1 billion for FY19–FY21,
+  but no cost per mile
   ([PWD Statement No. 2](../../catalog/wayback-20250221231917-https-www-phila-gov-media.md))
   [verified]. In January 2022 PWD's spokesperson gave a $78 million FY2020 replacement budget
   against a 34-mile goal, but not what it covers or how many miles it bought
@@ -34,6 +30,12 @@ description: |
   a mile for 6–8 in. cast iron
   ([Fort Worth 2023](fort-worth-cast-iron-water-main-replacement-estimate-2023.yml)). The two
   differ in city, price-year and kind of figure, and are not converted here [inference].
+
+  These figures are in the article's own prose, not in a quotation. It does not say who gave
+  them, what they include, or what price-year they are in [verified]. That they came from the
+  Water Department is likely, since the commissioners are the article's only sources on the
+  system, but it is [inference]. Taking July 2018 as the price-year is [inference] too. They are
+  journalism, not a sworn figure.
 properties:
   cost_component: renewal
   amount_low: 1750000
