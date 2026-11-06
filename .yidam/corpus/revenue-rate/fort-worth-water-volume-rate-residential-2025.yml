@@ -1,0 +1,62 @@
+class: revenue-rate
+label: Fort Worth Residential Water Volume Rates per CCF (2025)
+description: |
+  Fort Worth charges residential water use per 100 cubic feet (CCF) in four increasing blocks
+  a month. The rates in force in 2025, as the utility's FY2026 rate report prints them under
+  "Current Rate" ([Fort Worth Water 2025](../../catalog/wayback-20250819210541-https-www-fortworthtexas-gov-files.md) p. 10) [verified]:
+
+  | Monthly volume | $/CCF (2025) |
+  |---|---|
+  | first 6 CCF | 2.28 |
+  | >6 to 18 CCF | 3.19 |
+  | >18 to 30 CCF | 4.29 |
+  | >30 CCF | 5.37 |
+
+  "Volume rates are per 100 cubic feet. 100 cubic feet (CCF) = 748.1 gallons" (p. 10)
+  [verified]. The current column is 2025's, by the report's "actual 2025" rates (p. 16)
+  [verified]. The blocks are applied to each slice of a month's use in turn — the first 6
+  CCF at $2.28, the next 12 at $3.19 — which is [inference] from "first 6 CCF" and the tier
+  language, since the report prints no worked bill. For 2026 the report recommends tiers of
+  6, 12 and 24 CCF at unchanged rates, under which "the average residential water bill would
+  not change" (p. 10) [verified]; adoption is not held [open]. Other classes pay a flat
+  $2.74/CCF (commercial and industrial), $3.01 then $4.03 above 100 CCF (irrigation) or
+  $5.85 (gas well drilling) in 2025 (p. 10) [verified]; they are not held as nodes.
+
+  **What a residential account uses.** "Over the last three years, the typical residential
+  customer was billed 10.09 CCF (7,545 gallons) monthly on average for water usage; and 6.00
+  CCF (4,485 gallons) monthly on average for sewer volumes" (p. 9) [verified]. The sewer volume
+  is each customer's December–February water use, which the report reads as indoor use; the
+  residential class averages about 47.9 million gallons a day in December–February against
+  almost 88.8 million in June–September, and "the vast majority of residential water use is in
+  Tiers 1 and 2" (p. 9) [verified]. These are billed volumes per account, the rate's own design
+  point, not domestic demand per dwelling. The report gives no split by dwelling type, and one
+  is [open] here; demand by household and activity is land-use-activity's to hold, as the
+  [fire-flow load](../load-condition/fire-flow-demand.yml) already records.
+
+  At 10.09 CCF on a 5/8" x 3/4" meter, the 2025 bill is $13.75 + 6 × $2.28 + 4.09 × $3.19 ≈
+  $40.48 a month, about $486 a year, for water alone [inference], using the
+  [service charge](fort-worth-water-service-charge-fixed-2025.yml). Because the blocks rise, the
+  bill at average use is not the average bill: the volume charge on 20 CCF ($60.54) is more
+  than twice that on 10 CCF ($26.44), so the mean bill exceeds $40.48 when use is spread
+  [inference].
+properties:
+  charge_component: volumetric
+  amount_low: 2.28
+  amount_high: 5.37
+  currency: USD
+  per_unit: 100 cubic feet (CCF = 748.1 gallons) of water billed to a residential account in a month, in blocks of first 6 CCF ($2.28), >6 to 18 ($3.19), >18 to 30 ($4.29) and >30 ($5.37)
+  price_year: "2025"
+  rate_basis: "Water Volume Rates, Residential, \"Current Rate\" column, Fort Worth Water & Wastewater FY2026 Proposed Budget and 2026 Rate Recommendations (August 2025), p. 10; the current rates are the actual 2025 rates (p. 16). Increasing blocks by monthly volume; values by block, each with its lower and upper bound, not a range. Billed residential average 10.09 CCF a month over the last three years (p. 9)."
+  claim_tag: verified
+links:
+  - target: ../revenue-instrument/water-volumetric-user-charge.yml
+    relationship: rate-of
+    claim_tag: inference
+  - target: ../jurisdiction/fort-worth.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20250819210541-https-www-fortworthtexas-gov-files
+  - target: ../../catalog/wayback-20250819210541-https-www-fortworthtexas-gov-files.md
+    relationship: cites
+  - target: ../revenue-rate.ont.yml
+    relationship: instance-of
