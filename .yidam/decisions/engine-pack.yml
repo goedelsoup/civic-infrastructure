@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, eighteen lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator held, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water charge and property tax rate are held as revenue rates and not exported, for want of a revenue section, with blocks needing bounds rather than keys; and no fixture is yet supported
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, eighteen lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator held, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
 context: |
   city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
   value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
@@ -548,6 +548,38 @@ decision: |
       taxable base, and this corpus holds that base for Fort Worth alone.
     Recommended 2026 rates would not be carried. Their adoption is not held [open]. Wastewater
     rates are printed in the same report and are not held as nodes.
+
+  **On city-engine's revenues section** (its schema at `3931b46b`, the tier check at
+  `4e721a72`, read against `5063201`). The schema now carries a `revenues` section in the shape
+  set out above: each line names its instrument, component, unit, tier, source, scope and
+  jurisdiction. It has exactly one of a value, values by key, or blocks with their bounds. The
+  units are `USD<year>/account*month`, `USD<year>/CCF` and `USD/100 USD`. A line by blocks is
+  inference, and an ad-valorem line carries a year note. The step now exports all three held
+  rate lines:
+  - **The service charge, by meter size**, at verified. It runs from $13.75 on the 5/8" x 3/4"
+    meter to $2,142.80 on the 10-inch, in `USD2025/account*month`. Each of the ten keys quotes
+    its own table row, and the 2026 column in the same rows is not carried.
+  - **The residential volume rate, by blocks**, at inference: 0–6 CCF at $2.28, 6–18 at $3.19,
+    18–30 at $4.29 and over 30 at $5.37, in `USD2025/CCF`. The rates are 2025's [verified]. That
+    each applies to its own slice of a month's use is the node's reading [inference], and the
+    line goes out at that tier. Each block's bounds are curated in the step and checked against
+    the numbers its quoted row prints. The step reads the rates from the rows and never types
+    them.
+  - **The fiscal 2025 property tax rate**, $0.6725 per $100 in `USD/100 USD`, at verified. Its
+    year note is fiscal year 2025, the year ended September 30, 2025, as levied. The 7.25-cent
+    pay-go portion is not a line of its own.
+  To be quoted as each line's scope, each node's `rate_basis` was first revised so that the file
+  holds it character for character and it carries its own tags. The service charge's reach to
+  every customer class and the pay-go portion's reading back to FY2025 are at [inference]
+  within the scope. They do not lower the line's tier, because the rate itself is printed.
+
+  The step holds every line to its node. Its component is the node's `charge_component`, and
+  its unit fits that component. A unit's year is the node's `price_year`. Its scope is the
+  node's `rate_basis` verbatim, and a single value is the node's amount. Values by key or block
+  run from the node's low to its high. Blocks start at 0, join end to start, and leave only
+  the last open. A revenue-rate node the step does not export must carry a reason in the
+  omissions, and today there is none. Before commit, the written pack was run through
+  city-engine's `check-spans` (166 spans hold) and validated against its schema.
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
     changes. A revision that breaks a quoted span fails this repository's run, not the engine's

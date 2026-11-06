@@ -33,7 +33,7 @@ properties:
   currency: USD
   per_unit: $100 of taxable assessed valuation, per fiscal year ($0.5250 general operating + $0.1475 debt service)
   price_year: "2025"
-  rate_basis: "Rate levied in fiscal year 2025 (year ended September 30, 2025), City of Fort Worth ACFR FY2025, Notes p. 50 and Table 6 p. 199; a levied rate, not a recommendation. A tax rate is a ratio and carries no price level; its year is the year levied. The 7.25-cent PAYGo portion for street maintenance and other capital needs is stated for FY2026 (p. 18) and read back to FY2025 at inference."
+  rate_basis: 'Rate levied in fiscal year 2025 (year ended September 30, 2025), City of Fort Worth ACFR FY2025, Notes p. 50 and Table 6 p. 199; a levied rate, not a recommendation [verified]. A tax rate is a ratio and carries no price level; its year is the year levied. The 7.25-cent PAYGo portion for street maintenance and other capital needs is stated for FY2026 (p. 18) and read back to FY2025 [inference].'
   claim_tag: verified
 links:
   - target: ../revenue-instrument/fort-worth-property-tax.yml
