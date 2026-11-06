@@ -179,9 +179,9 @@ Sorted by: kind, then alphabetically.
 | [shamir-howard-exponential-break-model-n-t0.yml](parameter/shamir-howard-exponential-break-model-n-t0.yml) | parameter | Shamir–Howard base-year break rate N(t0) | 7 | 7v / 6i / 2o | — | 69 |
 | [fort-worth-property-tax.yml](revenue-instrument/fort-worth-property-tax.yml) | revenue-instrument | Fort Worth Property Tax | 4 | 9v / 3i / 2o | 1v / 0i / 0o | 41 |
 | [water-volumetric-user-charge.yml](revenue-instrument/water-volumetric-user-charge.yml) | revenue-instrument | Water Utility User Charge | 46 | 69v / 48i / 9o | 0v / 1i / 0o | 143 |
-| [fort-worth-property-tax-ad-valorem-2025.yml](revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml) | revenue-rate | Fort Worth Property Tax Rate per $100 of Assessed Value (FY2025) | 5 | 7v / 4i / 1o | 2v / 0i / 0o | 52 |
-| [fort-worth-water-service-charge-fixed-2025.yml](revenue-rate/fort-worth-water-service-charge-fixed-2025.yml) | revenue-rate | Fort Worth Water Monthly Service Charge by Meter Size (2025) | 5 | 6v / 1i / 1o | 1v / 1i / 0o | 61 |
-| [fort-worth-water-volume-rate-residential-2025.yml](revenue-rate/fort-worth-water-volume-rate-residential-2025.yml) | revenue-rate | Fort Worth Residential Water Volume Rates per CCF (2025) | 4 | 7v / 3i / 1o | 1v / 1i / 0o | 62 |
+| [fort-worth-property-tax-ad-valorem-2025.yml](revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml) | revenue-rate | Fort Worth Property Tax Rate per $100 of Assessed Value (FY2025) | 5 | 8v / 5i / 1o | 2v / 0i / 0o | 52 |
+| [fort-worth-water-service-charge-fixed-2025.yml](revenue-rate/fort-worth-water-service-charge-fixed-2025.yml) | revenue-rate | Fort Worth Water Monthly Service Charge by Meter Size (2025) | 5 | 8v / 1i / 1o | 1v / 1i / 0o | 61 |
+| [fort-worth-water-volume-rate-residential-2025.yml](revenue-rate/fort-worth-water-volume-rate-residential-2025.yml) | revenue-rate | Fort Worth Residential Water Volume Rates per CCF (2025) | 4 | 9v / 4i / 1o | 1v / 1i / 0o | 62 |
 | [main-break-rate.yml](service-level-measure/main-break-rate.yml) | service-level-measure | Water Main Break Rate | 7 | 9v / 8i / 2o | 0v / 1i / 0o | 66 |
 | [pavement-condition-index.yml](service-level-measure/pavement-condition-index.yml) | service-level-measure | Pavement Condition Index (PCI) | 4 | 7v / 3i / 0o | 0v / 1i / 0o | 45 |
 | [saidi.yml](service-level-measure/saidi.yml) | service-level-measure | System Average Interruption Duration Index (SAIDI) | 3 | 1v / 4i / 0o | 0v / 1i / 0o | 23 |
