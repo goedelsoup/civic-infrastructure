@@ -1,0 +1,39 @@
+id: revenue-rate-class
+summary: published rate lines of a revenue instrument become a `revenue-rate` class — fixed, volumetric or ad-valorem, each with its currency, unit as printed and year in force, measured in a jurisdiction — so a charge can be held beside a cost in the same money
+context: |
+  The `ontology` decision kept finance here, subordinate to asset, holding what the engine's
+  fiscal loop needs: an instrument's yield, collection cost and yield dynamics, and debt
+  service as a cost line. `revenue-instrument` carries these as tagged text and has no place
+  for a rate. Its one node, the water user charge, describes fixed and volumetric charges in
+  prose and holds no schedule.
+
+  city-engine asked, read against 17c6cc0, whether the corpus would hold a water charge an
+  engine can apply — a fixed charge per account a month and a volumetric rate per unit — and
+  a revenue instrument for streets, each with its price year and scope, in the shape a cost
+  line is carried in. Fort Worth's 2025 rate report, already catalogued, prints the water
+  monthly service charge by meter size and the residential volumetric blocks per CCF, and its
+  FY2025 ACFR prints the property tax rate per $100 of valuation, so the evidence is held and
+  only the place for it is missing.
+decision: |
+  Add `revenue-rate` (BFO generically dependent continuant, BFO_0000031), one rate line of one
+  revenue instrument, shaped after `lifecycle-cost`: `charge_component` (fixed | volumetric |
+  ad-valorem, required), `amount_low`, `amount_high`, `currency` (required), `per_unit`
+  (required, as printed), `price_year` (required), `rate_basis` (text) and `claim_tag`.
+  Edges point out: `rate-of` → revenue-instrument and `measured-in` → jurisdiction.
+
+  The no-cost-without-place-and-price-year constraint is applied to rates unchanged: a rate
+  without a jurisdiction and a year in force is not held. A rate recommended but not shown
+  adopted is quoted in the node of the rate it would replace, never given a node or a price
+  year of its own. Units are never converted; CCF stays CCF.
+
+  `revenue-instrument` is not changed. Its `yield` stays the total raised; a rate line says
+  what is charged, not what is collected.
+rationale: |
+  A class rather than a property on `revenue-instrument` because one instrument has many rate
+  lines — a fixed and a volumetric part, several customer classes, a rate per year — and each
+  needs its own year and jurisdiction checked by the gate, as a cost line's are. Mirroring
+  `lifecycle-cost` lets a pack generator carry a rate the way it carries a cost: money unit
+  naming its year, scope quoted from the basis, values by key where the source gives a lookup.
+
+  Incidence and capitalization are not widened into: the class holds the charge as levied,
+  and who ultimately bears it, or how it is priced into land, stays urban-land-markets'.

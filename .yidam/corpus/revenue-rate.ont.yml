@@ -1,0 +1,52 @@
+class: revenue-rate
+label: Revenue Rate
+foundational_type:
+  ontology: bfo
+  type: generically-dependent-continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One rate line of one revenue instrument — a fixed charge, a volumetric rate or an
+  ad-valorem rate — stated in a named currency, per a named unit, in the jurisdiction and
+  price-year it was levied in. It is the charge as published, the counterpart of a
+  lifecycle-cost line on the revenue side; what the line raises in total stays the
+  instrument's `yield`, and who bears it stays urban-land-markets' (decision
+  `revenue-rate-class`).
+properties:
+  - name: charge_component
+    type: string
+    values: [fixed, volumetric, ad-valorem]
+    required: true
+    description: Which part of the charge this line is — a fixed charge per account or meter per period, a rate per unit of quantity used, or a rate per unit of assessed value.
+  - name: amount_low
+    type: number
+    description: Low end of the published rates, in `currency` per `per_unit`.
+  - name: amount_high
+    type: number
+    description: High end of the published rates, in `currency` per `per_unit`.
+  - name: currency
+    type: string
+    required: true
+    description: ISO 4217 code of the published amounts (USD, GBP, EUR).
+  - name: per_unit
+    type: string
+    required: true
+    description: The quantity charged against, as the source states it (per account a month by meter size, per 100 cubic feet, per $100 of assessed value). Never converted.
+  - name: price_year
+    type: date
+    required: true
+    description: The year (or month) the rates were in force. A rate recommended but not shown adopted is not given a price year of its own here.
+  - name: rate_basis
+    type: text
+    description: What the line is (adopted schedule, recommendation, levied rate), what class of customer or property it applies to, and how its keys or blocks are applied, quoted where the source states it.
+  - name: claim_tag
+    type: claim
+    description: The evidence standing of the rates as a whole.
+edges:
+  - relationship: rate-of
+    target: revenue-instrument
+    direction: out
+    description: The instrument this is a rate line of. Every rate line has one.
+  - relationship: measured-in
+    target: jurisdiction
+    direction: out
+    description: The jurisdiction the rate is levied in. Every rate line carries one.
