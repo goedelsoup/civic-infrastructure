@@ -18,7 +18,10 @@ description: |
   fixed to 70 percent variable", and 20 to 80 for wastewater, to reduce reliance on "more
   volatile, volume-based revenues impacted by weather variations"
   ([Fort Worth Water 2025](../../catalog/wayback-20250819210541-https-www-fortworthtexas-gov-files.md) p. 3) [verified]. Only the target is stated, not
-  the split achieved [inference].
+  the split achieved [inference]. The schedule that target is set through is held as two
+  rate lines for 2025: a [monthly service charge by meter size](../revenue-rate/fort-worth-water-service-charge-fixed-2025.yml)
+  and [residential volume rates per CCF in rising blocks](../revenue-rate/fort-worth-water-volume-rate-residential-2025.yml)
+  [verified].
 
   Philadelphia shows the erosion on a filed record. The Philadelphia Water Department's combined
   water, wastewater and stormwater system took in $837.7 million in FY 2024, preliminary, against
