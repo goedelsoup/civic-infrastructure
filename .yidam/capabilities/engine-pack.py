@@ -375,6 +375,41 @@ REVENUES = [
 ]
 REVENUES_LEFT_OUT = {}
 
+# ── price indices ─────────────────────────────────────────────────────────────
+# Curated like the costs: which series, at which tier, what the series' source quotes, and what a
+# reader must know of a single value. The scope is the node's `index_scope` verbatim and the base
+# its `base_period`; every value is read from the node's own `values` list, each quoted by its
+# `year:`/`value:` pair as the file writes it, never typed here. Held, never applied: nothing in
+# this step converts a cost or a rate by an index. Every price-index node not here has its reason
+# in PRICE_INDICES_LEFT_OUT, and a node in neither stops the run.
+
+PI = "price-index/"
+INDEX_VALUE = re.compile(r'^    - year: "([0-9]{4})"\n      value: ([0-9]+(?:\.[0-9]+)?)$', re.M)
+
+PRICE_INDICES = [
+    {"node": PI + "bls-cpi-u-us-city-average-annual-average.yml", "tier": "verified",
+     "span": "historical workbook prints its annual averages, on \"1982-84=100\"",
+     "tier_span": "bls-gov-cpi-tables.md)) [verified]",
+     "notes": {
+         "2025": "The mean of the eleven months BLS publishes: \"The Oct 2025 data values are not available due to "
+                 "the 2025 lapse in appropriations\". A figure from twelve months would differ, by an amount the "
+                 "node holds open.",
+     }},
+    {"node": PI + "enr-construction-cost-index-20-city-annual-average.yml", "tier": "verified",
+     "span": "Engineering News-Record's Construction Cost Index, the 20-city series, as ENR's history",
+     "tier_span": "enr-com-economics.md)) [verified]",
+     "note": "The values are as ENR prints them, verified. The jurisdiction is a 20-city average of United States "
+             "cities, which the node's measured-in edge holds at inference.",
+     "base_note": "The base is not printed on the page read. That it is 1913=100 is commonly stated and open in the "
+                  "node; a ratio of two years of the series needs no base.",
+     "notes": {
+         "1996": "The recipe changes this year: the steel is \"the fabricated 20-city price\" from 1996 and \"the "
+                 "mill price\" before. A ratio across 1996 spans the change.",
+         "2021": "Printed \"12,133\", with a thousands separator, and held as 12133.",
+     }},
+]
+PRICE_INDICES_LEFT_OUT = {}
+
 # ── the graph ─────────────────────────────────────────────────────────────────
 
 
@@ -475,6 +510,8 @@ def cited(pack):
             yield f"revenue/{r['node']}/{k['key']}", k["source"], r["tier"]
         for b in r.get("blocks", []):
             yield f"revenue/{r['node']}/from {b['from']}", b["source"], r["tier"]
+    for i in pack.get("price_indices", []):
+        yield f"price-index/{i['node']}", i["source"], i["tier"]
     for f in pack["fixtures"]:
         t = f["target"]
         yield f"fixture/{f['id']}/target", t["source"], t["tier"]
@@ -859,6 +896,54 @@ def revenues(graph, omitted):
     return out
 
 
+def index_values(path, notes):
+    """The node's own `values` list, each pair quoted as the file writes it."""
+    text = body(path).decode("utf-8")
+    out = [{"year": m.group(1), "value": number(float(m.group(2))), "span": m.group(0).strip()}
+           for m in INDEX_VALUE.finditer(text)]
+    if len(out) != len(re.findall(r"^    - year: ", text, re.M)):
+        raise SystemExit(f"engine-pack: {path} has a values entry not written as year and value")
+    years = [v["year"] for v in out]
+    for year, note in notes.items():
+        if year not in years:
+            raise SystemExit(f"engine-pack: {path} has no value for {year}, which a note names")
+        out[years.index(year)]["note"] = note
+    return out
+
+
+def price_indices(graph, omitted):
+    out = []
+    for c in PRICE_INDICES:
+        path = c["node"]
+        node = graph.get(path)
+        if node is None:
+            raise SystemExit(f"engine-pack: curated price index {path} is not in the input tree")
+        props = node["props"]
+        places = jurisdiction(path, node, graph)
+        if len(places) != 1:
+            raise SystemExit(f"engine-pack: {path} is measured-in {len(places)} jurisdictions in the input tree")
+        entry = {"node": path, "label": node["label"], "publisher": props["publisher"],
+                 "scope": props["index_scope"]}
+        if "base_period" in props:
+            entry["base"] = props["base_period"]
+        else:
+            entry["base_note"] = c["base_note"]
+        entry["period"] = props["period"]
+        entry["unit"] = "index"
+        entry["values"] = index_values(path, c.get("notes", {}))
+        entry["tier"] = c["tier"]
+        entry["source"] = src(path, c["span"], c["tier_span"], c.get("note"))
+        entry["jurisdiction"] = places[0]
+        out.append(entry)
+    exported = {c["node"] for c in PRICE_INDICES}
+    for path in sorted(p for p, n in graph.items() if n["class"] == "price-index" and p not in exported):
+        reason = PRICE_INDICES_LEFT_OUT.get(path)
+        if reason is None:
+            raise SystemExit(f"engine-pack: {path} is neither exported nor given a reason to leave it out")
+        omitted["price_indices"].append({"node": path, "reason": reason})
+    return out
+
+
 def check_revenues(pack, graph):
     problems = []
     for r in pack.get("revenues", []):
@@ -916,6 +1001,42 @@ def check_revenues(pack, graph):
                     problems.append(f"{where}: block from {b['from']} has bounds its row does not print")
     nodes = [r["node"] for r in pack.get("revenues", [])]
     problems += [f"revenue {n} appears twice" for n in sorted(set(nodes)) if nodes.count(n) > 1]
+    return problems
+
+
+def check_indices(pack, graph):
+    problems = []
+    for i in pack.get("price_indices", []):
+        where = i["node"]
+        node = graph.get(where)
+        if node is None or node["class"] != "price-index":
+            problems.append(f"{where}: not a price-index node in the input tree")
+            continue
+        props = node["props"]
+        text = body(where).decode("utf-8")
+        if i["scope"] != props.get("index_scope"):
+            problems.append(f"{where}: scope is not the node's index_scope verbatim")
+        if ("base" in i) == ("base_note" in i):
+            problems.append(f"{where}: carries both or neither of base and base_note")
+        if "base" in i and i["base"] != props.get("base_period"):
+            problems.append(f"{where}: base is not the node's base_period")
+        quoted = [("scope", i["scope"])] + ([("base", i["base"])] if "base" in i else [])
+        quoted += [(v["year"], v["span"]) for v in i["values"]]
+        for what, span in quoted:
+            if span not in text:
+                problems.append(f"{where} {what}: span not verbatim: {span!r}")
+        if i["period"] not in ("annual-average", "january"):
+            problems.append(f"{where}: period {i['period']!r} is not one this step reads")
+        years = [v["year"] for v in i["values"]]
+        if not years or len(set(years)) != len(years) or any(not re.fullmatch(r"[0-9]{4}", y) for y in years):
+            problems.append(f"{where}: years are not distinct four-digit years")
+        for v in i["values"]:
+            if not v["value"] > 0:
+                problems.append(f"{where} {v['year']}: an index value is not above zero")
+            if float(v["span"].rsplit(" ", 1)[1]) != v["value"]:
+                problems.append(f"{where} {v['year']}: value is not the one its span prints")
+    nodes = [i["node"] for i in pack.get("price_indices", [])]
+    problems += [f"price index {n} appears twice" for n in sorted(set(nodes)) if nodes.count(n) > 1]
     return problems
 
 
@@ -996,7 +1117,7 @@ def check(pack, graph):
                     problems.append(f"{m['node']}#{s['id']}/{p['name']}: value outside its valid range")
         ids = [s["id"] for s in m["parameter_sets"]]
         problems += [f"{m['node']}: set {i} appears twice" for i in sorted(set(ids)) if ids.count(i) > 1]
-    return problems + check_costs(pack, graph) + check_revenues(pack, graph)
+    return problems + check_costs(pack, graph) + check_revenues(pack, graph) + check_indices(pack, graph)
 
 
 def yaml_str(s):
@@ -1008,7 +1129,7 @@ def main():
     commit = os.environ.get("YIDAM_INPUT_COMMIT", "")
     if not re.fullmatch(r"[0-9a-f]{40}", commit):
         raise SystemExit("engine-pack: $YIDAM_INPUT_COMMIT is not a commit; run this step with `yidam run`")
-    omitted = {"parameters": [], "models": [], "costs": [], "cost_rows": [], "revenues": []}
+    omitted = {"parameters": [], "models": [], "costs": [], "cost_rows": [], "revenues": [], "price_indices": []}
     pack = {
         "pack_format": 1,
         "corpus": CORPUS_NAME,
@@ -1018,8 +1139,9 @@ def main():
             "name": CORPUS_NAME + "/.yidam/capabilities/engine-pack.py",
             "note": (
                 "Models and parameter sets are generated from the parameter class; formulation sources, "
-                "effects and which lifecycle costs and revenue rates to export are curated in the capability, "
-                "each cost's and rate's values read from its node, and no scenario or fixture is yet supported by the corpus. "
+                "effects and which lifecycle costs, revenue rates and price indices to export are curated in the "
+                "capability, each cost's, rate's and index's values read from its node, no index applied to "
+                "any line, and no scenario or fixture is yet supported by the corpus. "
                 "Every span is checked against the corpus at corpus_commit before the pack "
                 "is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
             ),
@@ -1031,6 +1153,7 @@ def main():
     }
     pack["costs"] = costs(graph, omitted)
     pack["revenues"] = revenues(graph, omitted)
+    pack["price_indices"] = price_indices(graph, omitted)
     problems = check(pack, graph)
     if problems:
         raise SystemExit("engine-pack: refusing to write a pack whose sources do not hold:\n  " + "\n  ".join(problems))
@@ -1055,11 +1178,12 @@ def main():
         f"  effects: {len(pack['effects'])}",
         f"  costs: {len(pack['costs'])}",
         f"  revenues: {len(pack['revenues'])}",
+        f"  price_indices: {len(pack['price_indices'])}",
         "models:",
     ]
     lines += [f"  - model: {m['node']}\n    sets: [{', '.join(s['id'] for s in m['parameter_sets'])}]"
               for m in pack["models"]]
-    for kind in ("models", "parameters", "costs", "cost_rows", "revenues"):
+    for kind in ("models", "parameters", "costs", "cost_rows", "revenues", "price_indices"):
         lines.append(f"omitted_{kind}:" + ("" if omitted[kind] else " []"))
         lines += [f"  - node: {o['node']}\n    reason: {yaml_str(o['reason'])}" for o in omitted[kind]]
     with open(os.path.join(out, "engine-pack-omissions.yml"), "w", encoding="utf-8") as fh:

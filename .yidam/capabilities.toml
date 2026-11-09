@@ -51,6 +51,7 @@ reads  = [
   ".yidam/corpus/jurisdiction/**",
   ".yidam/corpus/revenue-rate/**",
   ".yidam/corpus/revenue-instrument/**",
+  ".yidam/corpus/price-index/**",
 ]
 writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
 verb   = "compute"
