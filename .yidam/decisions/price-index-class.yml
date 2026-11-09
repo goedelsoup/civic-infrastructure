@@ -1,0 +1,59 @@
+id: price-index-class
+summary: published price-index series become a `price-index` class — publisher, scope quoted, base as printed, the period each value averages, and the values by year as a typed list, measured in a jurisdiction — held for a reader to carry a line between price years, never applied here
+context: |
+  The `ontology` decision required every cost to carry its price year, and the lifecycle-cost
+  contract says "Conversion to another year is a cited calculator step, never an edit here".
+  Genesis approved a `bls-ppi` connector to
+  catalog price indices and a `price-year-conversion` calculator that reads lifecycle-cost and
+  a catalog index (`proposals`). Neither was built. The `engine-pack` decision records
+  "Deflator: none held" and omits rather than converts.
+
+  city-engine asked, read against 58c9306, whether the corpus would hold an index that could
+  carry its lines between years, 1990–2025 with its base, and whether the pack would export it
+  as values keyed by year. Its lines sit in five price years: HERS 2002 lane-mile costs, Fort
+  Worth's 2023 main replacement, 2025 water rates, and fiscal 2024–2025 property tax. A catalog
+  entry can hold a table but the pack quotes only nodes, and a table in prose is checked by
+  nothing.
+
+  Three series were read. BLS's historical CPI-U workbook gives annual averages 1913–2025 on
+  1982-84=100. ENR's Construction Cost Index history page gives 20-city annual averages
+  1990–2022 and prints its recipe, but not its base. FHWA's NHCCI begins at 2003 Q1, so it
+  cannot reach 2002. FHWA's 24th C&P says carrying HERS's 2002 costs by highway indices
+  "became less reliable", and it re-estimated costs from 2013–2015 pay-item data instead. No
+  NHCCI release was obtained.
+decision: |
+  Add `price-index` (BFO generically dependent continuant, BFO_0000031), one series as
+  published. Its properties are:
+  - `publisher` (required)
+  - `index_scope` (text, required, quoted)
+  - `base_period` (text, as printed, omitted where the source read does not print it)
+  - `period` (annual-average | january | quarterly | monthly, required)
+  - `values` (a list of `year`/`value` records, required, each value as printed)
+  - `claim_tag`
+  Edges point out, under `edge_policy: exhaustive`:
+  - `measured-in` → jurisdiction
+  - `restates` → lifecycle-cost, a cost line whose own source restated it by this index, so
+    lifecycle-cost's contract is unchanged
+
+  No value is computed, interpolated or extended, and a year the source does not print is
+  absent, not estimated. A series is held only where a source has been read for it: CPI-U
+  and ENR's CCI now, and not the NHCCI. No cost or rate node is converted by an index, and
+  the `price-year-conversion` calculator remains unbuilt. A conversion made with a held
+  series is the reader's step and is labelled as the reader's.
+rationale: |
+  A class rather than catalog tables, because the pack quotes nodes and the gate checks typed
+  properties: a value in a `number` field fails when quoted, and a missing base is reported.
+  The engine asked for values by key. A typed list is that, checked, where a table in a node's
+  description is only quoted.
+
+  The values are held and not applied, for the reason the lifecycle-cost contract gives for cost:
+  which index carries which line is a modelling choice, and the corpus's evidence says it
+  matters. FHWA reports that changing from NHCCI 1.0 to 2.0 alone raised the HERS-derived
+  Maintain need 38.4 percent. Holding the series lets a reader make the choice from read
+  values. Applying one here would make the choice for every reader and hide it inside a
+  number.
+
+  `restates` records where a source has made that choice itself. EPA's seventh DWINSA restates
+  earlier surveys to January 2021 dollars "based on Construction Cost Index", and Walski
+  carried Philadelphia relay costs by ENR's Philadelphia index. Those are evidence of what
+  stewards of a cost use. The edge points from the index so the cost class need not change.

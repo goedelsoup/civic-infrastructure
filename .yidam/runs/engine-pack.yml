@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: b482f56f3f950565a41684aa3b6df1c98358ed0672a9ceeade36d199a8475e03
+input_state: f29daafbb32e9296d0e443f31dab1b0a622ea13aac8b51a73848bf27a79b9fb6
 input:
-  commit: 1a28830aa76faa166badd854148b043b8a67a8d7
+  commit: e5a6e6c9154c5ed23e73e76f9d61d98cc2a489ee
   manifest_sha256: 6ca357ce1cf41cc8416503b42e4c7cac1d686a90ba62f8baaa2ca54b3aed67cf
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -128,21 +128,21 @@ input:
   - path: .yidam/corpus/lifecycle-cost/placer-county-roundabout-landscaping-annual-2023.yml
     sha256: fd51c4290762bee7d3bfd473512117a967f1d6377dc44bed2166fd64158d4d0a
   - path: .yidam/corpus/lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml
-    sha256: baa90d5d22588f45937c994f7f8a65147f80f7419a1a90ba64c2b0e4b464ffb1
+    sha256: 9c17aed2220c37d1df719aaed3f6c9541e2d5b5746f63a5b9801b9b7762f989c
   - path: .yidam/corpus/lifecycle-cost/us-drinking-water-transmission-distribution-need-2021.yml
     sha256: 3ef5e685be90f0443e735992f1d96bd5b61edf30950f7380758329d9d52ebcc2
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-interstate-freeway-reconstruction-cost-2002.yml
-    sha256: 1c5f0fd4ae39e8ce6ffc81eb1e49187367197e549ed60aa324e7fe1f0c7e1c72
+    sha256: 395940fb865957af0e5c59e43403db2dc989faf28682e1880e00a30fc6b62569
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-interstate-freeway-resurfacing-cost-2002.yml
-    sha256: efeefc01f32b0ec9b09ef80b785f94d1d850afc81c04e88df7cd32d7ab2faec0
+    sha256: 46fd85bbe53f70dd959b4511571ae919c81e0681fb5de1a135c4e983bcb9695f
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-minor-arterial-collector-reconstruction-cost-2002.yml
-    sha256: 8606cdf0735fbf9e466f730cfb1a962bff82a18ba607f7dcd94b1940148242e3
+    sha256: f241f2eb8cf4164ea652cfb1b6950bcb25bd30c9936a6f07cfd60fef336dbd88
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-minor-arterial-collector-resurfacing-cost-2002.yml
-    sha256: 34d09edacc1cc4e2d1323c739e9541723d04d0278b80884c6d5c95dbba41fbf5
+    sha256: f04d82b4d3056bf0ccda9dc4aba4de3abd68dc1611444ba5465623b43ca674d9
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-other-principal-arterial-reconstruction-cost-2002.yml
-    sha256: 05b0ee63a26d45571ac4832beb627a095066f3d26aa0cdba7eddb4f4097cb99e
+    sha256: d49765315ce113b6478dd266716ab0ebb27b67d10427b806073b573a68490667
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-other-principal-arterial-resurfacing-cost-2002.yml
-    sha256: 9a639d0e77822092f39c4b222a22ee08d9b5025163768c4c1cb094223dd83e73
+    sha256: f60c90acef03381334afd39033306bcf116dbe20adfc0ed1ec25c7c8c80f6439
   - path: .yidam/corpus/lifecycle-cost/us-water-main-cleaning-and-lining-project-cost-1984.yml
     sha256: 0f659b75abc07d2f93d7f41c0ad578fdbdf79e21617c7623f2624be3f08e299f
   - path: .yidam/corpus/lifecycle-cost/wisconsin-wis76-roundabout-annual-maintenance-2020.yml
@@ -346,7 +346,7 @@ input:
   - path: .yidam/corpus/revenue-instrument/water-volumetric-user-charge.yml
     sha256: 04e87b17ad037ce3b7496a7820da5bf55c97c0d28c4fa2df0a1aa92b4869b45a
   - path: .yidam/corpus/revenue-rate/ACTIONS.md
-    sha256: bedb9f08ce4c38e8ae092279a7a34bc99e224efa38929e19bfba9b15a9cdd013
+    sha256: ae837e3ebf770c1716d90d7e0c8db706ea9864cfb3cc3a1c91165148198c91be
   - path: .yidam/corpus/revenue-rate/README.md
     sha256: 962e1ecfc45d63984045055a4742ef41f28d4ebf717cf82db105d63f951a0a62
   - path: .yidam/corpus/revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml
@@ -359,12 +359,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: 144373cdd1a7131ee504f2c7d5c7b0453fd5bc53b7b89dc5dd5b809b833297db
+  resolved_graph_sha256: a193b13555fba6c98c62eefddb6b385146c62e31fe4a23c344689c59ca0520cd
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 1391b871209e07e9975ec218ac25ad62fe2b6745113486964a24ad1002d911eb
+  sha256: 806f1e4e725eb7c5d6d0e68ba61b66d25d64e58a9161b6c19e823db57b509aa4
 - path: .yidam/computed/engine-pack.json
-  sha256: 5e3835764cfc78ee87c213cbbe52306c103784f7ab37aab8ee2988f4a935c775
+  sha256: 7902708592fbe5da0a6544a1fe98c1fda0068aa05bccf0edcb989f27c7c95087

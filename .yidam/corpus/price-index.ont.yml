@@ -1,0 +1,54 @@
+class: price-index
+label: Price Index
+foundational_type:
+  ontology: bfo
+  type: generically-dependent-continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One published price index series, held as its publisher states it: what it prices, its
+  base, the period each value averages, and its values by year exactly as printed. It is the
+  instrument a reader would carry a lifecycle-cost or revenue-rate line between price years
+  with, and the corpus holds it so that the reader need not fetch it from memory. It converts
+  nothing: no cost or rate node is restated by it here, and a restatement made with it is the
+  reader's step, labelled as theirs (decision `price-index-class`).
+edge_policy: exhaustive
+properties:
+  - name: publisher
+    type: string
+    required: true
+    description: Who compiles and publishes the series (BLS, ENR, FHWA).
+  - name: index_scope
+    type: text
+    required: true
+    description: What the index prices and where, quoted from the source — a basket, a recipe, a population of bids. Never paraphrased into a broader name.
+  - name: base_period
+    type: text
+    description: The reference period the source says equals 100, as the source prints it ("1982-84=100"). Omitted where the source read does not print it; a base known only from elsewhere is said in the description, tagged.
+  - name: period
+    type: string
+    values: [annual-average, january, quarterly, monthly]
+    required: true
+    description: What each held value is — an average over the calendar year, the January value, a quarter's, or a month's — as the source labels its column.
+  - name: values
+    type: list
+    required: true
+    description: The series by year, each value as the source prints it, no value computed or interpolated here. Index points, dimensionless; only a ratio of two values of one series means anything.
+    fields:
+      - name: year
+        type: date
+        required: true
+      - name: value
+        type: number
+        required: true
+  - name: claim_tag
+    type: claim
+    description: The evidence standing of the values as a whole.
+edges:
+  - relationship: measured-in
+    target: jurisdiction
+    direction: out
+    description: The jurisdiction whose prices the index covers. Every series carries one.
+  - relationship: restates
+    target: lifecycle-cost
+    direction: out
+    description: A cost line whose own source restated it in another year's dollars by this index. The restatement is the source's, quoted in the cost node; this corpus converts nothing by it.
