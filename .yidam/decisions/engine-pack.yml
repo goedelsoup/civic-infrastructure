@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, eighteen lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U and ENR's CCI are held as price-index series for a reader, and none is exported until the schema has an index section), while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, eighteen lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025 and ENR's CCI for 1990–2022 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
 context: |
   city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
   value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
@@ -657,6 +657,60 @@ decision: |
       January to January.
     - **The coverage.** A year the series lacks is absent, never filled in.
     Commercial floor value stays urban-land-markets'.
+  **On city-engine's price index section** (prompt read against `783e4cf`, engine at
+  `9e82415f`). The schema now has an optional `price_indices` section: a series as its
+  publisher prints it, in unit `index`, with a period, a base or a reason for none, and a
+  value per year, each with a verbatim span and an optional note. The step exports both
+  held series there and applies neither to any line. Its `reads` now admit
+  `.yidam/corpus/price-index/**`. A price-index node the step does not export must carry a
+  reason in the omissions, and today there is none.
+  - **1. Both series, yes.**
+    - **CPI-U**, 1990–2025, with `base` "1982-84=100", verbatim from `base_period`.
+    - **ENR's 20-city CCI**, 1990–2022, with a `base_note`: the page read prints no base,
+      1913=100 is commonly stated and [open] in the node, and a ratio of two years needs none.
+    - Each `scope` is the node's `index_scope` verbatim. ENR's was a single-quoted scalar,
+      so "ENR'S" was written "ENR''S" and the parsed scope did not appear in the file. It is
+      now a folded scalar with the same words, which a `revise:` records.
+    - Each value is read from the node's `values` list, never typed into the step. Its
+      span is the `year:`/`value:` pair as the file writes it, for example
+      `year: "2025"` and `value: 321.943` on consecutive lines. The step refuses to write
+      if any entry is not in that form, if a span is not verbatim, or if a value differs
+      from what its span prints. Years the node does not hold are absent: ENR stops at
+      2022, and nothing stands in for 2023–2025.
+  - **2. A note on each value that needs one, yes.** Three values have notes, each taken
+    from its node's description:
+    - **CPI-U 2025.** The mean of the eleven months BLS publishes, since October 2025 was not
+      collected. A twelve-month figure would differ, by an amount the node holds [open].
+    - **ENR 1996.** The recipe's steel is the fabricated 20-city price from 1996 and the mill
+      price before it, so a ratio across 1996 spans the change.
+    - **ENR 2021.** Printed "12,133", with a thousands separator, and held as 12133.
+    ENR's 2020 and 2022 are printed to two decimal places and its other years as whole
+    numbers. They are held as printed, and that is not a note on any one value.
+  - **3. ENR: tier verified, jurisdiction "United States", with the edge's standing in the
+    source note.**
+    - The series' `tier` is the standing of its values. They are read off ENR's history page
+      and are verified. The `source` span quotes the node's first sentence, and its
+      `[verified]` follows it, well within reach.
+    - The `jurisdiction` is the label of the node's one `measured-in` target, as for every
+      cost and rate. The edge is at inference: the page prices a 20-city average, and does not
+      call that the United States. The source's note says so, and the series is not lowered
+      to inference for it. What an inference tier tells the engine is that the values are a
+      reading, and these values are not.
+    - CPI-U's edge is verified, since BLS names its scope "U.S. city average". It goes at
+      verified with "United States".
+  - **4. FHWA's 2016 re-estimate: beside the 2002 lines, yes.** Each row of the 24th C&P's
+    Appendix A, once read, would become its own `lifecycle-cost` node with `price_year` 2016
+    and a `1000 USD2016/lane-mi` cost line in `costs`. The 2002 lines would stay, for three
+    reasons:
+    - A re-estimate from 2013–2015 State pay-item data is a second measurement, not the 2002
+      figure carried forward.
+    - Both lines are FHWA's, from different editions, and neither withdraws the other.
+    - Replacing the 2002 line would leave the HERS-derived 2002 need without the cost it was
+      computed from.
+    The corpus names the pair and does not choose between them. Which line the engine prices
+    a year by is its choice. Today one row is read (OPA resurfacing, quoted in its HERS node)
+    and the rest are [open]. No 2016 node is added until its row is read, so nothing new
+    enters `costs` now.
 
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
