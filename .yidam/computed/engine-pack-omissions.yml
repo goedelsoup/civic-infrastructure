@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: e5a6e6c9154c5ed23e73e76f9d61d98cc2a489ee
+input_commit: 198ab99ac40d427b457c5f0106654ce0f1840732
 exported:
   models: 5
   parameter_sets: 12
@@ -10,6 +10,7 @@ exported:
   effects: 2
   costs: 18
   revenues: 3
+  price_indices: 2
 models:
   - model: model/aashto-1993-flexible-structural-number.yml
     sets: [wayback-20080922204929-http-www-fhwa-dot-gov-engineering]
@@ -82,3 +83,4 @@ omitted_cost_rows:
   - node: lifecycle-cost/philadelphia-water-main-replacement-cost-per-mile-2018.yml
     reason: "the 48-inch main's $6,000,000 a mile: one main, inside the 16–93 in. transmission band"
 omitted_revenues: []
+omitted_price_indices: []

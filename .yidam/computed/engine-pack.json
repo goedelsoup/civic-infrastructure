@@ -1,11 +1,11 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "e5a6e6c9154c5ed23e73e76f9d61d98cc2a489ee",
+  "corpus_commit": "198ab99ac40d427b457c5f0106654ce0f1840732",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
-    "note": "Models and parameter sets are generated from the parameter class; formulation sources, effects and which lifecycle costs and revenue rates to export are curated in the capability, each cost's and rate's values read from its node, and no scenario or fixture is yet supported by the corpus. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
+    "note": "Models and parameter sets are generated from the parameter class; formulation sources, effects and which lifecycle costs, revenue rates and price indices to export are curated in the capability, each cost's, rate's and index's values read from its node, no index applied to any line, and no scenario or fixture is yet supported by the corpus. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
   },
   "models": [
     {
@@ -1954,6 +1954,393 @@
         "span": "Rate levied in fiscal year 2025 (year ended September 30, 2025), City of Fort Worth ACFR FY2025, Notes p. 50 and Table 6 p. 199; a levied rate, not a recommendation [verified]. A tax rate is a ratio and carries no price level; its year is the year levied. The 7.25-cent PAYGo portion for street maintenance and other capital needs is stated for FY2026 (p. 18) and read back to FY2025 [inference]."
       },
       "jurisdiction": "Fort Worth, Texas"
+    }
+  ],
+  "price_indices": [
+    {
+      "node": "price-index/bls-cpi-u-us-city-average-annual-average.yml",
+      "label": "BLS CPI-U, U.S. City Average, All Items, Annual Average",
+      "publisher": "U.S. Bureau of Labor Statistics",
+      "scope": "\"Historical Consumer Price Index for All Urban Consumers (CPI-U): U.S. city average, all items, index averages\", column \"Annual avg.\" (sheet 2 of historical-cpi-u-202512.xlsx).",
+      "base": "1982-84=100",
+      "period": "annual-average",
+      "unit": "index",
+      "values": [
+        {
+          "year": "1990",
+          "value": 130.7,
+          "span": "- year: \"1990\"\n      value: 130.7"
+        },
+        {
+          "year": "1991",
+          "value": 136.2,
+          "span": "- year: \"1991\"\n      value: 136.2"
+        },
+        {
+          "year": "1992",
+          "value": 140.3,
+          "span": "- year: \"1992\"\n      value: 140.3"
+        },
+        {
+          "year": "1993",
+          "value": 144.5,
+          "span": "- year: \"1993\"\n      value: 144.5"
+        },
+        {
+          "year": "1994",
+          "value": 148.2,
+          "span": "- year: \"1994\"\n      value: 148.2"
+        },
+        {
+          "year": "1995",
+          "value": 152.4,
+          "span": "- year: \"1995\"\n      value: 152.4"
+        },
+        {
+          "year": "1996",
+          "value": 156.9,
+          "span": "- year: \"1996\"\n      value: 156.9"
+        },
+        {
+          "year": "1997",
+          "value": 160.5,
+          "span": "- year: \"1997\"\n      value: 160.5"
+        },
+        {
+          "year": "1998",
+          "value": 163,
+          "span": "- year: \"1998\"\n      value: 163.0"
+        },
+        {
+          "year": "1999",
+          "value": 166.6,
+          "span": "- year: \"1999\"\n      value: 166.6"
+        },
+        {
+          "year": "2000",
+          "value": 172.2,
+          "span": "- year: \"2000\"\n      value: 172.2"
+        },
+        {
+          "year": "2001",
+          "value": 177.1,
+          "span": "- year: \"2001\"\n      value: 177.1"
+        },
+        {
+          "year": "2002",
+          "value": 179.9,
+          "span": "- year: \"2002\"\n      value: 179.9"
+        },
+        {
+          "year": "2003",
+          "value": 184,
+          "span": "- year: \"2003\"\n      value: 184.0"
+        },
+        {
+          "year": "2004",
+          "value": 188.9,
+          "span": "- year: \"2004\"\n      value: 188.9"
+        },
+        {
+          "year": "2005",
+          "value": 195.3,
+          "span": "- year: \"2005\"\n      value: 195.3"
+        },
+        {
+          "year": "2006",
+          "value": 201.6,
+          "span": "- year: \"2006\"\n      value: 201.6"
+        },
+        {
+          "year": "2007",
+          "value": 207.342,
+          "span": "- year: \"2007\"\n      value: 207.342"
+        },
+        {
+          "year": "2008",
+          "value": 215.303,
+          "span": "- year: \"2008\"\n      value: 215.303"
+        },
+        {
+          "year": "2009",
+          "value": 214.537,
+          "span": "- year: \"2009\"\n      value: 214.537"
+        },
+        {
+          "year": "2010",
+          "value": 218.056,
+          "span": "- year: \"2010\"\n      value: 218.056"
+        },
+        {
+          "year": "2011",
+          "value": 224.939,
+          "span": "- year: \"2011\"\n      value: 224.939"
+        },
+        {
+          "year": "2012",
+          "value": 229.594,
+          "span": "- year: \"2012\"\n      value: 229.594"
+        },
+        {
+          "year": "2013",
+          "value": 232.957,
+          "span": "- year: \"2013\"\n      value: 232.957"
+        },
+        {
+          "year": "2014",
+          "value": 236.736,
+          "span": "- year: \"2014\"\n      value: 236.736"
+        },
+        {
+          "year": "2015",
+          "value": 237.017,
+          "span": "- year: \"2015\"\n      value: 237.017"
+        },
+        {
+          "year": "2016",
+          "value": 240.007,
+          "span": "- year: \"2016\"\n      value: 240.007"
+        },
+        {
+          "year": "2017",
+          "value": 245.12,
+          "span": "- year: \"2017\"\n      value: 245.120"
+        },
+        {
+          "year": "2018",
+          "value": 251.107,
+          "span": "- year: \"2018\"\n      value: 251.107"
+        },
+        {
+          "year": "2019",
+          "value": 255.657,
+          "span": "- year: \"2019\"\n      value: 255.657"
+        },
+        {
+          "year": "2020",
+          "value": 258.811,
+          "span": "- year: \"2020\"\n      value: 258.811"
+        },
+        {
+          "year": "2021",
+          "value": 270.97,
+          "span": "- year: \"2021\"\n      value: 270.970"
+        },
+        {
+          "year": "2022",
+          "value": 292.655,
+          "span": "- year: \"2022\"\n      value: 292.655"
+        },
+        {
+          "year": "2023",
+          "value": 304.702,
+          "span": "- year: \"2023\"\n      value: 304.702"
+        },
+        {
+          "year": "2024",
+          "value": 313.689,
+          "span": "- year: \"2024\"\n      value: 313.689"
+        },
+        {
+          "year": "2025",
+          "value": 321.943,
+          "span": "- year: \"2025\"\n      value: 321.943",
+          "note": "The mean of the eleven months BLS publishes: \"The Oct 2025 data values are not available due to the 2025 lapse in appropriations\". A figure from twelve months would differ, by an amount the node holds open."
+        }
+      ],
+      "tier": "verified",
+      "source": {
+        "node": "price-index/bls-cpi-u-us-city-average-annual-average.yml",
+        "span": "historical workbook prints its annual averages, on \"1982-84=100\"",
+        "tier_span": "bls-gov-cpi-tables.md)) [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "price-index/enr-construction-cost-index-20-city-annual-average.yml",
+      "label": "ENR Construction Cost Index, 20-City, Annual Average",
+      "publisher": "Engineering News-Record",
+      "scope": "\"200 hours of common labor at the 20-city average of common labor rates, plus 25 cwt of standard structural steel shapes at the mill price prior to 1996 and the fabricated 20-city price from 1996, plus 1.128 tons of portland cement at the 20-city price, plus 1,088 board ft of 2 x 4 lumber at the 20-city price.\" Column \"AVG.\" of \"ENR'S CONSTRUCTION COST INDEX HISTORY (1908-2023)\".",
+      "base_note": "The base is not printed on the page read. That it is 1913=100 is commonly stated and open in the node; a ratio of two years of the series needs no base.",
+      "period": "annual-average",
+      "unit": "index",
+      "values": [
+        {
+          "year": "1990",
+          "value": 4732,
+          "span": "- year: \"1990\"\n      value: 4732"
+        },
+        {
+          "year": "1991",
+          "value": 4835,
+          "span": "- year: \"1991\"\n      value: 4835"
+        },
+        {
+          "year": "1992",
+          "value": 4985,
+          "span": "- year: \"1992\"\n      value: 4985"
+        },
+        {
+          "year": "1993",
+          "value": 5210,
+          "span": "- year: \"1993\"\n      value: 5210"
+        },
+        {
+          "year": "1994",
+          "value": 5408,
+          "span": "- year: \"1994\"\n      value: 5408"
+        },
+        {
+          "year": "1995",
+          "value": 5471,
+          "span": "- year: \"1995\"\n      value: 5471"
+        },
+        {
+          "year": "1996",
+          "value": 5620,
+          "span": "- year: \"1996\"\n      value: 5620",
+          "note": "The recipe changes this year: the steel is \"the fabricated 20-city price\" from 1996 and \"the mill price\" before. A ratio across 1996 spans the change."
+        },
+        {
+          "year": "1997",
+          "value": 5826,
+          "span": "- year: \"1997\"\n      value: 5826"
+        },
+        {
+          "year": "1998",
+          "value": 5920,
+          "span": "- year: \"1998\"\n      value: 5920"
+        },
+        {
+          "year": "1999",
+          "value": 6059,
+          "span": "- year: \"1999\"\n      value: 6059"
+        },
+        {
+          "year": "2000",
+          "value": 6221,
+          "span": "- year: \"2000\"\n      value: 6221"
+        },
+        {
+          "year": "2001",
+          "value": 6343,
+          "span": "- year: \"2001\"\n      value: 6343"
+        },
+        {
+          "year": "2002",
+          "value": 6538,
+          "span": "- year: \"2002\"\n      value: 6538"
+        },
+        {
+          "year": "2003",
+          "value": 6694,
+          "span": "- year: \"2003\"\n      value: 6694"
+        },
+        {
+          "year": "2004",
+          "value": 7115,
+          "span": "- year: \"2004\"\n      value: 7115"
+        },
+        {
+          "year": "2005",
+          "value": 7446,
+          "span": "- year: \"2005\"\n      value: 7446"
+        },
+        {
+          "year": "2006",
+          "value": 7751,
+          "span": "- year: \"2006\"\n      value: 7751"
+        },
+        {
+          "year": "2007",
+          "value": 7966,
+          "span": "- year: \"2007\"\n      value: 7966"
+        },
+        {
+          "year": "2008",
+          "value": 8310,
+          "span": "- year: \"2008\"\n      value: 8310"
+        },
+        {
+          "year": "2009",
+          "value": 8570,
+          "span": "- year: \"2009\"\n      value: 8570"
+        },
+        {
+          "year": "2010",
+          "value": 8799,
+          "span": "- year: \"2010\"\n      value: 8799"
+        },
+        {
+          "year": "2011",
+          "value": 9070,
+          "span": "- year: \"2011\"\n      value: 9070"
+        },
+        {
+          "year": "2012",
+          "value": 9308,
+          "span": "- year: \"2012\"\n      value: 9308"
+        },
+        {
+          "year": "2013",
+          "value": 9547,
+          "span": "- year: \"2013\"\n      value: 9547"
+        },
+        {
+          "year": "2014",
+          "value": 9806,
+          "span": "- year: \"2014\"\n      value: 9806"
+        },
+        {
+          "year": "2015",
+          "value": 10035,
+          "span": "- year: \"2015\"\n      value: 10035"
+        },
+        {
+          "year": "2016",
+          "value": 10338,
+          "span": "- year: \"2016\"\n      value: 10338"
+        },
+        {
+          "year": "2017",
+          "value": 10737,
+          "span": "- year: \"2017\"\n      value: 10737"
+        },
+        {
+          "year": "2018",
+          "value": 11062,
+          "span": "- year: \"2018\"\n      value: 11062"
+        },
+        {
+          "year": "2019",
+          "value": 11281,
+          "span": "- year: \"2019\"\n      value: 11281"
+        },
+        {
+          "year": "2020",
+          "value": 11465.67,
+          "span": "- year: \"2020\"\n      value: 11465.67"
+        },
+        {
+          "year": "2021",
+          "value": 12133,
+          "span": "- year: \"2021\"\n      value: 12133",
+          "note": "Printed \"12,133\", with a thousands separator, and held as 12133."
+        },
+        {
+          "year": "2022",
+          "value": 13006.84,
+          "span": "- year: \"2022\"\n      value: 13006.84"
+        }
+      ],
+      "tier": "verified",
+      "source": {
+        "node": "price-index/enr-construction-cost-index-20-city-annual-average.yml",
+        "span": "Engineering News-Record's Construction Cost Index, the 20-city series, as ENR's history",
+        "tier_span": "enr-com-economics.md)) [verified]",
+        "note": "The values are as ENR prints them, verified. The jurisdiction is a 20-city average of United States cities, which the node's measured-in edge holds at inference."
+      },
+      "jurisdiction": "United States"
     }
   ]
 }
