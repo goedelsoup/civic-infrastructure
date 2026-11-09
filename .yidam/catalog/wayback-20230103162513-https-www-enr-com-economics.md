@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20230103162513/https://www.enr.com/economics/historical_indices/construction_cost_index_history
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 5a81adf753e8679d4244e0e6ec44896062e722ef0a6dbd394a2c78880193b07b
+    bytes: 23792
+    media_type: text/html
+    retrieved: 2026-11-09
+    from: 0
 ---
 
 # wayback:20230103162513/https://www.enr.com/economics/historical_indices/construction_cost_index_history
