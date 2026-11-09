@@ -22,10 +22,6 @@ description: |
   [U18 model](florida-u18-urban-arterial-additional-lane-mill-resurface-estimate-2021.yml) is a
   priced depth, but generic.
 
-  The costs are national averages "expressed in 2002 dollars", and "include both improvement
-  and right-of-way (ROW) costs, but do not include costs such as unusual cut and fill
-  operations, excessive number of structures, or non-construction costs" [verified].
-
   FHWA carried its 2002 costs forward in later C&P editions "based on highway construction
   cost indices", the Bid Price Index and then the NHCCI, and by the 24th edition judged that
   the updates "became less reliable because of limitations of the available indices"
@@ -41,6 +37,10 @@ description: |
   dollars is [open].
 
   Either path is FHWA's. This node converts nothing.
+
+  The costs are national averages "expressed in 2002 dollars", and "include both improvement
+  and right-of-way (ROW) costs, but do not include costs such as unusual cut and fill
+  operations, excessive number of structures, or non-construction costs" [verified].
 properties:
   cost_component: renewal
   amount_low: 280000
