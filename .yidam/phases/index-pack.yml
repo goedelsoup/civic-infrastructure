@@ -1,0 +1,9 @@
+format_version: 1
+phase: index-pack
+type: Investigation
+input:
+  commit: 783e4cf86eea9ea741af9ea97479272006abf024
+  manifest_sha256: 6ca357ce1cf41cc8416503b42e4c7cac1d686a90ba62f8baaa2ca54b3aed67cf
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
