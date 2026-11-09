@@ -1,0 +1,119 @@
+class: price-index
+label: ENR Construction Cost Index, 20-City, Annual Average
+description: |
+  Engineering News-Record's Construction Cost Index, the 20-city series, as ENR's history
+  page prints its annual averages
+  ([ENR CCI history 2023](../../catalog/wayback-20230103162513-https-www-enr-com-economics.md)) [verified].
+  It prices a fixed recipe: common labor hours, structural steel, portland cement and lumber,
+  each at its 20-city price. From 1996 the steel is "the fabricated 20-city price" in place of
+  "the mill price", so the recipe changes inside the held range [verified]. Held here are
+  1990 through 2022, the rows the capture holds. 2021 is printed "12,133" and held as
+  12133 [verified].
+
+  The base is not printed on the page read, so `base_period` is omitted. That it is
+  1913=100 is commonly stated and [open] here. A ratio of two years needs no base. The 2023,
+  2024 and 2025 annual averages are not in any source read, and the series cannot reach 2025
+  here until one is [open].
+
+  It is the index the stewards of water costs in this corpus use. EPA's seventh DWINSA
+  restates each earlier survey's national need to January 2021 dollars by a "Cost adjustment
+  factor … (based on Construction Cost Index)"
+  ([EPA 2023 DWINSA](../../catalog/wayback-20261012220305-https-www-epa-gov-system-files.md)
+  Exhibit 1.6) [verified]. That index is this one, read January to January [inference]:
+  ENR's January values reproduce all six of EPA's factors to the rounding. For example,
+  11627 for January 2021 over 9972 for January 2015 is 1.166, and EPA prints 17%. The other
+  five pairs are 1995 (5443), 1999 (6000), 2003 (6581), 2007 (7880) and 2011 (8938), against
+  EPA's 114, 94, 77, 48 and 30%. The restatement is of the survey's total, of which the
+  [2015 transmission and distribution need](../lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml)
+  is a category.
+
+  Walski carried the [Philadelphia relay cost](../lifecycle-cost/philadelphia-12-inch-water-main-relay-1982.yml)
+  to 1982 by "the ENR index for Philadelphia" [verified], which reads as ENR's city index and not
+  this 20-city one [inference]. So this node does not point at that cost line.
+properties:
+  publisher: Engineering News-Record
+  index_scope: '"200 hours of common labor at the 20-city average of common labor rates, plus 25 cwt of standard structural steel shapes at the mill price prior to 1996 and the fabricated 20-city price from 1996, plus 1.128 tons of portland cement at the 20-city price, plus 1,088 board ft of 2 x 4 lumber at the 20-city price." Column "AVG." of "ENR''S CONSTRUCTION COST INDEX HISTORY (1908-2023)".'
+  period: annual-average
+  values:
+    - year: "1990"
+      value: 4732
+    - year: "1991"
+      value: 4835
+    - year: "1992"
+      value: 4985
+    - year: "1993"
+      value: 5210
+    - year: "1994"
+      value: 5408
+    - year: "1995"
+      value: 5471
+    - year: "1996"
+      value: 5620
+    - year: "1997"
+      value: 5826
+    - year: "1998"
+      value: 5920
+    - year: "1999"
+      value: 6059
+    - year: "2000"
+      value: 6221
+    - year: "2001"
+      value: 6343
+    - year: "2002"
+      value: 6538
+    - year: "2003"
+      value: 6694
+    - year: "2004"
+      value: 7115
+    - year: "2005"
+      value: 7446
+    - year: "2006"
+      value: 7751
+    - year: "2007"
+      value: 7966
+    - year: "2008"
+      value: 8310
+    - year: "2009"
+      value: 8570
+    - year: "2010"
+      value: 8799
+    - year: "2011"
+      value: 9070
+    - year: "2012"
+      value: 9308
+    - year: "2013"
+      value: 9547
+    - year: "2014"
+      value: 9806
+    - year: "2015"
+      value: 10035
+    - year: "2016"
+      value: 10338
+    - year: "2017"
+      value: 10737
+    - year: "2018"
+      value: 11062
+    - year: "2019"
+      value: 11281
+    - year: "2020"
+      value: 11465.67
+    - year: "2021"
+      value: 12133
+    - year: "2022"
+      value: 13006.84
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+    source: wayback-20230103162513-https-www-enr-com-economics
+  - target: ../lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml
+    relationship: restates
+    claim_tag: inference
+    source: wayback-20261012220305-https-www-epa-gov-system-files
+  - target: ../../catalog/wayback-20230103162513-https-www-enr-com-economics.md
+    relationship: cites
+  - target: ../../catalog/wayback-20261012220305-https-www-epa-gov-system-files.md
+    relationship: cites
+  - target: ../price-index.ont.yml
+    relationship: instance-of
