@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, eighteen lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator held, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, eighteen lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U and ENR's CCI are held as price-index series for a reader, and none is exported until the schema has an index section), while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
 context: |
   city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
   value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
@@ -580,6 +580,84 @@ decision: |
   the last open. A revenue-rate node the step does not export must carry a reason in the
   omissions, and today there is none. Before commit, the written pack was run through
   city-engine's `check-spans` (166 spans hold) and validated against its schema.
+  **On city-engine's prompt about an index to carry a city's costs and takings between price
+  years** (read against `58c9306`). The engine's ledger keeps one account per price year: HERS
+  2002 lane-mile costs, Fort Worth's September 2023 main estimate, 2025 water rates, and fiscal
+  2024–2025 property tax. Model 26W's 1990 cordon is travel-demand's and is not asked about. The
+  engine will not choose an index itself, and it asks four things. The figures from its own
+  probes are evidence about the engine, and none entered the corpus. The corpus answers at the
+  `price-index` phase, which adds a `price-index` class (decision `price-index-class`). Nothing
+  is exported: the schema has no section for an index series, so the step does not change.
+  - **1. An index: two held, one not, none exported.**
+    - **CPI-U**, U.S. city average, all items, is held at verified as BLS's annual averages
+      for 1990–2025 on "1982-84=100". The 2025 average rests on eleven months, because October
+      was not collected in the lapse in appropriations, and the node says so.
+    - **ENR's 20-city Construction Cost Index** is held at verified as annual averages for
+      1990–2022, with its recipe verbatim. The page read does not print its base [open], and no
+      source read gives 2023–2025 [open]. Until one does, it cannot carry a 2023 main cost to
+      2025.
+    - **The NHCCI is not held.** Its base quarter is "2003 Q1=100", so it does not reach the
+      HERS costs' 2002 [inference], and no release was obtained.
+    With an index section, the step would export each held series as question 4 sets out.
+  - **2. Which index fits which line.** For costs, the stewards of each source have answered.
+    For takings, no source read does.
+    - **Streets.** FHWA carried HERS's 2002 costs forward by highway construction indices,
+      the Bid Price Index and then the NHCCI. By the 24th C&P it judged the updates "became
+      less reliable because of limitations of the available indices", and it re-estimated
+      costs in 2016 dollars from 2013–2015 State pay-item data [verified]. In the 23rd edition,
+      changing NHCCI vintage alone moved the HERS-derived Maintain need 38.4 percent [verified].
+      A construction index suits a construction cost better than a household one [inference],
+      but no highway index held here reaches 2002. The steward's own answer is the
+      re-estimate. Holding the 24th edition's urban costs as 2016 lines is the candidate. One
+      row is read and quoted in its HERS node, and the rest are [open]. The choice is not
+      minor: over 2002–2022, CPI-U's annual averages rise by a factor of 1.63 and ENR's CCI by
+      1.99. That is a ratio of held values, computed for this answer, not a conversion of any
+      line.
+    - **Mains.** ENR's CCI is what the water-cost sources in this corpus use. EPA restates
+      each DWINSA need to January 2021 dollars "based on Construction Cost Index", and ENR's
+      January values reproduce its factors [inference]. Walski adjusted Philadelphia's bids by
+      ENR's Philadelphia index. ENR's CCI fits mains [inference], short of 2023–2025.
+    - **Water rates and the property tax.** No source read says whether a rate set against a
+      cost should be carried by a consumer index, or the cost by its own index [open].
+      - A rate is what was charged in its year. Carried by CPI to another year, it becomes a
+        rate nobody charged.
+      - The stewards read here restate costs into a target year by a construction index.
+        Read from those two facts, the comparison the evidence supports is the cost carried
+        to the takings' year by its own index, with the rate left in its year in force
+        [inference].
+      - CPI would answer a different question: what a charge is worth to the household paying
+        it.
+      - An ad-valorem rate has no price level. Only its yield has a year, and the taxable
+        value behind it has its own.
+      Which comparison the ledger makes is the engine's modelling choice.
+  - **3. Hold, not convert, and the corpus says so.** The lifecycle-cost contract says
+    "Conversion to another year is a cited calculator step, never an edit here". The new class
+    holds series and applies none. No cost or rate node is restated by one. Where a source
+    restated a cost itself, the cost node quotes it, and the index points at that node by
+    `restates` (EPA's DWINSA 2015 need). The pack stays quote-only: a carried figure would be
+    one no node states. A conversion the engine makes with an exported series is the engine's,
+    and should be labelled as the engine's. The approved `price-year-conversion` calculator
+    stays unbuilt. If it were built, its output would be computed, not a node.
+  - **4. The shape: values keyed by year, yes; unit `index`, not 1.** The schema already has
+    `index`, "an index the source defines … held as stated", and that is what each value is:
+    points on its publisher's base. Only a ratio of two values of one series is unit 1, and
+    that ratio is the reader's step. Each series would carry:
+    - its publisher;
+    - its scope, verbatim from `index_scope`;
+    - its base, verbatim from `base_period`, or a reason where it is absent, as for ENR;
+    - its period;
+    - its values by year, as printed;
+    - its tier and its jurisdiction.
+    Three things the shape must also carry:
+    - **A note per value.** CPI-U's 2025 rests on eleven months, ENR's 2021 is printed with a
+      thousands separator, and ENR's steel changes from mill to fabricated price in 1996.
+    - **The period.** An annual average does not match a line dated to a month (Fort Worth's
+      2023-09, DWINSA's January 2015) or to a fiscal year (Fort Worth's ends September 30).
+      Carrying such a line by an annual average is a reading [inference], and EPA itself reads
+      January to January.
+    - **The coverage.** A year the series lacks is absent, never filled in.
+    Commercial floor value stays urban-land-markets'.
+
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
     changes. A revision that breaks a quoted span fails this repository's run, not the engine's
