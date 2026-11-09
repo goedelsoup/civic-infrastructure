@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260819123235/https://www.bls.gov/cpi/tables/supplemental-files/historical-cpi-u-202512.xlsx
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 1010f74a32661f1fc70aba1871efc202ae8e7865e4776e7f894384128a12e954
+    bytes: 24014
+    media_type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+    retrieved: 2026-11-09
+    from: 0
 ---
 
 # wayback:20260819123235/https://www.bls.gov/cpi/tables/supplemental-files/historical-cpi-u-202512.xlsx
