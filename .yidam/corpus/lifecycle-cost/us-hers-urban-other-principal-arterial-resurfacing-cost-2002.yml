@@ -25,6 +25,22 @@ description: |
   The costs are national averages "expressed in 2002 dollars", and "include both improvement
   and right-of-way (ROW) costs, but do not include costs such as unusual cut and fill
   operations, excessive number of structures, or non-construction costs" [verified].
+
+  FHWA carried its 2002 costs forward in later C&P editions "based on highway construction
+  cost indices", the Bid Price Index and then the NHCCI, and by the 24th edition judged that
+  the updates "became less reliable because of limitations of the available indices"
+  ([FHWA C&P 24](../../catalog/wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr.md) App. A) [verified]. In the 23rd edition, the change from
+  NHCCI 1.0 to 2.0 alone raised the HERS-derived Maintain need from $43.0 to $59.5 billion
+  ([FHWA C&P 23](../../catalog/wayback-20250324170549-https-www-fhwa-dot-gov-policy-23cpr.md) ch. 8) [verified]. The NHCCI's base quarter is "2003 Q1=100"
+  [verified], so it does not reach 2002 [inference], and FHWA calls splicing it to the Bid Price Index over
+  2002–2005 "ambiguous" [verified]. The 24th edition re-estimated costs from 2013–2015 State
+  pay-item data, in 2016 dollars (Exhibits A-5 to A-8) [verified]. For this group, the urban resurface
+  existing lane costs are 520, 588, 703 and 745 thousand 2016 dollars for small urban, small
+  urbanized, large urbanized and major urbanized areas (Exhibit A-6) [verified]. Those are
+  FHWA's re-estimate, not this line carried forward, and how data "for 2014" became 2016
+  dollars is [open].
+
+  Either path is FHWA's. This node converts nothing.
 properties:
   cost_component: renewal
   amount_low: 280000
@@ -40,6 +56,10 @@ links:
     claim_tag: verified
     source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
   - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250324170549-https-www-fhwa-dot-gov-policy-23cpr.md
     relationship: cites
   - target: ../lifecycle-cost.ont.yml
     relationship: instance-of
