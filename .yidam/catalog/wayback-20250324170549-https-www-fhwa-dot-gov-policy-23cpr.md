@@ -13,6 +13,10 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-09
     from: 0
+    readings:
+      - sha256: caa3a346b2a20dd26b5b197b649189a0552a101b4ab8d701684e30d9b8a24c62
+        media_type: text/plain
+        by: pdf-extract 0.12.1
 ---
 
 # wayback:20250324170549/https://www.fhwa.dot.gov/policy/23cpr/pdfs/pdf/Chapter8.pdf
