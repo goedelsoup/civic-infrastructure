@@ -32,7 +32,8 @@ description: |
   this 20-city one [inference]. So this node does not point at that cost line.
 properties:
   publisher: Engineering News-Record
-  index_scope: '"200 hours of common labor at the 20-city average of common labor rates, plus 25 cwt of standard structural steel shapes at the mill price prior to 1996 and the fabricated 20-city price from 1996, plus 1.128 tons of portland cement at the 20-city price, plus 1,088 board ft of 2 x 4 lumber at the 20-city price." Column "AVG." of "ENR''S CONSTRUCTION COST INDEX HISTORY (1908-2023)".'
+  index_scope: >-
+    "200 hours of common labor at the 20-city average of common labor rates, plus 25 cwt of standard structural steel shapes at the mill price prior to 1996 and the fabricated 20-city price from 1996, plus 1.128 tons of portland cement at the 20-city price, plus 1,088 board ft of 2 x 4 lumber at the 20-city price." Column "AVG." of "ENR'S CONSTRUCTION COST INDEX HISTORY (1908-2023)".
   period: annual-average
   values:
     - year: "1990"
