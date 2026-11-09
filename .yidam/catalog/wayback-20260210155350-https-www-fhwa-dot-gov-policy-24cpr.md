@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260210155350/https://www.fhwa.dot.gov/policy/24cpr/pdf/AppendixA.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: a54e6dede6ded90edb78303eaa8fe400bfe28c2460099268c24863e66ab350de
+    bytes: 597406
+    media_type: application/pdf
+    retrieved: 2026-11-09
+    from: 0
 ---
 
 # wayback:20260210155350/https://www.fhwa.dot.gov/policy/24cpr/pdf/AppendixA.pdf
