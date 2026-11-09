@@ -26,8 +26,10 @@ description: |
 
   The seventh DWINSA succeeds this survey. Its distribution/transmission need is $420.8
   billion in January 2021 dollars for 2021–2040 ([EPA 2023 DWINSA](../../catalog/wayback-20261012220305-https-www-epa-gov-system-files.md)) [verified], held as its
-  own cost line. EPA restates this survey's total in 2021 dollars itself, but this node is
-  not converted.
+  own cost line. EPA restates this survey's total in 2021 dollars itself, by a factor of 17%
+  "based on Construction Cost Index" (Exhibit 1.6) [verified]. That index is read as
+  [ENR's 20-city CCI](../price-index/enr-construction-cost-index-20-city-annual-average.yml),
+  January to January [inference]. This node is not converted.
 properties:
   cost_component: capital
   amount_low: 312600000000
