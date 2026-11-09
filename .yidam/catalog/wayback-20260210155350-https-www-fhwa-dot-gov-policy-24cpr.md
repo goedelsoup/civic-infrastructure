@@ -13,6 +13,10 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-09
     from: 0
+    readings:
+      - sha256: e255bd7cedfb38d4ecb28b06cc24f9c4448443f6d1e68cf87a93e02b19556074
+        media_type: text/plain
+        by: pdf-extract 0.12.1
 ---
 
 # wayback:20260210155350/https://www.fhwa.dot.gov/policy/24cpr/pdf/AppendixA.pdf
