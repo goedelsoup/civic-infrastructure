@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250324170549/https://www.fhwa.dot.gov/policy/23cpr/pdfs/pdf/Chapter8.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: c2bcc0155214c59bf1ee30f4df9cadd8326ec8f99799bd520ad218141d21b506
+    bytes: 681408
+    media_type: application/pdf
+    retrieved: 2026-11-09
+    from: 0
 ---
 
 # wayback:20250324170549/https://www.fhwa.dot.gov/policy/23cpr/pdfs/pdf/Chapter8.pdf
