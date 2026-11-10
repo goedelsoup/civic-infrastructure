@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 198ab99ac40d427b457c5f0106654ce0f1840732
+input_commit: 451e3caa5473b725745121d534465d327f23840a
 exported:
   models: 5
   parameter_sets: 12
-  parameters: 77
+  parameters: 105
   scenarios: 0
   fixtures: 0
   effects: 2
@@ -24,6 +24,10 @@ models:
     sets: [wayback-20240415051830-https-pp-bme-hu-ci-article-download]
 omitted_models: []
 omitted_parameters:
+  - node: parameter/aashto-1993-flexible-structural-number-m-r-silty-clay.yml
+    reason: "unit 'psi' has no engine unit"
+  - node: parameter/aashto-1993-flexible-structural-number-m-r-soft-clay.yml
+    reason: "unit 'psi' has no engine unit"
   - node: parameter/hers-pavement-improvement-df-flexible-150000-esal.yml
     reason: "unit 'in' has no engine unit"
   - node: parameter/hers-pavement-improvement-df-flexible-2000000-esal.yml

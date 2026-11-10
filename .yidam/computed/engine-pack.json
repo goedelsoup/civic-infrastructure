@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "198ab99ac40d427b457c5f0106654ce0f1840732",
+  "corpus_commit": "451e3caa5473b725745121d534465d327f23840a",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -90,6 +90,18 @@
               }
             },
             {
+              "name": "delta_psi",
+              "symbol": "ΔPSI",
+              "value": 1.7,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-delta-psi.yml",
+                "span": "value: 1.7",
+                "tier_span": "reduced if frost heave or swelling soils are an issue\" [verified]"
+              }
+            },
+            {
               "name": "denominator_coefficient",
               "symbol": "denominator_coefficient",
               "value": 1094,
@@ -162,6 +174,18 @@
               }
             },
             {
+              "name": "p_t_major_highway",
+              "symbol": "p_t",
+              "value": 2.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-p-t-major-highway.yml",
+                "span": "value: 2.5",
+                "tier_span": "p_t of 2.5, the floor recommended for design of major highways. [verified]"
+              }
+            },
+            {
               "name": "psi_initial_ref",
               "symbol": "psi_initial_ref",
               "value": 4.2,
@@ -212,6 +236,82 @@
                 "node": "parameter/aashto-1993-flexible-structural-number-sn-coefficient.yml",
                 "span": "value: 9.36",
                 "tier_span": "equation](../model/aashto-1993-flexible-structural-number.yml): 9.36. [verified]"
+              }
+            },
+            {
+              "name": "z_r_reliability_50",
+              "symbol": "Z_R",
+              "value": 0.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-z-r-reliability-50.yml",
+                "span": "value: 0.0",
+                "tier_span": "Z_R = 0.000 at 50% reliability. [verified]"
+              }
+            },
+            {
+              "name": "z_r_urban_collector",
+              "symbol": "Z_R",
+              "distribution": {
+                "kind": "observed-range",
+                "min": -1.645,
+                "max": -0.841
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-z-r-urban-collector.yml",
+                "span": "lower: -1.645\n  upper: -0.841",
+                "tier_span": "Z_R from −1.645 to −0.841, the Table C-3 deviates at the ends of Table C-2's urban 80 – 95 percent for urban collectors. [verified]"
+              }
+            },
+            {
+              "name": "z_r_urban_interstate_freeway",
+              "symbol": "Z_R",
+              "distribution": {
+                "kind": "observed-range",
+                "min": -3.09,
+                "max": -1.037
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-z-r-urban-interstate-freeway.yml",
+                "span": "lower: -3.09\n  upper: -1.037",
+                "tier_span": "Z_R from −3.090 to −1.037, the Table C-3 deviates at the ends of Table C-2's urban 85 – 99.9 percent for urban interstates and other freeways. [verified]"
+              }
+            },
+            {
+              "name": "z_r_urban_local",
+              "symbol": "Z_R",
+              "distribution": {
+                "kind": "observed-range",
+                "min": -0.841,
+                "max": 0.0
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-z-r-urban-local.yml",
+                "span": "lower: -0.841\n  upper: 0.0",
+                "tier_span": "Z_R from −0.841 to 0.000, the Table C-3 deviates at the ends of Table C-2's urban 50 – 80 percent for urban local roads. [verified]"
+              }
+            },
+            {
+              "name": "z_r_urban_principal_arterial",
+              "symbol": "Z_R",
+              "distribution": {
+                "kind": "observed-range",
+                "min": -2.327,
+                "max": -0.841
+              },
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-z-r-urban-principal-arterial.yml",
+                "span": "lower: -2.327\n  upper: -0.841",
+                "tier_span": "Z_R from −2.327 to −0.841, the Table C-3 deviates at the ends of Table C-2's urban 80 – 99 percent for urban principal arterials. [verified]"
               }
             }
           ]
@@ -336,6 +436,50 @@
                 "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
                 "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
               }
+            },
+            {
+              "name": "y_high_volume_urban",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 30,
+                "max": 50
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-high-volume-urban.yml",
+                "span": "lower: 30\n  upper: 50",
+                "tier_span": "Y from 30 to 50 years, AASHTO's analysis period for high-volume urban roads. [verified]"
+              }
+            },
+            {
+              "name": "y_initial_service_life_flexible",
+              "symbol": "Y",
+              "value": 15,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-initial-service-life-flexible.yml",
+                "span": "value: 15",
+                "tier_span": "Y of 15 years, the typical initial service life of a flexible pavement. [verified]"
+              }
+            },
+            {
+              "name": "y_low_volume_paved",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 15,
+                "max": 25
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-low-volume-paved.yml",
+                "span": "lower: 15\n  upper: 25",
+                "tier_span": "Y from 15 to 25 years, AASHTO's analysis period for low-volume paved roads. [verified]"
+              }
             }
           ]
         },
@@ -354,6 +498,50 @@
                 "span": "value: 1.6",
                 "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
                 "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "y_high_volume_urban",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 30,
+                "max": 50
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-high-volume-urban.yml",
+                "span": "lower: 30\n  upper: 50",
+                "tier_span": "Y from 30 to 50 years, AASHTO's analysis period for high-volume urban roads. [verified]"
+              }
+            },
+            {
+              "name": "y_initial_service_life_flexible",
+              "symbol": "Y",
+              "value": 15,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-initial-service-life-flexible.yml",
+                "span": "value: 15",
+                "tier_span": "Y of 15 years, the typical initial service life of a flexible pavement. [verified]"
+              }
+            },
+            {
+              "name": "y_low_volume_paved",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 15,
+                "max": 25
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-low-volume-paved.yml",
+                "span": "lower: 15\n  upper: 25",
+                "tier_span": "Y from 15 to 25 years, AASHTO's analysis period for low-volume paved roads. [verified]"
               }
             }
           ]
@@ -399,6 +587,50 @@
                 "span": "value: 2.0",
                 "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
                 "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "y_high_volume_urban",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 30,
+                "max": 50
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-high-volume-urban.yml",
+                "span": "lower: 30\n  upper: 50",
+                "tier_span": "Y from 30 to 50 years, AASHTO's analysis period for high-volume urban roads. [verified]"
+              }
+            },
+            {
+              "name": "y_initial_service_life_flexible",
+              "symbol": "Y",
+              "value": 15,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-initial-service-life-flexible.yml",
+                "span": "value: 15",
+                "tier_span": "Y of 15 years, the typical initial service life of a flexible pavement. [verified]"
+              }
+            },
+            {
+              "name": "y_low_volume_paved",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 15,
+                "max": 25
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-low-volume-paved.yml",
+                "span": "lower: 15\n  upper: 25",
+                "tier_span": "Y from 15 to 25 years, AASHTO's analysis period for low-volume paved roads. [verified]"
               }
             }
           ]
@@ -535,6 +767,50 @@
                 "span": "value: 1.2",
                 "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
                 "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "y_high_volume_urban",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 30,
+                "max": 50
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-high-volume-urban.yml",
+                "span": "lower: 30\n  upper: 50",
+                "tier_span": "Y from 30 to 50 years, AASHTO's analysis period for high-volume urban roads. [verified]"
+              }
+            },
+            {
+              "name": "y_initial_service_life_flexible",
+              "symbol": "Y",
+              "value": 15,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-initial-service-life-flexible.yml",
+                "span": "value: 15",
+                "tier_span": "Y of 15 years, the typical initial service life of a flexible pavement. [verified]"
+              }
+            },
+            {
+              "name": "y_low_volume_paved",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 15,
+                "max": 25
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-low-volume-paved.yml",
+                "span": "lower: 15\n  upper: 25",
+                "tier_span": "Y from 15 to 25 years, AASHTO's analysis period for low-volume paved roads. [verified]"
               }
             }
           ]
@@ -685,6 +961,50 @@
                 "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
                 "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
               }
+            },
+            {
+              "name": "y_high_volume_urban",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 30,
+                "max": 50
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-high-volume-urban.yml",
+                "span": "lower: 30\n  upper: 50",
+                "tier_span": "Y from 30 to 50 years, AASHTO's analysis period for high-volume urban roads. [verified]"
+              }
+            },
+            {
+              "name": "y_initial_service_life_flexible",
+              "symbol": "Y",
+              "value": 15,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-initial-service-life-flexible.yml",
+                "span": "value: 15",
+                "tier_span": "Y of 15 years, the typical initial service life of a flexible pavement. [verified]"
+              }
+            },
+            {
+              "name": "y_low_volume_paved",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 15,
+                "max": 25
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-low-volume-paved.yml",
+                "span": "lower: 15\n  upper: 25",
+                "tier_span": "Y from 15 to 25 years, AASHTO's analysis period for low-volume paved roads. [verified]"
+              }
             }
           ]
         },
@@ -704,6 +1024,50 @@
                 "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
                 "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
               }
+            },
+            {
+              "name": "y_high_volume_urban",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 30,
+                "max": 50
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-high-volume-urban.yml",
+                "span": "lower: 30\n  upper: 50",
+                "tier_span": "Y from 30 to 50 years, AASHTO's analysis period for high-volume urban roads. [verified]"
+              }
+            },
+            {
+              "name": "y_initial_service_life_flexible",
+              "symbol": "Y",
+              "value": 15,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-initial-service-life-flexible.yml",
+                "span": "value: 15",
+                "tier_span": "Y of 15 years, the typical initial service life of a flexible pavement. [verified]"
+              }
+            },
+            {
+              "name": "y_low_volume_paved",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 15,
+                "max": 25
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-low-volume-paved.yml",
+                "span": "lower: 15\n  upper: 25",
+                "tier_span": "Y from 15 to 25 years, AASHTO's analysis period for low-volume paved roads. [verified]"
+              }
             }
           ]
         },
@@ -722,6 +1086,50 @@
                 "span": "value: 0.99",
                 "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
                 "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "y_high_volume_urban",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 30,
+                "max": 50
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-high-volume-urban.yml",
+                "span": "lower: 30\n  upper: 50",
+                "tier_span": "Y from 30 to 50 years, AASHTO's analysis period for high-volume urban roads. [verified]"
+              }
+            },
+            {
+              "name": "y_initial_service_life_flexible",
+              "symbol": "Y",
+              "value": 15,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-initial-service-life-flexible.yml",
+                "span": "value: 15",
+                "tier_span": "Y of 15 years, the typical initial service life of a flexible pavement. [verified]"
+              }
+            },
+            {
+              "name": "y_low_volume_paved",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 15,
+                "max": 25
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-low-volume-paved.yml",
+                "span": "lower: 15\n  upper: 25",
+                "tier_span": "Y from 15 to 25 years, AASHTO's analysis period for low-volume paved roads. [verified]"
               }
             }
           ]
