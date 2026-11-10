@@ -1,0 +1,32 @@
+class: parameter
+label: "AASHTO 1993 reliability deviate Z_R, urban local roads (Table C-2)"
+description: |
+  The standard normal deviate Z_R of the [AASHTO 1993 flexible pavement design
+  equation](../model/aashto-1993-flexible-structural-number.yml), over the reliability levels AASHTO suggests for urban local roads.
+  Table C-2 gives the row "Local" an urban level of 50 – 80 percent, from "a survey of AASHTO
+  Pavement Design Task Force" [verified]. Table C-3 gives Z_R = 0.000 at 50% and −0.841 at
+  80% [verified]. The bounds below are those two table entries, set against each other: the
+  lower bound is the higher reliability.
+  Design reliability is "the probability that a pavement section will perform satisfactorily
+  over the design period", and is "usually set by agency policy" [verified]. The range is
+  therefore what AASHTO's task force suggested choosing for design, not an observation of how
+  pavements wore [inference]. Which of these classes a given city street belongs to is not settled here
+  [open].
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md) Appendix C, §C.2, Tables C-2 and C-3 (AASHTO, 1993).
+  Z_R from −0.841 to 0.000, the Table C-3 deviates at the ends of Table C-2's urban 50 – 80 percent for urban local roads. [verified]
+properties:
+  symbol: "Z_R"
+  lower: -0.841
+  upper: 0.0
+  unit: "dimensionless"
+  distribution: observed-range
+  basis: derived
+  valid_over: "design of urban local roads under the AASHTO 1993 Guide; the task force survey of suggested design reliability levels, converted to Z_R by Table C-3"
+  standing: verified
+links:
+  - target: ../model/aashto-1993-flexible-structural-number.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
