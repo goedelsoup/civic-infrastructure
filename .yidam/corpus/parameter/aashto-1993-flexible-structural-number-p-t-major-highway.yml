@@ -1,0 +1,30 @@
+class: parameter
+label: "AASHTO 1993 terminal serviceability p_t, design of major highways"
+description: |
+  The terminal serviceability index p_t of the [AASHTO 1993 flexible pavement design
+  equation](../model/aashto-1993-flexible-structural-number.yml). It sets the allowed loss ΔPSI = p_0 − p_t. p_t "is defined as the lowest
+  serviceability that will be tolerated before rehabilitation or reconstruction becomes
+  necessary", and "A terminal serviceability index of 2.5 or higher is recommended for design of
+  major highways" [verified]. With p_0 at its typical 4.2 for flexible pavements, that gives the
+  manual's typical ΔPSI of 1.7 (Eq. C.5) [verified].
+  2.5 is a floor for major highways, not a value for lesser roads. The manual gives no p_t
+  below major highways, so what a local street or a collector is let fall to is not held [open].
+  It is not the 1.5 of the equation's normaliser (4.2 − 1.5), which is a constant of the Road
+  Test fit (psi_terminal_ref) and not a design choice [inference].
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md) Appendix C, §C.2, "Serviceability", and Eq. C.5.
+  p_t of 2.5, the floor recommended for design of major highways. [verified]
+properties:
+  symbol: "p_t"
+  value: 2.5
+  unit: "dimensionless"
+  distribution: point
+  basis: standard
+  valid_over: "design of major highways under the AASHTO 1993 Guide, as the lower bound of '2.5 or higher'; no value is given for lesser roads"
+  standing: verified
+links:
+  - target: ../model/aashto-1993-flexible-structural-number.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

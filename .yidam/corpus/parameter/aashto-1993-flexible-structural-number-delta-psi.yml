@@ -1,0 +1,29 @@
+class: parameter
+label: "AASHTO 1993 allowable serviceability loss ΔPSI, typical for flexible pavements"
+description: |
+  The allowed loss of serviceability ΔPSI of the [AASHTO 1993 flexible pavement design
+  equation](../model/aashto-1993-flexible-structural-number.yml): "a typical allowable serviceability loss due to traffic for flexible pavements"
+  of 4.2 − 2.5 = 1.7 (Eq. C.5) [verified]. The manual writes it "pt − po", the reverse sign; 1.7
+  is the magnitude the equation takes. Table 6-2 calls 1.7 the "Typical value for flexible
+  pavements", with no reduction for swelling or frost heave, and §C.2 adds that it "may be
+  reduced if frost heave or swelling soils are an issue" [verified].
+  It is the typical p_0 of 4.2 less the floor for major highways
+  ([p_t](aashto-1993-flexible-structural-number-p-t-major-highway.yml)), so it is the loss for a
+  major highway [inference].
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md) Appendix C, §C.2, Eq. C.5; Table 6-2 and its note 4.
+  ΔPSI of 1.7, the typical allowable serviceability loss for flexible pavements. [verified]
+properties:
+  symbol: "ΔPSI"
+  value: 1.7
+  unit: "dimensionless"
+  distribution: point
+  basis: standard
+  valid_over: "flexible pavements designed from p_0 = 4.2 to p_t = 2.5, with no loss for frost heave or swelling soils"
+  standing: verified
+links:
+  - target: ../model/aashto-1993-flexible-structural-number.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
