@@ -1,0 +1,30 @@
+class: parameter
+label: "Design period Y, high-volume urban (AASHTO 1993 analysis period)"
+description: |
+  The design period Y of the [design ESAL equation](../model/design-esal-accumulation.yml), over AASHTO's analysis periods for
+  high-volume urban roads: "High-volume urban", 30 – 50 years (Table C-1) [verified]. "Analysis
+  period in this context is synonymous with design life in the 1993 AASHTO Guide", and it "may
+  encompass multiple performance periods" where rehabilitation is planned within it [verified].
+  That Eq. C.4's "design period in years" is this analysis period is [inference]. The manual
+  uses the two words for one span, but its own baseline accumulates W18 over a 15-year initial
+  service life, a single performance period
+  ([Y, initial service life](design-esal-accumulation-y-initial-service-life-flexible.yml)).
+  The table names no traffic that makes a road high-volume [open].
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md) Appendix C, §C.2, Table C-1 (AASHTO, 1993).
+  Y from 30 to 50 years, AASHTO's analysis period for high-volume urban roads. [verified]
+properties:
+  symbol: "Y"
+  lower: 30
+  upper: 50
+  unit: "years"
+  distribution: observed-range
+  basis: standard
+  valid_over: "high-volume urban roads under the AASHTO 1993 Guide; an analysis period, which may span more than one performance period"
+  standing: verified
+links:
+  - target: ../model/design-esal-accumulation.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

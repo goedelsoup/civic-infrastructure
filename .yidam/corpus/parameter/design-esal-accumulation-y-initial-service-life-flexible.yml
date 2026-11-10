@@ -1,0 +1,30 @@
+class: parameter
+label: "Design period Y, 15-year initial service life of a flexible pavement"
+description: |
+  The design period Y of the [design ESAL equation](../model/design-esal-accumulation.yml) as FHWA's flexible baseline takes
+  it: a 15-year initial service life, which "is typical for flexible pavements and equal to the
+  values used in the design examples in the 1993 AASHTO Guide" [verified]. Over it the baseline
+  arterial accumulates W18 = 6.1×10⁶ ESALs, "Consistent with more detailed traffic input"
+  of its NCHRP 1-37A design, which assumes 0% traffic growth [verified]. The manual adds that
+  "current trends are toward longer life or “perpetual” pavement designs" [verified].
+  This is one performance period, from initial to terminal serviceability, and not the longer
+  [analysis period](design-esal-accumulation-y-high-volume-urban.yml) of Table C-1 [inference].
+  A street run from new to worn out once is a performance period, so this is the Y that matches
+  following its wear [inference].
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md) §6.2, Table 6-2 and its notes 1–2; §6.2.1.
+  Y of 15 years, the typical initial service life of a flexible pavement. [verified]
+properties:
+  symbol: "Y"
+  value: 15
+  unit: "years"
+  distribution: point
+  basis: chosen
+  valid_over: "one performance period of a new flexible pavement, as in FHWA's baseline arterial and the 1993 Guide's design examples"
+  standing: verified
+links:
+  - target: ../model/design-esal-accumulation.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

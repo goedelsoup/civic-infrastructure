@@ -711,6 +711,46 @@ decision: |
     a year by is its choice. Today one row is read (OPA resurfacing, quoted in its HERS node)
     and the rest are [open]. No 2016 node is added until its row is read, so nothing new
     enters `costs` now.
+  **On city-engine's defaults prompt** (read against `198ab99`, engine at `00c05570`), its
+  question 3: the design period, growth factor and design load, and the subgrade M_R,
+  reliability Z_R and terminal serviceability that the engine runs on gameplay values. This
+  pass read NHI-05-037's Appendix C and its Chapters 5 and 6 into nodes. The step itself is
+  unchanged: every new node goes through the parameter rule already in place.
+  - **Z_R: exported, five values.** The four urban functional-class ranges of Table C-2,
+    each bound as a Table C-3 deviate, go out as observed-range at verified, unit `1`.
+    AASHTO's 50% entry goes out as a point 0.0 at verified. That the engine's gameplay 0 is
+    the as-likely-as-not wear, which suits following a street rather than designing one, is
+    the node's reading [inference]. The pack carries the value, not the reading.
+  - **p_t and ΔPSI: exported.** 2.5 at verified, but as `p_t_major_highway`: it is the floor
+    recommended for major highways. No p_t is held for a local street [open], and the
+    engine's 2.5 is the same figure applied more widely than its source applies it. ΔPSI 1.7
+    goes out at verified.
+  - **M_R: held, omitted for its unit.** 7,500 psi for the baseline silty clay and 3,800 psi
+    for the soft or poorly drained subgrade are both seasonally adjusted, and both are nodes
+    at verified. The schema has no `psi`, so the omissions name them by unit, the same rule
+    as for `in`. They are not converted to MPa. When the schema gains the spelling, they go
+    out as stated.
+  - **Y: exported into every truck-factor set.** The three Y nodes cite the NHI catalogue
+    entry and carry no `parameter_set`. The design-ESAL model already has seven named sets,
+    so under the existing rule each Y appears in each set. Y does not depend on the truck
+    factor, so the copies are one value seven times, not seven values [inference]. The
+    ranges are AASHTO's analysis periods: 30–50 years for high-volume urban roads, 15–25 for
+    low-volume paved. The point is the 15-year initial service life of FHWA's flexible
+    baseline. The engine's gameplay 20 lies within the low-volume range and matches neither
+    figure. Which period Eq. C.4's Y means is read in each node [inference]. What traffic
+    makes a road high- or low-volume is [open].
+  - **Design load: answered in the model's prose, not as a parameter.** Eq. C.4 takes ADT0
+    "at the start of the design period", so the design load is the opening year's traffic
+    carried forward by G over Y [inference]. That is a reading of the formulation, and no
+    value is exported for it.
+  - **G: not held.** The manual's glossary defines the growth factor as an annual rate, but
+    Eq. C.4 uses it as a whole-period multiplier, and the two disagree [inference]. The
+    baseline's "no growth" reads as G = 1 [inference]. No source held gives a city street's
+    growth [open], so nothing is exported, and the engine's growth factor remains its own.
+  - **Not this pass.** Items 1–2 and 4–14 of the prompt are unchanged by this amendment:
+    HERS overlays and the 2016 rows, street cost and days, functional class and improvement
+    period, truck-factor choice, mains, water use, the budget's shares and debt, index
+    assignment, and transformer loading.
 
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads

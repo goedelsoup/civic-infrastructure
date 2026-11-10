@@ -43,7 +43,11 @@ C-1's caption and the worked flexible design), the §6.2.1 flexible design outpu
 6-2's notes, and the opening of §5.4.5 on what a structural layer coefficient is. A fourth
 reading took in Appendix B §§B.1, B.3–B.4 and Table B-7 (the Main Highway project's design
 traffic), Appendix C's traffic passage with Eq. C.4, and the rigid section's note on the truck
-factor.
+factor. A fifth reading took in Appendix C's design-input passages whole: the analysis-period
+paragraph and Table C-1, the reliability paragraph with every row of Tables C-2 and C-3, and
+the subgrade resilient modulus paragraph. It also took in Table 6-2's notes, Table 5-35
+(NCHRP 1-37A default M_R by soil class), the §6.2 poor-drainage scenario and §6.3.1's soft
+subgrade design.
 
 ## What it establishes
 
@@ -71,11 +75,37 @@ factor.
 - **Drainage coefficients.** m_i values range from 0.4 to 1.4.
 - **S₀ for flexible pavements.** It "typically range[s] between 0.35 and 0.50, with a value of
   0.45 commonly used for design".
-- **Reliability levels (Table C-2, AASHTO 1993).** Urban interstates 85–99.9%; local roads
-  50–80%. Table C-3 gives Z_R for each level, for example −1.282 at 90%, −1.645 at 95% and
-  −2.327 at 99%.
+- **Reliability.** "Design reliability is defined as the probability that a pavement section
+  will perform satisfactorily over the design period". The level R "is used to determine the
+  standard normal deviate ZR" and does not enter the equations directly.
+- **Reliability levels (Table C-2, AASHTO 1993).** "Suggested levels of reliability for various
+  functional classifications", in percent, urban then rural: interstate and other freeways
+  85–99.9 and 80–99.9; principal arterials 80–99 and 75–95; collectors 80–95 and 75–95; local
+  50–80 and 50–80. The table's note: "Results base on a survey of AASHTO Pavement Design Task
+  Force."
+- **Z_R by level (Table C-3).** 50%, 0.000; 60, −0.253; 70, −0.524; 75, −0.674; 80, −0.841;
+  85, −1.037; 90, −1.282; 91, −1.340; 92, −1.405; 93, −1.476; 94, −1.555; 95, −1.645; 96,
+  −1.751; 97, −1.881; 98, −2.054; 99, −2.327; 99.9, −3.090; 99.99, −3.750.
 - **Analysis periods (Table C-1, AASHTO 1993).** High-volume urban 30–50 years, high-volume
-  rural 20–50, low-volume paved 15–25, low-volume aggregate surface 10–20.
+  rural 20–50, low-volume paved 15–25, low-volume aggregate surface 10–20. "Analysis period in
+  this context is synonymous with design life in the 1993 AASHTO Guide." Where rehabilitation
+  is planned within it, it "may encompass multiple performance periods"; a performance period
+  is the time a pavement takes to fall from its initial to its terminal serviceability. The
+  manual gives no volume that divides high from low.
+- **Subgrade resilient modulus.** The 1993 Guide takes "a seasonally averaged value for use in
+  design" (§C.2). Table 6-2 gives 7,500 psi for the baseline's silty clay (AASHTO A-7-5, USCS
+  MH). Its note 5 calls this "Consistent with the Level 3 default input for this soil class in
+  the NCHRP 1-37A design after adjustment for seasonal effects". §6.3.1 designs a soft subgrade,
+  a high-plasticity clay (A-7-6, CH), by "a reduction of the seasonally-adjusted subgrade
+  resilient modulus MR from 7,500 to 3,800 psi". That design needs SN = 5.76 and 7.9 in of AC,
+  against 5.3 in for the baseline. The §6.2 poor-drainage scenario takes the same 3,800 psi,
+  7,500 "reduced by about 50%", and adds "all MR values are after seasonal adjustment".
+- **Default M_R by soil class (Table 5-35, NCHRP 1-37A 2004).** Ranges and typical values "at
+  unsoaked optimum moisture content and density conditions", by AASHTO and USCS class. For
+  example: A-1-a 38,500–42,000 psi, typical 40,000; A-4 21,500–29,000, typical 24,000; A-6
+  13,500–24,000, typical 17,000; A-7-5 8,000–17,500, typical 12,000; A-7-6 5,000–13,500,
+  typical 8,000. These are inputs to the mechanistic-empirical guide, before any seasonal
+  adjustment.
 - **Serviceability.** PSI runs from 5 to 0, but real pavements lie between about 4.5 and 1.5.
   A typical initial p₀ for flexible pavements is 4.2, and a terminal p_t of 2.5 or higher is
   recommended for major highways, so a typical ΔPSI is 1.7 (Eq. C.5). The manual writes ΔPSI
@@ -142,8 +172,8 @@ data source for them, and classes 11–13 carry no traffic, so their factors do 
 
 ## What else it holds, unread
 
-Chapters 1–2, 4–5 and 7–8 and most of 6 (site investigation, materials testing, resilient modulus,
-drainage, ground improvement, sensitivity studies); the rigid pavement equations, except as
+Chapters 1–2, 4 and 7–8, and most of 5 and 6 (site investigation, materials testing, the
+resilient-modulus procedures of §5.4.3, drainage, ground improvement and sensitivity studies); the rigid pavement equations, except as
 glimpsed; Appendix C §C.3 onward (rigid design and the rest), save its note on the truck
 factor; Appendix B's other sections and tables (B.2, Tables B-1 to B-6); and the other appendices.
 

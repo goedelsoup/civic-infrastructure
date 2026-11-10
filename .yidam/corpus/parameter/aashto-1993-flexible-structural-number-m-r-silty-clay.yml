@@ -1,0 +1,33 @@
+class: parameter
+label: "AASHTO 1993 subgrade resilient modulus M_R, silty clay (A-7-5/MH), seasonally adjusted"
+description: |
+  The subgrade resilient modulus M_R of the [AASHTO 1993 flexible pavement design
+  equation](../model/aashto-1993-flexible-structural-number.yml), as FHWA's baseline design takes it: 7,500 psi [verified]. The 1993 Guide takes
+  "a seasonally averaged value for use in design" [verified]. Table 6-2's note 5 calls 7,500
+  "Consistent with the Level 3 default input for this soil class in the NCHRP 1-37A design
+  after adjustment for seasonal effects" [verified]. The soil is "a non-expansive silty clay
+  subgrade (AASHTO A-7-5/USCS MH material)", with good drainage, in the mild Mid-Atlantic
+  climate of a hypothetical arterial near College Park, Maryland [verified].
+  NCHRP 1-37A's Table 5-35 gives A-7-5 a typical 12,000 psi at unsoaked optimum moisture and
+  density, before any seasonal adjustment [verified]. So the baseline's adjustment takes about
+  three-eighths off that default. That reading assumes the 12,000 is the Level 3 default the
+  note means [inference]. Table 5-35 is therefore not a table of design M_R for this equation,
+  and none of its rows is held as one [inference]. What a given city's subgrade is, and its
+  drainage, are not held [open].
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md) §6.2, Table 6-2 and its note 5; Appendix C §C.2; Table 5-35.
+  M_R of 7,500 psi for the seasonally adjusted A-7-5 silty clay subgrade of FHWA's baseline. [verified]
+properties:
+  symbol: "M_R"
+  value: 7500
+  unit: "psi"
+  distribution: point
+  basis: chosen
+  valid_over: "a non-expansive silty clay subgrade (AASHTO A-7-5, USCS MH) with good drainage and a deep water table in a mild climate, seasonally adjusted"
+  standing: verified
+links:
+  - target: ../model/aashto-1993-flexible-structural-number.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

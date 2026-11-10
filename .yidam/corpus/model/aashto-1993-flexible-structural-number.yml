@@ -36,6 +36,17 @@ description: |
   SN = 4.61 and 11.7 million at SN = 5.07 for those inputs. So it reproduces both designs to
   within 1% [inference]. Those figures are the corpus's check of its own transcription, not
   a source's.
+
+  Its design inputs are held as parameters, each with the conditions it was given for:
+  - Z_R over Table C-2's suggested urban reliability for each functional class, and Z_R = 0 at
+    50% (Tables C-2 and C-3) [verified].
+  - p_t's floor of 2.5 for major highways, and the typical ΔPSI of 1.7 (Eq. C.5) [verified].
+  - M_R at 7,500 psi for the baseline's seasonally adjusted silty clay, and 3,800 psi for its
+    soft or poorly drained subgrade [verified].
+  Reliability enters only as the shift Z_R·S_0 in log10(W18). So Z_R = 0 gives the traffic at
+  which a section is as likely as not to have reached p_t, which is what following a pavement's
+  expected wear needs; a design Z_R gives a margin below it [inference]. No held source gives a
+  p_t below major highways, or a city's subgrade [open].
 properties:
   model_type: structural
   formulation: |
@@ -43,8 +54,8 @@ properties:
                  + log10(ΔPSI / (4.2 − 1.5)) / (0.40 + 1094 / (SN + 1)^5.19)
                  + 2.32·log10(M_R) − 8.07
     W18 is allowable 18-kip ESALs; Z_R the standard normal deviate for design reliability;
-    S_0 the overall standard deviation; ΔPSI the allowed loss of serviceability; M_R the
-    subgrade resilient modulus in psi. SN = a1·D1 + a2·D2·m2 + a3·D3·m3, summing layer
+    S_0 the overall standard deviation; ΔPSI the allowed loss of serviceability, from the
+    initial serviceability p_0 to the terminal p_t; M_R the subgrade resilient modulus in psi. SN = a1·D1 + a2·D2·m2 + a3·D3·m3, summing layer
     coefficient × thickness (in) × drainage coefficient over surface, base and subbase.
   claim_tag: inference
 links:

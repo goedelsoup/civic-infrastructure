@@ -1,0 +1,31 @@
+class: parameter
+label: "AASHTO 1993 reliability deviate Z_R at 50% reliability (Table C-3)"
+description: |
+  The standard normal deviate Z_R of the [AASHTO 1993 flexible pavement design
+  equation](../model/aashto-1993-flexible-structural-number.yml) at 50% reliability: 0.000 (Table C-3) [verified]. It is the lowest level Table
+  C-2 suggests for any class, the urban and rural local road's 50 [verified].
+  Reliability is "the probability that a pavement section will perform satisfactorily over the
+  design period", and it enters the equation only through Z_R·S_0, a shift in log10(W18)
+  [verified]. At Z_R = 0 that shift vanishes. The equation then returns the W18 at which a
+  section is as likely to have worn to its terminal serviceability as not, the middle of the
+  spread S_0 describes, rather than a margin of safety [inference]. That is the reading for
+  following a street's expected wear rather than designing it, and it is this corpus's reading,
+  not AASHTO's [inference]. Whether S_0's spread is symmetric about the Road Test fit in a city
+  is not settled here [open].
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md) Appendix C, §C.2, Tables C-2 and C-3 (AASHTO, 1993).
+  Z_R = 0.000 at 50% reliability. [verified]
+properties:
+  symbol: "Z_R"
+  value: 0.0
+  unit: "dimensionless"
+  distribution: point
+  basis: standard
+  valid_over: "the AASHTO 1993 flexible equation at 50% reliability, where the Z_R·S_0 term is zero; read here as expected rather than design performance"
+  standing: verified
+links:
+  - target: ../model/aashto-1993-flexible-structural-number.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
