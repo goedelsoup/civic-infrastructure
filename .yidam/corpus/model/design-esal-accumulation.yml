@@ -27,6 +27,17 @@ description: |
   says what its source states. Which set fits a given street is not settled here [open]. The
   sets for the AASHTO load-equivalency factors themselves are not held, because no source held
   prints their equation [open].
+
+  ADT0 is the traffic "at the start of the design period" [verified]. The design load is
+  therefore the opening year's traffic carried forward by G over Y years, not a later year's
+  traffic [inference]. Y is held from AASHTO's Table C-1 analysis periods and from the 15-year
+  initial service life of FHWA's flexible baseline [verified]. That Eq. C.4's design period is
+  the first or the second is the manual's ambiguity, read in each node [inference].
+  G is held at no value. The manual's glossary defines a traffic growth factor as "A factor used
+  to describe the annual growth rate of traffic volume on a roadway" [verified]. Eq. C.4,
+  though, multiplies G by 365·Y, so there it must be a multiplier on the whole period's traffic,
+  not an annual rate [inference]. Its baseline assumes "no traffic growth over design period",
+  which makes G = 1 [inference]. A growth rate for a city street is not held [open].
 properties:
   model_type: structural
   formulation: |
