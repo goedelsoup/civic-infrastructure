@@ -1,0 +1,29 @@
+class: parameter
+label: "Design period Y, low-volume paved (AASHTO 1993 analysis period)"
+description: |
+  The design period Y of the [design ESAL equation](../model/design-esal-accumulation.yml), over AASHTO's analysis periods for
+  low-volume paved roads: "Low-volume paved", 15 – 25 years (Table C-1) [verified]. The table
+  draws no urban–rural line for low-volume roads, as it does for high-volume ones [verified].
+  "Analysis period in this context is synonymous with design life in the 1993 AASHTO Guide"
+  [verified]. That Eq. C.4's Y is this period is [inference], as for the
+  [high-volume urban range](design-esal-accumulation-y-high-volume-urban.yml). The table names
+  no traffic that makes a road low-volume, so whether a city's local streets fall here is not
+  settled [open].
+  Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md) Appendix C, §C.2, Table C-1 (AASHTO, 1993).
+  Y from 15 to 25 years, AASHTO's analysis period for low-volume paved roads. [verified]
+properties:
+  symbol: "Y"
+  lower: 15
+  upper: 25
+  unit: "years"
+  distribution: observed-range
+  basis: standard
+  valid_over: "low-volume paved roads, urban or rural, under the AASHTO 1993 Guide"
+  standing: verified
+links:
+  - target: ../model/design-esal-accumulation.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
