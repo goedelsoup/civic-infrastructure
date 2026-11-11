@@ -37,7 +37,15 @@ description: |
   to describe the annual growth rate of traffic volume on a roadway" [verified]. Eq. C.4,
   though, multiplies G by 365·Y, so there it must be a multiplier on the whole period's traffic,
   not an annual rate [inference]. Its baseline assumes "no traffic growth over design period",
-  which makes G = 1 [inference]. A growth rate for a city street is not held [open].
+  which makes G = 1 [inference]. Iowa's SUDAS manual tabulates the whole-period multiplier as
+  [(1+r)^n − 1]/r, in years, so G is that over Y. At the 2% over 50 years its worked examples
+  assume, that is [1.692](../parameter/design-esal-accumulation-g-two-percent-fifty-years.yml)
+  [inference]. The manual recommends no rate, so a growth rate for a city street is still not
+  held [open]. SUDAS's own sets, a [50-year analysis
+  period](../parameter/design-esal-accumulation-y-city-street-analysis-period.yml) and composite
+  truck factors for three Iowa urban truck mixes
+  ([Type A](../parameter/design-esal-accumulation-tf-type-a-2019.yml)), are for city streets
+  [verified].
 properties:
   model_type: structural
   formulation: |
@@ -57,6 +65,8 @@ links:
   - target: ../../catalog/wayback-20260323184556-https-www-fhwa-dot-gov-reports.md
     relationship: cites
   - target: ../../catalog/wayback-20261011042457-https-pavementinteractive-org.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250626082346-https-www-intrans-iastate-edu-wp.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of

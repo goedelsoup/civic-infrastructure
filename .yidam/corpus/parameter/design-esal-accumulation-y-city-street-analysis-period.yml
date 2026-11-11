@@ -1,0 +1,25 @@
+class: parameter
+label: "Design period Y, city streets (Iowa SUDAS 2019 analysis period)"
+description: |
+  The design period Y of the [design ESAL equation](../model/design-esal-accumulation.yml), for city streets of every class.
+  Iowa's SUDAS manual says "The recommended analysis period is 50 years for both concrete and asphalt pavements" [verified].
+  It accumulates design ESALs over that period: base-year ESALs times a growth factor for "the analysis period" [verified].
+  So it is the Y of Eq. C.4 over one span, with no performance periods inside it, unlike AASHTO's [high-volume urban range](design-esal-accumulation-y-high-volume-urban.yml) [inference].
+  It is a design input, not an observed life. When a street is designed again, or whether it is rebuilt thicker as traffic grows, is not said [open].
+  Source: [Iowa SUDAS 5F-1](../../catalog/wayback-20250626082346-https-www-intrans-iastate-edu-wp.md) §B.2a, §C steps 5–6.
+  Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]
+properties:
+  symbol: "Y"
+  value: 50
+  unit: "years"
+  distribution: point
+  basis: standard
+  valid_over: "city streets of every class in Iowa jurisdictions, concrete or asphalt, as SUDAS 2019 recommends"
+  standing: verified
+links:
+  - target: ../model/design-esal-accumulation.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20250626082346-https-www-intrans-iastate-edu-wp.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -8,7 +8,11 @@ description: |
   major highways" [verified]. With p_0 at its typical 4.2 for flexible pavements, that gives the
   manual's typical ΔPSI of 1.7 (Eq. C.5) [verified].
   2.5 is a floor for major highways, not a value for lesser roads. The manual gives no p_t
-  below major highways, so what a local street or a collector is let fall to is not held [open].
+  below major highways [verified]. Iowa's SUDAS manual gives city streets their own by class:
+  [local residential 2.00](aashto-1993-flexible-structural-number-p-t-local-residential-street.yml),
+  [minor collector, industrial and commercial 2.25](aashto-1993-flexible-structural-number-p-t-minor-collector-street.yml)
+  and [major collector and arterial 2.50](aashto-1993-flexible-structural-number-p-t-major-collector-arterial-street.yml)
+  [verified]. Which class a given street is in is not settled [open].
   It is not the 1.5 of the equation's normaliser (4.2 − 1.5), which is a constant of the Road
   Test fit (psi_terminal_ref) and not a design choice [inference].
   Source: [FHWA NHI-05-037](../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md) Appendix C, §C.2, "Serviceability", and Eq. C.5.
