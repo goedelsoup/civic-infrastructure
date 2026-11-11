@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 648365bbea20811fa7ff545e7faf2c31ced8d4d02fbc62369ff6393b5ed86815
+input_state: d519ee4ec092665d76a6558f1bd042277613a798acfab8053a856c6647b435a7
 input:
-  commit: 03b10592b6e47935c689e0348ec9ff49968bfdd3
+  commit: 2b3435e135a8eed19b1eb4ef630d1333f34861f4
   manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -420,10 +420,14 @@ input:
     sha256: 60e9ac1962a7b304107ff4ec7821678b8bd7df36ab29497d199b57465a170bec
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml
     sha256: 8ce92ec0bc491906a011b86cedc98afc1aaaa0dbf93c62ee6f8abd75f7b8e413
+  - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-a-2002.yml
+    sha256: 98e59321171dcb8d62b3be6d82efdd094ea7257ad92887c8a414b5646fd227e0
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-a.yml
-    sha256: d2541a936fe4d7ef716ede3472c574abedcbd5c2573d1c37b2bb18f93c7d6739
+    sha256: ca43d0544d0b2e6bff0856c2e550493d1d200e7d9d929b3ca6edb19e4eb575a9
+  - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-n-t0-2002.yml
+    sha256: 5ee5479610c0bf5e96adff6b38fa09f9892300498ce8cb26fd8b3d46e6e9a69c
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-n-t0.yml
-    sha256: 0a1d5e76c58044031dc3c37c30d08a6c16d71cd4a4a05b428decbcc4a8ca13bf
+    sha256: 6891a499570ceb9ef95b645254ff2c8748a1905509ef2a4d9b40f1acd446a68f
   - path: .yidam/corpus/price-index/ACTIONS.md
     sha256: 204caab5c97bfade8dc389659b66594182cc32e38d53972391d743ec28ab6f73
   - path: .yidam/corpus/price-index/README.md
@@ -456,12 +460,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: 90f900053b6063f3753013f1591c2d922894b950e3e07418f0cf68358fa7c304
+  resolved_graph_sha256: 95b27abc6ea99b4401996906c108688f8d03c572d5e6c80bb5005ca47a2ef66a
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: af622fa62db48181d20675842d41f7cd5844de14622eaecf7573c1f39fd5cb8f
+  sha256: 87830f28c47cda91b7b64213c87cda53eb4208854ad812705376dc36fedaa13c
 - path: .yidam/computed/engine-pack.json
-  sha256: fd1e467d5fece4b661fd8319d1b5f7f14e30377a32cf472fb5af34301b64c636
+  sha256: 73383a6d7599aad670508e5dd9ff84c10e3a1550f64074fa25f2af09c26fcfd7

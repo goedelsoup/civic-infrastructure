@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "03b10592b6e47935c689e0348ec9ff49968bfdd3",
+  "corpus_commit": "2b3435e135a8eed19b1eb4ef630d1333f34861f4",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -1519,8 +1519,38 @@
       },
       "parameter_sets": [
         {
-          "id": "wayback-20240415051830-https-pp-bme-hu-ci-article-download",
-          "label": "wayback-20240415051830-https-pp-bme-hu-ci-article-download",
+          "id": "kleiner-and-rajani-2002-ottawa-carleton-cast-and-ductile-iron-time-only-1973-98",
+          "label": "Kleiner and Rajani 2002, Ottawa-Carleton cast and ductile iron, time only, 1973–98 (wayback-20251206074003-https-nrc-publications-canada-ca-eng)",
+          "parameters": [
+            {
+              "name": "a",
+              "symbol": "A",
+              "value": 0.027,
+              "unit": "1/yr",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/shamir-howard-exponential-break-model-a-2002.yml",
+                "span": "value: 0.027",
+                "tier_span": "pipe-age coefficient for one cohort [inference]"
+              }
+            },
+            {
+              "name": "n_t0",
+              "symbol": "N(t0)",
+              "value": 0.054,
+              "unit": "1/(km*yr)",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/shamir-howard-exponential-break-model-n-t0-2002.yml",
+                "span": "value: 0.054",
+                "tier_span": "year, not the rate of new pipe [inference]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shamir-and-howard-1979-and-tabesh-et-al-2009-restated-range",
+          "label": "Shamir and Howard 1979 and Tabesh et al. 2009, restated range (wayback-20240415051830-https-pp-bme-hu-ci-article-download)",
           "parameters": [
             {
               "name": "a",
