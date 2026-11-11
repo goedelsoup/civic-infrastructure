@@ -1,0 +1,66 @@
+class: lifecycle-cost
+label: "New Construction of One Mile of 6-lane divided urban arterial, 11-ft lanes, 22-ft median and 4-ft bike lanes, FDOT Cost-Per-Mile Model U08 (October 2021)"
+description: |
+  FDOT's statewide long-range estimating model for building one mile of 6-lane divided urban
+  arterial, 11-ft lanes, 22-ft median and 4-ft bike lanes where there was no road:
+  $9,009,892.98, version 15-P, "October 2021 Update" ([FDOT
+  U08](../../catalog/wayback-20220211191902-https-fdotwww-blob-core-windows-net.md); [FDOT
+  index](../../catalog/wayback-20211221031511-https-www-fdot-gov-programmanagement.md))
+  [verified]. Its 51 pay items come to that total, grouped here by FDOT's item sections
+  [verified]:
+
+  | Group | Amount |
+  |---|---|
+  | maintenance of traffic and mobilization | $1,341,513.55 |
+  | erosion control, clearing and grubbing | $567,162.30 |
+  | earthwork and subgrade stabilization | $1,710,858.47 |
+  | base | $891,733.27 |
+  | asphalt structural and friction courses | $1,051,893.01 |
+  | drainage: inlets, manholes, pipe and endwalls | $1,979,076.00 |
+  | curb, gutter, sidewalk and driveways | $753,280.14 |
+  | fencing and gates | $58,160.00 |
+  | turf and sod | $159,703.88 |
+  | conduit and pull boxes | $95,770.00 |
+  | signs and pavement markings | $60,167.50 |
+  | lighting | $251,368.00 |
+  | initial contingency | $89,206.86 |
+
+  The sheet is a road built on open ground: it clears and grubs 28.24 acres, excavates and
+  places embankment, stabilizes subgrade, lays base and asphalt, and builds the drainage, curb
+  and gutter both sides, sidewalk, lighting (35 poles), signs and markings [verified]. So it is
+  the corpus's first line for building a street where none was [inference]. Its three largest
+  groups are drainage 22%, earthwork and subgrade stabilization 19%, maintenance of traffic and
+  mobilization 15% [inference]. Its base covers 80 ft over the mile; across U01 to U08 the base
+  steps 12 ft a lane, from 32 ft to 80 ft [inference]. 10,560 LF of type F curb and gutter and
+  5,866.67 SY of 4-in. sidewalk are a curb and a 5-ft walk on each side [inference].
+
+  It is not the whole cost of a new street. No pay item is for right of way, design, engineering
+  or relocating utilities, and the sheet does not say whether FDOT counts them elsewhere
+  [verified]. It gives no time to build [verified]. Per lane, it is $1,501,649 a lane-mile by
+  arithmetic on the total [inference]. HERS prices per lane-mile, but FHWA's 2016 "new
+  alignment" line ([minor
+  arterial](us-cp24-hers-urban-minor-arterial-new-alignment-cost-2016.yml)) is a different
+  source, year and recipe. The two are not converted or compared here [inference].
+
+  FDOT says the models "are generic in nature, and not based on actual construction projects",
+  for reference only [verified]. So this is a priced recipe, not a cost anyone paid.
+properties:
+  cost_component: capital
+  amount_low: 9009892.98
+  amount_high: 9009892.98
+  currency: USD
+  per_unit: one mile of new 6-lane divided urban arterial, 11-ft lanes, 22-ft median and 4-ft bike lanes, built where there was no road (FDOT model U08)
+  price_year: "2021-10"
+  cost_basis: "FDOT Long Range Estimating cost-per-mile model U08, statewide, version 15-P (October 2021 update): pay-item quantities × weighted average unit prices from clearing and earthwork to lighting, with maintenance of traffic, mobilization and a contingency; no right of way, design or utility relocation. Generic, not based on actual construction projects, by FDOT's own disclaimer. Not a bid or outturn."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/florida.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20220211191902-https-fdotwww-blob-core-windows-net
+  - target: ../../catalog/wayback-20220211191902-https-fdotwww-blob-core-windows-net.md
+    relationship: cites
+  - target: ../../catalog/wayback-20211221031511-https-www-fdot-gov-programmanagement.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

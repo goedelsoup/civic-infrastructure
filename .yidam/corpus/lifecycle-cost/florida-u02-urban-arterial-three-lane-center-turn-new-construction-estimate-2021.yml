@@ -1,0 +1,66 @@
+class: lifecycle-cost
+label: "New Construction of One Mile of 3-lane undivided urban arterial, center lane and 4-ft bike lanes, FDOT Cost-Per-Mile Model U02 (October 2021)"
+description: |
+  FDOT's statewide long-range estimating model for building one mile of 3-lane undivided urban
+  arterial, center lane and 4-ft bike lanes where there was no road: $4,838,900.28, version
+  16-P, "October 2021 Update" ([FDOT
+  U02](../../catalog/wayback-20220211191809-https-fdotwww-blob-core-windows-net.md); [FDOT
+  index](../../catalog/wayback-20211221031511-https-www-fdot-gov-programmanagement.md))
+  [verified]. Its 50 pay items come to that total, grouped here by FDOT's item sections
+  [verified]:
+
+  | Group | Amount |
+  |---|---|
+  | maintenance of traffic and mobilization | $720,165.97 |
+  | erosion control, clearing and grubbing | $298,842.40 |
+  | earthwork and subgrade stabilization | $1,082,658.88 |
+  | base | $490,453.27 |
+  | asphalt structural and friction courses | $511,104.70 |
+  | drainage: inlets, manholes, pipe and endwalls | $695,604.00 |
+  | curb, gutter, sidewalk and driveways | $499,840.14 |
+  | fencing and gates | $29,080.00 |
+  | turf and sod | $70,664.92 |
+  | conduit and pull boxes | $95,770.00 |
+  | signs and pavement markings | $43,348.00 |
+  | lighting | $251,368.00 |
+  | initial contingency | $50,000.00 |
+
+  The sheet is a road built on open ground: it clears and grubs 14.12 acres, excavates and
+  places embankment, stabilizes subgrade, lays base and asphalt, and builds the drainage, curb
+  and gutter both sides, sidewalk, lighting (35 poles), signs and markings [verified]. So it is
+  the corpus's first line for building a street where none was [inference]. Its three largest
+  groups are earthwork and subgrade stabilization 22%, maintenance of traffic and mobilization
+  15%, drainage 14% [inference]. Its base covers 44 ft over the mile; across U01 to U08 the base
+  steps 12 ft a lane, from 32 ft to 80 ft [inference]. 10,560 LF of type F curb and gutter and
+  5,866.67 SY of 4-in. sidewalk are a curb and a 5-ft walk on each side [inference].
+
+  It is not the whole cost of a new street. No pay item is for right of way, design, engineering
+  or relocating utilities, and the sheet does not say whether FDOT counts them elsewhere
+  [verified]. It gives no time to build [verified]. Per lane, it is $1,612,967 a lane-mile by
+  arithmetic on the total [inference]. HERS prices per lane-mile, but FHWA's 2016 "new
+  alignment" line ([minor
+  arterial](us-cp24-hers-urban-minor-arterial-new-alignment-cost-2016.yml)) is a different
+  source, year and recipe. The two are not converted or compared here [inference].
+
+  FDOT says the models "are generic in nature, and not based on actual construction projects",
+  for reference only [verified]. So this is a priced recipe, not a cost anyone paid.
+properties:
+  cost_component: capital
+  amount_low: 4838900.28
+  amount_high: 4838900.28
+  currency: USD
+  per_unit: one mile of new 3-lane undivided urban arterial, center lane and 4-ft bike lanes, built where there was no road (FDOT model U02)
+  price_year: "2021-10"
+  cost_basis: "FDOT Long Range Estimating cost-per-mile model U02, statewide, version 16-P (October 2021 update): pay-item quantities × weighted average unit prices from clearing and earthwork to lighting, with maintenance of traffic, mobilization and a contingency; no right of way, design or utility relocation. Generic, not based on actual construction projects, by FDOT's own disclaimer. Not a bid or outturn."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/florida.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20220211191809-https-fdotwww-blob-core-windows-net
+  - target: ../../catalog/wayback-20220211191809-https-fdotwww-blob-core-windows-net.md
+    relationship: cites
+  - target: ../../catalog/wayback-20211221031511-https-www-fdot-gov-programmanagement.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

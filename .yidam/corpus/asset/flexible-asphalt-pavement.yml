@@ -165,6 +165,26 @@ links:
     relationship: incurs
     claim_tag: verified
     source: wayback-20220211191900-https-fdotwww-blob-core-windows-net
+  - target: ../lifecycle-cost/florida-u01-urban-arterial-two-lane-undivided-new-construction-estimate-2021.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20220211191842-https-fdotwww-blob-core-windows-net
+  - target: ../lifecycle-cost/florida-u02-urban-arterial-three-lane-center-turn-new-construction-estimate-2021.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20220211191809-https-fdotwww-blob-core-windows-net
+  - target: ../lifecycle-cost/florida-u03-urban-arterial-four-lane-undivided-new-construction-estimate-2021.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20220211191823-https-fdotwww-blob-core-windows-net
+  - target: ../lifecycle-cost/florida-u07-urban-arterial-five-lane-center-turn-new-construction-estimate-2021.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20220211191853-https-fdotwww-blob-core-windows-net
+  - target: ../lifecycle-cost/florida-u08-urban-arterial-six-lane-divided-new-construction-estimate-2021.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20220211191902-https-fdotwww-blob-core-windows-net
   - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
     relationship: cites
   - target: ../../catalog/wayback-20240507050149-https-apps-dtic-mil-sti-pdfs.md
