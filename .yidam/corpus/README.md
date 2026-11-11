@@ -221,7 +221,7 @@ Sorted by: kind, then alphabetically.
 | [ieee-c57-91-insulation-aging-acceleration-l-normal.yml](parameter/ieee-c57-91-insulation-aging-acceleration-l-normal.yml) | parameter | IEEE C57.91 normal insulation life L_normal | 4 | 1v / 3i / 0o | — | 33 |
 | [ieee-c57-91-insulation-aging-acceleration-m.yml](parameter/ieee-c57-91-insulation-aging-acceleration-m.yml) | parameter | IEEE C57.91 hottest-spot rise exponent m, ONAN | 3 | 1v / 0i / 0o | — | 23 |
 | [ieee-c57-91-insulation-aging-acceleration-n.yml](parameter/ieee-c57-91-insulation-aging-acceleration-n.yml) | parameter | IEEE C57.91 top-oil rise exponent n, ONAN | 3 | 1v / 0i / 0o | — | 23 |
-| [ieee-c57-91-insulation-aging-acceleration-r.yml](parameter/ieee-c57-91-insulation-aging-acceleration-r.yml) | parameter | IEEE C57.91 loss ratio R, single-phase 5–175 kVA | 3 | 1v / 1i / 0o | — | 29 |
+| [ieee-c57-91-insulation-aging-acceleration-r.yml](parameter/ieee-c57-91-insulation-aging-acceleration-r.yml) | parameter | IEEE C57.91 loss ratio R, single-phase 5–175 kVA | 4 | 2v / 1i / 1o | — | 38 |
 | [ieee-c57-91-insulation-aging-acceleration-tau-to.yml](parameter/ieee-c57-91-insulation-aging-acceleration-tau-to.yml) | parameter | IEEE C57.91 oil time constant τ_TO, single-phase 5–175 kVA | 4 | 3v / 4i / 0o | — | 52 |
 | [ieee-c57-91-insulation-aging-acceleration-tau-w.yml](parameter/ieee-c57-91-insulation-aging-acceleration-tau-w.yml) | parameter | IEEE C57.91 winding time constant τ_w | 3 | 1v / 0i / 0o | — | 24 |
 | [ieee-c57-91-insulation-aging-acceleration-theta-a-ref.yml](parameter/ieee-c57-91-insulation-aging-acceleration-theta-a-ref.yml) | parameter | IEEE C57.91 reference ambient temperature θ_A,ref | 3 | 0v / 1i / 1o | — | 27 |
