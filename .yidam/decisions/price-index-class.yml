@@ -40,6 +40,21 @@ decision: |
   and ENR's CCI now, and not the NHCCI. No cost or rate node is converted by an index, and
   the `price-year-conversion` calculator remains unbuilt. A conversion made with a held
   series is the reader's step and is labelled as the reader's.
+
+  **Amended at the nhcci phase** (read against `9af04df`): a quarter. The class named
+  `quarterly` as a period and gave a value no way to say which quarter it is: `year` is a
+  `date`, and a date's precisions are a year, a month and a day. An NHCCI release has now been
+  obtained (FHWA's dataset `r94d-n4f9`, captured 2026-03-05), and it prints quarters only,
+  "2003 Q1" to "2025 Q2". So each `values` record gains `quarter`:
+  - a string closed to `Q1`, `Q2`, `Q3`, `Q4`, as the source writes it after the year;
+  - carried on every entry of a quarterly series and on none of an annual or January one;
+  - optional in the contract, so the two series already held are unchanged and need no
+    migration.
+  Writing a quarter as its first month in `year` (`2003-01`) was rejected: it reads as January,
+  and a January value is a different period this class already names. Averaging the four
+  quarters into a year was rejected for the reason the class was built on: no value is
+  computed here. What else is decided above stands: the NHCCI is held as printed, with no value
+  for 2002, and converts nothing.
 rationale: |
   A class rather than catalog tables, because the pack quotes nodes and the gate checks typed
   properties: a value in a `number` field fails when quoted, and a missing base is reported.

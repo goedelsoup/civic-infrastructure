@@ -32,11 +32,15 @@ properties:
   - name: values
     type: list
     required: true
-    description: The series by year, each value as the source prints it, no value computed or interpolated here. Index points, dimensionless; only a ratio of two values of one series means anything.
+    description: The series by year, or by year and quarter where `period` is quarterly, each value as the source prints it, no value computed or interpolated here. Index points, dimensionless; only a ratio of two values of one series means anything.
     fields:
       - name: year
         type: date
         required: true
+      - name: quarter
+        type: string
+        values: [Q1, Q2, Q3, Q4]
+        description: The quarter of `year` the value is for, carried on every entry of a quarterly series and on no other. A quarter is not a month, so it is never written as one in `year`.
       - name: value
         type: number
         required: true
