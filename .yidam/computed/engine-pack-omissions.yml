@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 03b10592b6e47935c689e0348ec9ff49968bfdd3
+input_commit: 2b3435e135a8eed19b1eb4ef630d1333f34861f4
 exported:
   models: 5
-  parameter_sets: 12
-  parameters: 105
+  parameter_sets: 13
+  parameters: 107
   scenarios: 0
   fixtures: 0
   effects: 2
@@ -21,7 +21,7 @@ models:
   - model: model/ieee-c57-91-insulation-aging-acceleration.yml
     sets: [wayback-20260115191652-https-arxiv-org-pdf-1805-00630, wayback-20241228130443-http-arxiv-org-pdf-1807-03225]
   - model: model/shamir-howard-exponential-break-model.yml
-    sets: [wayback-20240415051830-https-pp-bme-hu-ci-article-download]
+    sets: [kleiner-and-rajani-2002-ottawa-carleton-cast-and-ductile-iron-time-only-1973-98, shamir-and-howard-1979-and-tabesh-et-al-2009-restated-range]
 omitted_models: []
 omitted_parameters:
   - node: parameter/aashto-1993-flexible-structural-number-m-r-silty-clay.yml

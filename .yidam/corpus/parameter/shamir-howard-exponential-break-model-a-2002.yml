@@ -1,0 +1,30 @@
+class: parameter
+label: "Shamir–Howard break-rate growth coefficient A, Ottawa-Carleton time-only fit (Kleiner and Rajani 2002)"
+description: |
+  The growth coefficient of the [Shamir–Howard exponential break-rate
+  model](../model/shamir-howard-exponential-break-model.yml) in the one fit held that has the
+  model's own form, time and nothing else. For Ottawa-Carleton's cast and ductile iron mains
+  up to 12 in., with breaks from 1973 to 1998, "the customary (time only) analysis" gives an
+  "ageing rate for old pipe" of 0.027, with r² 0.619
+  ([Kleiner and Rajani 2002](../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md) Table 2, case 1) [verified]. It is used with that fit's
+  [base-year rate](shamir-howard-exponential-break-model-n-t0-2002.yml).
+  It lies below the restated [range](shamir-howard-exponential-break-model-a.yml) of 0.05–0.15.
+  Its t runs in calendar years from 1973 over a network being replaced, so it is not a
+  pipe-age coefficient for one cohort [inference]. The table prints no unit, and the paper's
+  symbol list gives A in year-1, so it is per year [inference].
+properties:
+  symbol: "A"
+  parameter_set: "Kleiner and Rajani 2002, Ottawa-Carleton cast and ductile iron, time only, 1973–98"
+  unit: "per year"
+  distribution: point
+  value: 0.027
+  basis: fitted
+  valid_over: "Ottawa-Carleton, Ontario: cast and ductile iron mains up to 12 in., not separated by material, breaks 1973–98, t in calendar years from 1973; replacement from 1987 and cathodic retrofits from 1994 fall inside the fit"
+  standing: inference
+links:
+  - target: ../model/shamir-howard-exponential-break-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

@@ -30,7 +30,7 @@ Sorted by: kind, then alphabetically.
 | [transformer-insulation-thermal-aging.yml](failure-mode/transformer-insulation-thermal-aging.yml) | failure-mode | Transformer Insulation Thermal Aging | 4 | 2v / 4i / 1o | 0v / 2i / 0o | 36 |
 | [water-main-break.yml](failure-mode/water-main-break.yml) | failure-mode | Water Main Break | 3 | 3v / 7i / 2o | 0v / 1i / 0o | 53 |
 | [eia-861-us-average-interruption-duration.yml](finding/eia-861-us-average-interruption-duration.yml) | finding | US Average Customer Interruption Duration from EIA Form 861 | 15 | 34v / 12i / 5o | 2v / 0i / 0o | 167 |
-| [folkman-2018-us-canada-main-break-rates.yml](finding/folkman-2018-us-canada-main-break-rates.yml) | finding | US and Canada Water Main Break Rates, 2018 Survey (Folkman, Utah State University) | 6 | 13v / 1i / 0o | 3v / 1i / 0o | 62 |
+| [folkman-2018-us-canada-main-break-rates.yml](finding/folkman-2018-us-canada-main-break-rates.yml) | finding | US and Canada Water Main Break Rates, 2018 Survey (Folkman, Utah State University) | 6 | 15v / 2i / 0o | 3v / 1i / 0o | 69 |
 | [arkansas.yml](jurisdiction/arkansas.yml) | jurisdiction | Arkansas | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
 | [california.yml](jurisdiction/california.yml) | jurisdiction | California | 3 | 1v / 1i / 0o | 0v / 1i / 0o | 22 |
 | [canada.yml](jurisdiction/canada.yml) | jurisdiction | Canada | 2 | 1v / 1i / 0o | — | 20 |
@@ -218,8 +218,10 @@ Sorted by: kind, then alphabetically.
 | [ieee-c57-91-insulation-aging-acceleration-tau-w.yml](parameter/ieee-c57-91-insulation-aging-acceleration-tau-w.yml) | parameter | IEEE C57.91 winding time constant τ_w | 3 | 1v / 0i / 0o | — | 24 |
 | [ieee-c57-91-insulation-aging-acceleration-theta-a-ref.yml](parameter/ieee-c57-91-insulation-aging-acceleration-theta-a-ref.yml) | parameter | IEEE C57.91 reference ambient temperature θ_A,ref | 3 | 0v / 1i / 1o | — | 27 |
 | [ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml](parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml) | parameter | IEEE C57.91 reference hottest-spot temperature θ_H,ref | 3 | 1v / 0i / 0o | — | 24 |
-| [shamir-howard-exponential-break-model-a.yml](parameter/shamir-howard-exponential-break-model-a.yml) | parameter | Shamir–Howard break-rate growth coefficient A | 9 | 13v / 10i / 4o | — | 114 |
-| [shamir-howard-exponential-break-model-n-t0.yml](parameter/shamir-howard-exponential-break-model-n-t0.yml) | parameter | Shamir–Howard base-year break rate N(t0) | 7 | 7v / 6i / 2o | — | 69 |
+| [shamir-howard-exponential-break-model-a-2002.yml](parameter/shamir-howard-exponential-break-model-a-2002.yml) | parameter | Shamir–Howard break-rate growth coefficient A, Ottawa-Carleton time-only fit (Kleiner and Rajani 2002) | 3 | 1v / 2i / 0o | — | 30 |
+| [shamir-howard-exponential-break-model-a.yml](parameter/shamir-howard-exponential-break-model-a.yml) | parameter | Shamir–Howard break-rate growth coefficient A | 9 | 13v / 10i / 4o | — | 115 |
+| [shamir-howard-exponential-break-model-n-t0-2002.yml](parameter/shamir-howard-exponential-break-model-n-t0-2002.yml) | parameter | Shamir–Howard base-year break rate N(t0), Ottawa-Carleton time-only fit (Kleiner and Rajani 2002) | 3 | 1v / 2i / 0o | — | 31 |
+| [shamir-howard-exponential-break-model-n-t0.yml](parameter/shamir-howard-exponential-break-model-n-t0.yml) | parameter | Shamir–Howard base-year break rate N(t0) | 7 | 7v / 6i / 2o | — | 72 |
 | [bls-cpi-u-us-city-average-annual-average.yml](price-index/bls-cpi-u-us-city-average-annual-average.yml) | price-index | BLS CPI-U, U.S. City Average, All Items, Annual Average | 3 | 4v / 0i / 1o | 1v / 0i / 0o | 107 |
 | [enr-construction-cost-index-20-city-annual-average.yml](price-index/enr-construction-cost-index-20-city-annual-average.yml) | price-index | ENR Construction Cost Index, 20-City, Annual Average | 5 | 5v / 2i / 1o | 0v / 2i / 0o | 120 |
 | [fhwa-national-highway-construction-cost-index-quarterly.yml](price-index/fhwa-national-highway-construction-cost-index-quarterly.yml) | price-index | FHWA National Highway Construction Cost Index (NHCCI), Quarterly | 4 | 9v / 3i / 1o | 0v / 1i / 0o | 331 |

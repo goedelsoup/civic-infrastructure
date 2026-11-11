@@ -1,0 +1,31 @@
+class: parameter
+label: "Shamir–Howard base-year break rate N(t0), Ottawa-Carleton time-only fit (Kleiner and Rajani 2002)"
+description: |
+  The base-year break rate of the [Shamir–Howard exponential break-rate
+  model](../model/shamir-howard-exponential-break-model.yml) in the one fit held that has the
+  model's own form, time and nothing else. For Ottawa-Carleton's cast and ductile iron mains
+  up to 12 in., with breaks from 1973 to 1998, "the customary (time only) analysis" gives
+  N(x_t0) = 0.054 breaks/km, with r² 0.619
+  ([Kleiner and Rajani 2002](../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md) Table 2, case 1) [verified]. It is used with that fit's
+  [growth coefficient](shamir-howard-exponential-break-model-a-2002.yml).
+  The general [base-year rate](shamir-howard-exponential-break-model-n-t0.yml) stays open:
+  this value is one network's, for two materials fitted together.
+  Its t0 is 1973, the first year of the data, and the rate is the whole network's in that
+  year, not the rate of new pipe [inference]. The table prints breaks/km, and the paper's
+  symbol list gives N in km-1 year-1, so it is a rate a kilometre a year [inference].
+properties:
+  symbol: "N(t0)"
+  parameter_set: "Kleiner and Rajani 2002, Ottawa-Carleton cast and ductile iron, time only, 1973–98"
+  unit: "per km per year"
+  distribution: point
+  value: 0.054
+  basis: fitted
+  valid_over: "Ottawa-Carleton, Ontario: cast and ductile iron mains up to 12 in., not separated by material, breaks 1973–98, t0 = 1973; replacement from 1987 and cathodic retrofits from 1994 fall inside the fit"
+  standing: inference
+links:
+  - target: ../model/shamir-howard-exponential-break-model.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

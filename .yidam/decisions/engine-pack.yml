@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, forty-nine lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025, ENR's CCI for 1990–2022 and FHWA's NHCCI quarterly for 2003 Q1–2025 Q2 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), HERS-ST's added-lane and re-alignment costs among them, each scoped as not the cost of a street where none was, FDOT's five urban new-construction models as the cost of one where none was, per mile and without right of way, and FHWA's 2016 re-estimate for five urban street classes beside the 2002 lines under a prefix of its own, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, forty-nine lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025, ENR's CCI for 1990–2022 and FHWA's NHCCI quarterly for 2003 Q1–2025 Q2 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), HERS-ST's added-lane and re-alignment costs among them, each scoped as not the cost of a street where none was, FDOT's five urban new-construction models as the cost of one where none was, per mile and without right of way, and the Shamir–Howard model in two sets, the restated range of a and Kleiner and Rajani's 2002 time-only Ottawa-Carleton fit with its N(t0), and FHWA's 2016 re-estimate for five urban street classes beside the 2002 lines under a prefix of its own, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
 context: |
   city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
   value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
@@ -879,6 +879,37 @@ decision: |
     spans across 153 nodes.
   - **Not this pass.** The days a build takes stay unheld (`street-construction-days`): no sheet
     gives one.
+
+  **On the same prompt, a main's break rate when it is laid** (read against `d5f6fad`): item 6
+  says N(t0) is held open and leaves the pack, so the engine lays every main at a rate of its
+  own (`water-main-initial-break-rate`). The general N(t0) stays open. One fit held is in the
+  model's own form, time and nothing else: Kleiner and Rajani's 2002 Ottawa-Carleton case 1.
+  The step gains it as a second set of the Shamir–Howard model.
+  - **The set.** `n_t0` 0.054 in `1/(km*yr)` and `a` 0.027 in `1/yr`, both at inference, since
+    the table prints breaks/km and no unit for the ageing rate, and the paper's symbol list
+    gives the units. Its t0 is 1973, the first year of the data, and its t is calendar time over
+    a network of cast and ductile iron fitted together. So it is not a rate of new pipe, nor a
+    value for one material. The set's label carries the place, materials and years.
+  - **The restated range keeps its own set.** Its node now names a `parameter_set`, so the
+    step does not fold it into the fitted set as a parameter common to both. Its values are
+    unchanged. The set's id changes from the catalog stem to the name's slug.
+  - **Two sets where the engine read one.** The engine's binding reads exactly one set of this
+    model, so this pack changes what it gets. Which set it runs, or whether it runs the fitted
+    pair, is the engine's choice. The corpus prefers neither: one is a range restated across
+    fits, the other is one network's fit.
+  - **Left out.** The 2003 and 2007 group fits by material and vintage: each N0 and ageing
+    rate is a term of a model with freezing, rainfall and cathodic-protection covariates, so
+    neither is a value of the time-only form. Folkman's 2018 rates by material and the 11
+    breaks/(100 mi·yr) average target for replacement: the schema has no unit a mile, and the
+    corpus does not convert a unit to fit one. They stay in the finding.
+  - **At the run** (checked in a throwaway worktree before this revision was written): 5
+    models, 2 effects, 49 costs, 3 revenue rates and 3 price indices, the Shamir–Howard model
+    now in two sets. The pack loads under city-engine's `pack-inspect` as built at `40be2fd3`,
+    and its `check-spans` holds all 359 spans across 155 nodes.
+  - **Not this pass.** No replacement rule is exported: the target rate needs a unit, and the
+    2003 optimal replacement ages of 90 and 110 years rest on costs with no price year. A main's
+    age is held only as Folkman's network age mix and the report's qualitative 50-year failing
+    age. Neither is a laying year, and neither leaves the pack (`water-main-age-at-founding`).
 
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads

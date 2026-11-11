@@ -39,7 +39,10 @@ as the Wayback Machine captured it on 2022-02-09. The PDF's metadata gives a cre
 The 2022-02-09 snapshot's PDF, as text extracted from the PDF itself (not OCR). Read in full:
 the executive summary; Major Findings 1–18; §2.1 Methodology; the opening of §5 and §5.1
 including Table 5 (failure data by material) and the text on Figure 25 (US vs Canada); and
-Table 7 (cast and ductile iron break rates by soil corrosion index category).
+Table 7 (cast and ductile iron break rates by soil corrosion index category). A later pass
+(2026-11-11) read §3.1 Pipe Age and Diameter with Figure 12's labels, Major Finding 15 and
+§5.4's paragraph on the typical age of a failing main. Figures 13 and 14's per-material bars
+were not assigned to materials, since the text layer separates the labels from the bars.
 
 ## What it establishes
 
@@ -90,6 +93,16 @@ In the report's own terms:
   37%, 7%, 13%, 12% for Regions 1–8, and 36% for Canada. PVC leads in Regions 3, 5 and 9 and
   is second to AC (35%) in Region 2.
 - **PVC approval (§11, Figure 40).** Utilities allowing PVC rose from 60% in 2012 to 74% in 2018.
+- **Age of installed main (§3.1, Figure 12).** The detailed survey asked for installed
+  pipe by four age groups. For all materials combined, by length: 0 to 10 years 11%, 10 to 20
+  years 18%, 20 to 50 years 43%, over 50 years 28%. Essentially all cast iron is over 20
+  years old, 18% of it 20 to 50 years and 82% over 50. Cast iron over 50 years is 20% of all
+  installed pipe (Figure 14). The detailed survey had 98 respondents, so this is their mains,
+  not the basic survey's 170,569 miles.
+- **Age at failure and expected life (Major Finding 15, §5.4).** The typical age of a
+  failing main averaged 50 years, with responses from 10 to 100. The average expected life of
+  installed pipe was 84 years, up from 79 in 2012. The report calls both "qualitative" and
+  says they are "based on perception rather than on quantitative data like break rates".
 - **Target replacement rate (§5.3).** Only 28% of detailed-survey respondents had a target
   break rate for replacement. Their average was 11 breaks/(100 mi·yr).
 
