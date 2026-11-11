@@ -57,6 +57,30 @@ links:
     relationship: incurs
     claim_tag: inference
     source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/us-hers-urban-interstate-freeway-add-lane-cost-2002.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/us-hers-urban-other-principal-arterial-add-lane-cost-2002.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/us-hers-urban-minor-arterial-collector-add-lane-cost-2002.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/us-hers-urban-interstate-freeway-realignment-cost-2002.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/us-hers-urban-other-principal-arterial-realignment-cost-2002.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/us-hers-urban-minor-arterial-collector-realignment-cost-2002.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
   - target: ../lifecycle-cost/florida-u18-urban-arterial-additional-lane-mill-resurface-estimate-2021.yml
     relationship: incurs
     claim_tag: verified
