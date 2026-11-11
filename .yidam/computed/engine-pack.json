@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "535c168d57cdc1daa5336fa397934abbd6a31989",
+  "corpus_commit": "03b10592b6e47935c689e0348ec9ff49968bfdd3",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -3333,6 +3333,111 @@
         "node": "lifecycle-cost/florida-u18-urban-arterial-additional-lane-mill-resurface-estimate-2021.yml",
         "span": "FDOT Long Range Estimating cost-per-mile model, statewide, version 16-P (October 2021 update): pay-item quantities × weighted average unit prices, with maintenance of traffic, mobilization and a contingency. Generic, not based on actual construction projects, by FDOT's own disclaimer. Not a bid or outturn.",
         "tier_span": "for reference only [verified]"
+      },
+      "jurisdiction": "Florida"
+    },
+    {
+      "node": "lifecycle-cost/florida-u01-urban-arterial-two-lane-undivided-new-construction-estimate-2021.yml",
+      "label": "New Construction of One Mile of 2-lane undivided urban arterial with 4-ft bike lanes, FDOT Cost-Per-Mile Model U01 (October 2021)",
+      "value": 4285161.73,
+      "unit": "USD2021/mi",
+      "price_year_note": "October 2021, the model's \"October 2021 Update\"",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/florida-u01-urban-arterial-two-lane-undivided-new-construction-estimate-2021.yml",
+        "span": "$4,285,161.73, version 16-P, \"October 2021 Update\"",
+        "tier_span": "programmanagement.md)) [verified]",
+        "note": "One mile of new road built where there was none, every lane of it; generic, not a cost anyone paid."
+      },
+      "scope": {
+        "node": "lifecycle-cost/florida-u01-urban-arterial-two-lane-undivided-new-construction-estimate-2021.yml",
+        "span": "FDOT Long Range Estimating cost-per-mile model U01, statewide, version 16-P (October 2021 update): pay-item quantities × weighted average unit prices from clearing and earthwork to lighting, with maintenance of traffic, mobilization and a contingency; no right of way, design or utility relocation. Generic, not based on actual construction projects, by FDOT's own disclaimer. Not a bid or outturn.",
+        "tier_span": "for reference only [verified]",
+        "note": "No right of way, design, engineering or utility relocation, and no time to build [verified]."
+      },
+      "jurisdiction": "Florida"
+    },
+    {
+      "node": "lifecycle-cost/florida-u02-urban-arterial-three-lane-center-turn-new-construction-estimate-2021.yml",
+      "label": "New Construction of One Mile of 3-lane undivided urban arterial, center lane and 4-ft bike lanes, FDOT Cost-Per-Mile Model U02 (October 2021)",
+      "value": 4838900.28,
+      "unit": "USD2021/mi",
+      "price_year_note": "October 2021, the model's \"October 2021 Update\"",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/florida-u02-urban-arterial-three-lane-center-turn-new-construction-estimate-2021.yml",
+        "span": "$4,838,900.28, version 16-P, \"October 2021 Update\"",
+        "tier_span": "programmanagement.md)) [verified]",
+        "note": "One mile of new road built where there was none, every lane of it; generic, not a cost anyone paid."
+      },
+      "scope": {
+        "node": "lifecycle-cost/florida-u02-urban-arterial-three-lane-center-turn-new-construction-estimate-2021.yml",
+        "span": "FDOT Long Range Estimating cost-per-mile model U02, statewide, version 16-P (October 2021 update): pay-item quantities × weighted average unit prices from clearing and earthwork to lighting, with maintenance of traffic, mobilization and a contingency; no right of way, design or utility relocation. Generic, not based on actual construction projects, by FDOT's own disclaimer. Not a bid or outturn.",
+        "tier_span": "for reference only [verified]",
+        "note": "No right of way, design, engineering or utility relocation, and no time to build [verified]."
+      },
+      "jurisdiction": "Florida"
+    },
+    {
+      "node": "lifecycle-cost/florida-u03-urban-arterial-four-lane-undivided-new-construction-estimate-2021.yml",
+      "label": "New Construction of One Mile of 4-lane undivided urban arterial, 11-ft lanes and 4-ft bike lanes, FDOT Cost-Per-Mile Model U03 (October 2021)",
+      "value": 5263198.95,
+      "unit": "USD2021/mi",
+      "price_year_note": "October 2021, the model's \"October 2021 Update\"",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/florida-u03-urban-arterial-four-lane-undivided-new-construction-estimate-2021.yml",
+        "span": "$5,263,198.95, version 16-P, \"October 2021 Update\"",
+        "tier_span": "programmanagement.md)) [verified]",
+        "note": "One mile of new road built where there was none, every lane of it; generic, not a cost anyone paid."
+      },
+      "scope": {
+        "node": "lifecycle-cost/florida-u03-urban-arterial-four-lane-undivided-new-construction-estimate-2021.yml",
+        "span": "FDOT Long Range Estimating cost-per-mile model U03, statewide, version 16-P (October 2021 update): pay-item quantities × weighted average unit prices from clearing and earthwork to lighting, with maintenance of traffic, mobilization and a contingency; no right of way, design or utility relocation. Generic, not based on actual construction projects, by FDOT's own disclaimer. Not a bid or outturn.",
+        "tier_span": "for reference only [verified]",
+        "note": "No right of way, design, engineering or utility relocation, and no time to build [verified]."
+      },
+      "jurisdiction": "Florida"
+    },
+    {
+      "node": "lifecycle-cost/florida-u07-urban-arterial-five-lane-center-turn-new-construction-estimate-2021.yml",
+      "label": "New Construction of One Mile of 5-lane undivided urban arterial, 11-ft lanes, 12-ft center turn lane and 4-ft bike lanes, FDOT Cost-Per-Mile Model U07 (October 2021)",
+      "value": 6106970.11,
+      "unit": "USD2021/mi",
+      "price_year_note": "October 2021, the model's \"October 2021 Update\"",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/florida-u07-urban-arterial-five-lane-center-turn-new-construction-estimate-2021.yml",
+        "span": "$6,106,970.11, version 16-P, \"October 2021 Update\"",
+        "tier_span": "programmanagement.md)) [verified]",
+        "note": "One mile of new road built where there was none, every lane of it; generic, not a cost anyone paid."
+      },
+      "scope": {
+        "node": "lifecycle-cost/florida-u07-urban-arterial-five-lane-center-turn-new-construction-estimate-2021.yml",
+        "span": "FDOT Long Range Estimating cost-per-mile model U07, statewide, version 16-P (October 2021 update): pay-item quantities × weighted average unit prices from clearing and earthwork to lighting, with maintenance of traffic, mobilization and a contingency; no right of way, design or utility relocation. Generic, not based on actual construction projects, by FDOT's own disclaimer. Not a bid or outturn.",
+        "tier_span": "for reference only [verified]",
+        "note": "No right of way, design, engineering or utility relocation, and no time to build [verified]."
+      },
+      "jurisdiction": "Florida"
+    },
+    {
+      "node": "lifecycle-cost/florida-u08-urban-arterial-six-lane-divided-new-construction-estimate-2021.yml",
+      "label": "New Construction of One Mile of 6-lane divided urban arterial, 11-ft lanes, 22-ft median and 4-ft bike lanes, FDOT Cost-Per-Mile Model U08 (October 2021)",
+      "value": 9009892.98,
+      "unit": "USD2021/mi",
+      "price_year_note": "October 2021, the model's \"October 2021 Update\"",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/florida-u08-urban-arterial-six-lane-divided-new-construction-estimate-2021.yml",
+        "span": "$9,009,892.98, version 15-P, \"October 2021 Update\"",
+        "tier_span": "programmanagement.md)) [verified]",
+        "note": "One mile of new road built where there was none, every lane of it; generic, not a cost anyone paid."
+      },
+      "scope": {
+        "node": "lifecycle-cost/florida-u08-urban-arterial-six-lane-divided-new-construction-estimate-2021.yml",
+        "span": "FDOT Long Range Estimating cost-per-mile model U08, statewide, version 15-P (October 2021 update): pay-item quantities × weighted average unit prices from clearing and earthwork to lighting, with maintenance of traffic, mobilization and a contingency; no right of way, design or utility relocation. Generic, not based on actual construction projects, by FDOT's own disclaimer. Not a bid or outturn.",
+        "tier_span": "for reference only [verified]",
+        "note": "No right of way, design, engineering or utility relocation, and no time to build [verified]."
       },
       "jurisdiction": "Florida"
     },
