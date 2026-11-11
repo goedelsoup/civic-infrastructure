@@ -32,7 +32,7 @@ description: |
   limitations of the available indices"
   ([FHWA C&P 24](../../catalog/wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr.md) App. A) [verified]. The 24th
   edition re-estimated costs from 2013–2015 State pay-item data, in 2016 dollars (Exhibits A-5 to
-  A-8) [verified]. Whether those exhibits carry this column, and this group's row, is unread here [open].
+  A-8) [verified]. This column's counterpart is "Add Lane If No Obstacles (Normal Cost)" in Exhibit A-8 [inference], held for [Minor Arterial](us-cp24-hers-urban-minor-arterial-add-lane-cost-2016.yml), [Major Collector](us-cp24-hers-urban-major-collector-add-lane-cost-2016.yml) and [Minor Collector](us-cp24-hers-urban-minor-collector-add-lane-cost-2016.yml). The 24th edition splits this group into three classes [verified].
   HERS-ST scales every capital cost by a state factor; Table 6-2 gives Texas 0.687 for the 2002 C&P
   Report, and "For the 2004 C&P Report, all the state cost factors were set to 1.0" (§6.6) [verified].
 

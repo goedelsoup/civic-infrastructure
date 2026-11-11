@@ -279,6 +279,25 @@ HERS_SCOPE_NOTE = {
 }
 HERS_SCOPE = 'or non-construction costs" [verified]'
 HERS_KEYS = ["small urban", "small urbanized", "large urbanized"]
+# Added at the hers-2016-costs phase: FHWA's re-estimate in the 24th C&P Report, beside the 2002
+# lines (the decision's item 4), under its own prefix so a prefix read of the 2002
+# lines still finds one.
+CP24_CITE = {w: f"Exhibit {e}, p. {p}) [verified]" for w, e, p in (
+    ("resurfacing", "A-6", "A-8"), ("reconstruction", "A-6", "A-8"), ("add-lane", "A-8", "A-10"), ("new-alignment", "A-8", "A-10"))}
+CP24_KEYS = HERS_KEYS + ["major urbanized"]
+CP24_SCOPE = 'costs include or exclude [verified]'
+CP24_NOTE = {
+    "resurfacing": "Exhibit A-6, Resurface Existing Lane, in thousands of 2016 dollars by urban area size; the values are the exhibit's.",
+    "reconstruction": "Exhibit A-6, Typical Reconstruction, Reconstruct Existing Lane; the exhibit's Total Reconstruction "
+                      "head is quoted in the node and not exported, and the appendix defines neither.",
+    "add-lane": "Exhibit A-8, Add Lane If No Obstacles (Normal Cost); the obstacle columns A–G are held in the node's prose.",
+    "new-alignment": "Exhibit A-8, New Construction, New Alignment (Normal); New Alignment (High) is held in the node's prose.",
+}
+CP24_SCOPE_NOTE = {
+    "add-lane": "One lane added; not a street where none was [inference].",
+    "new-alignment": "Constructing on a new alignment, which the appendix does not say includes a road where none "
+                     "was; the nearest 24th-edition line to a street where none was, and not that cost [inference].",
+}
 MD_YEAR = "That the price level is 2002's rests on the table's citation [inference]."
 MD_SCOPE = "baseline built from it [inference]"
 LUBBOCK_CITE = "mylubbock-us.md)) [verified]"
@@ -304,6 +323,13 @@ COSTS = (
         **({"scope_note": HERS_SCOPE_NOTE[w]} if w in HERS_SCOPE_NOTE else {})}
        for w in ("resurfacing", "reconstruction", "add-lane", "realignment")
        for g in ("interstate-freeway", "other-principal-arterial", "minor-arterial-collector")]
+    + [{"node": LC + f"us-cp24-hers-urban-{g}-{w}-cost-2016.yml", "unit": "1000 USD2016/lane-mi", "tier": "verified",
+        "span": "in thousands of 2016 dollars per lane mile", "tier_span": CP24_CITE[w],
+        "rows": CP24_KEYS, "row_tier_span": CP24_CITE[w], "scope_tier_span": CP24_SCOPE,
+        "note": CP24_NOTE[w],
+        **({"scope_note": CP24_SCOPE_NOTE[w]} if w in CP24_SCOPE_NOTE else {})}
+       for w in ("resurfacing", "reconstruction", "add-lane", "new-alignment")
+       for g in ("other-principal-arterial", "minor-arterial", "major-collector", "minor-collector", "local")]
     + [{"node": LC + "florida-u18-urban-arterial-additional-lane-mill-resurface-estimate-2021.yml",
         "unit": "USD2021/lane-mi", "price_year_note": "October 2021, the model's \"October 2021 Update\"", "tier": "verified",
         "span": "$277,126.24, version 16-P, \"October 2021 Update\"",

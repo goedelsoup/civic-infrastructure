@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 3fdf55b7afdb02d29fba2c546c3d0ec3f7b52cb7fca7e6c59210d7039af68373
+input_state: 61fdcdd2da7080d808803a42629d3b444fa83b4dd0fd4995f059268767f5d287
 input:
-  commit: 7cf421973fe27d42369554750dc01428877cb8df
+  commit: e80554f85c17f06906feef19918b74e80eac0f85
   manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -27,7 +27,7 @@ input:
   - .yidam/corpus/price-index/**
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 2f5a95f095f795ea002e12dd30a8ac940f7e7d3bda85b7becd85ac07782103a0
+    sha256: 09552b4de56bdfe785a95ccffa1609951bbb74dec8f9f73cbc6f2ad86c9e2e44
   - path: .yidam/corpus/failure-mode/flexible-pavement-serviceability-loss.yml
     sha256: bdfa778f0101763412fd2c6d609b5efa7f08e5bfc05eb81c441720f2a895859b
   - path: .yidam/corpus/failure-mode/transformer-insulation-thermal-aging.yml
@@ -128,34 +128,74 @@ input:
     sha256: c11a1c2eca3282f41fb15653d9086d880c35ad447f5f9d308228a4103e96e829
   - path: .yidam/corpus/lifecycle-cost/placer-county-roundabout-landscaping-annual-2023.yml
     sha256: fd51c4290762bee7d3bfd473512117a967f1d6377dc44bed2166fd64158d4d0a
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-local-add-lane-cost-2016.yml
+    sha256: 6605af3bb01372f081f90457d8a777bd728341ea540a26534c79463331f45ebb
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-local-new-alignment-cost-2016.yml
+    sha256: 8e14bd5beba1b5ec41e5a5ad81d21fcfb768de7acbced572799d080d6cd3df9b
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-local-reconstruction-cost-2016.yml
+    sha256: abc06bf640644cc4afbd70ff3d8c0bb4f15ca99880ac2dde3f5120634c949dc0
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-local-resurfacing-cost-2016.yml
+    sha256: b5f8f945458801ec49b278f9fc835ea3d3eb9e9351adcaa6a791664b495dbe76
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-major-collector-add-lane-cost-2016.yml
+    sha256: 1a1e38f6de821b5504a07fae70659a6ea81df40b794323e9eacbc7a0d57ada2f
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-major-collector-new-alignment-cost-2016.yml
+    sha256: 1360abe3d362b8a15b9938e0cb343a705b2370b29170f294266bb5c698837d49
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-major-collector-reconstruction-cost-2016.yml
+    sha256: 6fe5dc29db9cb7022b3f3a567e1949807f34f5ca67ada20ff4467b740cc15534
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-major-collector-resurfacing-cost-2016.yml
+    sha256: bbeb1a15b7bf5d04116fe9bae5e56b1d906337e1cef2e8d122fe1be8c9697d5c
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-minor-arterial-add-lane-cost-2016.yml
+    sha256: a465b716c2972cbe60e8a23e560ed578dfa00343ccdc99822d21768d150b2695
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-minor-arterial-new-alignment-cost-2016.yml
+    sha256: d6f01be443384ec9d6623a8a80077f61b79c3a7591215e9d2ce757961f2f232b
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-minor-arterial-reconstruction-cost-2016.yml
+    sha256: afd867b70a34afc51a8ee03d8e82247df8ab3e93c48903a3f3961380f5b0438f
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-minor-arterial-resurfacing-cost-2016.yml
+    sha256: 8a3b30a46a786ca13cc7aead984c1ec9855e41889975fc119260fc16c4def2b5
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-minor-collector-add-lane-cost-2016.yml
+    sha256: f6b57664960105e9b75e5d897e44a92bd2e1c0173644726fa92e7e31250f7e32
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-minor-collector-new-alignment-cost-2016.yml
+    sha256: efbe979df5cd0041d92d06891a9bb6f466a090893d70f817d15856c006334a1d
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-minor-collector-reconstruction-cost-2016.yml
+    sha256: 43d69c79f2fe3e8a8a23d6a328874e3223ed1c3bc2f40ea6a869d93e4b02fe80
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-minor-collector-resurfacing-cost-2016.yml
+    sha256: 87ee7300b00455c883c9a340de7f1ec99e7ac592653e42c5cc89c8dc962797dd
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-add-lane-cost-2016.yml
+    sha256: dbdd748ff4d00d5a9cae3f2ee42ee3cc34a6e69750b30da8fabed74a2f2bf91d
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-new-alignment-cost-2016.yml
+    sha256: abddff7718166b6dfb9da3f55e8c6c73524e6e3e96c081d83604b6d26685d383
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-reconstruction-cost-2016.yml
+    sha256: 573a2f0df631327718fe80f1c5bb8d91277ce4fc66631232dbfec2226dafba83
+  - path: .yidam/corpus/lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-resurfacing-cost-2016.yml
+    sha256: 4c9fcb64ccee160ec900eadd487dfffabf7d9314720aabaad1db4107608eba02
   - path: .yidam/corpus/lifecycle-cost/us-drinking-water-transmission-distribution-need-2015.yml
     sha256: 9c17aed2220c37d1df719aaed3f6c9541e2d5b5746f63a5b9801b9b7762f989c
   - path: .yidam/corpus/lifecycle-cost/us-drinking-water-transmission-distribution-need-2021.yml
     sha256: 3ef5e685be90f0443e735992f1d96bd5b61edf30950f7380758329d9d52ebcc2
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-interstate-freeway-add-lane-cost-2002.yml
-    sha256: 778329b04ab784ded6040dbf6cdfe56bf4b3abe6207cb8c807b455d3942be5db
+    sha256: ac65e85c31df5ce364ffda5cacd9be5077f83e24e784248edb08a0477ea00b86
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-interstate-freeway-realignment-cost-2002.yml
-    sha256: c29b60c8e4feb473fb708f5bc7e58a94140771c38e5d96d9862e577c9e53a471
+    sha256: 8019ea0474ac46e42bacbae159d3d08fe28596ee694705d73b1e6a31c8115c37
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-interstate-freeway-reconstruction-cost-2002.yml
-    sha256: 395940fb865957af0e5c59e43403db2dc989faf28682e1880e00a30fc6b62569
+    sha256: 56066f32dec1f3b993a459418ac928f43944498164de3863a25733d7a47f3c5f
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-interstate-freeway-resurfacing-cost-2002.yml
-    sha256: 46fd85bbe53f70dd959b4511571ae919c81e0681fb5de1a135c4e983bcb9695f
+    sha256: 749da9d9b28cf103a1716a163c20f4527dc8429ca8673742ad61983386ef1963
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-minor-arterial-collector-add-lane-cost-2002.yml
-    sha256: 5b2a09e9c686ef5b6b5b24f9cc27298a3811125917bb6a9a67302bf15e70d704
+    sha256: 193f91637b4eca95424e77a8457b089d2d9fe5e95afb13f5ad87f7a00d4519e8
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-minor-arterial-collector-realignment-cost-2002.yml
-    sha256: 56aeaa5290876bfde93fa6038388dad468ba0d2a78ab2f965b91b85b04fd6d71
+    sha256: 4b9bee375178714bcea4e262758607c581515e4acafa93416424f2826cfd3a27
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-minor-arterial-collector-reconstruction-cost-2002.yml
-    sha256: f241f2eb8cf4164ea652cfb1b6950bcb25bd30c9936a6f07cfd60fef336dbd88
+    sha256: 0bb56a09323dacff16a0e068ff7c9d997b8ef5d9fb9fc1ad08428d0db31c9f17
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-minor-arterial-collector-resurfacing-cost-2002.yml
-    sha256: f04d82b4d3056bf0ccda9dc4aba4de3abd68dc1611444ba5465623b43ca674d9
+    sha256: ddad7d99f7fd42f851a20439f2a3c35f0ed117e218a389ec3e08b4b87a2ad343
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-other-principal-arterial-add-lane-cost-2002.yml
-    sha256: 53613d75f1656e1bfc27046ced0131ddf84baba97ef5f8ba03576d605f7956c9
+    sha256: 7bf83807330ee48f7f51b976e7368059a6638bf4f76c21d212f6c21ee925c1f8
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-other-principal-arterial-realignment-cost-2002.yml
-    sha256: dcc5e47fceeac4a0f03bbd67cf23d6d0d53427d592dc50d36b61226f5b1fd84b
+    sha256: 0315c761c4aae956fa691b4f30ed5c3d06f34071ee374e6455732b85ac3c3d9f
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-other-principal-arterial-reconstruction-cost-2002.yml
-    sha256: d49765315ce113b6478dd266716ab0ebb27b67d10427b806073b573a68490667
+    sha256: 0d939b1370cdc94c60843a39e9ab810e1efa75de2d73ddeb43c1bbb6ec57c7d3
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-other-principal-arterial-resurfacing-cost-2002.yml
-    sha256: f60c90acef03381334afd39033306bcf116dbe20adfc0ed1ec25c7c8c80f6439
+    sha256: 34ff34c1465e7f014fbc9b6bc78c468bdb5ab2f2909299e8ef64dbcb3bca4074
   - path: .yidam/corpus/lifecycle-cost/us-water-main-cleaning-and-lining-project-cost-1984.yml
     sha256: 0f659b75abc07d2f93d7f41c0ad578fdbdf79e21617c7623f2624be3f08e299f
   - path: .yidam/corpus/lifecycle-cost/wisconsin-wis76-roundabout-annual-maintenance-2020.yml
@@ -404,12 +444,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: 01529ea107085affec9905645aef554454b7cf2abc8cbcf8e46d79d69acee361
+  resolved_graph_sha256: e09646427fcc84fdece42f24a55024a8f5917dc93f8167b5f32fa240f757df5e
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: abf1ad41fbf2c855b1bdd374b0b9b67a4f6d0b3ae6b520be2fa21b6b2fc4d0d5
+  sha256: 0bd458a7b43ac481084ffd413ac9f91d554b79744758e8b4711fab323947f4d4
 - path: .yidam/computed/engine-pack.json
-  sha256: 1ddf9f95e584e16f78ac6105cd535b5b0cd7c0201f74e71442f18563b0046e02
+  sha256: f425f13c59868614cc5707da9b7ba2f0b3499a342369d60af86b5f62b77f60e9

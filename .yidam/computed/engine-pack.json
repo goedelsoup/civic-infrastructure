@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "7cf421973fe27d42369554750dc01428877cb8df",
+  "corpus_commit": "e80554f85c17f06906feef19918b74e80eac0f85",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -2183,6 +2183,1136 @@
         "span": "Planning-model national average per lane-mile re-aligned (FHWA HERS-ST 2005, Table 6-1 column H), over every lane after improvement, including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
         "tier_span": "or non-construction costs\" [verified]",
         "note": "Every lane after improvement laid on a new alignment, right-of-way included, in place of a road in service; the nearest HERS line to a street where none was, and not that cost [inference]."
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-resurfacing-cost-2016.yml",
+      "label": "Resurfacing Cost per Lane Mile, Urban Other Principal Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 520,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-resurfacing-cost-2016.yml",
+            "span": "| small urban | 520 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 588,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-resurfacing-cost-2016.yml",
+            "span": "| small urbanized | 588 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 703,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-resurfacing-cost-2016.yml",
+            "span": "| large urbanized | 703 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 745,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-resurfacing-cost-2016.yml",
+            "span": "| major urbanized | 745 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-resurfacing-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-6, p. A-8) [verified]",
+        "note": "Exhibit A-6, Resurface Existing Lane, in thousands of 2016 dollars by urban area size; the values are the exhibit's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-resurfacing-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-6, Resurfacing, Resurface Existing Lane), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project.",
+        "tier_span": "costs include or exclude [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-resurfacing-cost-2016.yml",
+      "label": "Resurfacing Cost per Lane Mile, Urban Minor Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 470,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-resurfacing-cost-2016.yml",
+            "span": "| small urban | 470 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 532,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-resurfacing-cost-2016.yml",
+            "span": "| small urbanized | 532 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 637,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-resurfacing-cost-2016.yml",
+            "span": "| large urbanized | 637 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 675,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-resurfacing-cost-2016.yml",
+            "span": "| major urbanized | 675 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-resurfacing-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-6, p. A-8) [verified]",
+        "note": "Exhibit A-6, Resurface Existing Lane, in thousands of 2016 dollars by urban area size; the values are the exhibit's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-resurfacing-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-6, Resurfacing, Resurface Existing Lane), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project.",
+        "tier_span": "costs include or exclude [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-resurfacing-cost-2016.yml",
+      "label": "Resurfacing Cost per Lane Mile, Urban Major Collector, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 410,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-resurfacing-cost-2016.yml",
+            "span": "| small urban | 410 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 463,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-resurfacing-cost-2016.yml",
+            "span": "| small urbanized | 463 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 544,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-resurfacing-cost-2016.yml",
+            "span": "| large urbanized | 544 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 577,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-resurfacing-cost-2016.yml",
+            "span": "| major urbanized | 577 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-resurfacing-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-6, p. A-8) [verified]",
+        "note": "Exhibit A-6, Resurface Existing Lane, in thousands of 2016 dollars by urban area size; the values are the exhibit's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-resurfacing-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-6, Resurfacing, Resurface Existing Lane), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project.",
+        "tier_span": "costs include or exclude [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-resurfacing-cost-2016.yml",
+      "label": "Resurfacing Cost per Lane Mile, Urban Minor Collector, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 367,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-resurfacing-cost-2016.yml",
+            "span": "| small urban | 367 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 414,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-resurfacing-cost-2016.yml",
+            "span": "| small urbanized | 414 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 488,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-resurfacing-cost-2016.yml",
+            "span": "| large urbanized | 488 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 517,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-resurfacing-cost-2016.yml",
+            "span": "| major urbanized | 517 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-resurfacing-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-6, p. A-8) [verified]",
+        "note": "Exhibit A-6, Resurface Existing Lane, in thousands of 2016 dollars by urban area size; the values are the exhibit's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-resurfacing-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-6, Resurfacing, Resurface Existing Lane), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project.",
+        "tier_span": "costs include or exclude [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-local-resurfacing-cost-2016.yml",
+      "label": "Resurfacing Cost per Lane Mile, Urban Local, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 337,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-local-resurfacing-cost-2016.yml",
+            "span": "| small urban | 337 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 380,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-local-resurfacing-cost-2016.yml",
+            "span": "| small urbanized | 380 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 447,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-local-resurfacing-cost-2016.yml",
+            "span": "| large urbanized | 447 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 475,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-local-resurfacing-cost-2016.yml",
+            "span": "| major urbanized | 475 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-local-resurfacing-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-6, p. A-8) [verified]",
+        "note": "Exhibit A-6, Resurface Existing Lane, in thousands of 2016 dollars by urban area size; the values are the exhibit's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-local-resurfacing-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-6, Resurfacing, Resurface Existing Lane), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project.",
+        "tier_span": "costs include or exclude [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-reconstruction-cost-2016.yml",
+      "label": "Typical Reconstruction Cost per Lane Mile, Urban Other Principal Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 1640,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-reconstruction-cost-2016.yml",
+            "span": "| small urban | 1,640 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 1872,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-reconstruction-cost-2016.yml",
+            "span": "| small urbanized | 1,872 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 2283,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-reconstruction-cost-2016.yml",
+            "span": "| large urbanized | 2,283 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 2468,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-reconstruction-cost-2016.yml",
+            "span": "| major urbanized | 2,468 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-reconstruction-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-6, p. A-8) [verified]",
+        "note": "Exhibit A-6, Typical Reconstruction, Reconstruct Existing Lane; the exhibit's Total Reconstruction head is quoted in the node and not exported, and the appendix defines neither."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-reconstruction-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-6, Typical Reconstruction, Reconstruct Existing Lane), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project.",
+        "tier_span": "costs include or exclude [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-reconstruction-cost-2016.yml",
+      "label": "Typical Reconstruction Cost per Lane Mile, Urban Minor Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 1470,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-reconstruction-cost-2016.yml",
+            "span": "| small urban | 1,470 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 1673,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-reconstruction-cost-2016.yml",
+            "span": "| small urbanized | 1,673 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 2035,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-reconstruction-cost-2016.yml",
+            "span": "| large urbanized | 2,035 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 2192,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-reconstruction-cost-2016.yml",
+            "span": "| major urbanized | 2,192 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-reconstruction-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-6, p. A-8) [verified]",
+        "note": "Exhibit A-6, Typical Reconstruction, Reconstruct Existing Lane; the exhibit's Total Reconstruction head is quoted in the node and not exported, and the appendix defines neither."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-reconstruction-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-6, Typical Reconstruction, Reconstruct Existing Lane), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project.",
+        "tier_span": "costs include or exclude [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-reconstruction-cost-2016.yml",
+      "label": "Typical Reconstruction Cost per Lane Mile, Urban Major Collector, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 1283,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-reconstruction-cost-2016.yml",
+            "span": "| small urban | 1,283 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 1460,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-reconstruction-cost-2016.yml",
+            "span": "| small urbanized | 1,460 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 1747,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-reconstruction-cost-2016.yml",
+            "span": "| large urbanized | 1,747 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 1881,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-reconstruction-cost-2016.yml",
+            "span": "| major urbanized | 1,881 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-reconstruction-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-6, p. A-8) [verified]",
+        "note": "Exhibit A-6, Typical Reconstruction, Reconstruct Existing Lane; the exhibit's Total Reconstruction head is quoted in the node and not exported, and the appendix defines neither."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-reconstruction-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-6, Typical Reconstruction, Reconstruct Existing Lane), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project.",
+        "tier_span": "costs include or exclude [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-reconstruction-cost-2016.yml",
+      "label": "Typical Reconstruction Cost per Lane Mile, Urban Minor Collector, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 1139,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-reconstruction-cost-2016.yml",
+            "span": "| small urban | 1,139 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 1290,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-reconstruction-cost-2016.yml",
+            "span": "| small urbanized | 1,290 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 1539,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-reconstruction-cost-2016.yml",
+            "span": "| large urbanized | 1,539 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 1650,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-reconstruction-cost-2016.yml",
+            "span": "| major urbanized | 1,650 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-reconstruction-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-6, p. A-8) [verified]",
+        "note": "Exhibit A-6, Typical Reconstruction, Reconstruct Existing Lane; the exhibit's Total Reconstruction head is quoted in the node and not exported, and the appendix defines neither."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-reconstruction-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-6, Typical Reconstruction, Reconstruct Existing Lane), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project.",
+        "tier_span": "costs include or exclude [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-local-reconstruction-cost-2016.yml",
+      "label": "Typical Reconstruction Cost per Lane Mile, Urban Local, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 1041,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-local-reconstruction-cost-2016.yml",
+            "span": "| small urban | 1,041 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 1178,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-local-reconstruction-cost-2016.yml",
+            "span": "| small urbanized | 1,178 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 1400,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-local-reconstruction-cost-2016.yml",
+            "span": "| large urbanized | 1,400 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 1500,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-local-reconstruction-cost-2016.yml",
+            "span": "| major urbanized | 1,500 |",
+            "tier_span": "Exhibit A-6, p. A-8) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-local-reconstruction-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-6, p. A-8) [verified]",
+        "note": "Exhibit A-6, Typical Reconstruction, Reconstruct Existing Lane; the exhibit's Total Reconstruction head is quoted in the node and not exported, and the appendix defines neither."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-local-reconstruction-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-6, Typical Reconstruction, Reconstruct Existing Lane), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project.",
+        "tier_span": "costs include or exclude [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-add-lane-cost-2016.yml",
+      "label": "Added-Lane Cost per Lane Mile at Normal Cost, Urban Other Principal Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 2170,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-add-lane-cost-2016.yml",
+            "span": "| small urban | 2,170 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 2515,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-add-lane-cost-2016.yml",
+            "span": "| small urbanized | 2,515 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 3085,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-add-lane-cost-2016.yml",
+            "span": "| large urbanized | 3,085 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 3317,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-add-lane-cost-2016.yml",
+            "span": "| major urbanized | 3,317 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-add-lane-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-8, p. A-10) [verified]",
+        "note": "Exhibit A-8, Add Lane If No Obstacles (Normal Cost); the obstacle columns A–G are held in the node's prose."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-add-lane-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-8, Add Lane If No Obstacles (Normal Cost)), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
+        "tier_span": "costs include or exclude [verified]",
+        "note": "One lane added; not a street where none was [inference]."
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-add-lane-cost-2016.yml",
+      "label": "Added-Lane Cost per Lane Mile at Normal Cost, Urban Minor Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 1974,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-add-lane-cost-2016.yml",
+            "span": "| small urban | 1,974 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 2275,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-add-lane-cost-2016.yml",
+            "span": "| small urbanized | 2,275 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 2779,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-add-lane-cost-2016.yml",
+            "span": "| large urbanized | 2,779 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 2982,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-add-lane-cost-2016.yml",
+            "span": "| major urbanized | 2,982 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-add-lane-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-8, p. A-10) [verified]",
+        "note": "Exhibit A-8, Add Lane If No Obstacles (Normal Cost); the obstacle columns A–G are held in the node's prose."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-add-lane-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-8, Add Lane If No Obstacles (Normal Cost)), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
+        "tier_span": "costs include or exclude [verified]",
+        "note": "One lane added; not a street where none was [inference]."
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-add-lane-cost-2016.yml",
+      "label": "Added-Lane Cost per Lane Mile at Normal Cost, Urban Major Collector, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 1737,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-add-lane-cost-2016.yml",
+            "span": "| small urban | 1,737 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 1995,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-add-lane-cost-2016.yml",
+            "span": "| small urbanized | 1,995 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 2391,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-add-lane-cost-2016.yml",
+            "span": "| large urbanized | 2,391 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 2560,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-add-lane-cost-2016.yml",
+            "span": "| major urbanized | 2,560 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-add-lane-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-8, p. A-10) [verified]",
+        "note": "Exhibit A-8, Add Lane If No Obstacles (Normal Cost); the obstacle columns A–G are held in the node's prose."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-add-lane-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-8, Add Lane If No Obstacles (Normal Cost)), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
+        "tier_span": "costs include or exclude [verified]",
+        "note": "One lane added; not a street where none was [inference]."
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-add-lane-cost-2016.yml",
+      "label": "Added-Lane Cost per Lane Mile at Normal Cost, Urban Minor Collector, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 1579,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-add-lane-cost-2016.yml",
+            "span": "| small urban | 1,579 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 1800,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-add-lane-cost-2016.yml",
+            "span": "| small urbanized | 1,800 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 2144,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-add-lane-cost-2016.yml",
+            "span": "| large urbanized | 2,144 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 2290,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-add-lane-cost-2016.yml",
+            "span": "| major urbanized | 2,290 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-add-lane-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-8, p. A-10) [verified]",
+        "note": "Exhibit A-8, Add Lane If No Obstacles (Normal Cost); the obstacle columns A–G are held in the node's prose."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-add-lane-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-8, Add Lane If No Obstacles (Normal Cost)), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
+        "tier_span": "costs include or exclude [verified]",
+        "note": "One lane added; not a street where none was [inference]."
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-local-add-lane-cost-2016.yml",
+      "label": "Added-Lane Cost per Lane Mile at Normal Cost, Urban Local, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 1478,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-local-add-lane-cost-2016.yml",
+            "span": "| small urban | 1,478 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 1677,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-local-add-lane-cost-2016.yml",
+            "span": "| small urbanized | 1,677 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 1984,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-local-add-lane-cost-2016.yml",
+            "span": "| large urbanized | 1,984 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 2114,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-local-add-lane-cost-2016.yml",
+            "span": "| major urbanized | 2,114 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-local-add-lane-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-8, p. A-10) [verified]",
+        "note": "Exhibit A-8, Add Lane If No Obstacles (Normal Cost); the obstacle columns A–G are held in the node's prose."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-local-add-lane-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-8, Add Lane If No Obstacles (Normal Cost)), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
+        "tier_span": "costs include or exclude [verified]",
+        "note": "One lane added; not a street where none was [inference]."
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-new-alignment-cost-2016.yml",
+      "label": "New-Alignment Cost per Lane Mile at Normal Cost, Urban Other Principal Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 6235,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-new-alignment-cost-2016.yml",
+            "span": "| small urban | 6,235 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 7841,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-new-alignment-cost-2016.yml",
+            "span": "| small urbanized | 7,841 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 9519,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-new-alignment-cost-2016.yml",
+            "span": "| large urbanized | 9,519 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 12022,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-new-alignment-cost-2016.yml",
+            "span": "| major urbanized | 12,022 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-new-alignment-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-8, p. A-10) [verified]",
+        "note": "Exhibit A-8, New Construction, New Alignment (Normal); New Alignment (High) is held in the node's prose."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-new-alignment-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-8, New Construction, New Alignment (Normal)), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
+        "tier_span": "costs include or exclude [verified]",
+        "note": "Constructing on a new alignment, which the appendix does not say includes a road where none was; the nearest 24th-edition line to a street where none was, and not that cost [inference]."
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-new-alignment-cost-2016.yml",
+      "label": "New-Alignment Cost per Lane Mile at Normal Cost, Urban Minor Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 5655,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-new-alignment-cost-2016.yml",
+            "span": "| small urban | 5,655 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 7149,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-new-alignment-cost-2016.yml",
+            "span": "| small urbanized | 7,149 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 8756,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-new-alignment-cost-2016.yml",
+            "span": "| large urbanized | 8,756 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 11100,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-new-alignment-cost-2016.yml",
+            "span": "| major urbanized | 11,100 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-new-alignment-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-8, p. A-10) [verified]",
+        "note": "Exhibit A-8, New Construction, New Alignment (Normal); New Alignment (High) is held in the node's prose."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-new-alignment-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-8, New Construction, New Alignment (Normal)), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
+        "tier_span": "costs include or exclude [verified]",
+        "note": "Constructing on a new alignment, which the appendix does not say includes a road where none was; the nearest 24th-edition line to a street where none was, and not that cost [inference]."
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-new-alignment-cost-2016.yml",
+      "label": "New-Alignment Cost per Lane Mile at Normal Cost, Urban Major Collector, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 5141,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-new-alignment-cost-2016.yml",
+            "span": "| small urban | 5,141 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 6519,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-new-alignment-cost-2016.yml",
+            "span": "| small urbanized | 6,519 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 7978,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-new-alignment-cost-2016.yml",
+            "span": "| large urbanized | 7,978 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 10258,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-new-alignment-cost-2016.yml",
+            "span": "| major urbanized | 10,258 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-new-alignment-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-8, p. A-10) [verified]",
+        "note": "Exhibit A-8, New Construction, New Alignment (Normal); New Alignment (High) is held in the node's prose."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-new-alignment-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-8, New Construction, New Alignment (Normal)), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
+        "tier_span": "costs include or exclude [verified]",
+        "note": "Constructing on a new alignment, which the appendix does not say includes a road where none was; the nearest 24th-edition line to a street where none was, and not that cost [inference]."
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-new-alignment-cost-2016.yml",
+      "label": "New-Alignment Cost per Lane Mile at Normal Cost, Urban Minor Collector, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 4651,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-new-alignment-cost-2016.yml",
+            "span": "| small urban | 4,651 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 5926,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-new-alignment-cost-2016.yml",
+            "span": "| small urbanized | 5,926 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 7291,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-new-alignment-cost-2016.yml",
+            "span": "| large urbanized | 7,291 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 9413,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-new-alignment-cost-2016.yml",
+            "span": "| major urbanized | 9,413 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-new-alignment-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-8, p. A-10) [verified]",
+        "note": "Exhibit A-8, New Construction, New Alignment (Normal); New Alignment (High) is held in the node's prose."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-new-alignment-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-8, New Construction, New Alignment (Normal)), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
+        "tier_span": "costs include or exclude [verified]",
+        "note": "Constructing on a new alignment, which the appendix does not say includes a road where none was; the nearest 24th-edition line to a street where none was, and not that cost [inference]."
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-cp24-hers-urban-local-new-alignment-cost-2016.yml",
+      "label": "New-Alignment Cost per Lane Mile at Normal Cost, Urban Local, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 4279,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-local-new-alignment-cost-2016.yml",
+            "span": "| small urban | 4,279 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 5471,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-local-new-alignment-cost-2016.yml",
+            "span": "| small urbanized | 5,471 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 6755,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-local-new-alignment-cost-2016.yml",
+            "span": "| large urbanized | 6,755 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        },
+        {
+          "key": "major urbanized",
+          "value": 8653,
+          "source": {
+            "node": "lifecycle-cost/us-cp24-hers-urban-local-new-alignment-cost-2016.yml",
+            "span": "| major urbanized | 8,653 |",
+            "tier_span": "Exhibit A-8, p. A-10) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2016/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-local-new-alignment-cost-2016.yml",
+        "span": "in thousands of 2016 dollars per lane mile",
+        "tier_span": "Exhibit A-8, p. A-10) [verified]",
+        "note": "Exhibit A-8, New Construction, New Alignment (Normal); New Alignment (High) is held in the node's prose."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-cp24-hers-urban-local-new-alignment-cost-2016.yml",
+        "span": "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-8, New Construction, New Alignment (Normal)), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
+        "tier_span": "costs include or exclude [verified]",
+        "note": "Constructing on a new alignment, which the appendix does not say includes a road where none was; the nearest 24th-edition line to a street where none was, and not that cost [inference]."
       },
       "jurisdiction": "United States"
     },

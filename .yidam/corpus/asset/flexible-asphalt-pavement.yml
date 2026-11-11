@@ -81,6 +81,86 @@ links:
     relationship: incurs
     claim_tag: inference
     source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-resurfacing-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-reconstruction-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-add-lane-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-new-alignment-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-minor-arterial-resurfacing-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-minor-arterial-reconstruction-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-minor-arterial-add-lane-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-minor-arterial-new-alignment-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-major-collector-resurfacing-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-major-collector-reconstruction-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-major-collector-add-lane-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-major-collector-new-alignment-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-minor-collector-resurfacing-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-minor-collector-reconstruction-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-minor-collector-add-lane-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-minor-collector-new-alignment-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-local-resurfacing-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-local-reconstruction-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-local-add-lane-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../lifecycle-cost/us-cp24-hers-urban-local-new-alignment-cost-2016.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
   - target: ../lifecycle-cost/florida-u18-urban-arterial-additional-lane-mill-resurface-estimate-2021.yml
     relationship: incurs
     claim_tag: verified

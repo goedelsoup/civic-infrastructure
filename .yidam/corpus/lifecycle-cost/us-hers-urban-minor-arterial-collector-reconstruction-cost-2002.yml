@@ -26,8 +26,7 @@ description: |
   ([FHWA C&P 23](../../catalog/wayback-20250324170549-https-www-fhwa-dot-gov-policy-23cpr.md) ch. 8) [verified]. The NHCCI's base quarter is "2003 Q1=100"
   [verified], so it does not reach 2002 [inference], and FHWA calls splicing it to the Bid Price Index over
   2002–2005 "ambiguous" [verified]. The 24th edition re-estimated costs from 2013–2015 State
-  pay-item data, in 2016 dollars (Exhibits A-5 to A-8) [verified]. This group's row of that exhibit is
-  unread here [open].
+  pay-item data, in 2016 dollars (Exhibits A-5 to A-8) [verified]. Exhibit A-6 gives two reconstruction heads, "Typical Reconstruction" and "Total Reconstruction", and defines neither [verified]; which of them prices this column's work is unread here [open]. The typical one is held for [Minor Arterial](us-cp24-hers-urban-minor-arterial-reconstruction-cost-2016.yml), [Major Collector](us-cp24-hers-urban-major-collector-reconstruction-cost-2016.yml) and [Minor Collector](us-cp24-hers-urban-minor-collector-reconstruction-cost-2016.yml). The 24th edition splits this group into three classes [verified].
 
   Either path is FHWA's. This node converts nothing.
 

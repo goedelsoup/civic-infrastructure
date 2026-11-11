@@ -34,7 +34,7 @@ description: |
   existing lane costs are 520, 588, 703 and 745 thousand 2016 dollars for small urban, small
   urbanized, large urbanized and major urbanized areas (Exhibit A-6) [verified]. Those are
   FHWA's re-estimate, not this line carried forward, and how data "for 2014" became 2016
-  dollars is [open].
+  dollars is [open]. They are held in [Other Principal Arterial](us-cp24-hers-urban-other-principal-arterial-resurfacing-cost-2016.yml).
 
   Either path is FHWA's. This node converts nothing.
 
