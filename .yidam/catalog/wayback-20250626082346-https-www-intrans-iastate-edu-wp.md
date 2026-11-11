@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250626082346/https://www.intrans.iastate.edu/wp-content/uploads/sites/15/2020/03/5F-1.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 7559947ca9cbb459600754cde2ae4695451c0a795b27a684b01483802e322ec3
+    bytes: 464385
+    media_type: application/pdf
+    retrieved: 2026-11-11
+    from: 0
 ---
 
 # wayback:20250626082346/https://www.intrans.iastate.edu/wp-content/uploads/sites/15/2020/03/5F-1.pdf
