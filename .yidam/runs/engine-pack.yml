@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: eeb0152656aa4a8375a7aec5a2d8340a3e26157a7dc3abf33a619e686baea7ad
+input_state: 714079ca7ecebec8fc9ac9a5bebbed58d3166991a90976685ab35ef20cc23a8e
 input:
-  commit: 5a4d88782a517718365065f9aaaf8c15a5b47b51
+  commit: 9db9476cb6acf7ff5a83a65f6c7868d479c6dd8b
   manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -427,7 +427,7 @@ input:
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-n.yml
     sha256: 298e0c46d2b8fdddd8f05cacf51acfa6c42c5676d69bd5025343904e8bf2ee36
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-r.yml
-    sha256: d61f381b9aec56ab5ab872238faee5be67a7c57d8093756af29a32dad2930342
+    sha256: f08e0290d690912c623d1cd0307238eafc00743ef92c234c803b4193b286b737
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-tau-to.yml
     sha256: 24c5eb32805f2f04ace0e90271fdd632f6e5979d975f0e1c3ab0e28b7fe893dd
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-tau-w.yml
@@ -482,6 +482,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 08dfcaabdb30343da5a7a6df124451fd57fadff3e0fab3a8085e6e7ecf8fdc40
+  sha256: 2ea688b073550b30bf767d05daa624421160e2f04ec6953e0e8409aaeaada249
 - path: .yidam/computed/engine-pack.json
-  sha256: 3f07f427b7fbc238f3fa8948825ca13428aa974a0d2119254d26dc63eb644fa4
+  sha256: 7cf8cfad21bbcca9ccca5759d0406f2bb78d31a1f1a0c3d85c34d72039923769

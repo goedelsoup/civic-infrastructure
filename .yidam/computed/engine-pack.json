@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "5a4d88782a517718365065f9aaaf8c15a5b47b51",
+  "corpus_commit": "9db9476cb6acf7ff5a83a65f6c7868d479c6dd8b",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -1793,7 +1793,7 @@
               "source": {
                 "node": "parameter/ieee-c57-91-insulation-aging-acceleration-r.yml",
                 "span": "lower: 2.67\n  upper: 3.57",
-                "tier_span": "read off a plot would be a reading, not a printed figure [inference]"
+                "tier_span": "Loss ratio R from 2.67 to 3.57 across 5–175 kVA, pairing the printed range ends in order. [inference]"
               }
             },
             {
