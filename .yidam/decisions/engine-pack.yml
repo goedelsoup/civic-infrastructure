@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, forty-four lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025, ENR's CCI for 1990–2022 and FHWA's NHCCI quarterly for 2003 Q1–2025 Q2 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), HERS-ST's added-lane and re-alignment costs among them, each scoped as not the cost of a street where none was, and FHWA's 2016 re-estimate for five urban street classes beside the 2002 lines under a prefix of its own, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, forty-nine lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025, ENR's CCI for 1990–2022 and FHWA's NHCCI quarterly for 2003 Q1–2025 Q2 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), HERS-ST's added-lane and re-alignment costs among them, each scoped as not the cost of a street where none was, FDOT's five urban new-construction models as the cost of one where none was, per mile and without right of way, and FHWA's 2016 re-estimate for five urban street classes beside the 2002 lines under a prefix of its own, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
 context: |
   city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
   value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
@@ -857,6 +857,28 @@ decision: |
     The pack loads under city-engine's `pack-inspect` as built at `40be2fd3`, and its
     `check-spans` holds all 347 spans across 148 nodes.
   - **Not this pass.** Items 1–10 and 12–14 are unchanged.
+
+  **On the same prompt, a street where there was none** (read against `04cd7f0`): item 2 says the
+  pack prices only work on a street that is there, and holds no cost of building one where
+  there was none (`street-build-cost-stand-in`). FDOT's long-range estimating models price
+  that: five urban arterials, two to six lanes, each a sheet that clears and fills open ground
+  and builds the street to its lighting. The step gains them as cost lines.
+  - **Per mile, as printed.** U01, U02, U03, U07 and U08 go as `USD2021/mi` at verified, each
+    total quoted with its version and "October 2021 Update". The price year is October 2021, as
+    for U18. A lane-mile figure would be a division made here, so none is exported.
+  - **Scope.** Each scope is the node's `cost_basis` verbatim, with a note that no right of way,
+    design, engineering or utility relocation is priced, and no time to build.
+  - **Candidates, not a selection.** Which model stands for the game's street is the engine's
+    choice. The corpus names none, as it named none of the HERS lines.
+  - **Left out.** U05, the 4-lane divided road: its only capture is the July 2020 version, whose
+    total is not the index's. U10, an extra lane in a divided arterial's median: not a road
+    where none was. The interstate models U06 and U09: a city street is neither.
+  - **At the run** (checked in a throwaway worktree before this revision was written): 5
+    models, 2 effects, 49 costs, 3 revenue rates and 3 price indices. The pack loads under
+    city-engine's `pack-inspect` as built at `40be2fd3`, and its `check-spans` holds all 357
+    spans across 153 nodes.
+  - **Not this pass.** The days a build takes stay unheld (`street-construction-days`): no sheet
+    gives one.
 
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads

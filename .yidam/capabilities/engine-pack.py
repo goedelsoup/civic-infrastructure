@@ -335,6 +335,17 @@ COSTS = (
         "span": "$277,126.24, version 16-P, \"October 2021 Update\"",
         "tier_span": "programmanagement.md)) [verified]", "scope_tier_span": "for reference only [verified]",
         "note": "One additional lane-mile, not a whole project's; generic, not a cost anyone paid."}]
+    + [{"node": LC + f"florida-{m}-urban-arterial-{slug}-new-construction-estimate-2021.yml",
+        "unit": "USD2021/mi", "price_year_note": "October 2021, the model's \"October 2021 Update\"", "tier": "verified",
+        "span": f"${v}, version {ver}, \"October 2021 Update\"",
+        "tier_span": "programmanagement.md)) [verified]", "scope_tier_span": "for reference only [verified]",
+        "note": "One mile of new road built where there was none, every lane of it; generic, not a cost anyone paid.",
+        "scope_note": "No right of way, design, engineering or utility relocation, and no time to build [verified]."}
+       for m, slug, v, ver in (("u01", "two-lane-undivided", "4,285,161.73", "16-P"),
+                               ("u02", "three-lane-center-turn", "4,838,900.28", "16-P"),
+                               ("u03", "four-lane-undivided", "5,263,198.95", "16-P"),
+                               ("u07", "five-lane-center-turn", "6,106,970.11", "16-P"),
+                               ("u08", "six-lane-divided", "9,009,892.98", "15-P"))]
     + [{"node": LC + f"lubbock-{d}-inch-water-main-aggregate-cost-2022.yml", "unit": "USD2022/ft",
         "price_year_note": "December 2022, the schedule's date of December 1, 2022", "tier": "verified",
         "span": f"${v} per foot", "tier_span": LUBBOCK_CITE, "scope_tier_span": LUBBOCK_SCOPE,
