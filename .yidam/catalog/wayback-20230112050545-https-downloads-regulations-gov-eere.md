@@ -28,6 +28,11 @@ U.S. Department of Energy, *Technical Support Document: Energy Efficiency Progra
 - §7.2.1.2 and §7.2.1.4 (pp. 7-5 to 7-6).
 - §7.3.3.2 (p. 7-12).
 - §10.2.5 (p. 10-13).
+- For losses by rating, read on 2026-11-11 from the text layer:
+  - §1.5.1, the list of appendices (p. 1-9);
+  - Table 5.5.1 (p. 5-57);
+  - §5.6.1 (p. 5-59);
+  - Appendix 5A's introduction, Table 5A.1.1 and its figure list (pp. 5A-1 to 5A-3).
 
 ## What it establishes
 
@@ -58,12 +63,22 @@ U.S. Department of Energy, *Technical Support Document: Energy Efficiency Progra
 - The utility data behind it are not reproduced.
 - The average per-unit loads come from one region's data and are not a national measurement.
 - Nothing is given by utility, feeder or climate.
+- **No losses by rating in a table.** Table 5.5.1 gives each representative unit's efficiency, in
+  percent, at the baseline and at five efficiency levels. RU2, the 25 kVA single-phase round
+  tank, is at 98.95% at the baseline. Its no-load and load losses are not printed in watts. DOE
+  shows them only as scatter plots: Appendix 5A "presents scatter plots for each of the 14
+  representative units, illustrating no-load losses versus manufacturer selling price (MSP);
+  load losses versus MSP" (p. 1-9), and §5.6.1 points there for "watts of core and coil loss"
+  (p. 5-59). So the ratio of load loss to no-load loss cannot be read for any rating from the
+  text. The loss tables in watts that the document does hold are Mexico's NOM-002 and the EU's
+  limits, in §3.8, not DOE's units.
 
 ## What else it holds, unread
 
 The rest of the 823 pages, including:
 
-- the engineering, markups, LCC, shipments and national-impact chapters
+- the rest of the engineering chapter, and the markups, LCC, shipments and national-impact
+  chapters
 - the appendices, among them Appendix 7A on the price-load model
 
 ## Defects
