@@ -416,12 +416,15 @@ REVENUES_LEFT_OUT = {}
 # Curated like the costs: which series, at which tier, what the series' source quotes, and what a
 # reader must know of a single value. The scope is the node's `index_scope` verbatim and the base
 # its `base_period`; every value is read from the node's own `values` list, each quoted by its
-# `year:`/`value:` pair as the file writes it, never typed here. Held, never applied: nothing in
+# `year:`/`value:` pair as the file writes it — with the `quarter:` line between them for a quarterly
+# series, keyed 2003-Q1 as the schema asks — never typed here. Held, never applied: nothing in
 # this step converts a cost or a rate by an index. Every price-index node not here has its reason
 # in PRICE_INDICES_LEFT_OUT, and a node in neither stops the run.
 
 PI = "price-index/"
-INDEX_VALUE = re.compile(r'^    - year: "([0-9]{4})"\n      value: ([0-9]+(?:\.[0-9]+)?)$', re.M)
+INDEX_VALUE = re.compile(r'^    - year: "([0-9]{4})"\n(?:      quarter: (Q[1-4])\n)?      value: ([0-9]+(?:\.[0-9]+)?)$',
+                         re.M)
+INDEX_KEY = {"annual-average": r"[0-9]{4}", "january": r"[0-9]{4}", "quarterly": r"[0-9]{4}-Q[1-4]"}
 
 PRICE_INDICES = [
     {"node": PI + "bls-cpi-u-us-city-average-annual-average.yml", "tier": "verified",
@@ -443,6 +446,23 @@ PRICE_INDICES = [
          "1996": "The recipe changes this year: the steel is \"the fabricated 20-city price\" from 1996 and \"the "
                  "mill price\" before. A ratio across 1996 spans the change.",
          "2021": "Printed \"12,133\", with a thousands separator, and held as 12133.",
+     }},
+    # Added at the nhcci phase. Quarterly, as FHWA prints it: no annual value is computed here.
+    {"node": PI + "fhwa-national-highway-construction-cost-index-quarterly.yml", "tier": "verified",
+     "span": "The Federal Highway Administration's National Highway Construction Cost Index, the quarterly",
+     "tier_span": "data-transportation-gov-api.md)) [verified]",
+     "note": "The values are as FHWA's dataset prints them, verified, in the release whose rows were updated on "
+             "2026-01-06; a later release may revise them. Quarterly only: no annual average and no month is "
+             "printed, so no year has one value, 2025 included, which has Q1 and Q2. Nothing before 2003 Q1: it "
+             "cannot carry a 2002 line. Highway construction, which the node does not hold to be a city's. The "
+             "jurisdiction is read from the index's name, at inference.",
+     "base_note": "The base is not printed in the dataset read. The index is 1 at 2003 Q1, which the node reads as its "
+                  "base at inference; a ratio of two quarters of the series needs no base.",
+     "notes": {
+         "2003-Q1": "1, the value the node reads as the series' base, at inference.",
+         "2019-Q2": "The first value printed to nine decimal places; through 2019 Q1 the series is printed to six.",
+         "2024-Q4": "Printed 3.232905682 in a 2025 release and 3.232646078 in this one: values are revised as "
+                    "quarters are added.",
      }},
 ]
 PRICE_INDICES_LEFT_OUT = {}
@@ -933,13 +953,18 @@ def revenues(graph, omitted):
     return out
 
 
-def index_values(path, notes):
-    """The node's own `values` list, each pair quoted as the file writes it."""
+def index_values(path, period, notes):
+    """The node's own `values` list, each entry quoted as the file writes it."""
     text = body(path).decode("utf-8")
-    out = [{"year": m.group(1), "value": number(float(m.group(2))), "span": m.group(0).strip()}
-           for m in INDEX_VALUE.finditer(text)]
-    if len(out) != len(re.findall(r"^    - year: ", text, re.M)):
-        raise SystemExit(f"engine-pack: {path} has a values entry not written as year and value")
+    matches = list(INDEX_VALUE.finditer(text))
+    if len(matches) != len(re.findall(r"^    - year: ", text, re.M)):
+        raise SystemExit(f"engine-pack: {path} has a values entry not written as year, quarter and value")
+    quartered = {m.group(2) is not None for m in matches}
+    if quartered != {period == "quarterly"}:
+        raise SystemExit(f"engine-pack: {path} is {period} and its entries do not all carry a quarter or all omit one")
+    out = [{"year": m.group(1) + ("-" + m.group(2) if m.group(2) else ""),
+            "value": number(float(m.group(3))), "span": m.group(0).strip()}
+           for m in matches]
     years = [v["year"] for v in out]
     for year, note in notes.items():
         if year not in years:
@@ -967,7 +992,7 @@ def price_indices(graph, omitted):
             entry["base_note"] = c["base_note"]
         entry["period"] = props["period"]
         entry["unit"] = "index"
-        entry["values"] = index_values(path, c.get("notes", {}))
+        entry["values"] = index_values(path, props["period"], c.get("notes", {}))
         entry["tier"] = c["tier"]
         entry["source"] = src(path, c["span"], c["tier_span"], c.get("note"))
         entry["jurisdiction"] = places[0]
@@ -1062,11 +1087,14 @@ def check_indices(pack, graph):
         for what, span in quoted:
             if span not in text:
                 problems.append(f"{where} {what}: span not verbatim: {span!r}")
-        if i["period"] not in ("annual-average", "january"):
+        if i["period"] not in INDEX_KEY:
             problems.append(f"{where}: period {i['period']!r} is not one this step reads")
+            continue
+        if i["period"] != props.get("period"):
+            problems.append(f"{where}: period is not the node's")
         years = [v["year"] for v in i["values"]]
-        if not years or len(set(years)) != len(years) or any(not re.fullmatch(r"[0-9]{4}", y) for y in years):
-            problems.append(f"{where}: years are not distinct four-digit years")
+        if not years or len(set(years)) != len(years) or any(not re.fullmatch(INDEX_KEY[i["period"]], y) for y in years):
+            problems.append(f"{where}: keys are not distinct and in the form its period takes")
         for v in i["values"]:
             if not v["value"] > 0:
                 problems.append(f"{where} {v['year']}: an index value is not above zero")
