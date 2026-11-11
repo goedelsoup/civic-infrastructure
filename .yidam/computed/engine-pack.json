@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "2b3435e135a8eed19b1eb4ef630d1333f34861f4",
+  "corpus_commit": "f957758ef90ae9ac739c8902b849e38ff82c1a00",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -315,6 +315,48 @@
               }
             }
           ]
+        },
+        {
+          "id": "wayback-20250626082346-https-www-intrans-iastate-edu-wp",
+          "label": "wayback-20250626082346-https-www-intrans-iastate-edu-wp",
+          "parameters": [
+            {
+              "name": "p_t_local_residential_street",
+              "symbol": "p_t",
+              "value": 2.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-p-t-local-residential-street.yml",
+                "span": "value: 2.0",
+                "tier_span": "It is below the [floor for major highways](aashto-1993-flexible-structural-number-p-t-major-highway.yml), so a local street may wear further before it is rebuilt [inference]. The thickness tables assume \"Local Roads = 2.00\" [verified]"
+              }
+            },
+            {
+              "name": "p_t_major_collector_arterial_street",
+              "symbol": "p_t",
+              "value": 2.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-p-t-major-collector-arterial-street.yml",
+                "span": "value: 2.5",
+                "tier_span": "It is the value NHI-05-037 gives as the floor for [major highways](aashto-1993-flexible-structural-number-p-t-major-highway.yml), here recommended for city arterials and major collectors [verified]"
+              }
+            },
+            {
+              "name": "p_t_minor_collector_street",
+              "symbol": "p_t",
+              "value": 2.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-p-t-minor-collector-street.yml",
+                "span": "value: 2.25",
+                "tier_span": "The thickness tables assume \"Collector Roads = 2.25\" for every collector, though Table 5F-1.02 puts major collectors at 2.50 [verified]"
+              }
+            }
+          ]
         }
       ]
     },
@@ -438,6 +480,30 @@
               }
             },
             {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
+              }
+            },
+            {
               "name": "y_high_volume_urban",
               "symbol": "Y",
               "distribution": {
@@ -498,6 +564,30 @@
                 "span": "value: 1.6",
                 "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
                 "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
               }
             },
             {
@@ -587,6 +677,30 @@
                 "span": "value: 2.0",
                 "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
                 "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
               }
             },
             {
@@ -767,6 +881,30 @@
                 "span": "value: 1.2",
                 "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
                 "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
               }
             },
             {
@@ -963,6 +1101,30 @@
               }
             },
             {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
+              }
+            },
+            {
               "name": "y_high_volume_urban",
               "symbol": "Y",
               "distribution": {
@@ -1026,6 +1188,30 @@
               }
             },
             {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
+              }
+            },
+            {
               "name": "y_high_volume_urban",
               "symbol": "Y",
               "distribution": {
@@ -1086,6 +1272,143 @@
                 "span": "value: 0.99",
                 "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
                 "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
+              }
+            },
+            {
+              "name": "y_high_volume_urban",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 30,
+                "max": 50
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-high-volume-urban.yml",
+                "span": "lower: 30\n  upper: 50",
+                "tier_span": "Y from 30 to 50 years, AASHTO's analysis period for high-volume urban roads. [verified]"
+              }
+            },
+            {
+              "name": "y_initial_service_life_flexible",
+              "symbol": "Y",
+              "value": 15,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-initial-service-life-flexible.yml",
+                "span": "value: 15",
+                "tier_span": "Y of 15 years, the typical initial service life of a flexible pavement. [verified]"
+              }
+            },
+            {
+              "name": "y_low_volume_paved",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 15,
+                "max": 25
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-low-volume-paved.yml",
+                "span": "lower: 15\n  upper: 25",
+                "tier_span": "Y from 15 to 25 years, AASHTO's analysis period for low-volume paved roads. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sudas-2019-iowa-urban-truck-mixes-flexible",
+          "label": "SUDAS 2019 Iowa urban truck mixes, flexible (wayback-20250626082346-https-www-intrans-iastate-edu-wp)",
+          "parameters": [
+            {
+              "name": "tf_type_a",
+              "symbol": "T_f",
+              "value": 0.492,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-type-a-2019.yml",
+                "span": "value: 0.492",
+                "tier_span": "It is a factor for the whole truck share T, not one class, so T · Tf is the share times this factor [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_type_b",
+              "symbol": "T_f",
+              "value": 0.677,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-type-b-2019.yml",
+                "span": "value: 0.677",
+                "tier_span": "It is a factor for the whole truck share T, not one class, so T · Tf is the share times this factor [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_type_c",
+              "symbol": "T_f",
+              "value": 0.919,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-type-c-2019.yml",
+                "span": "value: 0.919",
+                "tier_span": "It is a factor for the whole truck share T, not one class, so T · Tf is the share times this factor [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
               }
             },
             {

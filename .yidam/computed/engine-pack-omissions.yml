@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 2b3435e135a8eed19b1eb4ef630d1333f34861f4
+input_commit: f957758ef90ae9ac739c8902b849e38ff82c1a00
 exported:
   models: 5
-  parameter_sets: 13
-  parameters: 107
+  parameter_sets: 15
+  parameters: 132
   scenarios: 0
   fixtures: 0
   effects: 2
@@ -13,9 +13,9 @@ exported:
   price_indices: 3
 models:
   - model: model/aashto-1993-flexible-structural-number.yml
-    sets: [wayback-20080922204929-http-www-fhwa-dot-gov-engineering]
+    sets: [wayback-20080922204929-http-www-fhwa-dot-gov-engineering, wayback-20250626082346-https-www-intrans-iastate-edu-wp]
   - model: model/design-esal-accumulation.yml
-    sets: [ts-w-working-paper-3-pdf-1998-loaded-flexible, king-county-metro-1987-50-full, fwa-ang-toh-and-goh-1993, pavement-interactive-table-2-fhwa-classes-2001, nhi-05-037-main-highway-2006, florida-dot-1993-wim-flexible-sn-3, florida-dot-1993-wim-flexible-sn-5]
+    sets: [ts-w-working-paper-3-pdf-1998-loaded-flexible, king-county-metro-1987-50-full, fwa-ang-toh-and-goh-1993, pavement-interactive-table-2-fhwa-classes-2001, nhi-05-037-main-highway-2006, florida-dot-1993-wim-flexible-sn-3, florida-dot-1993-wim-flexible-sn-5, sudas-2019-iowa-urban-truck-mixes-flexible]
   - model: model/hers-pavement-improvement.yml
     sets: [wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot]
   - model: model/ieee-c57-91-insulation-aging-acceleration.yml
