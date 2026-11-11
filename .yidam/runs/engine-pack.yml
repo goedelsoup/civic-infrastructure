@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: a1549794f1a6e99855565ecc040de53a0b2fd2ee7a0c160b439b9be0eb870b89
+input_state: 3fdf55b7afdb02d29fba2c546c3d0ec3f7b52cb7fca7e6c59210d7039af68373
 input:
-  commit: 451e3caa5473b725745121d534465d327f23840a
+  commit: 7cf421973fe27d42369554750dc01428877cb8df
   manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -27,7 +27,7 @@ input:
   - .yidam/corpus/price-index/**
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 9ad34f7f4a576a426d5f2b9317570ebc5a2ba89e4e4b8c7c43f0f13bc98b859e
+    sha256: 2f5a95f095f795ea002e12dd30a8ac940f7e7d3bda85b7becd85ac07782103a0
   - path: .yidam/corpus/failure-mode/flexible-pavement-serviceability-loss.yml
     sha256: bdfa778f0101763412fd2c6d609b5efa7f08e5bfc05eb81c441720f2a895859b
   - path: .yidam/corpus/failure-mode/transformer-insulation-thermal-aging.yml
@@ -132,14 +132,26 @@ input:
     sha256: 9c17aed2220c37d1df719aaed3f6c9541e2d5b5746f63a5b9801b9b7762f989c
   - path: .yidam/corpus/lifecycle-cost/us-drinking-water-transmission-distribution-need-2021.yml
     sha256: 3ef5e685be90f0443e735992f1d96bd5b61edf30950f7380758329d9d52ebcc2
+  - path: .yidam/corpus/lifecycle-cost/us-hers-urban-interstate-freeway-add-lane-cost-2002.yml
+    sha256: 778329b04ab784ded6040dbf6cdfe56bf4b3abe6207cb8c807b455d3942be5db
+  - path: .yidam/corpus/lifecycle-cost/us-hers-urban-interstate-freeway-realignment-cost-2002.yml
+    sha256: c29b60c8e4feb473fb708f5bc7e58a94140771c38e5d96d9862e577c9e53a471
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-interstate-freeway-reconstruction-cost-2002.yml
     sha256: 395940fb865957af0e5c59e43403db2dc989faf28682e1880e00a30fc6b62569
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-interstate-freeway-resurfacing-cost-2002.yml
     sha256: 46fd85bbe53f70dd959b4511571ae919c81e0681fb5de1a135c4e983bcb9695f
+  - path: .yidam/corpus/lifecycle-cost/us-hers-urban-minor-arterial-collector-add-lane-cost-2002.yml
+    sha256: 5b2a09e9c686ef5b6b5b24f9cc27298a3811125917bb6a9a67302bf15e70d704
+  - path: .yidam/corpus/lifecycle-cost/us-hers-urban-minor-arterial-collector-realignment-cost-2002.yml
+    sha256: 56aeaa5290876bfde93fa6038388dad468ba0d2a78ab2f965b91b85b04fd6d71
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-minor-arterial-collector-reconstruction-cost-2002.yml
     sha256: f241f2eb8cf4164ea652cfb1b6950bcb25bd30c9936a6f07cfd60fef336dbd88
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-minor-arterial-collector-resurfacing-cost-2002.yml
     sha256: f04d82b4d3056bf0ccda9dc4aba4de3abd68dc1611444ba5465623b43ca674d9
+  - path: .yidam/corpus/lifecycle-cost/us-hers-urban-other-principal-arterial-add-lane-cost-2002.yml
+    sha256: 53613d75f1656e1bfc27046ced0131ddf84baba97ef5f8ba03576d605f7956c9
+  - path: .yidam/corpus/lifecycle-cost/us-hers-urban-other-principal-arterial-realignment-cost-2002.yml
+    sha256: dcc5e47fceeac4a0f03bbd67cf23d6d0d53427d592dc50d36b61226f5b1fd84b
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-other-principal-arterial-reconstruction-cost-2002.yml
     sha256: d49765315ce113b6478dd266716ab0ebb27b67d10427b806073b573a68490667
   - path: .yidam/corpus/lifecycle-cost/us-hers-urban-other-principal-arterial-resurfacing-cost-2002.yml
@@ -392,12 +404,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: be5d3b6de29826a947cdb40a39a636b978e62d8337a0321d27e1ca47c2cdccd1
+  resolved_graph_sha256: 01529ea107085affec9905645aef554454b7cf2abc8cbcf8e46d79d69acee361
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 45d9db5f45bb18dc40b2b7e20bb9753b94a9e72c5f8e6ec82400e6e7ea20a0dc
+  sha256: abf1ad41fbf2c855b1bdd374b0b9b67a4f6d0b3ae6b520be2fa21b6b2fc4d0d5
 - path: .yidam/computed/engine-pack.json
-  sha256: d80ad87a46e1f1901f7cf0d4d3f222bdc36c06246b6bd0d892834ad6154c9698
+  sha256: 1ddf9f95e584e16f78ac6105cd535b5b0cd7c0201f74e71442f18563b0046e02

@@ -1,0 +1,63 @@
+class: lifecycle-cost
+label: "Added Lane Cost per Lane-Mile at Normal Cost, Urban Minor Arterials and Collectors, HERS-ST National Average (2002 Dollars)"
+description: |
+  The lane-mile cost HERS uses to add a lane at normal cost to urban minor arterials and collectors, from Table 6-1
+  column F, "Add Lane at Normal Cost", in thousands of 2002 dollars per lane-mile
+  ([HERS-ST 2005](../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md) §6.2, Eq. 6.7, p. 6-3) [verified]:
+
+  | Urban area | $ thousands per lane-mile |
+  |---|---|
+  | small urban | 1,956 |
+  | small urbanized | 2,061 |
+  | large urbanized | 2,858 |
+
+  It is incremental. HERS adds it, times the improved length and the number of lanes added, to the
+  cost of resurfacing or reconstructing the existing lanes (Eq. 6.7–6.20), and allocates it wholly
+  to capacity expansion (§6.5) [verified]. The existing lanes are priced by another column, so the
+  added lane's own pavement, base and right-of-way sit in this one [inference]. Where the section's
+  widening feasibility code rules out normal-cost widening, HERS adds lanes at high cost instead,
+  column G: 6,964 / 7,338 / 10,173 [verified].
+
+  HERS prices no road built where none was: every improvement in its chapter 6 is made to an
+  existing section [verified]. A new street's lanes priced at this rate would each be read as a
+  lane added beside a road already in service. The rate was set for that case, and what it
+  carries for traffic kept moving and work beside live lanes is not stated [inference]. Beside
+  the [re-alignment cost](us-hers-urban-minor-arterial-collector-realignment-cost-2002.yml) of the same group, which
+  rebuilds every lane on new ground, it is the other HERS line nearest a new street [inference].
+  Per lane-mile it is 2.2 to 2.4 times the group's
+  [reconstruction cost](us-hers-urban-minor-arterial-collector-reconstruction-cost-2002.yml) [inference].
+
+  FHWA carried its 2002 costs forward in later C&P editions "based on highway construction
+  cost indices", and by the 24th edition judged that the updates "became less reliable because of
+  limitations of the available indices"
+  ([FHWA C&P 24](../../catalog/wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr.md) App. A) [verified]. The 24th
+  edition re-estimated costs from 2013–2015 State pay-item data, in 2016 dollars (Exhibits A-5 to
+  A-8) [verified]. Whether those exhibits carry this column, and this group's row, is unread here [open].
+  HERS-ST scales every capital cost by a state factor; Table 6-2 gives Texas 0.687 for the 2002 C&P
+  Report, and "For the 2004 C&P Report, all the state cost factors were set to 1.0" (§6.6) [verified].
+
+  This node converts nothing and applies no factor.
+
+  The costs are national averages "expressed in 2002 dollars", and "include both improvement and
+  right-of-way (ROW) costs, but do not include costs such as unusual cut and fill operations,
+  excessive number of structures, or non-construction costs" [verified].
+properties:
+  cost_component: capital
+  amount_low: 1956000
+  amount_high: 2858000
+  currency: USD
+  per_unit: lane-mile of lane added at normal cost to urban minor arterials and collectors, from small urban to large urbanized areas
+  price_year: "2002"
+  cost_basis: "Planning-model national average per lane-mile added (FHWA HERS-ST 2005, Table 6-1 column F), incremental to the cost of resurfacing or reconstructing the existing lanes, including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project, and not the cost of a road where none was."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

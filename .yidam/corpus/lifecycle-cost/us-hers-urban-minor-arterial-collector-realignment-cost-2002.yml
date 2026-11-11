@@ -1,0 +1,65 @@
+class: lifecycle-cost
+label: "Re-Alignment Cost per Lane-Mile at Normal Cost, Urban Minor Arterials and Collectors, HERS-ST National Average (2002 Dollars)"
+description: |
+  The lane-mile cost HERS uses to rebuild urban minor arterials and collectors on a new alignment at normal cost, from
+  Table 6-1 column H, "Re-Align Pavement at Normal Cost", in thousands of 2002 dollars per lane-mile
+  ([HERS-ST 2005](../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md) §6.3, Eq. 6.21, p. 6-3) [verified]:
+
+  | Urban area | $ thousands per lane-mile |
+  |---|---|
+  | small urban | 3,287 |
+  | small urbanized | 3,463 |
+  | large urbanized | 4,801 |
+
+  HERS multiplies it by the length re-aligned and by every lane after improvement, "the sum of
+  the existing lanes and any lanes being added" (Eq. 6.21) [verified]. It re-aligns only the part
+  of a section "reported as deficient in alignment", and prorates the cost between preservation and
+  capacity by new and existing lanes (§6.5) [verified]. Re-alignment goes at high cost, column I,
+  "when a section's WFEAS is one (meaning no widening is possible) or lanes are being added and
+  some of those lanes are at high cost": 8,929 / 10,003 / 11,179 [verified].
+
+  HERS prices no road built where none was: every improvement in its chapter 6 is made to an
+  existing section [verified]. Re-alignment is the one that lays every lane of a road on ground
+  its pavement did not occupy, with right-of-way included, so of the nine costs it is the nearest
+  to a street built where there was none [inference]. It was set for a corridor already served,
+  and in place of an old alignment, so read as a new street it carries what replacing a road in
+  service costs and not only what building one does [inference]. Beside it, the
+  [added-lane cost](us-hers-urban-minor-arterial-collector-add-lane-cost-2002.yml) of the same group prices one
+  lane at a time. Per lane-mile this line is 3.7 to 4.0
+  times the group's [reconstruction cost](us-hers-urban-minor-arterial-collector-reconstruction-cost-2002.yml)
+  [inference].
+
+  FHWA carried its 2002 costs forward in later C&P editions "based on highway construction
+  cost indices", and by the 24th edition judged that the updates "became less reliable because of
+  limitations of the available indices"
+  ([FHWA C&P 24](../../catalog/wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr.md) App. A) [verified]. The 24th
+  edition re-estimated costs from 2013–2015 State pay-item data, in 2016 dollars (Exhibits A-5 to
+  A-8) [verified]. Whether those exhibits carry this column, and this group's row, is unread here [open].
+  HERS-ST scales every capital cost by a state factor; Table 6-2 gives Texas 0.687 for the 2002 C&P
+  Report, and "For the 2004 C&P Report, all the state cost factors were set to 1.0" (§6.6) [verified].
+
+  This node converts nothing and applies no factor.
+
+  The costs are national averages "expressed in 2002 dollars", and "include both improvement and
+  right-of-way (ROW) costs, but do not include costs such as unusual cut and fill operations,
+  excessive number of structures, or non-construction costs" [verified].
+properties:
+  cost_component: capital
+  amount_low: 3287000
+  amount_high: 4801000
+  currency: USD
+  per_unit: lane-mile of urban minor arterials and collectors re-aligned at normal cost, counting every lane after improvement, from small urban to large urbanized areas
+  price_year: "2002"
+  cost_basis: "Planning-model national average per lane-mile re-aligned (FHWA HERS-ST 2005, Table 6-1 column H), over every lane after improvement, including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project, and not the cost of a road where none was."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: verified
+    source: wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

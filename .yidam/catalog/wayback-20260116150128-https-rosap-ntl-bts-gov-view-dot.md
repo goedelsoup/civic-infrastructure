@@ -40,6 +40,13 @@ defaults (Table 5-3); the capital-cost section (§6.2, Eq. 6.3 and 6.15, Table 6
 and Table A-1 (p. A-2). The pages holding Tables 4-9 to 4-12, 6-1 and A-1 were checked against
 the pages rendered as images, and every value quoted here matches.
 
+A second reading took the rest of chapter 6 (pp. 6-1–6-9): the improvement lengths (§6.1,
+Eq. 6.1–6.2), every pavement and widening cost equation (§6.2.1–6.2.9, Eq. 6.3–6.20), the
+alignment cost (§6.3, Eq. 6.21), the total (§6.4, Eq. 6.22), the split between preservation and
+capacity (§6.5) and the state cost factors (§6.6, Table 6-2). Table 6-1's column headings are not
+in the text layer; they and every urban value in columns A–I were read from page 6-3 rendered as
+an image, and the text layer's values match it.
+
 ## What it establishes
 
 - **The pavement option rule (Figure 4-2).** Reconstruct if PSR at the beginning of the funding
@@ -80,6 +87,42 @@ the pages rendered as images, and every value quoted here matches.
     395 / 1,388; large urbanized 530 / 2,272.
   - Other principal arterials: 280 / 1,169; 331 / 1,183; 416 / 1,734.
   - Minor arterials and collectors: 205 / 883; 233 / 893; 286 / 1,194.
+- **The nine elemental costs (§6.2, Table 6-1).** "HERS distinguishes nine elemental improvement
+  costs, two of which are for improved alignment." The columns are A Reconstruct and Widen
+  Lanes, B Reconstruct Pavement, C Resurface and Widen Lanes, D Resurface Pavement, E Improve
+  Shoulders, F Add Lane at Normal Cost, G Add Lane at High Cost, H Re-Align Pavement at Normal
+  Cost, I Re-Align Pavement at High Cost. All are per lane-mile except E, which Eq. 6.4 calls
+  "the center-line mile cost to improve the shoulder on one side of the highway". Urban rows,
+  as small urban / small urbanized / large urbanized:
+  - Interstate, other freeways and expressways: A 1,987 / 2,136 / 3,407; C 1,566 / 1,620 /
+    2,509; E 61 / 81 / 306; F 3,116 / 3,405 / 5,699; G 11,094 / 12,121 / 60,000; H 5,235 /
+    5,720 / 9,574; I 13,290 / 14,939 / 60,000.
+  - Other principal arterials: A 1,732 / 1,853 / 2,647; C 1,433 / 1,498 / 2,192; E 62 / 83 /
+    267; F 2,649 / 2,870 / 4,200; G 9,430 / 10,218 / 14,953; H 4,450 / 4,822 / 6,216; I 11,131 /
+    12,401 / 14,288.
+  - Minor arterials and collectors: A 1,276 / 1,337 / 1,800; C 1,084 / 1,094 / 1,496; E 45 /
+    55 / 150; F 1,956 / 2,061 / 2,858; G 6,964 / 7,338 / 10,173; H 3,287 / 3,463 / 4,801;
+    I 8,929 / 10,003 / 11,179.
+- **Added lanes are incremental.** "Three of the costs (for shoulders and the two add lanes
+  costs) are incremental: that is, they are added to other improvements costs when costing the
+  improvement." Every add-lane equation (Eq. 6.7–6.14, 6.17–6.20) prices the existing lanes,
+  `IMPLEN x XLANES`, by a resurfacing or reconstruction column, and the added lanes,
+  `IMPLEN x NCLADD` or `HCLADD`, by column F or G.
+- **Re-alignment is priced over every lane after improvement (Eq. 6.21).** ALIGNcost = LNEW ×
+  ALLLANES × H or I, ALLLANES being "the total number of lanes on the section after improvement
+  (that is, the sum of the existing lanes and any lanes being added)", and LNEW the length
+  re-aligned. HERS re-aligns only the part of a section "reported as deficient in alignment".
+- **Normal or high cost.** Set by the section's widening feasibility code (HPMS item 62) and its
+  functional class's override. Re-alignment is at high cost "when a section's WFEAS is one
+  (meaning no widening is possible) or lanes are being added and some of those lanes are at
+  high cost."
+- **Preservation and capacity (§6.5).** "The cost of new lanes is allocated to capacity
+  expansion"; resurfacing and reconstruction (B, D) and shoulders (E) to preservation; the
+  widening increment (A − B, C − D) to capacity; re-alignment prorated by new and existing lanes.
+- **State cost factors (§6.6, Table 6-2).** Derived from FHWA's *Price Trends for Federal-Aid
+  Highway Construction* as a three-year rolling average and applied to all capital costs. The
+  2002 C&P values are tabled (Texas 0.687, Pennsylvania 1.295); "For the 2004 C&P Report, all
+  the state cost factors were set to 1.0."
 
 ## What it does not establish
 
@@ -91,6 +134,11 @@ the pages rendered as images, and every value quoted here matches.
   the Table 4-9 thickness.
 - **That PSR can stand in for PSI.** HERS runs the AASHTO deterioration equations on PSR. The
   report does not argue that the two are interchangeable.
+- **The cost of a road where there was none.** Every improvement in chapter 6 is made to an
+  existing section; none of the nine costs is for building a road on new right-of-way where no
+  road was.
+- **Why the large urbanized G and I are 60,000.** Both freeway-group values print as 60000
+  against 9,574–14,939 in the cells beside them. The report gives no reason.
 - **Current defaults.** That a later HERS-ST release, or the HERS-NI used in later C&P reports,
   keeps these values.
 
@@ -98,8 +146,9 @@ the pages rendered as images, and every value quoted here matches.
 
 The model outline and benefit-cost procedure (chapters 2–3); widening and alignment design
 (§4.3–4.4); travel-time, operating-cost, safety and emissions equations (chapter 5, except
-Table 5-3); the remaining columns and rural rows of Table 6-1 as used by Eq. 6.4–6.15; Tables
-A-2 to A-9.
+Table 5-3); the rural rows of Table 6-1, which were transcribed by the text layer but not
+checked cell by cell; the widening feasibility model (§4.3, p. 4-26) that decides normal or
+high cost; Tables A-2 to A-9.
 
 ## Defects
 
