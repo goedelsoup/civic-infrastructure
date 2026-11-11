@@ -10,6 +10,7 @@ description: |
   The table does not pair the range ends with ratings. Taking first end with first end gives
   0.0232/0.0065 = 3.57 and 0.0112/0.0042 = 2.67. Pairing them the other way would give 5.52
   and 1.72. No value is given for any single rating, such as 25 kVA.
+  Loss ratio R from 2.67 to 3.57 across 5–175 kVA, pairing the printed range ends in order. [inference]
   DOE's rulemaking was read for a value by rating, and gives none. Its 2021 preliminary TSD
   gives each representative unit's efficiency, such as 98.95% for the 25 kVA single-phase
   round-tank unit at the baseline (Table 5.5.1). It shows no-load and load losses only as scatter
@@ -18,7 +19,6 @@ description: |
   p. 1-9, p. 5-59) [verified]. An efficiency is one total loss and does not split into R, and a value
   read off a plot would be a reading, not a printed figure [inference]. So R by rating stays
   [open].
-  Loss ratio R from 2.67 to 3.57 across 5–175 kVA, pairing the printed range ends in order. [inference]
 properties:
   symbol: "R"
   unit: "dimensionless"
