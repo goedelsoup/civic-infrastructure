@@ -1,0 +1,56 @@
+class: lifecycle-cost
+label: "Resurfacing Cost per Lane Mile, Urban Other Principal Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)"
+description: |
+  The lane-mile cost HERS uses in FHWA's 24th Conditions and Performance Report for resurfacing urban other principal arterials,
+  from Exhibit A-6, "Resurfacing, Resurface Existing Lane", in thousands of 2016 dollars per lane mile
+  ([FHWA C&P 24](../../catalog/wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr.md) App. A, Exhibit A-6, p. A-8) [verified]:
+
+  | Urban area | $ thousands per lane mile |
+  |---|---|
+  | small urban | 520 |
+  | small urbanized | 588 |
+  | large urbanized | 703 |
+  | major urbanized | 745 |
+
+  Beside it in the exhibit, "Resurface and Widen Lane" is 1,586, 1,808, 2,219, 2,432, and the shoulder,
+  "Improve as Part of Resurfacing", 309, 362, 477, 568 [verified]. Neither is added here. The
+  class's [typical reconstruction](us-cp24-hers-urban-other-principal-arterial-reconstruction-cost-2016.yml) is 3.2 to 3.3 times this line per lane mile
+  [inference].
+
+  The 2005 HERS-ST's line for the same work is the [2002 line](us-hers-urban-other-principal-arterial-resurfacing-cost-2002.yml),
+  in 2002 dollars, at three urban area sizes, from 2002 data [verified]. FHWA did not carry it forward
+  to this line: the 24th edition says index updates of the 2002 costs "became less reliable because
+  of limitations of the available indices", and re-estimated instead [verified]. The two are in
+  different dollars and from different data, and their difference is not a price change [inference].
+
+  The costs were re-estimated from pay-item data that 10 State departments of transportation
+  reported for more than 700 counties, averaging 2 to 3 years from 2013 through 2015, and "provided
+  the basis for HERS cost estimates for 2014" [verified]. How estimates for 2014 came to be stated in
+  2016 dollars, "the base year for the modeling in this report", the appendix does not say [open].
+  That ten States' data stand for the United States is FHWA's use of them [inference]. The appendix
+  does not give the population bounds of "Major Urbanized", the size the 2005 HERS-ST did not have [open].
+
+  This node converts nothing and applies no factor.
+
+  The exhibit gives its source as "Highway Economic Requirements System" and does not say what the
+  costs include or exclude [verified].
+properties:
+  cost_component: capital
+  amount_low: 520000
+  amount_high: 745000
+  currency: USD
+  per_unit: lane mile of urban other principal arterials resurfaced, from small urban to major urbanized areas
+  price_year: "2016"
+  cost_basis: "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-6, Resurfacing, Resurface Existing Lane), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../../catalog/wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of

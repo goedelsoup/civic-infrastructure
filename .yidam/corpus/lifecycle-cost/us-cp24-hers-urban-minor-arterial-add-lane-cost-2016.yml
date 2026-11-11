@@ -1,0 +1,61 @@
+class: lifecycle-cost
+label: "Added-Lane Cost per Lane Mile at Normal Cost, Urban Minor Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)"
+description: |
+  The lane-mile cost HERS uses in FHWA's 24th Conditions and Performance Report for adding a lane to urban minor arterials at normal cost,
+  from Exhibit A-8, "Add Lane If No Obstacles (Normal Cost)", in thousands of 2016 dollars per lane mile
+  ([FHWA C&P 24](../../catalog/wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr.md) App. A, Exhibit A-8, p. A-10) [verified]:
+
+  | Urban area | $ thousands per lane mile |
+  |---|---|
+  | small urban | 1,974 |
+  | small urbanized | 2,275 |
+  | large urbanized | 2,779 |
+  | major urbanized | 2,982 |
+
+  At high cost, where an obstacle to widening stands, the exhibit prices "One Lane of Capacity" by
+  the obstacle's type, from G (parkland) to D (terrain restrictions); for A, dense development, it is
+  4,347, 5,851, 7,761, 9,142 [verified]. In all 28 urban rows of the exhibit, this column equals Exhibit
+  A-6's "Total Reconstruction, Reconstruct Existing Lane" [verified], and the appendix gives no
+  reason for the equality. It is 1.3 to 1.4 times the class's
+  [typical reconstruction](us-cp24-hers-urban-minor-arterial-reconstruction-cost-2016.yml) [inference]. The appendix gives no cost equation. The 2005
+  HERS-ST priced an added lane incrementally, beside lanes priced by a resurfacing or
+  reconstruction column (Eq. 6.7–6.20); that the 24th edition keeps that rule is [inference], and an added lane
+  is not the cost of a street where none was [inference].
+
+  The 2005 HERS-ST's line for the same work is the [2002 line](us-hers-urban-minor-arterial-collector-add-lane-cost-2002.yml), where HERS-ST grouped minor arterials and collectors in one row,
+  in 2002 dollars, at three urban area sizes, from 2002 data [verified]. FHWA did not carry it forward
+  to this line: the 24th edition says index updates of the 2002 costs "became less reliable because
+  of limitations of the available indices", and re-estimated instead [verified]. The two are in
+  different dollars and from different data, and their difference is not a price change [inference].
+
+  The costs were re-estimated from pay-item data that 10 State departments of transportation
+  reported for more than 700 counties, averaging 2 to 3 years from 2013 through 2015, and "provided
+  the basis for HERS cost estimates for 2014" [verified]. How estimates for 2014 came to be stated in
+  2016 dollars, "the base year for the modeling in this report", the appendix does not say [open].
+  That ten States' data stand for the United States is FHWA's use of them [inference]. The appendix
+  does not give the population bounds of "Major Urbanized", the size the 2005 HERS-ST did not have [open].
+
+  This node converts nothing and applies no factor.
+
+  The exhibit gives its source as "Highway Economic Requirements System" and does not say what the
+  costs include or exclude [verified].
+properties:
+  cost_component: capital
+  amount_low: 1974000
+  amount_high: 2982000
+  currency: USD
+  per_unit: lane mile of urban minor arterials added at normal cost, from small urban to major urbanized areas
+  price_year: "2016"
+  cost_basis: "Planning-model typical cost per lane mile (FHWA C&P 24, App. A, Exhibit A-8, Add Lane If No Obstacles (Normal Cost)), re-estimated for HERS from 2013–2015 State pay-item data; what it includes and excludes is not stated. Not a bid, estimate or outturn for any project, and not the cost of a road where none was."
+  claim_tag: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: measured-in
+    claim_tag: inference
+    source: wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr
+  - target: ../../catalog/wayback-20260210155350-https-www-fhwa-dot-gov-policy-24cpr.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot.md
+    relationship: cites
+  - target: ../lifecycle-cost.ont.yml
+    relationship: instance-of
