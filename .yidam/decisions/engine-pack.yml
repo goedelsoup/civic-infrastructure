@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, twenty-four lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025 and ENR's CCI for 1990–2022 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), HERS-ST's added-lane and re-alignment costs among them, each scoped as not the cost of a street where none was, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, forty-four lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025 and ENR's CCI for 1990–2022 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), HERS-ST's added-lane and re-alignment costs among them, each scoped as not the cost of a street where none was, and FHWA's 2016 re-estimate for five urban street classes beside the 2002 lines under a prefix of its own, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
 context: |
   city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
   value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
@@ -793,6 +793,47 @@ decision: |
     indices. The pack loads under city-engine's `pack-inspect` as built in its checkout at `cef1c6ba`, and its
     `check-spans` holds all 226 spans across 127 nodes.
   - **Not this pass.** Items 1 and 3–14 are unchanged by this amendment.
+
+  **On the same prompt, the 2016 re-estimate** (read against `39de6b2`): item 1 asks for FHWA's
+  2016 rows beside the 2002 lines, and item 4 above answered how: each row, once read, becomes
+  its own node and its own cost line. This pass read C&P 24's Exhibits A-6 and A-8 row by row
+  into twenty nodes. The step gains them as cost lines and is otherwise unchanged.
+  - **Five classes, four lines, four sizes.** Other Principal Arterial, Minor Arterial, Major
+    Collector, Minor Collector and Local. Each class has resurfacing, typical reconstruction, an
+    added lane at normal cost and a new alignment at normal cost, keyed by small urban, small
+    urbanized, large urbanized and major urbanized. All go as `1000 USD2016/lane-mi`, at verified,
+    each row quoted from the node's table and each scope the node's `cost_basis`. The two
+    freeway classes are transcribed in the catalog entry and not held: a city street is neither.
+  - **Beside the 2002 lines, not in place of them.** The 2005 HERS-ST grouped minor arterials and
+    collectors in one row and had no local row and no major urbanized size. The 24th edition
+    splits that group in three, adds local, and adds the size [verified]. Each 2002 node now
+    points at its 2016 counterparts. The corpus does not choose a year for the engine.
+  - **A prefix of their own.** The nodes are `us-cp24-hers-urban-*`, not `us-hers-urban-*`.
+    city-engine's `game_street_costs` reads `lifecycle-cost/us-hers-{line}-{work}-cost-` by
+    prefix and stops unless it finds exactly one. Under the old prefix, the 2016 lines would
+    have broken that read. Under their own, it finds the 2002 lines it found before. Taking a
+    2016 line is a change the engine makes.
+  - **Reconstruction: typical, with total held in prose.** Exhibit A-6 has two reconstruction
+    heads and defines neither [verified]. The typical one is exported, read by its name as the
+    ordinary rebuild [inference]. Which head matches the 2002 column B is [open]. In all 28 urban
+    rows, the normal added-lane cost equals the total reconstruction of an existing lane, and
+    the appendix gives no reason.
+  - **New alignment: the nearest, and not a street where none was.** The 24th edition calls it
+    "constructing highways on new alignments" under "New Construction", and does not say that
+    excludes a road where none was [verified]. Its Exhibit A-1 offers geometric improvements
+    only with pavement preservation [verified]. The node reads it as the 2002 re-alignment's
+    successor, the nearest line to a new street and not that cost [inference]. The pack carries
+    that as a scope note. Per lane mile it is 3.8 to 5.8 times typical reconstruction, by
+    arithmetic on the table [inference]. The high-cost column and the obstacle columns A–G stay
+    in prose, as G and I did.
+  - **Not converted.** How estimates "for 2014" became 2016 dollars is [open], and no line is
+    carried between years.
+  - **At the run** (checked in a throwaway worktree before this revision was written): 5
+    models, 2 effects, 44 costs, 3 revenue rates and 2 price indices. The pack loads under
+    city-engine's `pack-inspect` as built at `cef1c6ba`, and its `check-spans` holds all 346
+    spans across 147 nodes.
+  - **Not this pass.** Item 1's inch overlay thicknesses wait on a unit. Items 3–14 are
+    unchanged. The street's construction days are still unheld.
 
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
