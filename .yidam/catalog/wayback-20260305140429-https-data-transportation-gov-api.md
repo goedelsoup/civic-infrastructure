@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260305140429/https://data.transportation.gov/api/views/r94d-n4f9/rows.json?accessType=DOWNLOAD
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 63380422f75133a51a81824061b854751ef088390801c3c846dbf6ca57772e02
+    bytes: 213473
+    media_type: application/json
+    retrieved: 2026-11-11
+    from: 0
 ---
 
 # wayback:20260305140429/https://data.transportation.gov/api/views/r94d-n4f9/rows.json?accessType=DOWNLOAD
