@@ -1,0 +1,9 @@
+format_version: 1
+phase: hers-2016-costs
+type: Extraction
+input:
+  commit: 0ccd11c4d6693e50c71bdb161af590c69c39fc60
+  manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
