@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "451e3caa5473b725745121d534465d327f23840a",
+  "corpus_commit": "7cf421973fe27d42369554750dc01428877cb8df",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -1895,6 +1895,294 @@
         "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-reconstruction-cost-2002.yml",
         "span": "Planning-model national average per lane-mile (FHWA HERS-ST 2005, Table 6-1 column B), including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project.",
         "tier_span": "or non-construction costs\" [verified]"
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-hers-urban-interstate-freeway-add-lane-cost-2002.yml",
+      "label": "Added Lane Cost per Lane-Mile at Normal Cost, Urban Interstate, Other Freeways and Expressways, HERS-ST National Average (2002 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 3116,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-interstate-freeway-add-lane-cost-2002.yml",
+            "span": "| small urban | 3,116 |",
+            "tier_span": "§6.2, Eq. 6.7, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 3405,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-interstate-freeway-add-lane-cost-2002.yml",
+            "span": "| small urbanized | 3,405 |",
+            "tier_span": "§6.2, Eq. 6.7, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 5699,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-interstate-freeway-add-lane-cost-2002.yml",
+            "span": "| large urbanized | 5,699 |",
+            "tier_span": "§6.2, Eq. 6.7, p. 6-3) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2002/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-hers-urban-interstate-freeway-add-lane-cost-2002.yml",
+        "span": "in thousands of 2002 dollars per lane-mile",
+        "tier_span": "§6.2, Eq. 6.7, p. 6-3) [verified]",
+        "note": "Table 6-1 gives each value in thousands of 2002 dollars, by urban area size; the values are the table's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-hers-urban-interstate-freeway-add-lane-cost-2002.yml",
+        "span": "Planning-model national average per lane-mile added (FHWA HERS-ST 2005, Table 6-1 column F), incremental to the cost of resurfacing or reconstructing the existing lanes, including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
+        "tier_span": "or non-construction costs\" [verified]",
+        "note": "One lane added beside lanes priced by another column, incremental to them; not a street where none was [inference]."
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-add-lane-cost-2002.yml",
+      "label": "Added Lane Cost per Lane-Mile at Normal Cost, Urban Other Principal Arterials, HERS-ST National Average (2002 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 2649,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-add-lane-cost-2002.yml",
+            "span": "| small urban | 2,649 |",
+            "tier_span": "§6.2, Eq. 6.7, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 2870,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-add-lane-cost-2002.yml",
+            "span": "| small urbanized | 2,870 |",
+            "tier_span": "§6.2, Eq. 6.7, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 4200,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-add-lane-cost-2002.yml",
+            "span": "| large urbanized | 4,200 |",
+            "tier_span": "§6.2, Eq. 6.7, p. 6-3) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2002/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-add-lane-cost-2002.yml",
+        "span": "in thousands of 2002 dollars per lane-mile",
+        "tier_span": "§6.2, Eq. 6.7, p. 6-3) [verified]",
+        "note": "Table 6-1 gives each value in thousands of 2002 dollars, by urban area size; the values are the table's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-add-lane-cost-2002.yml",
+        "span": "Planning-model national average per lane-mile added (FHWA HERS-ST 2005, Table 6-1 column F), incremental to the cost of resurfacing or reconstructing the existing lanes, including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
+        "tier_span": "or non-construction costs\" [verified]",
+        "note": "One lane added beside lanes priced by another column, incremental to them; not a street where none was [inference]."
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-add-lane-cost-2002.yml",
+      "label": "Added Lane Cost per Lane-Mile at Normal Cost, Urban Minor Arterials and Collectors, HERS-ST National Average (2002 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 1956,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-add-lane-cost-2002.yml",
+            "span": "| small urban | 1,956 |",
+            "tier_span": "§6.2, Eq. 6.7, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 2061,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-add-lane-cost-2002.yml",
+            "span": "| small urbanized | 2,061 |",
+            "tier_span": "§6.2, Eq. 6.7, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 2858,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-add-lane-cost-2002.yml",
+            "span": "| large urbanized | 2,858 |",
+            "tier_span": "§6.2, Eq. 6.7, p. 6-3) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2002/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-add-lane-cost-2002.yml",
+        "span": "in thousands of 2002 dollars per lane-mile",
+        "tier_span": "§6.2, Eq. 6.7, p. 6-3) [verified]",
+        "note": "Table 6-1 gives each value in thousands of 2002 dollars, by urban area size; the values are the table's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-add-lane-cost-2002.yml",
+        "span": "Planning-model national average per lane-mile added (FHWA HERS-ST 2005, Table 6-1 column F), incremental to the cost of resurfacing or reconstructing the existing lanes, including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
+        "tier_span": "or non-construction costs\" [verified]",
+        "note": "One lane added beside lanes priced by another column, incremental to them; not a street where none was [inference]."
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-hers-urban-interstate-freeway-realignment-cost-2002.yml",
+      "label": "Re-Alignment Cost per Lane-Mile at Normal Cost, Urban Interstate, Other Freeways and Expressways, HERS-ST National Average (2002 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 5235,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-interstate-freeway-realignment-cost-2002.yml",
+            "span": "| small urban | 5,235 |",
+            "tier_span": "§6.3, Eq. 6.21, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 5720,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-interstate-freeway-realignment-cost-2002.yml",
+            "span": "| small urbanized | 5,720 |",
+            "tier_span": "§6.3, Eq. 6.21, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 9574,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-interstate-freeway-realignment-cost-2002.yml",
+            "span": "| large urbanized | 9,574 |",
+            "tier_span": "§6.3, Eq. 6.21, p. 6-3) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2002/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-hers-urban-interstate-freeway-realignment-cost-2002.yml",
+        "span": "in thousands of 2002 dollars per lane-mile",
+        "tier_span": "§6.3, Eq. 6.21, p. 6-3) [verified]",
+        "note": "Table 6-1 gives each value in thousands of 2002 dollars, by urban area size; the values are the table's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-hers-urban-interstate-freeway-realignment-cost-2002.yml",
+        "span": "Planning-model national average per lane-mile re-aligned (FHWA HERS-ST 2005, Table 6-1 column H), over every lane after improvement, including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
+        "tier_span": "or non-construction costs\" [verified]",
+        "note": "Every lane after improvement laid on a new alignment, right-of-way included, in place of a road in service; the nearest HERS line to a street where none was, and not that cost [inference]."
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-realignment-cost-2002.yml",
+      "label": "Re-Alignment Cost per Lane-Mile at Normal Cost, Urban Other Principal Arterials, HERS-ST National Average (2002 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 4450,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-realignment-cost-2002.yml",
+            "span": "| small urban | 4,450 |",
+            "tier_span": "§6.3, Eq. 6.21, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 4822,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-realignment-cost-2002.yml",
+            "span": "| small urbanized | 4,822 |",
+            "tier_span": "§6.3, Eq. 6.21, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 6216,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-realignment-cost-2002.yml",
+            "span": "| large urbanized | 6,216 |",
+            "tier_span": "§6.3, Eq. 6.21, p. 6-3) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2002/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-realignment-cost-2002.yml",
+        "span": "in thousands of 2002 dollars per lane-mile",
+        "tier_span": "§6.3, Eq. 6.21, p. 6-3) [verified]",
+        "note": "Table 6-1 gives each value in thousands of 2002 dollars, by urban area size; the values are the table's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-realignment-cost-2002.yml",
+        "span": "Planning-model national average per lane-mile re-aligned (FHWA HERS-ST 2005, Table 6-1 column H), over every lane after improvement, including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
+        "tier_span": "or non-construction costs\" [verified]",
+        "note": "Every lane after improvement laid on a new alignment, right-of-way included, in place of a road in service; the nearest HERS line to a street where none was, and not that cost [inference]."
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-realignment-cost-2002.yml",
+      "label": "Re-Alignment Cost per Lane-Mile at Normal Cost, Urban Minor Arterials and Collectors, HERS-ST National Average (2002 Dollars)",
+      "by_key": [
+        {
+          "key": "small urban",
+          "value": 3287,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-realignment-cost-2002.yml",
+            "span": "| small urban | 3,287 |",
+            "tier_span": "§6.3, Eq. 6.21, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "small urbanized",
+          "value": 3463,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-realignment-cost-2002.yml",
+            "span": "| small urbanized | 3,463 |",
+            "tier_span": "§6.3, Eq. 6.21, p. 6-3) [verified]"
+          }
+        },
+        {
+          "key": "large urbanized",
+          "value": 4801,
+          "source": {
+            "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-realignment-cost-2002.yml",
+            "span": "| large urbanized | 4,801 |",
+            "tier_span": "§6.3, Eq. 6.21, p. 6-3) [verified]"
+          }
+        }
+      ],
+      "unit": "1000 USD2002/lane-mi",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-realignment-cost-2002.yml",
+        "span": "in thousands of 2002 dollars per lane-mile",
+        "tier_span": "§6.3, Eq. 6.21, p. 6-3) [verified]",
+        "note": "Table 6-1 gives each value in thousands of 2002 dollars, by urban area size; the values are the table's."
+      },
+      "scope": {
+        "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-realignment-cost-2002.yml",
+        "span": "Planning-model national average per lane-mile re-aligned (FHWA HERS-ST 2005, Table 6-1 column H), over every lane after improvement, including improvement and right-of-way, excluding unusual cut and fill, excessive structures and non-construction costs. Not a bid, estimate or outturn for any project, and not the cost of a road where none was.",
+        "tier_span": "or non-construction costs\" [verified]",
+        "note": "Every lane after improvement laid on a new alignment, right-of-way included, in place of a road in service; the nearest HERS line to a street where none was, and not that cost [inference]."
       },
       "jurisdiction": "United States"
     },
