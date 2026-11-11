@@ -266,7 +266,17 @@ FIXTURES = []
 # not here has its reason in COSTS_LEFT_OUT, and a node in neither stops the run.
 
 LC = "lifecycle-cost/"
-HERS_CITE = {"resurfacing": "§6.2, Eq. 6.3, p. 6-3) [verified]", "reconstruction": "§6.2, Eq. 6.15, p. 6-3) [verified]"}
+HERS_CITE = {"resurfacing": "§6.2, Eq. 6.3, p. 6-3) [verified]", "reconstruction": "§6.2, Eq. 6.15, p. 6-3) [verified]",
+             "add-lane": "§6.2, Eq. 6.7, p. 6-3) [verified]", "realignment": "§6.3, Eq. 6.21, p. 6-3) [verified]"}
+# Added at the street-build-cost phase. HERS prices no road where none was; each node says so, and
+# the scope note carries that beside its quoted cost_basis.
+HERS_SCOPE_NOTE = {
+    "add-lane": "One lane added beside lanes priced by another column, incremental to them; not a street "
+                "where none was [inference].",
+    "realignment": "Every lane after improvement laid on a new alignment, right-of-way included, in place of "
+                   "a road in service; the nearest HERS line to a street where none was, and not that "
+                   "cost [inference].",
+}
 HERS_SCOPE = 'or non-construction costs" [verified]'
 HERS_KEYS = ["small urban", "small urbanized", "large urbanized"]
 MD_YEAR = "That the price level is 2002's rests on the table's citation [inference]."
@@ -290,8 +300,9 @@ COSTS = (
     + [{"node": LC + f"us-hers-urban-{g}-{w}-cost-2002.yml", "unit": "1000 USD2002/lane-mi", "tier": "verified",
         "span": "in thousands of 2002 dollars per lane-mile", "tier_span": HERS_CITE[w],
         "rows": HERS_KEYS, "row_tier_span": HERS_CITE[w], "scope_tier_span": HERS_SCOPE,
-        "note": "Table 6-1 gives each value in thousands of 2002 dollars, by urban area size; the values are the table's."}
-       for w in ("resurfacing", "reconstruction")
+        "note": "Table 6-1 gives each value in thousands of 2002 dollars, by urban area size; the values are the table's.",
+        **({"scope_note": HERS_SCOPE_NOTE[w]} if w in HERS_SCOPE_NOTE else {})}
+       for w in ("resurfacing", "reconstruction", "add-lane", "realignment")
        for g in ("interstate-freeway", "other-principal-arterial", "minor-arterial-collector")]
     + [{"node": LC + "florida-u18-urban-arterial-additional-lane-mill-resurface-estimate-2021.yml",
         "unit": "USD2021/lane-mi", "price_year_note": "October 2021, the model's \"October 2021 Update\"", "tier": "verified",

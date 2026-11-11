@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, eighteen lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025 and ENR's CCI for 1990–2022 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, twenty-four lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025 and ENR's CCI for 1990–2022 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), HERS-ST's added-lane and re-alignment costs among them, each scoped as not the cost of a street where none was, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
 context: |
   city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
   value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
@@ -751,6 +751,48 @@ decision: |
     HERS overlays and the 2016 rows, street cost and days, functional class and improvement
     period, truck-factor choice, mains, water use, the budget's shares and debt, index
     assignment, and transformer loading.
+  **On city-engine's defaults prompt, refreshed at `b1993c83`** (read against `71520ba`), its
+  item 2: the pack prices resurfacing and reconstructing a street that is there, and no cost of
+  building one where there was none (`street-build-cost-stand-in`). This pass read the rest of
+  HERS-ST's chapter 6 and Table 6-1's other columns into six nodes. The step gains them as cost
+  lines and is otherwise unchanged.
+  - **What HERS prices, and what it does not.** HERS distinguishes nine elemental costs, and
+    every improvement is made to an existing section [verified]. None prices a road on
+    right-of-way where none was. Two come nearest, and each node says it is not that cost:
+    - **Column F, a lane added at normal cost.** It is incremental: HERS adds it, per lane
+      added, to the cost of resurfacing or reconstructing the existing lanes, and books it
+      wholly to capacity [verified]. The added lane's pavement, base and right-of-way sit in
+      it [inference].
+    - **Column H, re-alignment at normal cost.** It is priced over every lane after
+      improvement on the length re-aligned, right-of-way included [verified]. It is the one
+      HERS cost that lays every lane on ground its pavement did not occupy, so it is the
+      nearest of the nine to a new street, and it carries the cost of replacing a road in
+      service as well as building one [inference].
+  - **Exported: both, by urban area size, at verified.** Six lines, `1000 USD2002/lane-mi`, by
+    key as the six held HERS lines are, each row quoted from the node's table. Each scope is the
+    node's `cost_basis`, which ends "not the cost of a road where none was", with a note saying
+    which of the two readings above the line rests on. The tier is the figure's. The reading
+    that either stands for a new street is the node's [inference], and the pack carries it as a
+    note, not as the tier.
+  - **High cost: held in prose, not exported.** Columns G and I apply where the widening
+    feasibility code rules out normal-cost widening [verified], a code the game's streets do
+    not have. Each node quotes its group's G or I. The freeway group's large urbanized G and I
+    both print as 60,000, and the report gives no reason.
+  - **Not converted, not scaled.** HERS-ST's state factors (Texas 0.687 for the 2002 C&P, all
+    1.0 for 2004) are quoted in each node and applied to none. The C&P 24 re-estimate in 2016
+    dollars is unread for these columns [open].
+  - **What the engine would do with them is its own.** The stand-in prices a built street at
+    reconstruction and calls that a floor. Re-alignment is 3.6 to 4.2 times reconstruction per
+    lane-mile, and an added lane 2.2 to 2.5 times, by arithmetic on the table [inference]. The
+    corpus names neither as the engine's choice; the pack gives candidates, and the selection,
+    if the engine makes one, is a gameplay default.
+  - **Days: nothing.** No held source says how long building a street takes
+    (`street-construction-days`).
+  - **At the run** (checked in a throwaway worktree before this revision was written): 5
+    models, 12 parameter sets, 105 parameters, 2 effects, 24 costs, 3 revenue rates and 2 price
+    indices. The pack loads under city-engine's `pack-inspect` as built in its checkout at `cef1c6ba`, and its
+    `check-spans` holds all 226 spans across 127 nodes.
+  - **Not this pass.** Items 1 and 3–14 are unchanged by this amendment.
 
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
