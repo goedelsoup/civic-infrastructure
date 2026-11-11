@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, forty-nine lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025, ENR's CCI for 1990–2022 and FHWA's NHCCI quarterly for 2003 Q1–2025 Q2 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), HERS-ST's added-lane and re-alignment costs among them, each scoped as not the cost of a street where none was, FDOT's five urban new-construction models as the cost of one where none was, per mile and without right of way, and the Shamir–Howard model in two sets, the restated range of a and Kleiner and Rajani's 2002 time-only Ottawa-Carleton fit with its N(t0), and FHWA's 2016 re-estimate for five urban street classes beside the 2002 lines under a prefix of its own, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, forty-nine lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025, ENR's CCI for 1990–2022 and FHWA's NHCCI quarterly for 2003 Q1–2025 Q2 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), HERS-ST's added-lane and re-alignment costs among them, each scoped as not the cost of a street where none was, FDOT's five urban new-construction models as the cost of one where none was, per mile and without right of way, and the Shamir–Howard model in two sets, the restated range of a and Kleiner and Rajani's 2002 time-only Ottawa-Carleton fit with its N(t0), the AASHTO 1993 model in two sets, NHI-05-037's equation and SUDAS 2019's terminal serviceability for city streets, and FHWA's 2016 re-estimate for five urban street classes beside the 2002 lines under a prefix of its own, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
 context: |
   city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
   value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
@@ -910,6 +910,42 @@ decision: |
     2003 optimal replacement ages of 90 and 110 years rest on costs with no price year. A main's
     age is held only as Folkman's network age mix and the report's qualitative 50-year failing
     age. Neither is a laying year, and neither leaves the pack (`water-main-age-at-founding`).
+
+  **On the same prompt, a city street's design** (read against `fb29096`): item 3 says no
+  terminal serviceability is held below a major highway's 2.5, and the design-ESAL model holds
+  no growth factor for a city street (`pavement-terminal-serviceability`,
+  `pavement-design-growth-factor`). Iowa's SUDAS Design Manual 5F-1 (2019 edition) sets the
+  AASHTO 1993 inputs for city streets by class. The step gains them as follows.
+  - **A second AASHTO set.** `p_t_local_residential_street` 2.00,
+    `p_t_minor_collector_street` 2.25 and `p_t_major_collector_arterial_street` 2.50, all
+    verified. They carry no `parameter_set`, so the step keys them by the catalog they cite, as
+    it keys NHI-05-037's. The result is a set of three that holds no constant of the equation.
+    Naming a set for them would fold NHI-05-037's constants into a set labelled SUDAS, which
+    calls one source's values another's. So the split stays.
+  - **The engine reads one AASHTO set.** Its binding takes p_t from the set that holds the
+    constants. A SUDAS p_t needs the engine to read it from beside that set. How it does so is
+    the engine's choice. The corpus prefers no class for a street: the manual names no traffic
+    that places one.
+  - **A design-ESAL set and two common parameters.** The new set, `SUDAS 2019 Iowa urban truck
+    mixes, flexible`, gives `tf_type_a` 0.492, `tf_type_b` 0.677 and `tf_type_c` 0.919, composite
+    factors at SN 3.25 and p_t 2.25, verified. Two parameters have no set, so they are common
+    to every set:
+    - `y_city_street_analysis_period` 50 years, verified;
+    - `g_two_percent_fifty_years` 1.692 at inference. It is SUDAS's whole-period factor of 84.6
+      divided by Y, because Eq. C.4 multiplies G by 365·Y. The 2% is the rate SUDAS's examples
+      assume, not one it recommends.
+    That makes eight design-ESAL sets, and the engine's heavy-factor choice already picks one
+    by name.
+  - **Left out.** SUDAS's subgrade, M_R = 1,500 × CBR, gives 4,500 and 7,500 at CBR 3 and 5.
+    The section prints no unit beside them, and the schema has none for psi. Its reliability of
+    80, 88 and 95% is not carried as Z_R: 88% is not in Table C-3, and the engine runs only Z_R
+    0. Its minimum thicknesses are in inches.
+  - **At the run** (checked in a throwaway worktree before this revision was written): 5
+    models, 2 effects, 49 costs, 3 revenues, 3 price indices. The pack loads under city-engine's
+    `pack-inspect` as built at `40be2fd3`, and its `check-spans` holds all 384 spans across 163
+    nodes.
+  - **Not this pass.** Nothing says when a street is designed again, or whether it is rebuilt
+    thicker as traffic grows, and no city's growth rate is held.
 
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
