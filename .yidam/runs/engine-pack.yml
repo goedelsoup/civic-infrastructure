@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 921b9512d2ff47002e8f02877d2aa89892b94104fa7a3bfb48c30aafb3594577
+input_state: a4de228fd1013b7ab8fca476418bf273bd85477dab48dca835115a8cb8e8ac53
 input:
-  commit: f957758ef90ae9ac739c8902b849e38ff82c1a00
+  commit: 8677a2e0bc1a29869ec5c0040d81775886d61c28
   manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -427,7 +427,7 @@ input:
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-n.yml
     sha256: 298e0c46d2b8fdddd8f05cacf51acfa6c42c5676d69bd5025343904e8bf2ee36
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-r.yml
-    sha256: c53b8d881796f8fb8469ba8bd6d44cd5babef3b97d462641c04a57838773c8f9
+    sha256: 7e77a88109bbdf964e313d7810ae85d8745dcace512a8d46db78bd05de8265c3
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-tau-to.yml
     sha256: 24c5eb32805f2f04ace0e90271fdd632f6e5979d975f0e1c3ab0e28b7fe893dd
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-tau-w.yml
@@ -476,12 +476,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: d6e620ca331ff9cb7e4c0b6b81788ab2374384102d0a0b4d54a7f70961cb83d3
+  resolved_graph_sha256: bccf0e86c28cf1ef28a4dd35f7575843096d9665a8a1626ab9f8cfe2b2ade612
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: d79503b58be4b8fa93e107088f0c825197970d2650c27951b6564d2a8b8d10d3
+  sha256: d46fa7477a998f8e4e71ce2a445efc3b24d49fc65c883d5bb1fe1b62240e0ea8
 - path: .yidam/computed/engine-pack.json
-  sha256: 16f93be5e47d26b5e3a05ed98c9f059cc99055dd32fbd0c58bac0d39febfb8dd
+  sha256: 97a85fd77deec7aa258bf7636bddc5fc9060ff84c38ac97a2bd119ba7901aac5
