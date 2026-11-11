@@ -1,13 +1,11 @@
 class: lifecycle-cost
 label: "New Construction of One Mile of 6-lane divided urban arterial, 11-ft lanes, 22-ft median and 4-ft bike lanes, FDOT Cost-Per-Mile Model U08 (October 2021)"
 description: |
-  FDOT's statewide long-range estimating model for building one mile of 6-lane divided urban
-  arterial, 11-ft lanes, 22-ft median and 4-ft bike lanes where there was no road:
-  $9,009,892.98, version 15-P, "October 2021 Update" ([FDOT
-  U08](../../catalog/wayback-20220211191902-https-fdotwww-blob-core-windows-net.md); [FDOT
-  index](../../catalog/wayback-20211221031511-https-www-fdot-gov-programmanagement.md))
-  [verified]. Its 51 pay items come to that total, grouped here by FDOT's item sections
-  [verified]:
+  FDOT's statewide long-range estimating model for building one mile of 6-lane divided urban arterial, 11-ft lanes, 22-ft median and 4-ft bike lanes
+  where there was no road: $9,009,892.98, version 15-P, "October 2021 Update"
+  ([FDOT U08](../../catalog/wayback-20220211191902-https-fdotwww-blob-core-windows-net.md);
+  [FDOT index](../../catalog/wayback-20211221031511-https-www-fdot-gov-programmanagement.md)) [verified]. Its
+  51 pay items come to that total, grouped here by FDOT's item sections [verified]:
 
   | Group | Amount |
   |---|---|
