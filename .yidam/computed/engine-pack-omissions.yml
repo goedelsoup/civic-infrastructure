@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: e80554f85c17f06906feef19918b74e80eac0f85
+input_commit: 535c168d57cdc1daa5336fa397934abbd6a31989
 exported:
   models: 5
   parameter_sets: 12
@@ -10,7 +10,7 @@ exported:
   effects: 2
   costs: 44
   revenues: 3
-  price_indices: 2
+  price_indices: 3
 models:
   - model: model/aashto-1993-flexible-structural-number.yml
     sets: [wayback-20080922204929-http-www-fhwa-dot-gov-engineering]

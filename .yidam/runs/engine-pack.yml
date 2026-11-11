@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 61fdcdd2da7080d808803a42629d3b444fa83b4dd0fd4995f059268767f5d287
+input_state: 85fbba8ca3c0784309bf04dfa412f37a1bf79b676f5253ad1941bfc9bffd29fc
 input:
-  commit: e80554f85c17f06906feef19918b74e80eac0f85
+  commit: 535c168d57cdc1daa5336fa397934abbd6a31989
   manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -27,7 +27,7 @@ input:
   - .yidam/corpus/price-index/**
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 09552b4de56bdfe785a95ccffa1609951bbb74dec8f9f73cbc6f2ad86c9e2e44
+    sha256: a547c0a7a1e3b789c3ee6b978e55567c20adcd5cd4b7991fef06dcf1432d03b2
   - path: .yidam/corpus/failure-mode/flexible-pavement-serviceability-loss.yml
     sha256: bdfa778f0101763412fd2c6d609b5efa7f08e5bfc05eb81c441720f2a895859b
   - path: .yidam/corpus/failure-mode/transformer-insulation-thermal-aging.yml
@@ -422,6 +422,8 @@ input:
     sha256: 0e52849da128eb110ce3bbbec0c8bf835aa65c50903c331f8f17b51cfe825caf
   - path: .yidam/corpus/price-index/enr-construction-cost-index-20-city-annual-average.yml
     sha256: 41adfa7c0dc8f57f3262b70e4ec6063dbf61d84470d972b837980fa39e515722
+  - path: .yidam/corpus/price-index/fhwa-national-highway-construction-cost-index-quarterly.yml
+    sha256: 46fe7ca2961044464d3779d6f856db8da1a5b49dbd647610b7dafa3355f9dcfa
   - path: .yidam/corpus/revenue-instrument/ACTIONS.md
     sha256: 0341b6bffd7cb42366a4313618a9552370237ffe1b2dcb11cdc76b6da291ad3e
   - path: .yidam/corpus/revenue-instrument/README.md
@@ -444,12 +446,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: e09646427fcc84fdece42f24a55024a8f5917dc93f8167b5f32fa240f757df5e
+  resolved_graph_sha256: de2c610aec2f9864ada8ccea8edabb9db3fbde0bdb0ae282b49f95fc55d2a91d
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 0bd458a7b43ac481084ffd413ac9f91d554b79744758e8b4711fab323947f4d4
+  sha256: 665bb2fd5964ac2bd52ad531778b0f71206889c745efb856eb5faa997dd2d331
 - path: .yidam/computed/engine-pack.json
-  sha256: f425f13c59868614cc5707da9b7ba2f0b3499a342369d60af86b5f62b77f60e9
+  sha256: 215036d7827b07e519dece1fe1ace1f9e12e014250f5d71a3c64d03480186773
