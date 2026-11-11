@@ -1,0 +1,26 @@
+class: parameter
+label: "Traffic growth factor G, 2% a year over 50 years (from Iowa SUDAS 2019 Table 5F-1.11)"
+description: |
+  The growth factor G of the [design ESAL equation](../model/design-esal-accumulation.yml), at 2% annual traffic growth over a 50-year design period.
+  Iowa's SUDAS manual tabulates its growth factor as [(1+r)^n − 1]/r, and gives 84.6 at 2% over 50 years (Table 5F-1.11) [verified].
+  It multiplies "the base year design lane ESALs" to give the total for the analysis period, so it is in years [verified].
+  Eq. C.4 writes the same product as G · 365 · Y on daily traffic, so G is SUDAS's factor divided by Y: 84.6 / 50 = 1.692 [inference].
+  The 2% is the rate all six of the manual's worked examples assume, not a recommendation; the manual recommends no growth rate for a city street [verified].
+  At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference].
+  Source: [Iowa SUDAS 5F-1](../../catalog/wayback-20250626082346-https-www-intrans-iastate-edu-wp.md) §C steps 5–6, Table 5F-1.11 and Examples 1–6.
+  G of 1.692, SUDAS's 2% fifty-year growth factor of 84.6 over its 50 years. [inference]
+properties:
+  symbol: "G"
+  value: 1.692
+  unit: "dimensionless"
+  distribution: point
+  basis: derived
+  valid_over: "a 50-year design period at 2% annual traffic growth, the inputs of SUDAS 2019's worked examples; not a rate the manual recommends"
+  standing: inference
+links:
+  - target: ../model/design-esal-accumulation.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20250626082346-https-www-intrans-iastate-edu-wp.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

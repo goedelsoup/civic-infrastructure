@@ -1,0 +1,25 @@
+class: parameter
+label: "Truck factor, SUDAS Type B urban truck mix, flexible (tf_type_b)"
+description: |
+  The truck factor T_f, in 18-kip ESALs per truck, of the [design ESAL equation](../model/design-esal-accumulation.yml), for Iowa SUDAS's Type B truck mix, "Predominantly single axle with some multi-axle trucks".
+  Its composite LEF for flexible pavement is 0.677 (Table 5F-1.06) [verified]. The manual says it "would typically represent the truck mix on higher volume streets" [verified].
+  The class shares are from "Iowa DOT 2014 traffic counts using FHWA vehicle classes", the axle loads from "manufacturer's vehicle weights and typical loadings", and the factors are computed at "asphalt structural number of 3.25, terminal serviceability index of 2.25" [verified].
+  It is a factor for the whole truck share T, not one class, so T · Tf is the share times this factor [inference].
+  Source: [Iowa SUDAS 5F-1](../../catalog/wayback-20250626082346-https-www-intrans-iastate-edu-wp.md) §C step 3, Table 5F-1.06 and its assumptions.
+  T_f of 0.677, SUDAS's composite flexible truck factor for its Type B urban mix. [verified]
+properties:
+  symbol: "T_f"
+  parameter_set: "SUDAS 2019 Iowa urban truck mixes, flexible"
+  value: 0.677
+  unit: "ESALs per vehicle"
+  distribution: point
+  basis: derived
+  valid_over: "Iowa urban streets with a Type B truck mix, flexible pavement at SN 3.25 and p_t 2.25; class shares from Iowa DOT 2014 counts, axle loads from manufacturers' weights and typical loadings"
+  standing: verified
+links:
+  - target: ../model/design-esal-accumulation.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20250626082346-https-www-intrans-iastate-edu-wp.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
