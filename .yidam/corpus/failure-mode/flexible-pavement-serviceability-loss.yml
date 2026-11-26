@@ -38,14 +38,10 @@ properties:
   effects:
     - driver: cumulative ESALs
       sign: "+"
-      magnitude: null
       claim_tag: inference
-      source: null
     - driver: structural number of the pavement section
       sign: "-"
-      magnitude: null
       claim_tag: inference
-      source: null
   indicators: Fatigue cracking in the wheel paths; rut depth; rising roughness (IRI) [inference].
   claim_tag: inference
 links:

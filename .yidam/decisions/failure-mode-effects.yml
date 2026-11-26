@@ -1,0 +1,48 @@
+id: failure-mode-effects
+summary: failure-mode `effects` becomes a typed list of records, each entry carrying its own `claim_tag` as a claim field, with `magnitude` and `source` omitted rather than null where unknown
+context: |
+  `failure-mode.ont.yml` declared `effects` with no type, its record shape held only in the
+  description, which said so: "Untyped: the CLI has no structured type, so its shape is held
+  here and is not yet checked." Three nodes carry the list, 6 entries in all:
+  water-main-break (3), flexible-pavement-serviceability-loss (2) and
+  transformer-insulation-thermal-aging (1). Each entry has `driver`, `sign`, `magnitude`,
+  `claim_tag` and `source`.
+
+  Since the re-vendor at cli/v0.27.0, `yidam lint` reports `claim-property-undeclared` on all
+  6 entries. Each `claim_tag` spells a standing that the class never declared `type: claim`, so
+  it is counted as no claim at all, neither the entry's nor the node's. The pin now has a
+  structured type. A `list` with `fields:` declares a closed record, and a record's `claim`
+  field is that entry's standing, never the node's. A `source` beside one must resolve as a
+  link's does.
+
+  The type was tried against the three nodes in a working tree before this record. It cleared
+  all 6 notices. It also raised a `property-type` error on each of the two nodes whose entries hold
+  `magnitude: null`, because a `text` field reads null as empty. The 4 entries holding
+  `source: null` raised nothing.
+decision: |
+  Declare `effects` as `type: list` with closed `fields:`:
+  - `driver` (text, required)
+  - `sign` (string, values `+` and `-`, required)
+  - `magnitude` (text)
+  - `claim_tag` (claim, required)
+  - `source` (string, a catalog stem)
+
+  Neither `magnitude` nor `source` is required. Where an entry has no magnitude or rests on no
+  source, the key is omitted, not written as null. Absence already says "unknown", and the
+  gate reads null as empty text. The 4 null magnitudes and 4 null sources are dropped from
+  the two nodes holding them, in the same migration. No value, sign or standing changes.
+
+  The engine pack is untouched. Its effects are curated in `.yidam/capabilities/engine-pack.py`
+  and never read from this property.
+rationale: |
+  A typed list rather than renaming the key. The lint offers both repairs, and renaming is
+  for a word that is a workflow state. Here the word is a standing: two entries are `verified`
+  on a cited source, and four are `inference`. Each grades one effect and not the pathway, so
+  the per-entry claim field is the reading that matches what the corpus means. A typed record
+  also closes the shape the description could only state. A misspelled key, a sign other
+  than + or -, or a source naming nothing in the catalog now fails the gate instead of
+  passing. That is the defect `parameter-class` moved parameters out of a list to escape,
+  closed here in place, because an effect is not a published value with a node of its own.
+
+  Omission over a nullable type because the contract has no nullable field. Writing null for
+  "unknown" would need one, and absence says the same thing with nothing new to declare.
