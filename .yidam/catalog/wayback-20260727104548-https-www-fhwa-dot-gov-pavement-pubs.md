@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20260727104548/https://www.fhwa.dot.gov/pavement/pubs/hif20080.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: cf3622ff833bd427b823e9427da85cce77f0b20bade233768f574c3e27709b81
+    bytes: 2993067
+    media_type: application/pdf
+    retrieved: 2026-11-26
+    from: 0
 ---
 
 # wayback:20260727104548/https://www.fhwa.dot.gov/pavement/pubs/hif20080.pdf
