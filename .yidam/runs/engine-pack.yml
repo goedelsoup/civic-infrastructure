@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 4abe55a5286edb666c148ce014cae13e1ed360bfacf8bec837baa7affc0dbac6
+input_state: 179bb4893815b695e6a44a7346b506878861cdafdd7e2f11f13ccf772bac845f
 input:
-  commit: 7bbffb3810030ebe5d24cf38dd26a6b7f18c3c01
+  commit: 7e966954ee619c39a5a5bf8251b00038ec3666ef
   manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -219,7 +219,7 @@ input:
   - path: .yidam/corpus/model/README.md
     sha256: dd0e0cd7f7a522ef38b0a02e96f112484571eef17f06e7e95751d6ae3c10f17a
   - path: .yidam/corpus/model/aashto-1993-flexible-structural-number.yml
-    sha256: dec7ae6c481407e724aeb462e814db9a1788c75707b22ebb2fd8a94206d65a4c
+    sha256: 86f6fe545cce0005f17de6db8124398c5dadcfee6867f7845e433ecf474d3466
   - path: .yidam/corpus/model/design-esal-accumulation.yml
     sha256: 8a997c83c57026eff8387a0557a415953671f2b5ac1f6b819933cc6e3fa4101c
   - path: .yidam/corpus/model/hers-pavement-improvement.yml
@@ -480,12 +480,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: 6f58a893941c4a52ee9ca1da6f27a798936a9e1ad32e8c5bc01ca970caf309b2
+  resolved_graph_sha256: 4b91985cbf8f2674d8eca9665cfd54af2b08c00ecf1d847bff89dd94dac3f39b
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: c1096f2796f4396529e9836a82bf889ee9705e4c2bbb64fcdfa5e30d1ecc5571
+  sha256: 1fed6bc183bd8d0ce7f287f04963e720f7286e18245aad893c15c3ef55fcd18c
 - path: .yidam/computed/engine-pack.json
-  sha256: beb720e3bb12b058e00273cb65eb618fbb4e5d1161511422fae4fa618b54277e
+  sha256: 2be19d4faa698574300cca3a5fff99ace2cee02912d90a4c1c439f512ecafdf2
