@@ -119,7 +119,7 @@ Sorted by: kind, then alphabetically.
 | [distribution-transformer-peak-load.yml](load-condition/distribution-transformer-peak-load.yml) | load-condition | Peak Load on a Distribution Transformer | 7 | 14v / 10i / 4o | 0v / 1i / 0o | 106 |
 | [fire-flow-demand.yml](load-condition/fire-flow-demand.yml) | load-condition | Fire-Flow Demand on a Distribution Main | 5 | 5v / 2i / 0o | 1v / 1i / 0o | 39 |
 | [traffic-loading-esal.yml](load-condition/traffic-loading-esal.yml) | load-condition | Cumulative Traffic Loading in Equivalent Single-Axle Loads | 9 | 27v / 5i / 2o | 1v / 0i / 0o | 114 |
-| [aashto-1993-flexible-structural-number.yml](model/aashto-1993-flexible-structural-number.yml) | model | AASHTO 1993 Flexible Pavement Design Equation | 5 | 9v / 4i / 2o | 0v / 2i / 0o | 73 |
+| [aashto-1993-flexible-structural-number.yml](model/aashto-1993-flexible-structural-number.yml) | model | AASHTO 1993 Flexible Pavement Design Equation | 8 | 11v / 5i / 3o | 0v / 3i / 0o | 94 |
 | [design-esal-accumulation.yml](model/design-esal-accumulation.yml) | model | Design ESALs from Traffic Volume and Truck Factors | 6 | 10v / 7i / 2o | 0v / 1i / 0o | 72 |
 | [hers-pavement-improvement.yml](model/hers-pavement-improvement.yml) | model | HERS Pavement Improvement Rule — Resurface or Reconstruct by PSR, and Its Effect on PSR and SN | 4 | 10v / 4i / 0o | 0v / 2i / 0o | 52 |
 | [ieee-c57-91-insulation-aging-acceleration.yml](model/ieee-c57-91-insulation-aging-acceleration.yml) | model | IEEE C57.91 Insulation Aging Acceleration Model | 6 | 3v / 4i / 0o | 0v / 2i / 0o | 52 |
