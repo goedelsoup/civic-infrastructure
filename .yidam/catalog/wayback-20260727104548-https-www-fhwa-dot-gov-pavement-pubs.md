@@ -13,6 +13,10 @@ artifacts:
     media_type: application/pdf
     retrieved: 2026-11-26
     from: 0
+    readings:
+      - sha256: bb8812388fd186a8cde68fae4f7715e7b3eeaa7831aa96ac90b36256f8ae0003
+        media_type: text/plain
+        by: pdf-extract 0.12.1
 ---
 
 # wayback:20260727104548/https://www.fhwa.dot.gov/pavement/pubs/hif20080.pdf
