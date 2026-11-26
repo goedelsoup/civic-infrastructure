@@ -22,6 +22,12 @@ description: |
   ([Walski 1985](../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md) ¶¶3, 202) [verified]. So the model was applied with a
   per-break repair cost against a replacement cost [inference]. Walski adds that applying such
   methods "is often limited by lack of information on costs" [verified].
+
+  It has been fitted to ductile iron as well as cast iron. Kleiner and Rajani's time-only fit
+  covers Ottawa-Carleton's cast and ductile iron mains up to 12 in., not separated by
+  material, with breaks from 1973 to 1998 ([Kleiner and Rajani 2002](../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md) Table 2, case 1)
+  [verified]. Its [growth coefficient](../parameter/shamir-howard-exponential-break-model-a-2002.yml)
+  is held. That the model applies to ductile iron alone, at any coefficient, is [inference].
 properties:
   model_type: deterioration
   formulation: |
@@ -39,12 +45,18 @@ links:
   - target: ../asset/cast-iron-water-main.yml
     relationship: applies-to
     claim_tag: inference
+  - target: ../asset/ductile-iron-water-main.yml
+    relationship: applies-to
+    claim_tag: inference
+    source: wayback-20251206074003-https-nrc-publications-canada-ca-eng
   - target: ../service-level-measure/main-break-rate.yml
     relationship: predicts
     claim_tag: inference
   - target: ../../catalog/wayback-20240415051830-https-pp-bme-hu-ci-article-download.md
     relationship: cites
   - target: ../../catalog/wayback-20200325061747-https-apps-dtic-mil-dtic-tr-fulltext.md
+    relationship: cites
+  - target: ../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
