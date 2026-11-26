@@ -16,12 +16,31 @@ properties:
     type: text
     description: The loads, ages and conditions that realize the failure, in prose, tagged.
   - name: effects
+    type: list
     description: |
-      Structured causal effects, for an engine to read. A list of maps, each with
-      `driver` (what changes), `sign` (+ or -, on failure rate or likelihood), `magnitude`
-      (a value, range or distribution with its unit, or null where unknown), `claim_tag` and
-      `source` (a catalog stem). Untyped: the CLI has no structured type, so its shape is
-      held here and is not yet checked.
+      Structured causal effects, for an engine to read: one record per driver, each carrying
+      its own standing, so an entry's tag grades that effect and never the pathway
+      (decision `failure-mode-effects`). Omit `magnitude` or `source` where unknown; never null.
+    fields:
+      - name: driver
+        type: text
+        required: true
+        description: What changes.
+      - name: sign
+        type: string
+        values: ["+", "-"]
+        required: true
+        description: The direction of the driver's effect on failure rate or likelihood.
+      - name: magnitude
+        type: text
+        description: A value, range or distribution with its unit, as the source gives it; omitted where unknown.
+      - name: claim_tag
+        type: claim
+        required: true
+        description: The evidence standing of this effect, not the node's.
+      - name: source
+        type: string
+        description: The catalog stem the effect rests on; omitted where it rests on none.
   - name: indicators
     type: text
     description: Observable precursors of the failure (leak frequency, rut depth, loading hours above rating).

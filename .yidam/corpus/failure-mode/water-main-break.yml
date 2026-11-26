@@ -28,9 +28,7 @@ properties:
   effects:
     - driver: pipe age
       sign: "+"
-      magnitude: null
       claim_tag: inference
-      source: null
     - driver: soil corrosivity (metallic pipe)
       sign: "+"
       magnitude: "cast iron 4.93 → 57.20, ductile iron 0.57 → 7.69 breaks/(100 mi·yr), least to most corrosive of seven corrosion-index categories (pooled US and Canada, ~2016)"
@@ -38,9 +36,7 @@ properties:
       source: wayback-20220209115717-https-swefcapps-unm-edu-britool
     - driver: cold-weather ground temperature
       sign: "+"
-      magnitude: null
       claim_tag: inference
-      source: null
   indicators: Rising repair frequency on a segment; leak detections; a history of prior breaks on the same main, which predicts the next [inference].
   claim_tag: inference
 links:
