@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 714079ca7ecebec8fc9ac9a5bebbed58d3166991a90976685ab35ef20cc23a8e
+input_state: 04d1d302cf30a2e0d763b9821b9730ca0a93d7233d106aaa3469bbcd0e99aa75
 input:
-  commit: 9db9476cb6acf7ff5a83a65f6c7868d479c6dd8b
+  commit: 69abcc593dd77d2c78c8e7290b972508337656cd
   manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -29,7 +29,7 @@ input:
   - path: .yidam/capabilities/engine-pack.py
     sha256: b83dc13e31d3869a6f66b9628a2beafe4e770afe08050ecccdca2e783b049965
   - path: .yidam/corpus/failure-mode/flexible-pavement-serviceability-loss.yml
-    sha256: bdfa778f0101763412fd2c6d609b5efa7f08e5bfc05eb81c441720f2a895859b
+    sha256: e01b9107e01aa60947537fc45fb1c21483880892e0395fc61c06070c1c43c7b3
   - path: .yidam/corpus/failure-mode/transformer-insulation-thermal-aging.yml
     sha256: 928b0a54a8c830203ed2199ee0b32da1fbae4c1bea2851748501e44c9987d6b4
   - path: .yidam/corpus/jurisdiction/ACTIONS.md
@@ -476,12 +476,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: bccf0e86c28cf1ef28a4dd35f7575843096d9665a8a1626ab9f8cfe2b2ade612
+  resolved_graph_sha256: 0b3872444e3a65d08432478d83de4221526f78b47d1b695aab7f298095d79282
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 2ea688b073550b30bf767d05daa624421160e2f04ec6953e0e8409aaeaada249
+  sha256: 84718b285015c1585a2bee705aa61816cfa699a48a725e3180677175163524a4
 - path: .yidam/computed/engine-pack.json
-  sha256: 7cf8cfad21bbcca9ccca5759d0406f2bb78d31a1f1a0c3d85c34d72039923769
+  sha256: 7ce9fc54cd167c7f55f1b8296608c28c586ac6b82ccefa1aaec9e5c06e5b0ae7
