@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 04d1d302cf30a2e0d763b9821b9730ca0a93d7233d106aaa3469bbcd0e99aa75
+input_state: 4f0283936229b1fcd5199f9ff26c491813d5af4976bacc56b45ada9081c6a460
 input:
-  commit: 69abcc593dd77d2c78c8e7290b972508337656cd
+  commit: 997ca8098c14c029ac27a92ac9d280db9ca77ca5
   manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -133,7 +133,7 @@ input:
   - path: .yidam/corpus/lifecycle-cost/philadelphia-8-inch-water-main-relay-1982.yml
     sha256: d9d07d6ad28667c35e5c19b7fa96214406dd09241257de1ee0f65413c9fc0d56
   - path: .yidam/corpus/lifecycle-cost/philadelphia-water-main-replacement-cost-per-mile-2018.yml
-    sha256: f389e5dffa619e2f3a2268d98b1a1fc8d9d9f367f30d0c5223f21a2d0af39d15
+    sha256: 529f230dd103b60004465b0fdf2be0d0e3475385ba5b717fa38eb7b5b4155629
   - path: .yidam/corpus/lifecycle-cost/placer-county-roundabout-illumination-annual-2023.yml
     sha256: c11a1c2eca3282f41fb15653d9086d880c35ad447f5f9d308228a4103e96e829
   - path: .yidam/corpus/lifecycle-cost/placer-county-roundabout-landscaping-annual-2023.yml
@@ -227,7 +227,7 @@ input:
   - path: .yidam/corpus/model/ieee-c57-91-insulation-aging-acceleration.yml
     sha256: 1c1f2d7b16510d6847a9f5c6ab7e982d06c6e605c230d44550e187c4bfe239c1
   - path: .yidam/corpus/model/shamir-howard-exponential-break-model.yml
-    sha256: 573b03f5695255fc42a33c2c178daa7bebe07b5ef0ccea77e77209a3ff2c76fc
+    sha256: 28ab9fd7d45b00ed88d66d92db4f213203835232b41eb19fdf5602def0b960bd
   - path: .yidam/corpus/parameter/ACTIONS.md
     sha256: 0441dde51a3cd9eddae1718a69c9f7b1bc0ed04e87d763493ad0f64b0f8d0e99
   - path: .yidam/corpus/parameter/README.md
@@ -476,12 +476,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: 0b3872444e3a65d08432478d83de4221526f78b47d1b695aab7f298095d79282
+  resolved_graph_sha256: dd8ae3e659260cfde98f8c75816eff6a4073f34b2cfbfe8a22fac0e04f078b5a
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 84718b285015c1585a2bee705aa61816cfa699a48a725e3180677175163524a4
+  sha256: 3d0e4beabf2d28950cdd81509fe677298b0b6d0fc77ec2b904852e450a66adc6
 - path: .yidam/computed/engine-pack.json
-  sha256: 7ce9fc54cd167c7f55f1b8296608c28c586ac6b82ccefa1aaec9e5c06e5b0ae7
+  sha256: 3f78d42815a46f46ba46e3afa64a223848aee623d2340e0ab0a0c393283c1049
