@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 997ca8098c14c029ac27a92ac9d280db9ca77ca5
+input_commit: 7bbffb3810030ebe5d24cf38dd26a6b7f18c3c01
 exported:
   models: 5
   parameter_sets: 15
@@ -40,6 +40,10 @@ omitted_parameters:
     reason: "unit 'in' has no engine unit"
   - node: parameter/hers-pavement-improvement-df-flexible-over-7000000-esal.yml
     reason: "unit 'in' has no engine unit"
+  - node: parameter/shamir-howard-exponential-break-model-n-t0-folkman-2016-cast-iron.yml
+    reason: "unit 'breaks/(100 mi·yr)' has no engine unit"
+  - node: parameter/shamir-howard-exponential-break-model-n-t0-folkman-2016-ductile-iron.yml
+    reason: "unit 'breaks/(100 mi·yr)' has no engine unit"
   - node: parameter/shamir-howard-exponential-break-model-n-t0.yml
     reason: "standing is open"
 omitted_costs:

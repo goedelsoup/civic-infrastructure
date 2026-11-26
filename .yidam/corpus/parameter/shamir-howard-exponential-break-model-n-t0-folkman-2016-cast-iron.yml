@@ -1,0 +1,39 @@
+class: parameter
+label: "Shamir–Howard base-year break rate N(t0), cast iron, US and Canada pooled, 2016 (Folkman 2018)"
+description: |
+  A base-year break rate for the [Shamir–Howard exponential break-rate
+  model](../model/shamir-howard-exponential-break-model.yml), read from a survey rather than a
+  fit. [Folkman's 2018 survey](../finding/folkman-2018-us-canada-main-break-rates.yml) of 281
+  US and Canadian utilities gives cast iron mains 34.8 breaks/(100 mi·yr) over a 12-month period
+  mostly in 2016, as total failures over total length. Split by country, it is 33.2 in the US
+  and 48.4 in Canada
+  ([Folkman 2018](../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md))
+  [verified].
+  The 2002 restatement takes N(t0) at "a reference year to for which the breakage rate is
+  known", so a surveyed rate can serve as one, with t0 = 2016 [inference]. It is a
+  mixed-age network's rate, not a cohort's, and not the rate of new pipe [inference].
+  Of the detailed survey's cast iron, 82% is over 50 years old, and its rate runs from
+  4.93 to 57.20 across the report's corrosion-index categories [verified]. No growth coefficient
+  is fitted with it, so it sets a starting level and no trajectory [inference].
+  The respondents chose themselves, and the survey was supported by the Uni-Bell PVC Pipe
+  Association [verified].
+properties:
+  symbol: "N(t0)"
+  parameter_set: "Folkman 2018, cast iron, US and Canada pooled, 2016"
+  unit: "breaks/(100 mi·yr)"
+  distribution: point
+  value: 34.8
+  basis: derived
+  valid_over: "cast iron supply mains of 3 in. and over in 281 self-selected US and Canadian utilities, all ages together; failures from construction damage or service tapping excluded; a 12-month period mostly in 2016, t0 = 2016"
+  standing: inference
+links:
+  - target: ../model/shamir-howard-exponential-break-model.yml
+    relationship: parameter-of
+  - target: ../finding/folkman-2018-us-canada-main-break-rates.yml
+    relationship: estimated-by
+    claim_tag: inference
+    source: wayback-20220209115717-https-swefcapps-unm-edu-britool
+  - target: ../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
