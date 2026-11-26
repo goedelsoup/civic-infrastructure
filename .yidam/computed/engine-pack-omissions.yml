@@ -1,27 +1,27 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: e80554f85c17f06906feef19918b74e80eac0f85
+input_commit: 9db9476cb6acf7ff5a83a65f6c7868d479c6dd8b
 exported:
   models: 5
-  parameter_sets: 12
-  parameters: 105
+  parameter_sets: 15
+  parameters: 132
   scenarios: 0
   fixtures: 0
   effects: 2
-  costs: 44
+  costs: 49
   revenues: 3
-  price_indices: 2
+  price_indices: 3
 models:
   - model: model/aashto-1993-flexible-structural-number.yml
-    sets: [wayback-20080922204929-http-www-fhwa-dot-gov-engineering]
+    sets: [wayback-20080922204929-http-www-fhwa-dot-gov-engineering, wayback-20250626082346-https-www-intrans-iastate-edu-wp]
   - model: model/design-esal-accumulation.yml
-    sets: [ts-w-working-paper-3-pdf-1998-loaded-flexible, king-county-metro-1987-50-full, fwa-ang-toh-and-goh-1993, pavement-interactive-table-2-fhwa-classes-2001, nhi-05-037-main-highway-2006, florida-dot-1993-wim-flexible-sn-3, florida-dot-1993-wim-flexible-sn-5]
+    sets: [ts-w-working-paper-3-pdf-1998-loaded-flexible, king-county-metro-1987-50-full, fwa-ang-toh-and-goh-1993, pavement-interactive-table-2-fhwa-classes-2001, nhi-05-037-main-highway-2006, florida-dot-1993-wim-flexible-sn-3, florida-dot-1993-wim-flexible-sn-5, sudas-2019-iowa-urban-truck-mixes-flexible]
   - model: model/hers-pavement-improvement.yml
     sets: [wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot]
   - model: model/ieee-c57-91-insulation-aging-acceleration.yml
     sets: [wayback-20260115191652-https-arxiv-org-pdf-1805-00630, wayback-20241228130443-http-arxiv-org-pdf-1807-03225]
   - model: model/shamir-howard-exponential-break-model.yml
-    sets: [wayback-20240415051830-https-pp-bme-hu-ci-article-download]
+    sets: [kleiner-and-rajani-2002-ottawa-carleton-cast-and-ductile-iron-time-only-1973-98, shamir-and-howard-1979-and-tabesh-et-al-2009-restated-range]
 omitted_models: []
 omitted_parameters:
   - node: parameter/aashto-1993-flexible-structural-number-m-r-silty-clay.yml

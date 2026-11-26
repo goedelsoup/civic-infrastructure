@@ -86,6 +86,7 @@ description: |
   form, so ψ would not be A even if it were printed [inference].
 properties:
   symbol: "A"
+  parameter_set: "Shamir and Howard 1979 and Tabesh et al. 2009, restated range"
   unit: "per year"
   distribution: observed-range
   lower: 0.05

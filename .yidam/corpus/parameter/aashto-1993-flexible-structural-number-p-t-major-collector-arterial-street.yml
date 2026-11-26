@@ -1,0 +1,26 @@
+class: parameter
+label: "AASHTO 1993 terminal serviceability p_t, major collector and arterial streets (Iowa SUDAS 2019)"
+description: |
+  The terminal serviceability index p_t of the [AASHTO 1993 flexible pavement design
+  equation](../model/aashto-1993-flexible-structural-number.yml), for city streets. Iowa's
+  SUDAS manual recommends p_t by street class, and gives 2.50 to "Major Collectors and Arterials" (Table 5F-1.02) [verified].
+  p_t is there "the lowest acceptable level before resurfacing or reconstruction becomes necessary" [verified].
+  It is the value NHI-05-037 gives as the floor for [major highways](aashto-1993-flexible-structural-number-p-t-major-highway.yml), here recommended for city arterials and major collectors [verified].
+  The manual names no traffic that places a street in a class [open].
+  Source: [Iowa SUDAS 5F-1](../../catalog/wayback-20250626082346-https-www-intrans-iastate-edu-wp.md) §B.1b, Tables 5F-1.02 and 5F-1.12.
+  p_t of 2.50, SUDAS's terminal serviceability for major collector and arterial streets. [verified]
+properties:
+  symbol: "p_t"
+  value: 2.5
+  unit: "dimensionless"
+  distribution: point
+  basis: standard
+  valid_over: "city major collector and arterial streets in Iowa jurisdictions under the AASHTO 1993 method, as SUDAS 2019 recommends; no traffic bound on the class"
+  standing: verified
+links:
+  - target: ../model/aashto-1993-flexible-structural-number.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20250626082346-https-www-intrans-iastate-edu-wp.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

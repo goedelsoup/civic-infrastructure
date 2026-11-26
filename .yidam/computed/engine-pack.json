@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "e80554f85c17f06906feef19918b74e80eac0f85",
+  "corpus_commit": "9db9476cb6acf7ff5a83a65f6c7868d479c6dd8b",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -315,6 +315,48 @@
               }
             }
           ]
+        },
+        {
+          "id": "wayback-20250626082346-https-www-intrans-iastate-edu-wp",
+          "label": "wayback-20250626082346-https-www-intrans-iastate-edu-wp",
+          "parameters": [
+            {
+              "name": "p_t_local_residential_street",
+              "symbol": "p_t",
+              "value": 2.0,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-p-t-local-residential-street.yml",
+                "span": "value: 2.0",
+                "tier_span": "It is below the [floor for major highways](aashto-1993-flexible-structural-number-p-t-major-highway.yml), so a local street may wear further before it is rebuilt [inference]. The thickness tables assume \"Local Roads = 2.00\" [verified]"
+              }
+            },
+            {
+              "name": "p_t_major_collector_arterial_street",
+              "symbol": "p_t",
+              "value": 2.5,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-p-t-major-collector-arterial-street.yml",
+                "span": "value: 2.5",
+                "tier_span": "It is the value NHI-05-037 gives as the floor for [major highways](aashto-1993-flexible-structural-number-p-t-major-highway.yml), here recommended for city arterials and major collectors [verified]"
+              }
+            },
+            {
+              "name": "p_t_minor_collector_street",
+              "symbol": "p_t",
+              "value": 2.25,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-p-t-minor-collector-street.yml",
+                "span": "value: 2.25",
+                "tier_span": "The thickness tables assume \"Collector Roads = 2.25\" for every collector, though Table 5F-1.02 puts major collectors at 2.50 [verified]"
+              }
+            }
+          ]
         }
       ]
     },
@@ -438,6 +480,30 @@
               }
             },
             {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
+              }
+            },
+            {
               "name": "y_high_volume_urban",
               "symbol": "Y",
               "distribution": {
@@ -498,6 +564,30 @@
                 "span": "value: 1.6",
                 "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
                 "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
               }
             },
             {
@@ -587,6 +677,30 @@
                 "span": "value: 2.0",
                 "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
                 "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
               }
             },
             {
@@ -767,6 +881,30 @@
                 "span": "value: 1.2",
                 "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
                 "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
               }
             },
             {
@@ -963,6 +1101,30 @@
               }
             },
             {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
+              }
+            },
+            {
               "name": "y_high_volume_urban",
               "symbol": "Y",
               "distribution": {
@@ -1026,6 +1188,30 @@
               }
             },
             {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
+              }
+            },
+            {
               "name": "y_high_volume_urban",
               "symbol": "Y",
               "distribution": {
@@ -1086,6 +1272,143 @@
                 "span": "value: 0.99",
                 "tier_span": "ratio of counts, and the pack carries it as dimensionless [inference]",
                 "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
+              }
+            },
+            {
+              "name": "y_high_volume_urban",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 30,
+                "max": 50
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-high-volume-urban.yml",
+                "span": "lower: 30\n  upper: 50",
+                "tier_span": "Y from 30 to 50 years, AASHTO's analysis period for high-volume urban roads. [verified]"
+              }
+            },
+            {
+              "name": "y_initial_service_life_flexible",
+              "symbol": "Y",
+              "value": 15,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-initial-service-life-flexible.yml",
+                "span": "value: 15",
+                "tier_span": "Y of 15 years, the typical initial service life of a flexible pavement. [verified]"
+              }
+            },
+            {
+              "name": "y_low_volume_paved",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 15,
+                "max": 25
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-low-volume-paved.yml",
+                "span": "lower: 15\n  upper: 25",
+                "tier_span": "Y from 15 to 25 years, AASHTO's analysis period for low-volume paved roads. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "sudas-2019-iowa-urban-truck-mixes-flexible",
+          "label": "SUDAS 2019 Iowa urban truck mixes, flexible (wayback-20250626082346-https-www-intrans-iastate-edu-wp)",
+          "parameters": [
+            {
+              "name": "tf_type_a",
+              "symbol": "T_f",
+              "value": 0.492,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-type-a-2019.yml",
+                "span": "value: 0.492",
+                "tier_span": "It is a factor for the whole truck share T, not one class, so T · Tf is the share times this factor [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_type_b",
+              "symbol": "T_f",
+              "value": 0.677,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-type-b-2019.yml",
+                "span": "value: 0.677",
+                "tier_span": "It is a factor for the whole truck share T, not one class, so T · Tf is the share times this factor [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_type_c",
+              "symbol": "T_f",
+              "value": 0.919,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-type-c-2019.yml",
+                "span": "value: 0.919",
+                "tier_span": "It is a factor for the whole truck share T, not one class, so T · Tf is the share times this factor [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
               }
             },
             {
@@ -1519,8 +1842,38 @@
       },
       "parameter_sets": [
         {
-          "id": "wayback-20240415051830-https-pp-bme-hu-ci-article-download",
-          "label": "wayback-20240415051830-https-pp-bme-hu-ci-article-download",
+          "id": "kleiner-and-rajani-2002-ottawa-carleton-cast-and-ductile-iron-time-only-1973-98",
+          "label": "Kleiner and Rajani 2002, Ottawa-Carleton cast and ductile iron, time only, 1973–98 (wayback-20251206074003-https-nrc-publications-canada-ca-eng)",
+          "parameters": [
+            {
+              "name": "a",
+              "symbol": "A",
+              "value": 0.027,
+              "unit": "1/yr",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/shamir-howard-exponential-break-model-a-2002.yml",
+                "span": "value: 0.027",
+                "tier_span": "pipe-age coefficient for one cohort [inference]"
+              }
+            },
+            {
+              "name": "n_t0",
+              "symbol": "N(t0)",
+              "value": 0.054,
+              "unit": "1/(km*yr)",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/shamir-howard-exponential-break-model-n-t0-2002.yml",
+                "span": "value: 0.054",
+                "tier_span": "year, not the rate of new pipe [inference]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "shamir-and-howard-1979-and-tabesh-et-al-2009-restated-range",
+          "label": "Shamir and Howard 1979 and Tabesh et al. 2009, restated range (wayback-20240415051830-https-pp-bme-hu-ci-article-download)",
           "parameters": [
             {
               "name": "a",
@@ -3337,6 +3690,111 @@
       "jurisdiction": "Florida"
     },
     {
+      "node": "lifecycle-cost/florida-u01-urban-arterial-two-lane-undivided-new-construction-estimate-2021.yml",
+      "label": "New Construction of One Mile of 2-lane undivided urban arterial with 4-ft bike lanes, FDOT Cost-Per-Mile Model U01 (October 2021)",
+      "value": 4285161.73,
+      "unit": "USD2021/mi",
+      "price_year_note": "October 2021, the model's \"October 2021 Update\"",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/florida-u01-urban-arterial-two-lane-undivided-new-construction-estimate-2021.yml",
+        "span": "$4,285,161.73, version 16-P, \"October 2021 Update\"",
+        "tier_span": "programmanagement.md)) [verified]",
+        "note": "One mile of new road built where there was none, every lane of it; generic, not a cost anyone paid."
+      },
+      "scope": {
+        "node": "lifecycle-cost/florida-u01-urban-arterial-two-lane-undivided-new-construction-estimate-2021.yml",
+        "span": "FDOT Long Range Estimating cost-per-mile model U01, statewide, version 16-P (October 2021 update): pay-item quantities × weighted average unit prices from clearing and earthwork to lighting, with maintenance of traffic, mobilization and a contingency; no right of way, design or utility relocation. Generic, not based on actual construction projects, by FDOT's own disclaimer. Not a bid or outturn.",
+        "tier_span": "for reference only [verified]",
+        "note": "No right of way, design, engineering or utility relocation, and no time to build [verified]."
+      },
+      "jurisdiction": "Florida"
+    },
+    {
+      "node": "lifecycle-cost/florida-u02-urban-arterial-three-lane-center-turn-new-construction-estimate-2021.yml",
+      "label": "New Construction of One Mile of 3-lane undivided urban arterial, center lane and 4-ft bike lanes, FDOT Cost-Per-Mile Model U02 (October 2021)",
+      "value": 4838900.28,
+      "unit": "USD2021/mi",
+      "price_year_note": "October 2021, the model's \"October 2021 Update\"",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/florida-u02-urban-arterial-three-lane-center-turn-new-construction-estimate-2021.yml",
+        "span": "$4,838,900.28, version 16-P, \"October 2021 Update\"",
+        "tier_span": "programmanagement.md)) [verified]",
+        "note": "One mile of new road built where there was none, every lane of it; generic, not a cost anyone paid."
+      },
+      "scope": {
+        "node": "lifecycle-cost/florida-u02-urban-arterial-three-lane-center-turn-new-construction-estimate-2021.yml",
+        "span": "FDOT Long Range Estimating cost-per-mile model U02, statewide, version 16-P (October 2021 update): pay-item quantities × weighted average unit prices from clearing and earthwork to lighting, with maintenance of traffic, mobilization and a contingency; no right of way, design or utility relocation. Generic, not based on actual construction projects, by FDOT's own disclaimer. Not a bid or outturn.",
+        "tier_span": "for reference only [verified]",
+        "note": "No right of way, design, engineering or utility relocation, and no time to build [verified]."
+      },
+      "jurisdiction": "Florida"
+    },
+    {
+      "node": "lifecycle-cost/florida-u03-urban-arterial-four-lane-undivided-new-construction-estimate-2021.yml",
+      "label": "New Construction of One Mile of 4-lane undivided urban arterial, 11-ft lanes and 4-ft bike lanes, FDOT Cost-Per-Mile Model U03 (October 2021)",
+      "value": 5263198.95,
+      "unit": "USD2021/mi",
+      "price_year_note": "October 2021, the model's \"October 2021 Update\"",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/florida-u03-urban-arterial-four-lane-undivided-new-construction-estimate-2021.yml",
+        "span": "$5,263,198.95, version 16-P, \"October 2021 Update\"",
+        "tier_span": "programmanagement.md)) [verified]",
+        "note": "One mile of new road built where there was none, every lane of it; generic, not a cost anyone paid."
+      },
+      "scope": {
+        "node": "lifecycle-cost/florida-u03-urban-arterial-four-lane-undivided-new-construction-estimate-2021.yml",
+        "span": "FDOT Long Range Estimating cost-per-mile model U03, statewide, version 16-P (October 2021 update): pay-item quantities × weighted average unit prices from clearing and earthwork to lighting, with maintenance of traffic, mobilization and a contingency; no right of way, design or utility relocation. Generic, not based on actual construction projects, by FDOT's own disclaimer. Not a bid or outturn.",
+        "tier_span": "for reference only [verified]",
+        "note": "No right of way, design, engineering or utility relocation, and no time to build [verified]."
+      },
+      "jurisdiction": "Florida"
+    },
+    {
+      "node": "lifecycle-cost/florida-u07-urban-arterial-five-lane-center-turn-new-construction-estimate-2021.yml",
+      "label": "New Construction of One Mile of 5-lane undivided urban arterial, 11-ft lanes, 12-ft center turn lane and 4-ft bike lanes, FDOT Cost-Per-Mile Model U07 (October 2021)",
+      "value": 6106970.11,
+      "unit": "USD2021/mi",
+      "price_year_note": "October 2021, the model's \"October 2021 Update\"",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/florida-u07-urban-arterial-five-lane-center-turn-new-construction-estimate-2021.yml",
+        "span": "$6,106,970.11, version 16-P, \"October 2021 Update\"",
+        "tier_span": "programmanagement.md)) [verified]",
+        "note": "One mile of new road built where there was none, every lane of it; generic, not a cost anyone paid."
+      },
+      "scope": {
+        "node": "lifecycle-cost/florida-u07-urban-arterial-five-lane-center-turn-new-construction-estimate-2021.yml",
+        "span": "FDOT Long Range Estimating cost-per-mile model U07, statewide, version 16-P (October 2021 update): pay-item quantities × weighted average unit prices from clearing and earthwork to lighting, with maintenance of traffic, mobilization and a contingency; no right of way, design or utility relocation. Generic, not based on actual construction projects, by FDOT's own disclaimer. Not a bid or outturn.",
+        "tier_span": "for reference only [verified]",
+        "note": "No right of way, design, engineering or utility relocation, and no time to build [verified]."
+      },
+      "jurisdiction": "Florida"
+    },
+    {
+      "node": "lifecycle-cost/florida-u08-urban-arterial-six-lane-divided-new-construction-estimate-2021.yml",
+      "label": "New Construction of One Mile of 6-lane divided urban arterial, 11-ft lanes, 22-ft median and 4-ft bike lanes, FDOT Cost-Per-Mile Model U08 (October 2021)",
+      "value": 9009892.98,
+      "unit": "USD2021/mi",
+      "price_year_note": "October 2021, the model's \"October 2021 Update\"",
+      "tier": "verified",
+      "source": {
+        "node": "lifecycle-cost/florida-u08-urban-arterial-six-lane-divided-new-construction-estimate-2021.yml",
+        "span": "$9,009,892.98, version 15-P, \"October 2021 Update\"",
+        "tier_span": "programmanagement.md)) [verified]",
+        "note": "One mile of new road built where there was none, every lane of it; generic, not a cost anyone paid."
+      },
+      "scope": {
+        "node": "lifecycle-cost/florida-u08-urban-arterial-six-lane-divided-new-construction-estimate-2021.yml",
+        "span": "FDOT Long Range Estimating cost-per-mile model U08, statewide, version 15-P (October 2021 update): pay-item quantities × weighted average unit prices from clearing and earthwork to lighting, with maintenance of traffic, mobilization and a contingency; no right of way, design or utility relocation. Generic, not based on actual construction projects, by FDOT's own disclaimer. Not a bid or outturn.",
+        "tier_span": "for reference only [verified]",
+        "note": "No right of way, design, engineering or utility relocation, and no time to build [verified]."
+      },
+      "jurisdiction": "Florida"
+    },
+    {
       "node": "lifecycle-cost/lubbock-4-inch-water-main-aggregate-cost-2022.yml",
       "label": "4-Inch Water Main, Lubbock Aggregate Cost per Foot (December 2022)",
       "value": 45,
@@ -4165,6 +4623,478 @@
         "span": "Engineering News-Record's Construction Cost Index, the 20-city series, as ENR's history",
         "tier_span": "enr-com-economics.md)) [verified]",
         "note": "The values are as ENR prints them, verified. The jurisdiction is a 20-city average of United States cities, which the node's measured-in edge holds at inference."
+      },
+      "jurisdiction": "United States"
+    },
+    {
+      "node": "price-index/fhwa-national-highway-construction-cost-index-quarterly.yml",
+      "label": "FHWA National Highway Construction Cost Index (NHCCI), Quarterly",
+      "publisher": "U.S. Federal Highway Administration",
+      "scope": "\"Index of highway construction cost\", column \"NHCCI\" (field `nhcci`) of the data.transportation.gov dataset \"NHCCI\" (r94d-n4f9), which \"contains the quarterly NHCCI estimates as well as the Seasonally Adjusted NHCCI and Component Contributions to Changes in NHCCI\".",
+      "base_note": "The base is not printed in the dataset read. The index is 1 at 2003 Q1, which the node reads as its base at inference; a ratio of two quarters of the series needs no base.",
+      "period": "quarterly",
+      "unit": "index",
+      "values": [
+        {
+          "year": "2003-Q1",
+          "value": 1,
+          "span": "- year: \"2003\"\n      quarter: Q1\n      value: 1",
+          "note": "1, the value the node reads as the series' base, at inference."
+        },
+        {
+          "year": "2003-Q2",
+          "value": 1.009624,
+          "span": "- year: \"2003\"\n      quarter: Q2\n      value: 1.009624"
+        },
+        {
+          "year": "2003-Q3",
+          "value": 1.02399,
+          "span": "- year: \"2003\"\n      quarter: Q3\n      value: 1.02399"
+        },
+        {
+          "year": "2003-Q4",
+          "value": 1.021636,
+          "span": "- year: \"2003\"\n      quarter: Q4\n      value: 1.021636"
+        },
+        {
+          "year": "2004-Q1",
+          "value": 1.045945,
+          "span": "- year: \"2004\"\n      quarter: Q1\n      value: 1.045945"
+        },
+        {
+          "year": "2004-Q2",
+          "value": 1.100941,
+          "span": "- year: \"2004\"\n      quarter: Q2\n      value: 1.100941"
+        },
+        {
+          "year": "2004-Q3",
+          "value": 1.143055,
+          "span": "- year: \"2004\"\n      quarter: Q3\n      value: 1.143055"
+        },
+        {
+          "year": "2004-Q4",
+          "value": 1.149222,
+          "span": "- year: \"2004\"\n      quarter: Q4\n      value: 1.149222"
+        },
+        {
+          "year": "2005-Q1",
+          "value": 1.240895,
+          "span": "- year: \"2005\"\n      quarter: Q1\n      value: 1.240895"
+        },
+        {
+          "year": "2005-Q2",
+          "value": 1.281448,
+          "span": "- year: \"2005\"\n      quarter: Q2\n      value: 1.281448"
+        },
+        {
+          "year": "2005-Q3",
+          "value": 1.371839,
+          "span": "- year: \"2005\"\n      quarter: Q3\n      value: 1.371839"
+        },
+        {
+          "year": "2005-Q4",
+          "value": 1.412496,
+          "span": "- year: \"2005\"\n      quarter: Q4\n      value: 1.412496"
+        },
+        {
+          "year": "2006-Q1",
+          "value": 1.448616,
+          "span": "- year: \"2006\"\n      quarter: Q1\n      value: 1.448616"
+        },
+        {
+          "year": "2006-Q2",
+          "value": 1.52135,
+          "span": "- year: \"2006\"\n      quarter: Q2\n      value: 1.52135"
+        },
+        {
+          "year": "2006-Q3",
+          "value": 1.618392,
+          "span": "- year: \"2006\"\n      quarter: Q3\n      value: 1.618392"
+        },
+        {
+          "year": "2006-Q4",
+          "value": 1.552662,
+          "span": "- year: \"2006\"\n      quarter: Q4\n      value: 1.552662"
+        },
+        {
+          "year": "2007-Q1",
+          "value": 1.563617,
+          "span": "- year: \"2007\"\n      quarter: Q1\n      value: 1.563617"
+        },
+        {
+          "year": "2007-Q2",
+          "value": 1.561181,
+          "span": "- year: \"2007\"\n      quarter: Q2\n      value: 1.561181"
+        },
+        {
+          "year": "2007-Q3",
+          "value": 1.53754,
+          "span": "- year: \"2007\"\n      quarter: Q3\n      value: 1.53754"
+        },
+        {
+          "year": "2007-Q4",
+          "value": 1.514275,
+          "span": "- year: \"2007\"\n      quarter: Q4\n      value: 1.514275"
+        },
+        {
+          "year": "2008-Q1",
+          "value": 1.568627,
+          "span": "- year: \"2008\"\n      quarter: Q1\n      value: 1.568627"
+        },
+        {
+          "year": "2008-Q2",
+          "value": 1.644059,
+          "span": "- year: \"2008\"\n      quarter: Q2\n      value: 1.644059"
+        },
+        {
+          "year": "2008-Q3",
+          "value": 1.784774,
+          "span": "- year: \"2008\"\n      quarter: Q3\n      value: 1.784774"
+        },
+        {
+          "year": "2008-Q4",
+          "value": 1.626675,
+          "span": "- year: \"2008\"\n      quarter: Q4\n      value: 1.626675"
+        },
+        {
+          "year": "2009-Q1",
+          "value": 1.49997,
+          "span": "- year: \"2009\"\n      quarter: Q1\n      value: 1.49997"
+        },
+        {
+          "year": "2009-Q2",
+          "value": 1.439771,
+          "span": "- year: \"2009\"\n      quarter: Q2\n      value: 1.439771"
+        },
+        {
+          "year": "2009-Q3",
+          "value": 1.429229,
+          "span": "- year: \"2009\"\n      quarter: Q3\n      value: 1.429229"
+        },
+        {
+          "year": "2009-Q4",
+          "value": 1.402628,
+          "span": "- year: \"2009\"\n      quarter: Q4\n      value: 1.402628"
+        },
+        {
+          "year": "2010-Q1",
+          "value": 1.441913,
+          "span": "- year: \"2010\"\n      quarter: Q1\n      value: 1.441913"
+        },
+        {
+          "year": "2010-Q2",
+          "value": 1.438427,
+          "span": "- year: \"2010\"\n      quarter: Q2\n      value: 1.438427"
+        },
+        {
+          "year": "2010-Q3",
+          "value": 1.446513,
+          "span": "- year: \"2010\"\n      quarter: Q3\n      value: 1.446513"
+        },
+        {
+          "year": "2010-Q4",
+          "value": 1.429966,
+          "span": "- year: \"2010\"\n      quarter: Q4\n      value: 1.429966"
+        },
+        {
+          "year": "2011-Q1",
+          "value": 1.456828,
+          "span": "- year: \"2011\"\n      quarter: Q1\n      value: 1.456828"
+        },
+        {
+          "year": "2011-Q2",
+          "value": 1.500597,
+          "span": "- year: \"2011\"\n      quarter: Q2\n      value: 1.500597"
+        },
+        {
+          "year": "2011-Q3",
+          "value": 1.541206,
+          "span": "- year: \"2011\"\n      quarter: Q3\n      value: 1.541206"
+        },
+        {
+          "year": "2011-Q4",
+          "value": 1.541088,
+          "span": "- year: \"2011\"\n      quarter: Q4\n      value: 1.541088"
+        },
+        {
+          "year": "2012-Q1",
+          "value": 1.576907,
+          "span": "- year: \"2012\"\n      quarter: Q1\n      value: 1.576907"
+        },
+        {
+          "year": "2012-Q2",
+          "value": 1.626998,
+          "span": "- year: \"2012\"\n      quarter: Q2\n      value: 1.626998"
+        },
+        {
+          "year": "2012-Q3",
+          "value": 1.595538,
+          "span": "- year: \"2012\"\n      quarter: Q3\n      value: 1.595538"
+        },
+        {
+          "year": "2012-Q4",
+          "value": 1.607117,
+          "span": "- year: \"2012\"\n      quarter: Q4\n      value: 1.607117"
+        },
+        {
+          "year": "2013-Q1",
+          "value": 1.59082,
+          "span": "- year: \"2013\"\n      quarter: Q1\n      value: 1.59082"
+        },
+        {
+          "year": "2013-Q2",
+          "value": 1.623509,
+          "span": "- year: \"2013\"\n      quarter: Q2\n      value: 1.623509"
+        },
+        {
+          "year": "2013-Q3",
+          "value": 1.644783,
+          "span": "- year: \"2013\"\n      quarter: Q3\n      value: 1.644783"
+        },
+        {
+          "year": "2013-Q4",
+          "value": 1.59307,
+          "span": "- year: \"2013\"\n      quarter: Q4\n      value: 1.59307"
+        },
+        {
+          "year": "2014-Q1",
+          "value": 1.627779,
+          "span": "- year: \"2014\"\n      quarter: Q1\n      value: 1.627779"
+        },
+        {
+          "year": "2014-Q2",
+          "value": 1.669892,
+          "span": "- year: \"2014\"\n      quarter: Q2\n      value: 1.669892"
+        },
+        {
+          "year": "2014-Q3",
+          "value": 1.735101,
+          "span": "- year: \"2014\"\n      quarter: Q3\n      value: 1.735101"
+        },
+        {
+          "year": "2014-Q4",
+          "value": 1.693793,
+          "span": "- year: \"2014\"\n      quarter: Q4\n      value: 1.693793"
+        },
+        {
+          "year": "2015-Q1",
+          "value": 1.719765,
+          "span": "- year: \"2015\"\n      quarter: Q1\n      value: 1.719765"
+        },
+        {
+          "year": "2015-Q2",
+          "value": 1.704847,
+          "span": "- year: \"2015\"\n      quarter: Q2\n      value: 1.704847"
+        },
+        {
+          "year": "2015-Q3",
+          "value": 1.706301,
+          "span": "- year: \"2015\"\n      quarter: Q3\n      value: 1.706301"
+        },
+        {
+          "year": "2015-Q4",
+          "value": 1.662658,
+          "span": "- year: \"2015\"\n      quarter: Q4\n      value: 1.662658"
+        },
+        {
+          "year": "2016-Q1",
+          "value": 1.631144,
+          "span": "- year: \"2016\"\n      quarter: Q1\n      value: 1.631144"
+        },
+        {
+          "year": "2016-Q2",
+          "value": 1.677906,
+          "span": "- year: \"2016\"\n      quarter: Q2\n      value: 1.677906"
+        },
+        {
+          "year": "2016-Q3",
+          "value": 1.679756,
+          "span": "- year: \"2016\"\n      quarter: Q3\n      value: 1.679756"
+        },
+        {
+          "year": "2016-Q4",
+          "value": 1.653447,
+          "span": "- year: \"2016\"\n      quarter: Q4\n      value: 1.653447"
+        },
+        {
+          "year": "2017-Q1",
+          "value": 1.617234,
+          "span": "- year: \"2017\"\n      quarter: Q1\n      value: 1.617234"
+        },
+        {
+          "year": "2017-Q2",
+          "value": 1.684628,
+          "span": "- year: \"2017\"\n      quarter: Q2\n      value: 1.684628"
+        },
+        {
+          "year": "2017-Q3",
+          "value": 1.734304,
+          "span": "- year: \"2017\"\n      quarter: Q3\n      value: 1.734304"
+        },
+        {
+          "year": "2017-Q4",
+          "value": 1.661883,
+          "span": "- year: \"2017\"\n      quarter: Q4\n      value: 1.661883"
+        },
+        {
+          "year": "2018-Q1",
+          "value": 1.674676,
+          "span": "- year: \"2018\"\n      quarter: Q1\n      value: 1.674676"
+        },
+        {
+          "year": "2018-Q2",
+          "value": 1.752068,
+          "span": "- year: \"2018\"\n      quarter: Q2\n      value: 1.752068"
+        },
+        {
+          "year": "2018-Q3",
+          "value": 1.844641,
+          "span": "- year: \"2018\"\n      quarter: Q3\n      value: 1.844641"
+        },
+        {
+          "year": "2018-Q4",
+          "value": 1.873043,
+          "span": "- year: \"2018\"\n      quarter: Q4\n      value: 1.873043"
+        },
+        {
+          "year": "2019-Q1",
+          "value": 1.849188,
+          "span": "- year: \"2019\"\n      quarter: Q1\n      value: 1.849188"
+        },
+        {
+          "year": "2019-Q2",
+          "value": 1.954851097,
+          "span": "- year: \"2019\"\n      quarter: Q2\n      value: 1.954851097",
+          "note": "The first value printed to nine decimal places; through 2019 Q1 the series is printed to six."
+        },
+        {
+          "year": "2019-Q3",
+          "value": 1.971934754,
+          "span": "- year: \"2019\"\n      quarter: Q3\n      value: 1.971934754"
+        },
+        {
+          "year": "2019-Q4",
+          "value": 1.92261743,
+          "span": "- year: \"2019\"\n      quarter: Q4\n      value: 1.92261743"
+        },
+        {
+          "year": "2020-Q1",
+          "value": 1.968679539,
+          "span": "- year: \"2020\"\n      quarter: Q1\n      value: 1.968679539"
+        },
+        {
+          "year": "2020-Q2",
+          "value": 1.96474271,
+          "span": "- year: \"2020\"\n      quarter: Q2\n      value: 1.96474271"
+        },
+        {
+          "year": "2020-Q3",
+          "value": 1.889677421,
+          "span": "- year: \"2020\"\n      quarter: Q3\n      value: 1.889677421"
+        },
+        {
+          "year": "2020-Q4",
+          "value": 1.860110208,
+          "span": "- year: \"2020\"\n      quarter: Q4\n      value: 1.860110208"
+        },
+        {
+          "year": "2021-Q1",
+          "value": 1.91116954,
+          "span": "- year: \"2021\"\n      quarter: Q1\n      value: 1.91116954"
+        },
+        {
+          "year": "2021-Q2",
+          "value": 2.036274797,
+          "span": "- year: \"2021\"\n      quarter: Q2\n      value: 2.036274797"
+        },
+        {
+          "year": "2021-Q3",
+          "value": 2.107518832,
+          "span": "- year: \"2021\"\n      quarter: Q3\n      value: 2.107518832"
+        },
+        {
+          "year": "2021-Q4",
+          "value": 2.18210826,
+          "span": "- year: \"2021\"\n      quarter: Q4\n      value: 2.18210826"
+        },
+        {
+          "year": "2022-Q1",
+          "value": 2.284086099,
+          "span": "- year: \"2022\"\n      quarter: Q1\n      value: 2.284086099"
+        },
+        {
+          "year": "2022-Q2",
+          "value": 2.555465592,
+          "span": "- year: \"2022\"\n      quarter: Q2\n      value: 2.555465592"
+        },
+        {
+          "year": "2022-Q3",
+          "value": 2.78198294,
+          "span": "- year: \"2022\"\n      quarter: Q3\n      value: 2.78198294"
+        },
+        {
+          "year": "2022-Q4",
+          "value": 2.783970683,
+          "span": "- year: \"2022\"\n      quarter: Q4\n      value: 2.783970683"
+        },
+        {
+          "year": "2023-Q1",
+          "value": 2.84260608,
+          "span": "- year: \"2023\"\n      quarter: Q1\n      value: 2.84260608"
+        },
+        {
+          "year": "2023-Q2",
+          "value": 2.968720527,
+          "span": "- year: \"2023\"\n      quarter: Q2\n      value: 2.968720527"
+        },
+        {
+          "year": "2023-Q3",
+          "value": 3.129812483,
+          "span": "- year: \"2023\"\n      quarter: Q3\n      value: 3.129812483"
+        },
+        {
+          "year": "2023-Q4",
+          "value": 3.115808219,
+          "span": "- year: \"2023\"\n      quarter: Q4\n      value: 3.115808219"
+        },
+        {
+          "year": "2024-Q1",
+          "value": 3.191321352,
+          "span": "- year: \"2024\"\n      quarter: Q1\n      value: 3.191321352"
+        },
+        {
+          "year": "2024-Q2",
+          "value": 3.16074104,
+          "span": "- year: \"2024\"\n      quarter: Q2\n      value: 3.16074104"
+        },
+        {
+          "year": "2024-Q3",
+          "value": 3.362867071,
+          "span": "- year: \"2024\"\n      quarter: Q3\n      value: 3.362867071"
+        },
+        {
+          "year": "2024-Q4",
+          "value": 3.232646078,
+          "span": "- year: \"2024\"\n      quarter: Q4\n      value: 3.232646078",
+          "note": "Printed 3.232905682 in a 2025 release and 3.232646078 in this one: values are revised as quarters are added."
+        },
+        {
+          "year": "2025-Q1",
+          "value": 3.161756444,
+          "span": "- year: \"2025\"\n      quarter: Q1\n      value: 3.161756444"
+        },
+        {
+          "year": "2025-Q2",
+          "value": 3.208245619,
+          "span": "- year: \"2025\"\n      quarter: Q2\n      value: 3.208245619"
+        }
+      ],
+      "tier": "verified",
+      "source": {
+        "node": "price-index/fhwa-national-highway-construction-cost-index-quarterly.yml",
+        "span": "The Federal Highway Administration's National Highway Construction Cost Index, the quarterly",
+        "tier_span": "data-transportation-gov-api.md)) [verified]",
+        "note": "The values are as FHWA's dataset prints them, verified, in the release whose rows were updated on 2026-01-06; a later release may revise them. Quarterly only: no annual average and no month is printed, so no year has one value, 2025 included, which has Q1 and Q2. Nothing before 2003 Q1: it cannot carry a 2002 line. Highway construction, which the node does not hold to be a city's. The jurisdiction is read from the index's name, at inference."
       },
       "jurisdiction": "United States"
     }

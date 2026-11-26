@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 61fdcdd2da7080d808803a42629d3b444fa83b4dd0fd4995f059268767f5d287
+input_state: 714079ca7ecebec8fc9ac9a5bebbed58d3166991a90976685ab35ef20cc23a8e
 input:
-  commit: e80554f85c17f06906feef19918b74e80eac0f85
+  commit: 9db9476cb6acf7ff5a83a65f6c7868d479c6dd8b
   manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -27,7 +27,7 @@ input:
   - .yidam/corpus/price-index/**
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 09552b4de56bdfe785a95ccffa1609951bbb74dec8f9f73cbc6f2ad86c9e2e44
+    sha256: b83dc13e31d3869a6f66b9628a2beafe4e770afe08050ecccdca2e783b049965
   - path: .yidam/corpus/failure-mode/flexible-pavement-serviceability-loss.yml
     sha256: bdfa778f0101763412fd2c6d609b5efa7f08e5bfc05eb81c441720f2a895859b
   - path: .yidam/corpus/failure-mode/transformer-insulation-thermal-aging.yml
@@ -76,6 +76,16 @@ input:
     sha256: 920d27afd8463d87c36db40810719922f30b4c459420946d2f7c24b946f7d061
   - path: .yidam/corpus/lifecycle-cost/florida-sr70-multilane-roundabout-construction-estimate-2019.yml
     sha256: 13ec0663ba60e0d92f481f295cd73c6c995a562fbc5f3b14ab9ac64ef30e29e5
+  - path: .yidam/corpus/lifecycle-cost/florida-u01-urban-arterial-two-lane-undivided-new-construction-estimate-2021.yml
+    sha256: 88e21850ec9fb1c03b6ab4fb80eaebe0f22ecd8d18197631fa07cb62adeebaf6
+  - path: .yidam/corpus/lifecycle-cost/florida-u02-urban-arterial-three-lane-center-turn-new-construction-estimate-2021.yml
+    sha256: 3bba7374543ec45dc679b2040416663d4d452e7071fb0debb401996ef2f0b10e
+  - path: .yidam/corpus/lifecycle-cost/florida-u03-urban-arterial-four-lane-undivided-new-construction-estimate-2021.yml
+    sha256: 3f9d5fcfda7a9a60c320a51e65e445975c5ae49b3646e9c25cd8ac636262dafb
+  - path: .yidam/corpus/lifecycle-cost/florida-u07-urban-arterial-five-lane-center-turn-new-construction-estimate-2021.yml
+    sha256: e1e2a58e7ede963a569b58683f5a939f516912d8c19d90e644bb52a9d60ec8c6
+  - path: .yidam/corpus/lifecycle-cost/florida-u08-urban-arterial-six-lane-divided-new-construction-estimate-2021.yml
+    sha256: 745f45795fd186e1af89cf4c5af973d9066c486e004486bf9e18be2a7efa8eeb
   - path: .yidam/corpus/lifecycle-cost/florida-u18-urban-arterial-additional-lane-mill-resurface-estimate-2021.yml
     sha256: 1b90cbf810c7c91b52e4ec89a77bab984eec6ca94e4a27ec8b48848f58d49557
   - path: .yidam/corpus/lifecycle-cost/fort-worth-cast-iron-water-main-replacement-estimate-2023.yml
@@ -211,7 +221,7 @@ input:
   - path: .yidam/corpus/model/aashto-1993-flexible-structural-number.yml
     sha256: dec7ae6c481407e724aeb462e814db9a1788c75707b22ebb2fd8a94206d65a4c
   - path: .yidam/corpus/model/design-esal-accumulation.yml
-    sha256: afa8f6f245e96980f4664696201eaa6a932aa5a029806952919532de1a61e218
+    sha256: 8a997c83c57026eff8387a0557a415953671f2b5ac1f6b819933cc6e3fa4101c
   - path: .yidam/corpus/model/hers-pavement-improvement.yml
     sha256: cff07c3bd7dc52b26bc826a9c902ba08a920aff532a75f6a3935be1eecee37ce
   - path: .yidam/corpus/model/ieee-c57-91-insulation-aging-acceleration.yml
@@ -250,8 +260,14 @@ input:
     sha256: 862a38c4e568254da7d75471ae628f495403d68dd4daef6c7fb8c6d1ea36943b
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-mr-constant.yml
     sha256: 23e73000877f39fa974203d32315b657444e12539e5be10734d841b2ae9b1bad
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-p-t-local-residential-street.yml
+    sha256: b28ba80722b0656f8a31ebcafecb133084bf0f0869094e3b3280e666df9f1489
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-p-t-major-collector-arterial-street.yml
+    sha256: 8d3faaae14b51694eb035bf77001cbf4323b432ebe681224d4be22b916ff98e6
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-p-t-major-highway.yml
-    sha256: acbd346bfb8fd6b953a214ed2e26ae34351a331236ea7d6b1adc1696e1c6de89
+    sha256: d55f12d86d72ad258ed69f57ab179b0e2e97aaf2389ced7790f7d535b99c08f9
+  - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-p-t-minor-collector-street.yml
+    sha256: 1723233ceb9f434172ba44972d0e135aec3cb5d5665450e99d7de5446e1e7c13
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-psi-initial-ref.yml
     sha256: 90a25ba2c617000cf5b03ffa663fd4e1371f9f5b883e811861f14624af11f17c
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-psi-terminal-ref.yml
@@ -270,6 +286,8 @@ input:
     sha256: ef4a25a5f9ca50a083c88cfcc0ff944dfd0c7a31ce642071796a331d99d535a9
   - path: .yidam/corpus/parameter/aashto-1993-flexible-structural-number-z-r-urban-principal-arterial.yml
     sha256: f9fe30f8b1110c557ff2a29aba9195dd1b771cc7512a78e8fd609aedaef8df41
+  - path: .yidam/corpus/parameter/design-esal-accumulation-g-two-percent-fifty-years.yml
+    sha256: 7fc40840c195bf34c75463f86d96ce0f737acb91fbe22605319d817a60697ef0
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-2-s1-2-1998.yml
     sha256: 0d8ffd163aad3bcfa9bae9c22d76a139ce0cb66524eff9cc644587c3b7683969
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-3-axle-single-unit-1998.yml
@@ -340,6 +358,14 @@ input:
     sha256: f5e87837ee96dc02ed8e38a71dcf4932f934445094a3c3bd4427ebdd5c781397
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-tractor-semitrailer-1993.yml
     sha256: 103f30826af515d96e3a073f04d7bef1a8269f9d2ab3f16fc071e5af6bf36ecb
+  - path: .yidam/corpus/parameter/design-esal-accumulation-tf-type-a-2019.yml
+    sha256: e59cf8ab81c16a2a45bd7e35ec7a878e5c4f264175c00bb07e1e894b0646fb15
+  - path: .yidam/corpus/parameter/design-esal-accumulation-tf-type-b-2019.yml
+    sha256: a656ca997eed6fefe9648f10629f7d3aaeec3bfffb67edec1503bb7889ac964b
+  - path: .yidam/corpus/parameter/design-esal-accumulation-tf-type-c-2019.yml
+    sha256: 7be52db2b9ec9826ef274b678e87577741a1b5cde12949624b10528b615efc6a
+  - path: .yidam/corpus/parameter/design-esal-accumulation-y-city-street-analysis-period.yml
+    sha256: 38d67d18986955969d1853ddb1eba864473ac5bf39dc3c463c5b8684d1eeed5e
   - path: .yidam/corpus/parameter/design-esal-accumulation-y-high-volume-urban.yml
     sha256: d4a7e8f7a1dc0ac9c7e50c9e5bf7577637ceb262e5388cbc1a626125d18361f1
   - path: .yidam/corpus/parameter/design-esal-accumulation-y-initial-service-life-flexible.yml
@@ -401,7 +427,7 @@ input:
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-n.yml
     sha256: 298e0c46d2b8fdddd8f05cacf51acfa6c42c5676d69bd5025343904e8bf2ee36
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-r.yml
-    sha256: c53b8d881796f8fb8469ba8bd6d44cd5babef3b97d462641c04a57838773c8f9
+    sha256: f08e0290d690912c623d1cd0307238eafc00743ef92c234c803b4193b286b737
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-tau-to.yml
     sha256: 24c5eb32805f2f04ace0e90271fdd632f6e5979d975f0e1c3ab0e28b7fe893dd
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-tau-w.yml
@@ -410,10 +436,14 @@ input:
     sha256: 60e9ac1962a7b304107ff4ec7821678b8bd7df36ab29497d199b57465a170bec
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-theta-h-ref.yml
     sha256: 8ce92ec0bc491906a011b86cedc98afc1aaaa0dbf93c62ee6f8abd75f7b8e413
+  - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-a-2002.yml
+    sha256: 98e59321171dcb8d62b3be6d82efdd094ea7257ad92887c8a414b5646fd227e0
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-a.yml
-    sha256: d2541a936fe4d7ef716ede3472c574abedcbd5c2573d1c37b2bb18f93c7d6739
+    sha256: ca43d0544d0b2e6bff0856c2e550493d1d200e7d9d929b3ca6edb19e4eb575a9
+  - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-n-t0-2002.yml
+    sha256: 5ee5479610c0bf5e96adff6b38fa09f9892300498ce8cb26fd8b3d46e6e9a69c
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-n-t0.yml
-    sha256: 0a1d5e76c58044031dc3c37c30d08a6c16d71cd4a4a05b428decbcc4a8ca13bf
+    sha256: 6891a499570ceb9ef95b645254ff2c8748a1905509ef2a4d9b40f1acd446a68f
   - path: .yidam/corpus/price-index/ACTIONS.md
     sha256: 204caab5c97bfade8dc389659b66594182cc32e38d53972391d743ec28ab6f73
   - path: .yidam/corpus/price-index/README.md
@@ -422,6 +452,8 @@ input:
     sha256: 0e52849da128eb110ce3bbbec0c8bf835aa65c50903c331f8f17b51cfe825caf
   - path: .yidam/corpus/price-index/enr-construction-cost-index-20-city-annual-average.yml
     sha256: 41adfa7c0dc8f57f3262b70e4ec6063dbf61d84470d972b837980fa39e515722
+  - path: .yidam/corpus/price-index/fhwa-national-highway-construction-cost-index-quarterly.yml
+    sha256: 46fe7ca2961044464d3779d6f856db8da1a5b49dbd647610b7dafa3355f9dcfa
   - path: .yidam/corpus/revenue-instrument/ACTIONS.md
     sha256: 0341b6bffd7cb42366a4313618a9552370237ffe1b2dcb11cdc76b6da291ad3e
   - path: .yidam/corpus/revenue-instrument/README.md
@@ -444,12 +476,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: e09646427fcc84fdece42f24a55024a8f5917dc93f8167b5f32fa240f757df5e
+  resolved_graph_sha256: bccf0e86c28cf1ef28a4dd35f7575843096d9665a8a1626ab9f8cfe2b2ade612
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 0bd458a7b43ac481084ffd413ac9f91d554b79744758e8b4711fab323947f4d4
+  sha256: 2ea688b073550b30bf767d05daa624421160e2f04ec6953e0e8409aaeaada249
 - path: .yidam/computed/engine-pack.json
-  sha256: f425f13c59868614cc5707da9b7ba2f0b3499a342369d60af86b5f62b77f60e9
+  sha256: 7cf8cfad21bbcca9ccca5759d0406f2bb78d31a1f1a0c3d85c34d72039923769

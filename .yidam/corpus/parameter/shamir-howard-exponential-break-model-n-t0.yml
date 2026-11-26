@@ -15,6 +15,9 @@ description: |
   One fit is held. For Ottawa-Carleton's cast and ductile iron mains up to 12 in., 1973–98,
   the time-only fit gives N(x_t0) of 0.054 breaks/km, and 0.047–0.049 with covariates added
   ([Kleiner and Rajani 2002](../../catalog/wayback-20251206074003-https-nrc-publications-canada-ca-eng.md) Table 2) [verified].
+  The time-only value is held as its own
+  [parameter](shamir-howard-exponential-break-model-n-t0-2002.yml), in a set with that fit's
+  growth coefficient.
   Its t0 is then 1973, the first year of the data, and the figure is a network-wide rate for
   two materials, not the rate of new pipe [inference].
   An Ottawa study fits it by material and vintage, for 150–300 mm mains, with freezing index,
