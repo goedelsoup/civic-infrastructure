@@ -63,6 +63,10 @@ links:
     relationship: incurs
     claim_tag: verified
     source: wayback-20250305012730-https-fortworthtexas-gov-files
+  - target: ../lifecycle-cost/philadelphia-water-main-replacement-cost-per-mile-2018.yml
+    relationship: incurs
+    claim_tag: inference
+    source: wayback-20260306082754-https-whyy-org-segments-why-does-it
   - target: ../../catalog/wayback-20250305012730-https-fortworthtexas-gov-files.md
     relationship: cites
   - target: ../../catalog/wayback-20241125165048-https-cityofrochester-gov-sites.md
