@@ -47,6 +47,19 @@ description: |
   which a section is as likely as not to have reached p_t, which is what following a pavement's
   expected wear needs; a design Z_R gives a margin below it [inference]. No held source gives a
   p_t below major highways, or a city's subgrade [open].
+
+  It is held as applying to the modern roundabout by analogy, not on a source that applies it
+  there. Most roundabouts' circulatory roadways are asphalt concrete
+  ([NCHRP 672](../../catalog/wayback-20220423082056-https-onlinepubs-trb-org-onlinepubs.md)
+  §6.8.8.2) [verified]. FHWA's brief on jointed concrete roundabouts says their thickness design
+  "is no different than for conventional street or highway pavements". It names the AASHTO 1993
+  guide as the most common state method, and asks for special consideration of the circulating
+  roadway, which may carry more traffic than any entering leg
+  ([FHWA-HIF-20-080](../../catalog/wayback-20260727104548-https-www-fhwa-dot-gov-pavement-pubs.md))
+  [verified]. That brief covers concrete only. So that an asphalt roundabout is designed with
+  this flexible equation, sized to its circulating traffic, is [inference]. Whether the
+  equation's serviceability loss holds under the turning and braking loads of a circulatory
+  roadway, which the AASHO Road Test's straight loops never applied, is [open].
 properties:
   model_type: structural
   formulation: |
@@ -65,9 +78,17 @@ links:
   - target: ../asset/flexible-asphalt-pavement.yml
     relationship: applies-to
     claim_tag: inference
+  - target: ../asset/modern-roundabout.yml
+    relationship: applies-to
+    claim_tag: inference
+    source: wayback-20260727104548-https-www-fhwa-dot-gov-pavement-pubs
   - target: ../../catalog/wayback-20080922204929-http-www-fhwa-dot-gov-engineering.md
     relationship: cites
   - target: ../../catalog/wayback-20260212073112-https-www-pooledfund-org-document.md
+    relationship: cites
+  - target: ../../catalog/wayback-20260727104548-https-www-fhwa-dot-gov-pavement-pubs.md
+    relationship: cites
+  - target: ../../catalog/wayback-20220423082056-https-onlinepubs-trb-org-onlinepubs.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
