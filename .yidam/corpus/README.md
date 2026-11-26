@@ -20,7 +20,7 @@ Sorted by: kind, then alphabetically.
 -->
 | Instance | Class | Label | Links out | Claims | Edges | Lines |
 |---|---|---|---|---|---|---|
-| [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 12 | 9v / 7i / 1o | 1v / 5i / 0o | 77 |
+| [cast-iron-water-main.yml](asset/cast-iron-water-main.yml) | asset | Grey Cast-Iron Water Main | 13 | 9v / 7i / 1o | 1v / 6i / 0o | 81 |
 | [ductile-iron-water-main.yml](asset/ductile-iron-water-main.yml) | asset | Ductile-Iron Water Main | 10 | 7v / 5i / 1o | 2v / 4i / 0o | 56 |
 | [flexible-asphalt-pavement.yml](asset/flexible-asphalt-pavement.yml) | asset | Flexible Asphalt Pavement | 50 | 4v / 7i / 1o | 4v / 40i / 0o | 199 |
 | [modern-roundabout.yml](asset/modern-roundabout.yml) | asset | Modern Roundabout | 32 | 21v / 14i / 3o | 16v / 1i / 0o | 203 |
@@ -77,7 +77,7 @@ Sorted by: kind, then alphabetically.
 | [maryland-single-lane-roundabout-construction-2001.yml](lifecycle-cost/maryland-single-lane-roundabout-construction-2001.yml) | lifecycle-cost | Single-Lane Roundabout Construction, Maryland SHA Real Cost (2001) | 3 | 1v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [philadelphia-12-inch-water-main-relay-1982.yml](lifecycle-cost/philadelphia-12-inch-water-main-relay-1982.yml) | lifecycle-cost | 12-Inch Water Main Relay, Philadelphia Mean Cost per Foot (1982 dollars) | 3 | 5v / 2i / 0o | 1v / 0i / 0o | 40 |
 | [philadelphia-8-inch-water-main-relay-1982.yml](lifecycle-cost/philadelphia-8-inch-water-main-relay-1982.yml) | lifecycle-cost | 8-Inch Water Main Relay, Philadelphia Mean Cost per Foot (1982 dollars) | 3 | 7v / 2i / 0o | 1v / 0i / 0o | 41 |
-| [philadelphia-water-main-replacement-cost-per-mile-2018.yml](lifecycle-cost/philadelphia-water-main-replacement-cost-per-mile-2018.yml) | lifecycle-cost | Philadelphia Water Main Replacement Cost per Mile, as Reported (July 2018) | 5 | 5v / 6i / 1o | 1v / 0i / 0o | 60 |
+| [philadelphia-water-main-replacement-cost-per-mile-2018.yml](lifecycle-cost/philadelphia-water-main-replacement-cost-per-mile-2018.yml) | lifecycle-cost | Philadelphia Water Main Replacement Cost per Mile, as Reported (July 2018) | 5 | 6v / 7i / 1o | 1v / 0i / 0o | 63 |
 | [placer-county-roundabout-illumination-annual-2023.yml](lifecycle-cost/placer-county-roundabout-illumination-annual-2023.yml) | lifecycle-cost | Roundabout Illumination, Annual, Placer County ICE Unit Cost, California (2023) | 3 | 2v / 2i / 0o | 1v / 0i / 0o | 28 |
 | [placer-county-roundabout-landscaping-annual-2023.yml](lifecycle-cost/placer-county-roundabout-landscaping-annual-2023.yml) | lifecycle-cost | Roundabout Landscaping Maintenance, Annual, Placer County ICE Unit Cost, California (2023) | 3 | 1v / 3i / 0o | 1v / 0i / 0o | 28 |
 | [us-cp24-hers-urban-local-add-lane-cost-2016.yml](lifecycle-cost/us-cp24-hers-urban-local-add-lane-cost-2016.yml) | lifecycle-cost | Added-Lane Cost per Lane Mile at Normal Cost, Urban Local, HERS National Average in the 24th C&P Report (2016 Dollars) | 4 | 6v / 3i / 0o | 0v / 1i / 0o | 58 |
@@ -123,7 +123,7 @@ Sorted by: kind, then alphabetically.
 | [design-esal-accumulation.yml](model/design-esal-accumulation.yml) | model | Design ESALs from Traffic Volume and Truck Factors | 6 | 10v / 7i / 2o | 0v / 1i / 0o | 72 |
 | [hers-pavement-improvement.yml](model/hers-pavement-improvement.yml) | model | HERS Pavement Improvement Rule — Resurface or Reconstruct by PSR, and Its Effect on PSR and SN | 4 | 10v / 4i / 0o | 0v / 2i / 0o | 52 |
 | [ieee-c57-91-insulation-aging-acceleration.yml](model/ieee-c57-91-insulation-aging-acceleration.yml) | model | IEEE C57.91 Insulation Aging Acceleration Model | 6 | 3v / 4i / 0o | 0v / 2i / 0o | 52 |
-| [shamir-howard-exponential-break-model.yml](model/shamir-howard-exponential-break-model.yml) | model | Shamir–Howard Exponential Break-Rate Model | 6 | 4v / 3i / 1o | 0v / 3i / 0o | 50 |
+| [shamir-howard-exponential-break-model.yml](model/shamir-howard-exponential-break-model.yml) | model | Shamir–Howard Exponential Break-Rate Model | 8 | 5v / 4i / 1o | 0v / 4i / 0o | 62 |
 | [aashto-1993-flexible-structural-number-a1.yml](parameter/aashto-1993-flexible-structural-number-a1.yml) | parameter | AASHTO 1993 layer coefficient a1, asphalt concrete surface (AASHO Road Test) | 7 | 12v / 5i / 4o | — | 78 |
 | [aashto-1993-flexible-structural-number-a2-base-40000-psi.yml](parameter/aashto-1993-flexible-structural-number-a2-base-40000-psi.yml) | parameter | AASHTO 1993 layer coefficient a2, A-1-a granular base at 40,000 psi (FHWA NHI baseline design) | 3 | 2v / 2i / 0o | — | 30 |
 | [aashto-1993-flexible-structural-number-a2.yml](parameter/aashto-1993-flexible-structural-number-a2.yml) | parameter | AASHTO 1993 layer coefficient a2, granular base (AASHO Road Test) | 7 | 12v / 6i / 4o | — | 81 |
