@@ -1,0 +1,38 @@
+class: parameter
+label: "Shamir–Howard base-year break rate N(t0), ductile iron, US and Canada pooled, 2016 (Folkman 2018)"
+description: |
+  A base-year break rate for the [Shamir–Howard exponential break-rate
+  model](../model/shamir-howard-exponential-break-model.yml), read from a survey rather than a
+  fit. [Folkman's 2018 survey](../finding/folkman-2018-us-canada-main-break-rates.yml) of 281
+  US and Canadian utilities gives ductile iron mains 5.5 breaks/(100 mi·yr) over a 12-month period
+  mostly in 2016, as total failures over total length. Split by country, it is 5.0 in the US
+  and 12.6 in Canada
+  ([Folkman 2018](../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md))
+  [verified].
+  The 2002 restatement takes N(t0) at "a reference year to for which the breakage rate is
+  known", so a surveyed rate can serve as one, with t0 = 2016 [inference]. It is a
+  mixed-age network's rate, not a cohort's, and not the rate of new pipe [inference].
+  Its rate varies with soil corrosivity, from 0.57 to 7.69 across the
+  report's corrosion-index categories [verified]. No growth coefficient is fitted with it, so it sets a starting level and no trajectory [inference].
+  The respondents chose themselves, and the survey was supported by the Uni-Bell PVC Pipe
+  Association [verified].
+properties:
+  symbol: "N(t0)"
+  parameter_set: "Folkman 2018, ductile iron, US and Canada pooled, 2016"
+  unit: "breaks/(100 mi·yr)"
+  distribution: point
+  value: 5.5
+  basis: derived
+  valid_over: "ductile iron supply mains of 3 in. and over in 281 self-selected US and Canadian utilities, all ages together; failures from construction damage or service tapping excluded; a 12-month period mostly in 2016, t0 = 2016"
+  standing: inference
+links:
+  - target: ../model/shamir-howard-exponential-break-model.yml
+    relationship: parameter-of
+  - target: ../finding/folkman-2018-us-canada-main-break-rates.yml
+    relationship: estimated-by
+    claim_tag: inference
+    source: wayback-20220209115717-https-swefcapps-unm-edu-britool
+  - target: ../../catalog/wayback-20220209115717-https-swefcapps-unm-edu-britool.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
