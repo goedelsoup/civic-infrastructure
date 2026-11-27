@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 860a0c9e2ee01c2b8e469e0ef84071b9f884597fd6cb27cbf94b50a6f0f6dea3
+input_state: 8636ef1b052db443ea20878f4a51404456983f1b79a20b8a40ef8f2394e49d5a
 input:
-  commit: 6d1757549fb16998e8e280e4f1f0480f982f246c
+  commit: 80f779baad1889332b8ed1bc53b07703c930a1e0
   manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -31,7 +31,7 @@ input:
   - path: .yidam/corpus/failure-mode/flexible-pavement-serviceability-loss.yml
     sha256: e01b9107e01aa60947537fc45fb1c21483880892e0395fc61c06070c1c43c7b3
   - path: .yidam/corpus/failure-mode/transformer-insulation-thermal-aging.yml
-    sha256: 928b0a54a8c830203ed2199ee0b32da1fbae4c1bea2851748501e44c9987d6b4
+    sha256: ccb1b7f8d4ca641faa275d69c51e62c4e13daf41a2d1428a1956d4996c9e7299
   - path: .yidam/corpus/jurisdiction/ACTIONS.md
     sha256: 0d54eaead770ac98d93df686869e940066c16af979083e67eb277ef3a0b2ccea
   - path: .yidam/corpus/jurisdiction/README.md
@@ -211,7 +211,7 @@ input:
   - path: .yidam/corpus/lifecycle-cost/wisconsin-wis76-roundabout-annual-maintenance-2020.yml
     sha256: 5fb1cab9f648654400e46555eb069e16843b405fa24001f8ba530d15258ac1e5
   - path: .yidam/corpus/load-condition/distribution-transformer-peak-load.yml
-    sha256: 6fdcb204f4df1e49bbbe942cfe6e10e57562ff4154fd72476df4bcbcf036da7d
+    sha256: 5bdec60ff0f1be0e226d9f6a9211aefc62c171d6d30075883eadd5a5ac0b4079
   - path: .yidam/corpus/load-condition/traffic-loading-esal.yml
     sha256: b6a1a8085d3d1f2c54f6e1a965b9f7f81223039dbdabaf1d62aa1f52764df50e
   - path: .yidam/corpus/model/ACTIONS.md
@@ -221,7 +221,7 @@ input:
   - path: .yidam/corpus/model/aashto-1993-flexible-structural-number.yml
     sha256: 86f6fe545cce0005f17de6db8124398c5dadcfee6867f7845e433ecf474d3466
   - path: .yidam/corpus/model/design-esal-accumulation.yml
-    sha256: 8a997c83c57026eff8387a0557a415953671f2b5ac1f6b819933cc6e3fa4101c
+    sha256: 1cd696edeee01438465d2a19abdc1dda5ae08586f1fc965b58d5ebac39e9cf9a
   - path: .yidam/corpus/model/hers-pavement-improvement.yml
     sha256: cff07c3bd7dc52b26bc826a9c902ba08a920aff532a75f6a3935be1eecee37ce
   - path: .yidam/corpus/model/ieee-c57-91-insulation-aging-acceleration.yml
@@ -429,7 +429,7 @@ input:
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-r.yml
     sha256: f08e0290d690912c623d1cd0307238eafc00743ef92c234c803b4193b286b737
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-tau-to.yml
-    sha256: 24c5eb32805f2f04ace0e90271fdd632f6e5979d975f0e1c3ab0e28b7fe893dd
+    sha256: 4ebce4dd1f02d36ddb1ae5940d7af9b6f354beb71aeadc783dc45eff53b307b2
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-tau-w.yml
     sha256: 63ac6005751cbf7134c5c99439d2eaca66b264b2495787d7362131ab634d98e0
   - path: .yidam/corpus/parameter/ieee-c57-91-insulation-aging-acceleration-theta-a-ref.yml
@@ -439,7 +439,7 @@ input:
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-a-2002.yml
     sha256: 98e59321171dcb8d62b3be6d82efdd094ea7257ad92887c8a414b5646fd227e0
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-a.yml
-    sha256: ca43d0544d0b2e6bff0856c2e550493d1d200e7d9d929b3ca6edb19e4eb575a9
+    sha256: f1d53cbf3961e0c186fd7469ea0b066b59c4904e33607a8249307d46a2aef1c0
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-n-t0-2002.yml
     sha256: 5ee5479610c0bf5e96adff6b38fa09f9892300498ce8cb26fd8b3d46e6e9a69c
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-n-t0-folkman-2016-cast-iron.yml
@@ -447,7 +447,7 @@ input:
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-n-t0-folkman-2016-ductile-iron.yml
     sha256: 873faaef30418c31722f77d686ad6aecebfbc6c0393e888af464365f141d7b6a
   - path: .yidam/corpus/parameter/shamir-howard-exponential-break-model-n-t0.yml
-    sha256: 00f9e56b9b8a7b4bd6ef5afa658a94e1ec109863d9db896666313156972a2da6
+    sha256: 088862f77725041c2cb14566b63abbe94d4a65a424e9e33aadd951224441ccae
   - path: .yidam/corpus/price-index/ACTIONS.md
     sha256: 204caab5c97bfade8dc389659b66594182cc32e38d53972391d743ec28ab6f73
   - path: .yidam/corpus/price-index/README.md
@@ -463,7 +463,7 @@ input:
   - path: .yidam/corpus/revenue-instrument/README.md
     sha256: 9b8443eb1be5c715d2a051faa5298dd139f8d650ba5d0f48c23380dbaa6374b6
   - path: .yidam/corpus/revenue-instrument/fort-worth-property-tax.yml
-    sha256: 170e6a3817438e2f424d769432dc82bcdc13515ea68bd043ec9c5bd8099ce5e1
+    sha256: 58647eb4a6944eaa0a9a9ced23d1c7aef4d76a0c53767e1c7aca207fe5645143
   - path: .yidam/corpus/revenue-instrument/water-volumetric-user-charge.yml
     sha256: 04e87b17ad037ce3b7496a7820da5bf55c97c0d28c4fa2df0a1aa92b4869b45a
   - path: .yidam/corpus/revenue-rate/ACTIONS.md
@@ -471,9 +471,9 @@ input:
   - path: .yidam/corpus/revenue-rate/README.md
     sha256: 962e1ecfc45d63984045055a4742ef41f28d4ebf717cf82db105d63f951a0a62
   - path: .yidam/corpus/revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml
-    sha256: 63697506de14f78cf4935cdd459cdbeab8967b77c310149c0d97d2bd5352c1b9
+    sha256: 99273504090201065aa445eabf28d68b115cb857775dd09737aecb863870ab65
   - path: .yidam/corpus/revenue-rate/fort-worth-water-service-charge-fixed-2025.yml
-    sha256: 3efefb4fe4afe8b824ef3a10683c8dd6b9eee8e66e44c16ff442bb97f932c92a
+    sha256: d43c5dff6484a16392dae702f392496e5ee8cba970fba43b0798d6962ec58c94
   - path: .yidam/corpus/revenue-rate/fort-worth-water-volume-rate-residential-2025.yml
     sha256: f6d54855dd3edf548c7087cac3d73b1b20f1d62d5a0edfad0b0f8744a27fbd07
   - path: .yidam/corpus/service-level-measure/pavement-condition-index.yml
@@ -486,6 +486,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: b7c99461f8ae7bf2d111e914bec0cd2712711d20ad3ad219979b1dc21024f9de
+  sha256: a541d50a48e2fc9473eb23663ff69884e1f7b5fcb4bfbc2a15c1deffc738c4cc
 - path: .yidam/computed/engine-pack.json
-  sha256: 1bf84393185c8da129907b38b663809be85d8294591f7ef6bbc5833fd82084cc
+  sha256: 0957802865dc6ca44026f509e0d365f0fdfb7e3b06eb069159e7f4abd5059a1b

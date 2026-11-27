@@ -45,6 +45,12 @@ description: |
   drinking-water distribution network [inference]. A8's exclusion of transfer mains, and its
   inclusion of non-potable mains, show that the boundary of that network is itself a
   definitional choice [inference].
+
+  **The target as a trigger.** The 11 breaks/(100 mi·yr) is the mean of the targets held by
+  the 28% of respondents who hold one, a survey's average and not a level any source
+  recommends [inference]. If carried, it belongs to this measure as a service level and not to
+  the Shamir–Howard model, which predicts a rate and states no level at which a main is
+  replaced [inference]. Which target a given utility should replace at is [open].
 properties:
   unit: "breaks per 100 miles of main per year in US reporting (Folkman 2018); per 100 km of main per year in Australia's national reporting (BOM A8); per 1,000 miles in Philadelphia's (WHYY 2018) [verified]"
   definition: "Count of main failures in a year divided by main length. In Folkman 2018: supply mains, pipe 3 in and over, excluding construction-damage and service-tapping failures, pooled across utilities. In BOM A8: breaks, bursts and leaks on all distribution mains, excluding headworks and transfer mains [verified]. No common definition across reporting systems is held [inference]."

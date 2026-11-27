@@ -84,6 +84,13 @@ description: |
   there, without printing it (p. 6) [verified]. That agrees with SC-3's high values above. Its
   model is a non-homogeneous Poisson rate with an "ageing coefficient" ψ, not the Shamir–Howard
   form, so ψ would not be A even if it were printed [inference].
+
+  **What the restated range covers.** The range is restated from Shamir and Howard 1979 and
+  Tabesh et al. 2009, whose fits are not held, so which populations it was drawn from is
+  [open]. It is not meant here to cover the Ontario fits above, which lie at or outside its
+  ends [inference]. The fits' own ageing coefficients are age terms of multicovariate fits,
+  and are not exported beside the range for the reason the N(t0) node gives for their
+  intercepts [inference]. An A by material stays the open question.
 properties:
   symbol: "A"
   parameter_set: "Shamir and Howard 1979 and Tabesh et al. 2009, restated range"

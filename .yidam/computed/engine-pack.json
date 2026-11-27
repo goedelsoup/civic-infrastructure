@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "6d1757549fb16998e8e280e4f1f0480f982f246c",
+  "corpus_commit": "80f779baad1889332b8ed1bc53b07703c930a1e0",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",

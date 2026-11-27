@@ -52,6 +52,16 @@ description: |
   [cast iron](shamir-howard-exponential-break-model-n-t0-folkman-2016-cast-iron.yml) and
   [ductile iron](shamir-howard-exponential-break-model-n-t0-folkman-2016-ductile-iron.yml)
   base-year rates. They pool all ages, so they do not close the cohort question [inference].
+
+  **A new main's rate, and the fits as sets.** No fitted rate for new pipe is held. The two
+  figures for it are assumed, and the nearest fitted one, Group 2a's 0.064, is a ductile iron
+  cohort's at 0 to 4 years in one network [inference]. So a new main's break rate is not held
+  as a claim of its own and stays [open]. The 2003 fits are not exported as sets of this
+  model. Each N0 is the intercept of a fit with freezing index, rain deficit and cathodic
+  protection as covariates, not of the time-only form the model states, so carried as
+  Shamir–Howard sets they would be read under a model they were not fitted to [inference]. The
+  cohorts' ages at their fit years stay in the table's prose above. The 2002 time-only fit is
+  the one held set, and it is a network's rate in 1973, not new pipe's [inference].
 properties:
   symbol: "N(t0)"
   unit: "per km per year"

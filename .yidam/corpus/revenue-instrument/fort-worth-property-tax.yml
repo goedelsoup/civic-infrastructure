@@ -22,6 +22,17 @@ description: |
   the utility for using the right of way, paid into the General Fund, so it is not tied to
   street spending [inference]. Whether Texas distributes any state motor fuel tax to cities
   for streets is not answered by any source held here [open].
+
+  **What the debt-service rate services.** The ACFR pages read for this corpus give the rate,
+  its split and its caps, and its catalog entry lists the remaining notes and statistical
+  tables as unread. So the coupon or true interest cost of the city's general-obligation debt,
+  the term it is issued for, the principal outstanding and its maturity schedule are not held
+  here, and stay [open] until those pages or a bond official statement are extracted. The two
+  caps held are on the rate, not on what the city may owe. Whether Texas law or the Charter
+  limits the debt itself, as a share of assessed value or of revenue, is not answered by any
+  source held [open]. The street rental fees and the Solid Waste Fund's payment stay figures
+  in this node and are not held as instruments of their own: what is held is one year's
+  payments, with no rate or base for either [inference].
 properties:
   instrument_type: property-tax
   yield: "FY2026, expected: about $638 million from the O&M rate of $0.5225 per $100 and about $180 million from the debt-service rate of $0.1475 (ACFR p. 19) [verified]. FY2025 total taxable value $121,923,036 thousand at a rate of $0.6725 (Table 5, p. 198) [verified]. At that value, each cent per $100 is about $12.2 million a year before collection losses [inference]."
