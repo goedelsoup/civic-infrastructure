@@ -87,6 +87,11 @@ UNITS = {
     # Widened at city-engine e3b9628c for the Shamir–Howard base-year break rate, whose node gives
     # Kleiner and Rajani's km-1 year-1. The spelling maps; N(t0) stays out for its open standing.
     "per km per year": "1/(km*yr)",
+    # Widened at city-engine 7f56928c and 00053a55 for HERS-ST's Table 4-9 thicknesses and the
+    # AASHTO 1993 subgrade moduli. Each is a spelling: the figure stays in the node's inches or
+    # psi, and the engine converts.
+    "in": "in",
+    "psi": "psi",
 }
 
 # Parameters whose source prints no unit. The node's unit stays `unstated`, because that is what

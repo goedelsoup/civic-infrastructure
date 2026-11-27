@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "7e966954ee619c39a5a5bf8251b00038ec3666ef",
+  "corpus_commit": "b445e10835fa790a9d6cdad2551db8a9265330a0",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -135,6 +135,30 @@
                 "node": "parameter/aashto-1993-flexible-structural-number-denominator-exponent.yml",
                 "span": "value: 5.19",
                 "tier_span": "equation](../model/aashto-1993-flexible-structural-number.yml): 5.19. [verified]"
+              }
+            },
+            {
+              "name": "m_r_silty_clay",
+              "symbol": "M_R",
+              "value": 7500,
+              "unit": "psi",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-m-r-silty-clay.yml",
+                "span": "value: 7500",
+                "tier_span": "M_R of 7,500 psi for the seasonally adjusted A-7-5 silty clay subgrade of FHWA's baseline. [verified]"
+              }
+            },
+            {
+              "name": "m_r_soft_clay",
+              "symbol": "M_R",
+              "value": 3800,
+              "unit": "psi",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/aashto-1993-flexible-structural-number-m-r-soft-clay.yml",
+                "span": "value: 3800",
+                "tier_span": "of 5.3 [verified]"
               }
             },
             {
@@ -1474,6 +1498,78 @@
           "id": "wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot",
           "label": "wayback-20260116150128-https-rosap-ntl-bts-gov-view-dot",
           "parameters": [
+            {
+              "name": "df_flexible_150000_esal",
+              "symbol": "D_f",
+              "value": 2.5,
+              "unit": "in",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-df-flexible-150000-esal.yml",
+                "span": "value: 2.5",
+                "tier_span": "uses for a section forecast to carry 50,001 to 150,000 ESALs over its design life: 2.5 in. [verified]"
+              }
+            },
+            {
+              "name": "df_flexible_2000000_esal",
+              "symbol": "D_f",
+              "value": 4.0,
+              "unit": "in",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-df-flexible-2000000-esal.yml",
+                "span": "value: 4.0",
+                "tier_span": "uses for a section forecast to carry 500,001 to 2,000,000 ESALs over its design life: 4.0 in. [verified]"
+              }
+            },
+            {
+              "name": "df_flexible_50000_esal",
+              "symbol": "D_f",
+              "value": 1.5,
+              "unit": "in",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-df-flexible-50000-esal.yml",
+                "span": "value: 1.5",
+                "tier_span": "uses for a section forecast to carry up to 50,000 ESALs over its design life: 1.5 in. [verified]"
+              }
+            },
+            {
+              "name": "df_flexible_500000_esal",
+              "symbol": "D_f",
+              "value": 3.0,
+              "unit": "in",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-df-flexible-500000-esal.yml",
+                "span": "value: 3.0",
+                "tier_span": "uses for a section forecast to carry 150,001 to 500,000 ESALs over its design life: 3.0 in. [verified]"
+              }
+            },
+            {
+              "name": "df_flexible_7000000_esal",
+              "symbol": "D_f",
+              "value": 5.0,
+              "unit": "in",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-df-flexible-7000000-esal.yml",
+                "span": "value: 5.0",
+                "tier_span": "uses for a section forecast to carry 2,000,001 to 7,000,000 ESALs over its design life: 5.0 in. [verified]"
+              }
+            },
+            {
+              "name": "df_flexible_over_7000000_esal",
+              "symbol": "D_f",
+              "value": 5.5,
+              "unit": "in",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/hers-pavement-improvement-df-flexible-over-7000000-esal.yml",
+                "span": "value: 5.5",
+                "tier_span": "uses for a section forecast to carry over 7,000,000 ESALs over its design life: 5.5 in. [verified]"
+              }
+            },
             {
               "name": "dl_urban_collector",
               "symbol": "DL",
