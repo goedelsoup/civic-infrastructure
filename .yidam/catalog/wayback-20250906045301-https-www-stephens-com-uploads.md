@@ -45,11 +45,12 @@ page numbers are the PDF page less six from the introduction on. Read in full:
 - "Security for the Series 2023 Bonds" through the flow of funds and the reserve (printed 17–31),
   with Tables 2, 5, 6, 7 and 8;
 - "Defaults and Remedies" (printed 31–33);
+- "Investor Considerations", with the general-operations paragraph before it (printed 33–36);
 - Tables 3 and 4, hotel occupancy and the top ten hotels (printed 20–21);
 - Table 9, the city's investments (printed 39).
 
 The WRMC description (printed 12) was read for how WRMC's deficits are met. The rest of the
-introduction, the investor considerations, the city's debt and pension sections and the opening
+introduction, the city's debt and pension sections and the opening
 of Appendix B were seen and not read.
 
 ## What it establishes
@@ -211,6 +212,53 @@ of Appendix B were seen and not read.
   Bankruptcy Code, whose recognition of a pledged revenue "is subject to judicial construction".
   These are the issuer's counsel's statements of Texas law in an offering document, held as what
   the statement says and not as a reading of the law [inference].
+- **What the issuer names as risks (printed 33–36).** "Investor Considerations" is the issuer's
+  disclosure of what could reduce the pledged revenues. It says it is "not intended to be,
+  exhaustive". Each item is held as what the statement says the risk is, not as evidence that
+  it happened or of how large it is [inference].
+  - *Hotel tax.* Occupancy depends on the economy, corporate travel and tourism, fuel prices
+    and airline fares, competition, over-building and renovation needs, and the city "has a
+    limited ability to respond". The Tourism PID, created in August 2017 for ten years, adds 2%
+    at participating hotels, so a room there pays 17%. Nothing assures that its marketing offsets
+    any occupancy the higher cost loses. Dallas levies 13% and Arlington 15% before their own 2%
+    PIDs. Grapevine, "a significant City competitor", has no PID and cannot create one under
+    existing law (printed 33–34).
+  - *Venue taxes.* The 334 Revenues depend on attendance at Dickies Arena, on discretionary
+    spending, and on State law on remitting them, "none of which are within the City's control"
+    (printed 34).
+  - *Force majeure.* Natural disaster, epidemic, war, terrorism, spills, and also changes in law,
+    permits and litigation, can stop the venue (printed 34).
+  - *Hotel sales tax.* It "immediately reflect[s]" economic conditions, is hard to project "in the
+    limited area of the Zone", and is collected by the Comptroller. No independent projection of
+    it was made (printed 34).
+  - *State PFZ Funds.* The city depends on the Comptroller to collect and remit them. The zone
+    ends October 22, 2043 with "no guarantee of statutory extension", and bonds still outstanding
+    then "will not be secured by State PFZ Funds" (printed 34).
+  - *Airport Shared Revenues.* They "consist primarily of revenues generated at a rental car
+    facility on airport property", and the projections "anticipate stagnant returns annually with
+    no growth". The city names DART's rail line to the airport, a 2018 Fort Worth Transportation
+    Authority route and ride-sharing as causes. No independent projection was made. The city
+    reserved the right to issue debt with a lien on these revenues superior to the venue bonds'.
+    No such debt existed, and none was intended (printed 34–35). That the revenue is mostly from
+    one facility sits beside printed 23–24's list of ad valorem, sales and franchise taxes. The
+    two are consistent if the facility generates most of those cities' incremental taxes on
+    airport land [inference]; which tax it generates is not said [open].
+  - *Regulation and legislation.* Environmental and accessibility compliance costs "may be
+    substantial" for the venue and the hotel market. A Legislature in session, with a third
+    special session called for October 9, 2023, could pass bills affecting the pledged revenues
+    (printed 35).
+  - *Non-recourse.* The bonds are "payable solely from the Pledged Revenues and the 334
+    Revenues", and "NO INTEREST IN THE VENUE PROJECT OR THE ADJACENT SUPPORT FACILITIES PROJECT
+    HAS BEEN GRANTED AS SECURITY" (printed 35).
+  - *COVID-19.* Some of the data "partially include the economic impact of the Pandemic" and so
+    "are not indicative of the current financial condition or future prospects" (printed 35–36).
+    That bears on Tables 2, 6 and 8 for FY2020–21 [inference].
+  - *Cybersecurity.* The city's operations could be disrupted, and it names its measures
+    (printed 36).
+
+  Before the section, the statement says none of the pledged revenues may pay for the city's
+  general governmental functions, but the city's solvency matters to collecting them, and points to
+  Appendix A for it (printed 33).
 - **2023A's terms (printed ii).** Serial maturities each March 1, 2024–2039, at 5.000% (5.250% in
   2039), with initial yields of 3.89–4.67%; term bonds of 2043, 2048 and 2053 at 5.000%, priced to
   yield 5.000–5.200%. Optional call at par from March 1, 2033. The serial principal sums to the
@@ -306,7 +354,7 @@ of Appendix B were seen and not read.
 
 ## What else it holds, unread
 
-- the investor considerations, the city's tax and debt sections, pensions and OPEB;
+- the city's tax and debt sections, pensions and OPEB;
 - Appendix A (general information) where it falls within PDF 1–70.
 
 ## Defects
