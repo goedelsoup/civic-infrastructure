@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, forty-nine lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025, ENR's CCI for 1990–2022 and FHWA's NHCCI quarterly for 2003 Q1–2025 Q2 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), HERS-ST's added-lane and re-alignment costs among them, each scoped as not the cost of a street where none was, FDOT's five urban new-construction models as the cost of one where none was, per mile and without right of way, and the Shamir–Howard model in two sets, the restated range of a and Kleiner and Rajani's 2002 time-only Ottawa-Carleton fit with its N(t0), the AASHTO 1993 model in two sets, NHI-05-037's equation and SUDAS 2019's terminal serviceability for city streets, and FHWA's 2016 re-estimate for five urban street classes beside the 2002 lines under a prefix of its own, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, forty-nine lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025, ENR's CCI for 1990–2022 and FHWA's NHCCI quarterly for 2003 Q1–2025 Q2 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), HERS-ST's added-lane and re-alignment costs among them, each scoped as not the cost of a street where none was, FDOT's five urban new-construction models as the cost of one where none was, per mile and without right of way, and the Shamir–Howard model in two sets, the restated range of a and Kleiner and Rajani's 2002 time-only Ottawa-Carleton fit with its N(t0), the AASHTO 1993 model in two sets, NHI-05-037's equation with its two baseline subgrade moduli in psi and SUDAS 2019's terminal serviceability for city streets, HERS-ST's rule with its six Table 4-9 thicknesses in inches, and FHWA's 2016 re-estimate for five urban street classes beside the 2002 lines under a prefix of its own, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
 context: |
   city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
   value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
@@ -946,6 +946,32 @@ decision: |
     nodes.
   - **Not this pass.** Nothing says when a street is designed again, or whether it is rebuilt
     thicker as traffic grows, and no city's growth rate is held.
+
+  **On city-engine's prompt about the inch and the psi** (read against `9db9476`, re-read at
+  `d8b44cf`; engine schema at `7f56928c` for `in` and `00053a55` for `psi`). The pack left out
+  HERS-ST's six Table 4-9 thicknesses because "unit 'in' has no engine unit", and the AASHTO 1993
+  equation's two subgrade moduli because "unit 'psi' has no engine unit". The schema now holds
+  both units, so this is a spelling to map and not a conversion.
+  - **Mapped.** `"in"` maps to `in` and `"psi"` to `psi`. Each figure leaves in the node's own
+    inches or psi. The engine converts, to metres and to pascals. The corpus converts nothing.
+  - **Exported, at verified.** The HERS set gains `df_flexible_50000_esal` 1.5,
+    `df_flexible_150000_esal` 2.5, `df_flexible_500000_esal` 3.0, `df_flexible_2000000_esal`
+    4.0, `df_flexible_7000000_esal` 5.0 and `df_flexible_over_7000000_esal` 5.5, all in `in`.
+    The AASHTO set of NHI-05-037 gains `m_r_silty_clay` 7,500 and `m_r_soft_clay` 3,800, in
+    `psi`. Each is its node's value at its node's standing, under the names the prompt expected.
+  - **What the export does not settle.** Whether Eq. 4.1 takes D_f as the overlay alone or as the
+    pavement after improvement stays [open] in each thickness node. What a given city's subgrade
+    is, and its drainage, stay [open] in the silty-clay node. Exporting the baseline's soils
+    names no city's soil. Which modulus the engine designs at is the engine's choice.
+  - **Still out.** SUDAS's M_R = 1,500 × CBR is not a node, and the section prints no unit beside
+    its 4,500 and 7,500, so nothing there changes. N(t0) stays out for its open standing. Folkman's
+    two rates stay out for their unit a hundred miles.
+  - **At the run** (checked in a throwaway worktree before this revision was written): 5
+    models, 15 parameter sets, 140 parameters, 2 effects, 49 costs, 3 revenues and 3 price
+    indices. city-engine's `pack-inspect`, as built in its checkout (HEAD `ff10b3d8`), loads the
+    pack, and its `check-spans` holds all 392 spans across 171 nodes.
+  - **Not this pass.** When a street is designed again, and whether HERS's floor holds for a
+    city street designed by the AASHTO equation for its own ESALs, are still unheld.
 
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
