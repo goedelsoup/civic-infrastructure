@@ -12,6 +12,11 @@ description: |
     required fire flow at that residual;
   - a main without fire protection is at least 3 inches and carries no hydrants.
 
+  These are floors, not sizes. That a main serving hydrants is at least 6 inches does not say
+  what diameter a residential street's main is, which hydraulic analysis and fire flow set main
+  by main. No node here holds that diameter [open]. The criteria are held as a standard and
+  not as a model's parameters, so none leaves the engine pack.
+
   Fire-flow magnitudes are deferred to ISO or NFPA guidance [verified]. Statutory force varies
   by member, and practice outside the eleven members is not established here [verified]. Its
   issued-in edges point to the national nodes because no state or provincial node is held, so
