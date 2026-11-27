@@ -42,8 +42,9 @@ page numbers are the PDF page less six from the introduction on. Read in full:
 - the mandatory sinking fund redemption of the 2023A and 2023B term bonds (printed 6–7);
 - the summary's security paragraphs (printed 2, 4–5);
 - "Special Legislation and Venue Project Election" (printed 15–17);
-- "Security for the Series 2023 Bonds" through the flow-of-funds accounts (printed 17–28),
+- "Security for the Series 2023 Bonds" through the flow of funds and the reserve (printed 17–31),
   with Tables 2, 5, 6, 7 and 8;
+- "Defaults and Remedies" (printed 31–33);
 - Tables 3 and 4, hotel occupancy and the top ten hotels (printed 20–21);
 - Table 9, the city's investments (printed 39).
 
@@ -159,7 +160,57 @@ of Appendix B were seen and not read.
   Account of the Venue Project Fund; the State PFZ Funds to a Public Financing Zone Special
   Revenue Fund; the Available City Hotel Tax Revenues to a City Hotel Tax Revenues Account of the
   Culture and Tourism Fund; the Airport Shared Revenues to a DFW Airport Revenue Sharing Fund; and
-  from each to the Debt Service Fund's tax-exempt and taxable accounts.
+  from each to the Debt Service Fund's tax-exempt and taxable accounts. Bond proceeds go to a
+  Venue Capital Project Fund, to a costs-of-issuance account and an "Adjacent Support Facilities
+  Project Account" for each series; what is unspent when a project is paid for goes to that
+  series' debt service account (printed 27–28). What is left in each revenue account after the
+  flow of funds, with no Event of Default continuing, "may be used by the City for any lawful
+  purpose", the 334 Revenues only "consistent with the Election" (printed 27–28).
+- **The flow of funds (printed 29–31).** In this order:
+  - *First*, to the Debt Service Fund in approximately equal monthly installments on the 15th:
+    (A) from 334 Revenues, interest on 2017B and 2023B to the taxable account and interest on
+    2017A and 2023A to the tax-exempt account, the latter "as limited by" the 2017A and 2023A
+    ordinances; (B) from 334 Revenues, principal of 2017B, 2023B, 2017A and 2023A, in that
+    order, the two tax-exempt series again as limited; (C) from Pledged Revenues, pro rata to
+    both accounts, interest on all the venue bonds; and (D) from Pledged Revenues, pro rata,
+    their principal.
+  - *Second*, on a debt service payment date, to replenish the 2017A reserve from Pledged
+    Revenues "(and in no event from 334 Revenues)", and the 2017B reserve first from 334
+    Revenues and then from Pledged Revenues.
+  - Money also goes to a Rebate Fund as the ordinance requires for 2023A; the statement does
+    not place it in the order.
+
+  When 334 Revenues fall short of clauses (A) and (B), the taxable account is filled first
+  (printed 27). A shortfall in a monthly installment is made up in the next. On the business day
+  before a payment date, if an account cannot pay what is due, the city transfers 334 Revenues
+  and Pledged Revenues to cure it, pro rata if they cannot cure both. That comes before any draw
+  on a reserve account or on bond proceeds (printed 30–31). Only then does each series' Adjacent
+  Support Facilities Project Account cover its own series' shortfall ("Other Transfers", printed
+  31). The 334 Revenues are applied first and the Pledged Revenues after them, each clause
+  together with what the account already holds, so the Pledged Revenues pay what the venue taxes
+  do not, and nearly all of 2023A given the 5% limit [inference].
+- **No reserve for the 2023 bonds (printed 28, 31).** Neither reserve account is funded for
+  2023A or 2023B. The 2017 bonds' reserve requirement is "fully funded by a separate debt service
+  reserve fund surety policy" from Assured Guaranty Municipal Corp., and "The Series 2023 Bonds
+  are not secured by or payable from the 2017 Surety Policies or any Debt Service Reserve
+  Account" (printed 31).
+- **Sinking fund calls are funded calls (printed 28).** The paying agent calls term bonds for a
+  sinking fund installment "only to the extent that moneys therefor shall have been deposited",
+  and pro rata across series when funds cannot meet every installment due on a date. Bonds
+  delivered for cancellation 60 days ahead, and earlier redemptions, are credited against
+  installments.
+- **Defaults and remedies (printed 31–33).** An Event of Default is a failure to pay principal or
+  interest when due, or a breach of another covenant that materially affects the owners and runs
+  60 days after notice. The remedy is "mandamus or other suit, action or special proceeding";
+  "There is no acceleration of maturity", so "the remedy of mandamus may have to be relied upon
+  from year to year". No trustee is provided for, so owners must bring and pay for any action.
+  The statement adds that, under *Tooke v. City of Mexia* (2006), owners may not be able to sue
+  the city for money damages; that a judgment could not be enforced by levy against city
+  property; that owners "cannot themselves foreclose" to enforce the pledge; that the city has not
+  waived immunity under Chapter 1371; and that the city may seek relief under Chapter 9 of the
+  Bankruptcy Code, whose recognition of a pledged revenue "is subject to judicial construction".
+  These are the issuer's counsel's statements of Texas law in an offering document, held as what
+  the statement says and not as a reading of the law [inference].
 - **2023A's terms (printed ii).** Serial maturities each March 1, 2024–2039, at 5.000% (5.250% in
   2039), with initial yields of 3.89–4.67%; term bonds of 2043, 2048 and 2053 at 5.000%, priced to
   yield 5.000–5.200%. Optional call at par from March 1, 2033. The serial principal sums to the
@@ -248,13 +299,14 @@ of Appendix B were seen and not read.
   $129,710,000 outstanding before this sale (printed 2), not what the ACFR's $337,320,000 is made
   of.
 - **That the budgeted FY2023–24 revenues came in.** They are budgets, and it says so.
+- **How often the remedy has been used.** It describes the remedies and no default; whether any
+  holder of these or the 2017 bonds has sought mandamus is not answered here.
 - **The defined terms.** "Airport Shared Revenues", "City 2% Hotel Occupancy Tax Revenues" and
   "City 7% Hotel Occupancy Tax Revenues" are defined in Appendix C, which is in the part not held.
 
 ## What else it holds, unread
 
 - the investor considerations, the city's tax and debt sections, pensions and OPEB;
-- the rest of the flow of funds and the remedies (from printed 28);
 - Appendix A (general information) where it falls within PDF 1–70.
 
 ## Defects
