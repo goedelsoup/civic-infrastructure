@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20250906045301/https://www.stephens.com/uploads/shared/transactions-pdf/Official-Statement-City-of-Fort-Worth-Texas-Special-Tax-Revenue-Bonds-Series-2023A-Taxable-Series-2023B.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: b23023ce4db6b155d8d2c6e084a3a8671097cc2c0ff96f4c0c4185d2cc5750bb
+    bytes: 5242880
+    media_type: application/pdf
+    retrieved: 2026-11-27
+    from: 0
 ---
 
 # wayback:20250906045301/https://www.stephens.com/uploads/shared/transactions-pdf/Official-Statement-City-of-Fort-Worth-Texas-Special-Tax-Revenue-Bonds-Series-2023A-Taxable-Series-2023B.pdf
