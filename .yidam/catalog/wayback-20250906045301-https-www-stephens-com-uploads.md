@@ -43,7 +43,7 @@ page numbers are the PDF page less six from the introduction on. Read in full:
 - the summary's security paragraphs (printed 2, 4–5);
 - "Special Legislation and Venue Project Election" (printed 15–17);
 - "Security for the Series 2023 Bonds" through the flow-of-funds accounts (printed 17–28),
-  with Tables 5, 6, 7 and 8.
+  with Tables 2, 5, 6, 7 and 8.
 
 The WRMC description (printed 12) was read for how WRMC's deficits are met. The rest of the
 introduction, the investor considerations, the city's debt and pension sections and the opening
@@ -82,6 +82,23 @@ of Appendix B were seen and not read.
   of the ticket price, a parking tax of up to $5, and a stall tax of up to $20 per stall or pen per
   event, all at the venue project. They took effect October 24, 2019 and last while any bond they
   secure is outstanding.
+- **The city's hotel occupancy tax (Table 2, printed 20).** Revenues from the 7% general and 2%
+  expansion taxes, on an accrual basis, by fiscal year, sourced to the City of Fort Worth:
+
+  | FY | General HOT 7% | Expansion HOT 2% | Total |
+  |---|---|---|---|
+  | 2018 | $22,888,214 | $6,545,973 | $29,434,188 |
+  | 2019 | 24,076,739 | 6,852,777 | 30,929,516 |
+  | 2020 | 15,011,518 | 4,272,848 | 19,284,366 |
+  | 2021 | 18,484,842 | 5,265,416 | 23,750,258 |
+  | 2022 | 27,830,630 | 7,960,000 | 35,790,630 |
+
+  Its rows are Table 8's two hotel-tax columns, figure for figure. FY2020 is 38% below FY2019, and
+  FY2022 is 16% above it. The 7% yields between 3.496 and 3.513 times the 2% in every year, close
+  to the rates' ratio of 3.5. Under the FY2024 budget the 7% pays the Convention and Visitors Bureau,
+  the convention center's and Will Rogers Memorial Center's operations and other tourism costs,
+  and none of it is budgeted for debt service on the venue bonds that year (printed 20). The 2%
+  pays capital costs and debt service on the venue bonds.
 - **What each source has yielded, and coverage (Table 8, printed 26).** Accrual basis, FY2022
   actual and FY2024 budgeted:
 
@@ -185,7 +202,7 @@ of Appendix B were seen and not read.
 
 - the investor considerations, the city's tax and debt sections, pensions and OPEB;
 - the rest of the flow of funds and the remedies (from printed 28);
-- Table 2, revenues from city hotel occupancy taxes, and Tables 1, 3, 4 and 9;
+- Tables 1, 3, 4 and 9;
 - Appendix A (general information) where it falls within PDF 1–70.
 
 ## Defects
@@ -207,6 +224,10 @@ of Appendix B were seen and not read.
   outstanding balance of $39,270,000 is the issue less the 2024 and 2025 serials, so nothing was
   redeemed early. 2044 is the 2053 term bond's first sinking-fund date, so the ACFR likely printed
   that instead of its maturity [inference].
+- **Table 2's figures are not all exact.** Its FY2018 total, $29,434,188, is $1 more than its two
+  rows sum to, likely a rounding [inference]. Its FY2022 expansion tax, $7,960,000, is the one round
+  figure in the table, and Table 8 repeats it, so it may be an estimate rather than a collection
+  [inference]. The table does not say.
 
 ## Access constraints
 
