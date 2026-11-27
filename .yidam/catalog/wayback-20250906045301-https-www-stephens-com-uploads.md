@@ -38,7 +38,7 @@ and 2023B to rebuild its Sheep and Swine Barn (cover).
 The text of PDF pages 1–70 as poppler extracts it from a repaired copy (see *Defects*). Printed
 page numbers are the PDF page less six from the introduction on. Read in full:
 - the cover and the 2023A and 2023B maturity schedules (PDF 1–3, printed ii–iii);
-- the mandatory sinking fund redemption of the 2023B term bonds (printed 7);
+- the mandatory sinking fund redemption of the 2023A and 2023B term bonds (printed 6–7);
 - the summary's security paragraphs (printed 2, 4–5);
 - "Special Legislation and Venue Project Election" (printed 15–17);
 - "Security for the Series 2023 Bonds" through the flow-of-funds accounts (printed 17–28),
@@ -106,8 +106,17 @@ of Appendix B were seen and not read.
 - **2023A's terms (printed ii).** Serial maturities each March 1, 2024–2039, at 5.000% (5.250% in
   2039), with initial yields of 3.89–4.67%; term bonds of 2043, 2048 and 2053 at 5.000%, priced to
   yield 5.000–5.200%. Optional call at par from March 1, 2033. The serial principal sums to the
-  printed $10,255,000 and, with the $18,830,000 of term bonds, to $29,085,000. The term bonds'
-  sinking-fund schedule was not read.
+  printed $10,255,000 and, with the $18,830,000 of term bonds, to $29,085,000. Mandatory sinking
+  fund redemption retires the term bonds each March 1 (printed 6):
+  - the 2043 term bond: $950,000 in 2040, $1,000,000 in 2041, $1,055,000 in 2042, and $1,105,000
+    at maturity in 2043;
+  - the 2048 term bond: $1,165,000 in 2044, $1,225,000, $1,285,000 and $1,350,000 in 2045–47,
+    and $1,420,000 at maturity in 2048;
+  - the 2053 term bond: $1,495,000 in 2049, $1,570,000, $1,650,000 and $1,735,000 in 2050–52,
+    and $1,825,000 at maturity in 2053.
+
+  Each sums to its term bond. The redemptions begin the year after the last serial, so 2023A,
+  like 2023B, amortizes every year from 2024 to 2053, rising from $450,000 to $1,825,000.
 - **2023B's terms (printed iii, 7).** Taxable, priced at par: each coupon equals its initial
   yield. Serial bonds, $7,225,000, mature each March 1:
 
@@ -153,7 +162,7 @@ of Appendix B were seen and not read.
 
 ## What else it holds, unread
 
-- the 2023A term bonds' sinking-fund schedule and the make-whole redemption price;
+- the make-whole redemption price of 2023B;
 - the investor considerations, the city's tax and debt sections, pensions and OPEB;
 - the rest of the flow of funds and the remedies (from printed 28);
 - Table 2, revenues from city hotel occupancy taxes, and Tables 1, 3, 4 and 9;
