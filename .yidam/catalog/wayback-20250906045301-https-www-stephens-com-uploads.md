@@ -50,8 +50,9 @@ page numbers are the PDF page less six from the introduction on. Read in full:
 - Table 9, the city's investments (printed 39).
 
 The WRMC description (printed 12) was read for how WRMC's deficits are met. The rest of the
-introduction, the city's debt and pension sections and the opening
-of Appendix B were seen and not read.
+introduction, the pension discussion and the opening of Appendix B were seen and not read.
+Appendix A (A-1 to A-13) was searched whole for a tax or debt section, and its budgetary
+procedures (A-8) and the tax-rate sentence of its pension discussion (A-9) were read.
 
 ## What it establishes
 
@@ -259,6 +260,13 @@ of Appendix B were seen and not read.
   Before the section, the statement says none of the pledged revenues may pay for the city's
   general governmental functions, but the city's solvency matters to collecting them, and points to
   Appendix A for it (printed 33).
+- **The city's tax rate, as the statement gives it (A-9).** "The City's Fiscal Year 2023
+  property tax rate of $0.7125 is well below the maximum rate of $1.90 per $100 allowed by the
+  City's Charter." The sentence sits in the pension discussion: further pension funding "would
+  primarily come from property taxes within the General Fund and charges for service within the
+  City's Enterprise Funds". The Charter maximum agrees with the FY2025 ACFR (p. 50) [verified].
+  The budget is enacted by appropriation and tax-levying ordinances before September 30, for a
+  fiscal year beginning October 1 (A-8).
 - **2023A's terms (printed ii).** Serial maturities each March 1, 2024–2039, at 5.000% (5.250% in
   2039), with initial yields of 3.89–4.67%; term bonds of 2043, 2048 and 2053 at 5.000%, priced to
   yield 5.000–5.200%. Optional call at par from March 1, 2033. The serial principal sums to the
@@ -347,6 +355,13 @@ of Appendix B were seen and not read.
   $129,710,000 outstanding before this sale (printed 2), not what the ACFR's $337,320,000 is made
   of.
 - **That the budgeted FY2023–24 revenues came in.** They are budgets, and it says so.
+- **The city's tax base and debt.** The copy holds no tax or debt section. Appendix A is held
+  whole (A-1 to A-13, before Appendix B opens) and carries no assessed values, levies,
+  collections, tax-supported debt or debt service tables. In their place is a pointer to EMMA for
+  the offering documents of the city's "GENERAL PURPOSE, WATER AND SEWER, AND DRAINAGE UTILITY"
+  debt (A-8). A revenue bond's statement need not carry them, since no tax the city levies on
+  property secures these bonds [inference]. This entry earlier listed "the city's tax and debt
+  sections" as unread; there are none to read.
 - **How often the remedy has been used.** It describes the remedies and no default; whether any
   holder of these or the 2017 bonds has sought mandamus is not answered here.
 - **The defined terms.** "Airport Shared Revenues", "City 2% Hotel Occupancy Tax Revenues" and
@@ -354,8 +369,10 @@ of Appendix B were seen and not read.
 
 ## What else it holds, unread
 
-- the city's tax and debt sections, pensions and OPEB;
-- Appendix A (general information) where it falls within PDF 1–70.
+- the pension and OPEB discussion (A-8 to A-13);
+- "Tax Matters", the bonds' federal income tax treatment for holders (printed 40–43), and the
+  legal, disclosure, advisory and underwriting sections after it (printed 43–48);
+- the rest of Appendix A's general information (A-1 to A-7).
 
 ## Defects
 
