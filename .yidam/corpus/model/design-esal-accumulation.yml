@@ -46,6 +46,17 @@ description: |
   truck factors for three Iowa urban truck mixes
   ([Type A](../parameter/design-esal-accumulation-tf-type-a-2019.yml)), are for city streets
   [verified].
+
+  **Across sets.** The open sentence on which set fits a street covers a pairing across sets
+  too, such as SUDAS's composite for a truck mix beside a light vehicle's factor from
+  NHI-05-037 or Fwa 1993. The corpus has not made that reading: each factor holds at its own
+  source's structural number, serviceability and loading, and SUDAS states its composites at
+  SN 3.25 and p_t 2.25 where NHI-05-037's exercise states none, so a pairing joins factors
+  computed at different assumptions [inference]. Whether it is a reading worth making is
+  [open]. The class-by-class rows behind SUDAS's three composites, each mix's class shares
+  from the Iowa DOT 2014 counts and each class's factor, are in the held manual's Table
+  5F-1.06 and listed by its catalog entry as unread, so they are not held here, and stay
+  [open] until they are extracted.
 properties:
   model_type: structural
   formulation: |
