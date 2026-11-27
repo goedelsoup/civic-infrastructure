@@ -36,6 +36,13 @@ All through the text layer:
 - Statistical Tables 13, Ratio of Outstanding Debt by Type, 14, Percent of Total General Debt
   Outstanding to Assessed Value, and 15, Legal Debt Margin Information (printed pp. 210–215,
   PDF pp. 240–245).
+- For the special tax revenue debt's security, the whole text layer was searched for "special
+  tax", "venue", "hotel occupancy", "pledged", "Chapter 334" and "Culture and Tourism". Then
+  these were read in full: the Debt Service Fund's description and budgetary comparison
+  schedule (printed pp. 147, 149, PDF pp. 175, 177); the special revenue fund descriptions
+  (printed p. 150, PDF p. 178); the Culture and Tourism Fund's budgetary comparison schedule
+  (printed p. 163, PDF p. 191); and the fund balance table of Note D.2 (printed pp. 88–89, PDF
+  pp. 114–115).
 
 In the notes and in Tables 13–15, figures are in thousands of dollars unless marked otherwise.
 
@@ -146,6 +153,18 @@ In the notes and in Tables 13–15, figures are in thousands of dollars unless m
   as it pays the GO bonds, COs and tax notes (p. 96). The pages read say debt is secured by ad
   valorem taxes, by specific revenue streams or by both, but not which secures this debt, and they
   name no special tax.
+- **Special tax revenue debt, how it is paid (pp. 87, 147, 149, 150, 163).** The Debt Service
+  Fund "comprises three funds: General Debt Service Fund, Culture and Tourism Debt Service
+  Fund, and Venue Debt Service Fund" (p. 147). The Culture and Tourism Fund "is used to account
+  for taxes received from hotel and motel occupancy to promote tourism" (p. 150), and in FY2025
+  it took in $67,521K of "Other Local Taxes" and transferred out $41,279K (p. 163). Of the
+  nonmajor funds' $29,843K of transfers to the Debt Service Fund, $27,705K "was from the Culture
+  and Tourism Fund" (p. 87). The Debt Service Fund's budgeted revenue is "General Property
+  Taxes" of $168,671K, investment income and other, with $29,873K of transfers in (p. 149).
+  The multipurpose arena's fund balance is held in the Capital Projects Fund: $55,750K
+  restricted, $25,711K committed and $2,068K assigned (pp. 88–89). No page read says that any
+  tax is pledged to the special tax revenue debt, or what the Venue Debt Service Fund receives.
+  Only enterprise net revenues are stated as pledged (p. 101).
 
   All governmental bonded and contractual debt totals $1,427,868K in principal and $536,758K in
   interest. For 2026 that is $158,337K in principal and $59,433K in interest (p. 102).
@@ -186,6 +205,10 @@ In the notes and in Tables 13–15, figures are in thousands of dollars unless m
 - **A true interest cost or yield.** The note gives coupon ranges for each series and the fixed
   coupon for Series 2025. It gives no TIC, no yield and no issue price.
 - **Which of the 2022 program's projects are streets.**
+- **Which tax is pledged to the special tax revenue debt.** The ACFR names the venue projects
+  and a Venue Debt Service Fund, but not the tax, the rate or the coverage. Neither does Table
+  18, whose rows are water and sewer, parking, solid waste and stormwater. The bonds' official statements would say;
+  none is held.
 - **Whether Fort Worth's Charter limits bonded debt.** Table 15 cites the statute as overriding
   any lesser charter limit. It does not say whether the Charter states one.
 
