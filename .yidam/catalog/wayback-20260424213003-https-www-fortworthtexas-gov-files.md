@@ -100,6 +100,25 @@ In the notes and in Tables 13–15, figures are in thousands of dollars unless m
   | 2041–2045 | $73,500K | $5,187K |
   | Total | $826,890K | $232,681K |
 
+  The same table (printed p. 101, PDF p. 127) gives the certificates of obligation and the tax
+  notes, principal / interest:
+
+  | Fiscal year | CO principal | CO interest | Tax-note principal | Tax-note interest |
+  |---|---|---|---|---|
+  | 2026 | $4,160K | $4,466K | $22,235K | $5,599K |
+  | 2027 | $4,365K | $4,267K | $66,535K | $3,636K |
+  | 2028 | $4,565K | $4,059K | $20,660K | $1,802K |
+  | 2029 | $8,895K | $3,779K | $18,810K | $1,168K |
+  | 2030 | $9,120K | $3,427K | $8,360K | $666K |
+  | 2031–2035 | $25,480K | $13,176K | $9,135K | $395K |
+  | 2036–2040 | $25,985K | $7,122K | – | – |
+  | 2041–2045 | $18,720K | $1,143K | – | – |
+  | Total | $101,290K | $41,439K | $145,735K | $13,266K |
+
+  Each principal column sums to the balance G.1 gives on p. 94. The tax notes are all repaid by
+  2035. The table names no maturity within 2031–2035, but G.1's series run to 2032. The table's
+  special tax revenue debt column, running to 2055, was seen and not read.
+
   All governmental bonded and contractual debt totals $1,427,868K in principal and $536,758K in
   interest. For 2026 that is $158,337K in principal and $59,433K in interest (p. 102).
 - **The debt limit (Table 15, pp. 214–215).** "Government Code Sec. 1331.051 … effective

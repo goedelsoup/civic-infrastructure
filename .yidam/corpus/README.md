@@ -257,7 +257,7 @@ Sorted by: kind, then alphabetically.
 | [bls-cpi-u-us-city-average-annual-average.yml](price-index/bls-cpi-u-us-city-average-annual-average.yml) | price-index | BLS CPI-U, U.S. City Average, All Items, Annual Average | 3 | 4v / 0i / 1o | 1v / 0i / 0o | 107 |
 | [enr-construction-cost-index-20-city-annual-average.yml](price-index/enr-construction-cost-index-20-city-annual-average.yml) | price-index | ENR Construction Cost Index, 20-City, Annual Average | 5 | 5v / 2i / 1o | 0v / 2i / 0o | 120 |
 | [fhwa-national-highway-construction-cost-index-quarterly.yml](price-index/fhwa-national-highway-construction-cost-index-quarterly.yml) | price-index | FHWA National Highway Construction Cost Index (NHCCI), Quarterly | 4 | 9v / 3i / 1o | 0v / 1i / 0o | 331 |
-| [fort-worth-property-tax.yml](revenue-instrument/fort-worth-property-tax.yml) | revenue-instrument | Fort Worth Property Tax | 4 | 20v / 6i / 6o | 1v / 0i / 0o | 80 |
+| [fort-worth-property-tax.yml](revenue-instrument/fort-worth-property-tax.yml) | revenue-instrument | Fort Worth Property Tax | 4 | 23v / 6i / 6o | 1v / 0i / 0o | 104 |
 | [water-volumetric-user-charge.yml](revenue-instrument/water-volumetric-user-charge.yml) | revenue-instrument | Water Utility User Charge | 46 | 69v / 48i / 9o | 0v / 1i / 0o | 143 |
 | [fort-worth-property-tax-ad-valorem-2025.yml](revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml) | revenue-rate | Fort Worth Property Tax Rate per $100 of Assessed Value (FY2025) | 5 | 8v / 6i / 2o | 2v / 0i / 0o | 58 |
 | [fort-worth-water-service-charge-fixed-2025.yml](revenue-rate/fort-worth-water-service-charge-fixed-2025.yml) | revenue-rate | Fort Worth Water Monthly Service Charge by Meter Size (2025) | 5 | 8v / 1i / 3o | 1v / 1i / 0o | 66 |
