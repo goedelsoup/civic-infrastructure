@@ -67,8 +67,11 @@ description: |
   at SUDAS's stated assumptions. Each row is still a set of loadings SUDAS assumed, from
   "manufacturer's vehicle weights and typical loadings", and not a weighed class
   [verified]. Which class a given vehicle is, and whether Iowa's loadings hold for it, is the
-  reader's [open]. The rows are held in this node and its catalog entry. None is a parameter
-  of its own.
+  reader's [open]. Each row is also held as a parameter, in the set "SUDAS 2019 Iowa urban
+  truck classes, flexible": a factor for each class, `tf_class_4` to `tf_class_9`, Type C's
+  own `tf_class_4_type_c` and `tf_class_5_type_c`, and each mix's share of each class,
+  `share_class_<class>_type_<mix>`. The factors for classes 6, 8 and 9 are this node's sums,
+  so they are [inference]; the other factors and every share are printed [verified].
 properties:
   model_type: structural
   formulation: |

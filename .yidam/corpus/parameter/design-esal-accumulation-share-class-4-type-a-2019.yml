@@ -1,0 +1,24 @@
+class: parameter
+label: "Share of trucks in FHWA class 4, SUDAS Type A urban truck mix (share_class_4_type_a)"
+description: |
+  The share of trucks in FHWA class 4, "2-axle busses, BUS", in Iowa SUDAS's Type A urban truck mix, "Primarily buses and single axle trucks often found on low volume streets", one term of the [design ESAL equation](../model/design-esal-accumulation.yml)'s sum over classes.
+  SUDAS's class shares are from "Iowa DOT 2014 traffic counts using FHWA vehicle classes", and classes 7 and 10–13 are left out as insignificant on Iowa urban roadways [verified].
+  Times tf_class_4, summed over the five classes, the Type A shares give the printed composite 0.492 [inference]. They are a share of trucks, not of all traffic, so they weigh Tf and leave T as it is [inference].
+  Source: [Iowa SUDAS 5F-1](../../catalog/wayback-20250626082346-https-www-intrans-iastate-edu-wp.md) Table 5F-1.06, pp. 12–14.
+  10 percent of Type A trucks are class 4 busses. [verified]
+properties:
+  symbol: "p_4"
+  parameter_set: "SUDAS 2019 Iowa urban truck classes, flexible"
+  value: 10
+  unit: "percent"
+  distribution: point
+  basis: derived
+  valid_over: "Iowa urban streets with a Type A truck mix; class shares from Iowa DOT 2014 counts"
+  standing: verified
+links:
+  - target: ../model/design-esal-accumulation.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20250626082346-https-www-intrans-iastate-edu-wp.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

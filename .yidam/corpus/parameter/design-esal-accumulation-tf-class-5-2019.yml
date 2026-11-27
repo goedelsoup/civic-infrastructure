@@ -1,0 +1,26 @@
+class: parameter
+label: "Truck factor, SUDAS FHWA class 5 single units, flexible (tf_class_5)"
+description: |
+  The truck factor T_f, in 18-kip ESALs per vehicle, of the [design ESAL equation](../model/design-esal-accumulation.yml) for FHWA class 5, "2-axle, 6-tire trucks & busses, SU-2", in Iowa SUDAS's Table 5F-1.06 for flexible pavement.
+  SUDAS assumes one loading, "Partial Load (50% capacity)" at 20,000 lb, so the printed vehicle factor is the class's whole [verified].
+  The figure is printed for Types A and B; Type C prints another, held in its own node [verified].
+  The factors are computed at "asphalt structural number of 3.25, terminal serviceability index of 2.25" from "manufacturer's vehicle weights and typical loadings" [verified]. Each is a loading SUDAS assumed, not a weighed class [verified].
+  It is one class's factor, so T · Tf is the sum over classes of each class's share of trucks times its factor, the shares this set's share_class_5_type_* [inference]. Which class a given vehicle is stays the reader's [open].
+  Source: [Iowa SUDAS 5F-1](../../catalog/wayback-20250626082346-https-www-intrans-iastate-edu-wp.md) Table 5F-1.06, pp. 12–14.
+  T_f of 0.344, SUDAS's flexible truck factor for class 5 single units at Types A and B. [verified]
+properties:
+  symbol: "T_f"
+  parameter_set: "SUDAS 2019 Iowa urban truck classes, flexible"
+  value: 0.344
+  unit: "ESALs per vehicle"
+  distribution: point
+  basis: derived
+  valid_over: "Iowa urban streets, flexible pavement at SN 3.25 and p_t 2.25; axle loads from manufacturers' weights and typical loadings; Types A and B"
+  standing: verified
+links:
+  - target: ../model/design-esal-accumulation.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20250626082346-https-www-intrans-iastate-edu-wp.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

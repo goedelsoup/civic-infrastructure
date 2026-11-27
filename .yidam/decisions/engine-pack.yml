@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, forty-nine lifecycle costs are carried in their own price year's money with their scope quoted and their node's cost_component as the line's component, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025, ENR's CCI for 1990–2022 and FHWA's NHCCI quarterly for 2003 Q1–2025 Q2 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), HERS-ST's added-lane and re-alignment costs among them, each scoped as not the cost of a street where none was, FDOT's five urban new-construction models as the cost of one where none was, per mile and without right of way, and the Shamir–Howard model in two sets, the restated range of a and Kleiner and Rajani's 2002 time-only Ottawa-Carleton fit with its N(t0), the AASHTO 1993 model in two sets, NHI-05-037's equation with its two baseline subgrade moduli in psi and SUDAS 2019's terminal serviceability for city streets, HERS-ST's rule with its six Table 4-9 thicknesses in inches, and FHWA's 2016 re-estimate for five urban street classes beside the 2002 lines under a prefix of its own, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim and each carrying as design points the figures its node prints beside the rate (the rate's split, the PAYGo portion at inference, the Constitution's and the Charter's caps, the lane-miles maintained, a residential account's billed water and winter volumes, and the fixed revenue target); and no fixture is yet supported
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, forty-nine lifecycle costs are carried in their own price year's money with their scope quoted and their node's cost_component as the line's component, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025, ENR's CCI for 1990–2022 and FHWA's NHCCI quarterly for 2003 Q1–2025 Q2 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), HERS-ST's added-lane and re-alignment costs among them, each scoped as not the cost of a street where none was, FDOT's five urban new-construction models as the cost of one where none was, per mile and without right of way, and the Shamir–Howard model in two sets, the restated range of a and Kleiner and Rajani's 2002 time-only Ottawa-Carleton fit with its N(t0), the AASHTO 1993 model in two sets, NHI-05-037's equation with its two baseline subgrade moduli in psi and SUDAS 2019's terminal serviceability for city streets, HERS-ST's rule with its six Table 4-9 thicknesses in inches, and FHWA's 2016 re-estimate for five urban street classes beside the 2002 lines under a prefix of its own, and SUDAS 2019's class factors and its three mixes' class shares in a set beside its composites, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim and each carrying as design points the figures its node prints beside the rate (the rate's split, the PAYGo portion at inference, the Constitution's and the Charter's caps, the lane-miles maintained, a residential account's billed water and winter volumes, the fixed revenue target, and the coupons and term of the general-obligation debt the rate's debt-service portion services); and no fixture is yet supported
 context: |
   city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
   value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
@@ -1034,6 +1034,43 @@ decision: |
     points, and 3 price indices. city-engine's `pack-inspect`, as built in its checkout (HEAD
     `ff10b3d8`, which holds `10ed2314`), loads the pack, and its `check-spans` holds all 401
     spans across 172 nodes.
+
+  **On the class rows and the debt terms, once extracted** (the SUDAS rows and the ACFR's debt
+  note read at `6be33a3`; engine schema as at `10ed2314`, unchanged for these). The truck-mix
+  draft's question 1 and the debt-service draft's questions 1, 2 and 4 asked for figures the
+  corpus did not then hold. It now holds them, and they leave the pack where the generator
+  has a place for them.
+  - **Exported: the class rows, as parameters.** Each of Table 5F-1.06's rows is a parameter node
+    of the design-ESAL model, in a new set, "SUDAS 2019 Iowa urban truck classes, flexible". It
+    holds a factor for each of classes 4, 5, 6, 8 and 9, Type C's own factors for classes 4 and
+    5, and the fifteen class shares of the three mixes, in percent. The factors leave at
+    inference, as every truck factor does, for the reading of `ESALs per vehicle` as `1`. The
+    shares leave at verified. The factors for classes 6, 8 and 9 are sums of the loadings SUDAS
+    prints, and their nodes hold them at [inference]. Type C's classes 4 and 5 are held as
+    printed, beside the defect that the table cannot settle [open]. The set carries no composite
+    of its own: the three mixes' composites stay in their set, and the sum that reproduces them is
+    the reader's step.
+  - **Exported: the debt's coupons and term, as design points.** No model in this corpus takes a
+    borrowing rate or a term, and none is held from a source. So the terms are not parameters.
+    They are design points of the ad-valorem line, read from the instrument node as the
+    Charter's cap is:
+    - `go_coupon_low` and `go_coupon_high`, 2.0 and 5.0 %/yr [verified];
+    - `go_series_2025_coupon`, 5.00 %/yr fixed [verified];
+    - `go_term`, 20 yr [inference].
+
+    The node's term now prints as a figure, "20 years", so that a point can quote it. The claim
+    and its tag are unchanged. A coupon is what a series prints, not what the city pays to
+    borrow. A true interest cost stays [open] in the node, and no point stands for it.
+  - **Not exported: the debt stock and its maturity schedule.** $826,890,000 outstanding and the
+    principal falling due by year are a stock of money in one year's dollars. The schema's
+    money unit is always money per something (a lane-mile, a foot, a dwelling), and its unit
+    list has no plain dated dollars. Carrying them in `count` or `thousands` would put a unit on
+    them that the source does not print. They stay in the instrument node until the schema has
+    such a unit, and that is the engine's to add.
+  - **At the run** (checked in a throwaway worktree before this revision was written): 5
+    models, 16 parameter sets, 167 parameters, 2 effects, 49 costs, 3 revenues carrying 13 design
+    points, and 3 price indices. city-engine's `pack-inspect` loads the pack, and its
+    `check-spans` holds all 432 spans across 194 nodes.
 
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads
