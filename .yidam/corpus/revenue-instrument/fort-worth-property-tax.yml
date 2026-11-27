@@ -76,12 +76,34 @@ description: |
   "General Debt Service Fund, Culture and Tourism Debt Service Fund, and Venue Debt Service
   Fund" (p. 147) [verified]. The Culture and Tourism Fund accounts for "taxes received from
   hotel and motel occupancy" (p. 150), and in FY2025 it sent $27,705,000 to the Debt Service
-  Fund (p. 87) [verified]. So the venue debt is paid, at least in part, from hotel occupancy
-  tax and not from the property-tax levy [inference]. The ACFR names no tax pledged to it, and
-  no rate or coverage. Nor does it say what the Venue Debt Service Fund receives (pp. 87, 147,
-  149, 150, 163; Table 18, p. 218) [verified]. Which tax secures it, and so whether any of it
-  can fall on the property tax, stays [open] until the bonds' official statements are held. It
-  falls due as follows,
+  Fund (p. 87) [verified]. The ACFR names no tax pledged to the debt, and no rate or coverage
+  (pp. 87, 147, 149, 150, 163; Table 18, p. 218) [verified].
+
+  The venue bonds' official statement does, for the Dickies Arena bonds of 2017 and 2023
+  ([Series 2023A/B official statement](../../catalog/wayback-20250906045301-https-www-stephens-com-uploads.md)).
+  They are secured by a first lien on Airport Shared Revenues, Available City Hotel Tax
+  Revenues and State PFZ Funds, "and any other revenues, other than ad valorem taxes, that the
+  City designates", and additionally by the Chapter 334 ticket, parking and stall taxes at the
+  venue (cover; printed pp. 4, 17) [verified]. The cover says no one "SHALL PLEDGE REVENUES AS
+  SECURITY FOR THE BONDS FROM FUNDS RAISED OR TO BE RAISED BY AD VALOREM TAXATION" [verified].
+  The city pledged all of its 9% hotel occupancy tax, 7% general and 2% for convention-center
+  expansion, and the State PFZ Funds are the State's hotel occupancy and hotel sales tax above a
+  2013 base within a project financing zone that ends October 22, 2043 (printed pp. 15, 18, 22–23)
+  [verified]. Airport Shared Revenues are Fort Worth's share of four other cities' taxes on DFW
+  Airport land (printed pp. 23–24) [verified]: their ad valorem tax is among them, but it is
+  those cities' levy and not this instrument [inference]. Hotel occupancy tax was the largest
+  pledged revenue in every year of FY2018–2024, and coverage of maximum annual debt service ran
+  from 1.95 (FY2020) to 3.96 (FY2022) actual, 4.76 and 3.80 budgeted for FY2023–24 (Table 8,
+  printed p. 26) [verified]. So none of the 2017 and 2023 venue bonds can fall on the Fort Worth
+  property tax [verified], and the ACFR's reading of the debt as hotel-tax paid holds for them.
+
+  The $337,320,000 also holds the two 2025 issues, which postdate the statement. Whether they
+  share its pledge is [open]. The arena issue, $83,055,000, defeased Series 2017A (ACFR p. 98)
+  [verified], so it likely carries the same project's pledge [inference]. The convention center
+  issue, $64,120,000, is for the Fort Worth Convention Center, the zone's other qualified project
+  (printed p. 15) [verified], and its pledge is not held. The 2023 statement gives 2017B at
+  $129,710,000 outstanding before its sale (printed p. 2) [verified]. How the $337,320,000 divides
+  among 2017B, 2023A/B and the 2025 issues is not printed in what is held [open]. It falls due as follows,
   with $249,354,000 of interest over the whole schedule, the principal summing to the balance
   (p. 101) [verified]:
 
@@ -125,6 +147,8 @@ links:
   - target: ../../catalog/wayback-20260424213003-https-www-fortworthtexas-gov-files.md
     relationship: cites
   - target: ../../catalog/wayback-20230321201121-https-www-fortworthtexas-gov-files.md
+    relationship: cites
+  - target: ../../catalog/wayback-20250906045301-https-www-stephens-com-uploads.md
     relationship: cites
   - target: ../revenue-instrument.ont.yml
     relationship: instance-of
