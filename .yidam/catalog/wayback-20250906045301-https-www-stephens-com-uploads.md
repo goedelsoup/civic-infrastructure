@@ -43,7 +43,9 @@ page numbers are the PDF page less six from the introduction on. Read in full:
 - the summary's security paragraphs (printed 2, 4–5);
 - "Special Legislation and Venue Project Election" (printed 15–17);
 - "Security for the Series 2023 Bonds" through the flow-of-funds accounts (printed 17–28),
-  with Tables 2, 5, 6, 7 and 8.
+  with Tables 2, 5, 6, 7 and 8;
+- Tables 3 and 4, hotel occupancy and the top ten hotels (printed 20–21);
+- Table 9, the city's investments (printed 39).
 
 The WRMC description (printed 12) was read for how WRMC's deficits are met. The rest of the
 introduction, the investor considerations, the city's debt and pension sections and the opening
@@ -99,6 +101,43 @@ of Appendix B were seen and not read.
   the convention center's and Will Rogers Memorial Center's operations and other tourism costs,
   and none of it is budgeted for debt service on the venue bonds that year (printed 20). The 2%
   pays capital costs and debt service on the venue bonds.
+- **Hotel rooms, rates and occupancy (Table 3, printed 20).** By calendar year, from STR, Inc.
+  for the Fort Worth Convention and Visitors Bureau:
+
+  | Year | Room supply | Change | Average daily rate | Change | Occupancy | Change |
+  |---|---|---|---|---|---|---|
+  | 2018 | 5,207,050 | 4.4% | $106.02 | 2.9% | 70.80% | −1.0% |
+  | 2019 | 5,374,690 | 3.2% | 106.37 | 0.3% | 68.86% | −2.7% |
+  | 2020 | 5,486,066 | 2.1% | 85.57 | −19.6% | 47.18% | −31.5% |
+  | 2021 | 5,902,801 | 7.6% | 100.14 | 17.0% | 61.39% | 30.1% |
+  | 2022 | 6,059,588 | 2.7% | 120.76 | 20.6% | 65.82% | 7.2% |
+
+  Room supply is rooms available per night times days in the year. The changes after 2018 agree
+  with the rows. The table's footnote says the city's actual collections run "approximately 10-15%
+  less" than 9% of STR's room revenue, because permanent residents and some government rentals
+  are exempt. Supply times occupancy times rate, at 9%, against Table 2's fiscal-year totals gives
+  shortfalls of 13% (2019), 16% (2018), 17% (2022), 3% (2020) and 27% (2021). Only 2019 is inside
+  the stated range. The two tables count different years, calendar against fiscal, and 2020–21
+  moved most within a year, so the comparison shows the mismatch and not a defect [inference].
+- **The top ten hotels (Table 4, printed 21).** The 9% city tax paid, by fiscal year, from the
+  Convention and Visitors Bureau, ranked by FY2022:
+
+  | | Hotel | Rooms | FY2018 | FY2019 | FY2020 | FY2021 | FY2022 |
+  |---|---|---|---|---|---|---|---|
+  | 1 | Omni Fort Worth (Zone) | 614 | $3,149,880 | $3,141,291 | $1,864,130 | $1,792,836 | $2,936,547 |
+  | 2 | Hotel Drover | 200 | — | — | — | 631,647 | 2,161,584 |
+  | 3 | Renaissance Worthington (Zone) | 504 | 2,282,842 | 2,303,830 | 1,332,207 | 1,109,077 | 1,915,436 |
+  | 4 | Hilton Fort Worth (Zone) | 294 | 1,052,999 | 1,216,623 | 686,934 | 487,500 | 1,031,599 |
+  | 5 | Hampton Inn – Downtown (Zone) | 245 | 579,024 | 902,864 | 562,778 | 488,664 | 859,826 |
+  | 6 | AC Hotel | 252 | — | — | — | 495,459 | 824,290 |
+  | 7 | DFW Airport Marriott South | 302 | 1,088,345 | 986,366 | 592,966 | 480,816 | 798,707 |
+  | 8 | SpringHill Suites FW Stockyards | 170 | — | — | — | 504,396 | 782,390 |
+  | 9 | The Sinclair Autograph Collection | 164 | — | — | — | 475,679 | 761,748 |
+  | 10 | Sheraton FW Hotel and Spa (Zone) | 429 | 1,182,070 | 1,145,409 | 657,770 | 449,333 | 732,964 |
+
+  The four hotels with no figure before FY2021 are marked new to the top ten that year. Five of the
+  ten lie in the project financing zone. In FY2022 the ten paid $12,805,091, 36% of Table 2's
+  $35,790,630 [inference: a sum across the tables, not printed].
 - **What each source has yielded, and coverage (Table 8, printed 26).** Accrual basis, FY2022
   actual and FY2024 budgeted:
 
@@ -185,6 +224,20 @@ of Appendix B were seen and not read.
   maturity the schedule has. Bonds maturing 2024–2033 are never callable at par, so for them the
   make-whole is the only optional call [inference]. The statement prints a formula and no price:
   what a call would cost depends on Treasury yields on the day.
+- **The city's investments (Table 9, printed 39).** At July 31, 2023 the city's investable funds
+  were $2,500,597,644 at book and $2,467,332,174 at market:
+  - Texas Class, a local government investment pool: 26.75% of market value;
+  - JP Morgan money market account: 22.23%;
+  - Treasury coupon securities: 18.60%;
+  - LOGIC, another local government investment pool: 17.20%;
+  - municipal obligations: 6.95%;
+  - federal agency coupon securities: 4.89%;
+  - Wells Fargo Bank: 3.31%;
+  - JP Morgan high-yield savings: 0.08%.
+
+  The percentages are of market value, and the rows sum to both totals. The city lends securities
+  to Citibank, N.A., and earned $1,033,033.23 from October 1, 2022 to July 31, 2023. It holds no
+  derivatives. These are the city's funds as a whole, not the venue bonds' pledged revenues.
 
 ## What it does not establish
 
@@ -202,10 +255,15 @@ of Appendix B were seen and not read.
 
 - the investor considerations, the city's tax and debt sections, pensions and OPEB;
 - the rest of the flow of funds and the remedies (from printed 28);
-- Tables 1, 3, 4 and 9;
 - Appendix A (general information) where it falls within PDF 1–70.
 
 ## Defects
+
+- **No Table 1 survives.** No page held prints a "Table 1", though the numbering starts at Table 2
+  (printed 20). The one unnumbered table before it is "Annual Debt Service Requirements" for the
+  Series 2023 and 2017 bonds (printed 3), whose body renders blank in the repaired copy: only its
+  heading and lead-in sentence survive. That this schedule is Table 1 is [inference], and its
+  contents are [open] in this copy.
 
 - **Every capture is truncated.** The original is 7,960,933 bytes. The Wayback holds 1 MiB in its
   captures of 2023-12-07, 2024-06-23 and 2025-01-23, and 5,242,880 bytes (exactly 5 MiB) in this
