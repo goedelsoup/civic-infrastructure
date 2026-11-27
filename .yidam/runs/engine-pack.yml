@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 8636ef1b052db443ea20878f4a51404456983f1b79a20b8a40ef8f2394e49d5a
+input_state: 76497562349b1efd75f60fa74761e8418ed7bc73d1cb93c8da6c6e52a8232910
 input:
-  commit: 80f779baad1889332b8ed1bc53b07703c930a1e0
+  commit: eefa4aa4ca2cef27d5903015a9f4ddf0cd41233c
   manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -221,7 +221,7 @@ input:
   - path: .yidam/corpus/model/aashto-1993-flexible-structural-number.yml
     sha256: 86f6fe545cce0005f17de6db8124398c5dadcfee6867f7845e433ecf474d3466
   - path: .yidam/corpus/model/design-esal-accumulation.yml
-    sha256: 1cd696edeee01438465d2a19abdc1dda5ae08586f1fc965b58d5ebac39e9cf9a
+    sha256: 6bf341c3e03a1e3531c6a6cc1d8d2d3e37697eeb05ba46be652babe24719e56f
   - path: .yidam/corpus/model/hers-pavement-improvement.yml
     sha256: cff07c3bd7dc52b26bc826a9c902ba08a920aff532a75f6a3935be1eecee37ce
   - path: .yidam/corpus/model/ieee-c57-91-insulation-aging-acceleration.yml
@@ -463,7 +463,7 @@ input:
   - path: .yidam/corpus/revenue-instrument/README.md
     sha256: 9b8443eb1be5c715d2a051faa5298dd139f8d650ba5d0f48c23380dbaa6374b6
   - path: .yidam/corpus/revenue-instrument/fort-worth-property-tax.yml
-    sha256: 58647eb4a6944eaa0a9a9ced23d1c7aef4d76a0c53767e1c7aca207fe5645143
+    sha256: 2e7a62297dcfa9f54ff0002bcaf6bdc4c64ab67f81657f109472ffab300a3b8d
   - path: .yidam/corpus/revenue-instrument/water-volumetric-user-charge.yml
     sha256: 04e87b17ad037ce3b7496a7820da5bf55c97c0d28c4fa2df0a1aa92b4869b45a
   - path: .yidam/corpus/revenue-rate/ACTIONS.md
@@ -486,6 +486,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: a541d50a48e2fc9473eb23663ff69884e1f7b5fcb4bfbc2a15c1deffc738c4cc
+  sha256: c3f2eafe4f9763cdd75d382d05599b79b34f4d5129de8c2ff39820ca9bda59c3
 - path: .yidam/computed/engine-pack.json
-  sha256: 0957802865dc6ca44026f509e0d365f0fdfb7e3b06eb069159e7f4abd5059a1b
+  sha256: 49fc2a9da9678d90fa8407ab6d9fa305623a07e4070837817024e9adcf882027

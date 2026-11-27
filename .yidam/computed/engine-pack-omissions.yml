@@ -1,6 +1,6 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 80f779baad1889332b8ed1bc53b07703c930a1e0
+input_commit: eefa4aa4ca2cef27d5903015a9f4ddf0cd41233c
 exported:
   models: 5
   parameter_sets: 15

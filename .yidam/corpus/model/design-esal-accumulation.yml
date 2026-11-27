@@ -53,10 +53,22 @@ description: |
   source's structural number, serviceability and loading, and SUDAS states its composites at
   SN 3.25 and p_t 2.25 where NHI-05-037's exercise states none, so a pairing joins factors
   computed at different assumptions [inference]. Whether it is a reading worth making is
-  [open]. The class-by-class rows behind SUDAS's three composites, each mix's class shares
-  from the Iowa DOT 2014 counts and each class's factor, are in the held manual's Table
-  5F-1.06 and listed by its catalog entry as unread, so they are not held here, and stay
-  [open] until they are extracted.
+  [open].
+
+  **SUDAS's rows.** Table 5F-1.06 weighs five FHWA classes. Class 4 buses are 10, 5 and 5
+  percent of trucks in Types A, B and C; class 5 single units 75, 55 and 30; class 6 three-axle
+  single units 5, 10 and 10; class 8 trailer trucks 5, 5 and 10; and class 9 five-axle trailer
+  trucks 5, 25 and 45 ([SUDAS 5F-1](../../catalog/wayback-20250626082346-https-www-intrans-iastate-edu-wp.md) pp. 12–14)
+  [verified]. Its flexible vehicle factors, printed by loading, sum by class to 0.697 for
+  class 4, 0.344 for class 5, 0.687 for class 6, 1.315 for class 8 and 1.273 for class 9,
+  all at SN 3.25 and p_t 2.25 [inference]. Type C uses 0.715 and 0.368 for classes 4 and 5
+  instead, beside the same axle loads [verified]. The class shares times these sums reproduce
+  0.492, 0.677 and 0.919 [inference]. So a reader with a known class mix can compose a factor
+  at SUDAS's stated assumptions. Each row is still a set of loadings SUDAS assumed, from
+  "manufacturer's vehicle weights and typical loadings", and not a weighed class
+  [verified]. Which class a given vehicle is, and whether Iowa's loadings hold for it, is the
+  reader's [open]. The rows are held in this node and its catalog entry. None is a parameter
+  of its own.
 properties:
   model_type: structural
   formulation: |

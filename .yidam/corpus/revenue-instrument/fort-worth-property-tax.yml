@@ -23,16 +23,41 @@ description: |
   street spending [inference]. Whether Texas distributes any state motor fuel tax to cities
   for streets is not answered by any source held here [open].
 
-  **What the debt-service rate services.** The ACFR pages read for this corpus give the rate,
-  its split and its caps, and its catalog entry lists the remaining notes and statistical
-  tables as unread. So the coupon or true interest cost of the city's general-obligation debt,
-  the term it is issued for, the principal outstanding and its maturity schedule are not held
-  here, and stay [open] until those pages or a bond official statement are extracted. The two
-  caps held are on the rate, not on what the city may owe. Whether Texas law or the Charter
-  limits the debt itself, as a share of assessed value or of revenue, is not answered by any
-  source held [open]. The street rental fees and the Solid Waste Fund's payment stay figures
-  in this node and are not held as instruments of their own: what is held is one year's
-  payments, with no rate or base for either [inference].
+  **What the debt-service rate services.** At September 30, 2025 the city owed $826,890,000
+  of governmental general-obligation bonds, $120,605,000 of it due within the year (ACFR
+  p. 94) [verified]. Beside them it owed $101,290,000 of certificates of obligation and
+  $145,735,000 of tax notes, both also serviced from the Debt Service Fund (pp. 94, 96)
+  [verified]. Its twelve outstanding GO series carry coupon ranges of 2.0–5.0% (p. 95)
+  [verified]. Series 2025, $106,160,000 issued in August 2025 for the 2022 bond program, carries
+  "a fixed interest rate of 5.00 percent" and matures each March 1 from 2026 to 2045 (p. 98)
+  [verified]. Every GO series from 2015 to 2025 matures twenty years after issue, except one
+  2022 refunding that matures in nine (p. 95) [verified]. So the city's general-obligation term
+  is twenty years [inference]. The ACFR prints coupons and not a true interest cost or yield,
+  so what the city pays to borrow, net of premium, stays [open]. The GO principal falls due as
+  follows:
+
+  - $120,605,000 in FY2026;
+  - $63,525,000 to $48,665,000 a year through FY2030;
+  - $227,640,000 over 2031–35;
+  - $188,245,000 over 2036–40;
+  - $73,500,000 over 2041–45, with $232,681,000 of interest over the whole schedule (p. 101)
+    [verified].
+
+  The GO indentures require a levy covering interest and principal at maturity "or at least 2
+  percent of the outstanding principal, whichever is greater" (p. 98) [verified]. The debt
+  itself is capped by Government Code Sec. 1331.051 at 10 percent of appraised value for a
+  city of 950,000 or more, which Fort Worth is (Table 15, p. 214) [verified]. For FY2025 that is
+  a $12,192 million limit and an $8,798 million margin, 72% of it (p. 215) [verified]. The
+  table's FY2025 net debt, $3,394 million against $833 million a year earlier, does not
+  reconcile with the bonds the notes list, about $1,094 million [inference]. So the margin's
+  size, though not the limit, is [open]. Administratively, the Attorney General permits about
+  two-thirds of the maximum tax rate for general-obligation debt service (p. 18) [verified].
+  The sentence does not say which maximum, the Constitution's $2.50 or the Charter's $1.90
+  [open]. Net bonded debt was 0.75% of assessed value
+  (Table 14, p. 212) [verified]. Whether the Charter states a lesser debt limit of its own is
+  not answered by any source held [open]. The street rental fees and the Solid Waste Fund's
+  payment stay figures in this node and are not held as instruments of their own: what is held
+  is one year's payments, with no rate or base for either [inference].
 properties:
   instrument_type: property-tax
   yield: "FY2026, expected: about $638 million from the O&M rate of $0.5225 per $100 and about $180 million from the debt-service rate of $0.1475 (ACFR p. 19) [verified]. FY2025 total taxable value $121,923,036 thousand at a rate of $0.6725 (Table 5, p. 198) [verified]. At that value, each cent per $100 is about $12.2 million a year before collection losses [inference]."

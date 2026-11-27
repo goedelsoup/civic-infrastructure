@@ -87,6 +87,29 @@ The other examples were read only for their inputs.
   - They are computed at an 8-in. concrete thickness, an asphalt structural number of 3.25 and
     a terminal serviceability index of 2.25, "with WinPas using the AASHTO equations".
 
+  The class-by-class rows (pp. 12–14). Each mix weighs five FHWA classes by their percent of
+  total trucks, Type A / B / C:
+
+  | Class | Description in the table | A | B | C | Flexible LEF by class |
+  |---|---|---|---|---|---|
+  | 4 | 2-axle busses, BUS | 10% | 5% | 5% | 0.697 (C: 0.715) |
+  | 5 | 2-axle, 6-tire trucks & busses, SU-2 | 75% | 55% | 30% | 0.344 (C: 0.368) |
+  | 6 | 3-axle trucks, SU-3 | 5% | 10% | 10% | 0.687 |
+  | 8 | 4-axle (or less) single trailer truck, Comb-4 | 5% | 5% | 10% | 1.315 |
+  | 9 | 5-axle single trailer truck, Comb-5 | 5% | 25% | 45% | 1.273 |
+
+  Each class is split into loadings with a percent of the class, a vehicle weight and per-axle
+  factors. Class 4 is one loading, "Partial Load (80% capacity)" at 25,000 lb in Types A and B
+  and "Fully Loaded" in Type C; class 5 is "Partial Load (50% capacity)" at 20,000 lb, and
+  "Fully Loaded" in Type C. Class 6 is 50% empty at 22,000 lb and 50% fully loaded at
+  46,000 lb. Classes 8 and 9 are 20% empty, 40% at half capacity and 40% fully loaded, at
+  24,000, 44,000 and 64,000 lb for class 8 and 36,000, 58,000 and 80,000 lb for class 9. The
+  "LEF (by Vehicle)" column is printed per loading. The class figures in the last column are
+  this entry's sums of those, a reading. Each vehicle figure equals its axle factors times the
+  loading's percent of class, so the column is already weighted. The class shares times the
+  class sums give 0.4915, 0.6768 and 0.9192, which are the printed composites. The rigid
+  composites rest on the same shares, with the rigid columns.
+
   How to choose: Type A is "typical for local city streets in residential or other land uses that
   do not include large trucks". Type B "would typically represent the truck mix on higher volume
   streets". Type C has "higher volumes with the truck types being larger".
@@ -119,7 +142,6 @@ The other examples were read only for their inputs.
 
 - The rest of §B (the modulus of subgrade reaction and composite k, concrete properties, layer
   coefficients, drainage, load transfer, loss of support);
-- the class-by-class rows of Table 5F-1.06;
 - the base-year ESAL tables 5F-1.07–1.10;
 - the thickness tables 5F-1.13–1.18;
 - the rest of the examples.
@@ -138,6 +160,12 @@ subbase. These were seen, not read.
 - **A misnumbered table, as printed.** Example #2 cites "Growth Factor (from Table 5F-1.1)" for
   Table 5F-1.11.
 - **An inconsistent collector serviceability.** See above.
+- **Type C's class 4 and 5 rows do not add up.** Type C labels both "Fully Loaded" and prints
+  flexible vehicle factors of 0.715 and 0.368. Its vehicle weights (25,000 and 20,000 lb), axle
+  loads and per-axle factors are the same as Types A and B, which sum to 0.697 and 0.344 there.
+  The printed composite, 0.919, uses 0.715 and 0.368. So either the loading columns were not
+  updated for full load or the vehicle factors were not, and the table cannot say which. The
+  rigid vehicle factors are the same in all three types.
 
 ## Access constraints
 
