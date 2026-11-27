@@ -409,6 +409,7 @@ FW_RATES_CITE = "fortworthtexas-gov-files.md) p. 10) [verified]"
 FW_BLOCKS = "which is [inference] from"
 FT_INST = "revenue-instrument/fort-worth-property-tax.yml"
 FW_CAPS = "$1.90, debt service included (p. 50) [verified]"
+FW_GO_COUPONS = "carry coupon ranges of 2.0–5.0% (p. 95)\n  [verified]"
 FW_USE_CITE = "monthly on average for sewer volumes\" (p. 9) [verified]"
 
 
@@ -447,7 +448,8 @@ REVENUES = [
      "span": "\"The property tax rate levied in fiscal year 2025 was $0.6725 per $100 of valuation\"",
      "tier_span": "fortworthtexas-gov-files.md) p. 50) [verified]",
      "note": "$0.5250 general operating and $0.1475 debt service, and the 7.25-cent PAYGo portion, are carried as "
-             "design points of this line, not as lines of their own.",
+             "design points of this line, not as lines of their own. So are the coupons and term of the "
+             "general-obligation debt the debt-service portion services, read from the instrument node.",
      "points": [
          point("general_operating", "$0.5250", "USD/100 USD", "verified",
                "into $0.5250 for general operating and $0.1475 for", "debt service (p. 199) [verified]", year="FY2025"),
@@ -460,6 +462,17 @@ REVENUES = [
          point("charter_cap", "$1.90", "USD/100 USD", "verified", FW_CAPS, node=FT_INST),
          point("lane_miles_maintained", "8,622", "lane-mi", "verified",
                "over the 8,622 lane-miles the city maintained in FY2025 (Table 30, p. 239) [verified]", year="FY2025"),
+         # The terms of the general-obligation debt the debt-service portion services, read from the
+         # instrument node. The coupon is what each series prints, not what the city pays to borrow,
+         # which the node holds [open]; the stock and the maturity schedule stay in the node, as
+         # the schema has no unit for a stock of money (see the decision).
+         point("go_coupon_low", "2.0", "%/yr", "verified", FW_GO_COUPONS, node=FT_INST, year="FY2025"),
+         point("go_coupon_high", "5.0%", "%/yr", "verified", FW_GO_COUPONS, node=FT_INST, year="FY2025"),
+         point("go_series_2025_coupon", "5.00", "%/yr", "verified",
+               "\"a fixed interest rate of 5.00 percent\" and matures each March 1 from 2026 to 2045 (p. 98)\n  [verified]",
+               node=FT_INST, year="FY2025"),
+         point("go_term", "20", "yr", "inference",
+               "So the city's general-obligation term\n  is 20 years [inference]", node=FT_INST, year="FY2025"),
      ]},
 ]
 REVENUES_LEFT_OUT = {}
