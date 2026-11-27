@@ -1,0 +1,26 @@
+class: parameter
+label: "Truck factor, SUDAS FHWA class 4 busses, Type C mix, flexible (tf_class_4_type_c)"
+description: |
+  The truck factor T_f, in 18-kip ESALs per vehicle, of the [design ESAL equation](../model/design-esal-accumulation.yml) for FHWA class 4, "2-axle busses, BUS", as Iowa SUDAS's Table 5F-1.06 prints it in its Type C mix for flexible pavement.
+  Type C labels the loading "Fully Loaded" and prints 0.715, beside the same vehicle weight, axle loads and per-axle factors that give 0.697 in Types A and B [verified]. The printed Type C composite, 0.919, uses 0.715 [verified].
+  So either the loading columns or the vehicle factor was not updated, and the table cannot say which [open]. The node holds the figure as printed, because the composite rests on it.
+  The factors are computed at "asphalt structural number of 3.25, terminal serviceability index of 2.25" [verified].
+  It is one class's factor in the Type C mix only; the other types read tf_class_4 [inference].
+  Source: [Iowa SUDAS 5F-1](../../catalog/wayback-20250626082346-https-www-intrans-iastate-edu-wp.md) Table 5F-1.06, pp. 12–14.
+  T_f of 0.715, SUDAS's flexible truck factor for class 4 busses in its Type C mix. [verified]
+properties:
+  symbol: "T_f"
+  parameter_set: "SUDAS 2019 Iowa urban truck classes, flexible"
+  value: 0.715
+  unit: "ESALs per vehicle"
+  distribution: point
+  basis: derived
+  valid_over: "Iowa urban streets, flexible pavement at SN 3.25 and p_t 2.25; axle loads from manufacturers' weights and typical loadings; Type C mix only"
+  standing: verified
+links:
+  - target: ../model/design-esal-accumulation.yml
+    relationship: parameter-of
+  - target: ../../catalog/wayback-20250626082346-https-www-intrans-iastate-edu-wp.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
