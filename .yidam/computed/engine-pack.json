@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "b445e10835fa790a9d6cdad2551db8a9265330a0",
+  "corpus_commit": "4485de7e054842cf1fa05ba9201bba89f15dbca4",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -4242,6 +4242,18 @@
         }
       ],
       "unit": "USD2025/account*month",
+      "design_points": [
+        {
+          "key": "fixed_revenue_target",
+          "value": 30,
+          "unit": "%",
+          "tier": "verified",
+          "source": {
+            "node": "revenue-rate/fort-worth-water-service-charge-fixed-2025.yml",
+            "span": "The utility targets water revenue\n  \"30 percent fixed to 70 percent variable\" (p. 3) [verified]"
+          }
+        }
+      ],
       "tier": "verified",
       "source": {
         "node": "revenue-rate/fort-worth-water-service-charge-fixed-2025.yml",
@@ -4302,6 +4314,29 @@
         }
       ],
       "unit": "USD2025/CCF",
+      "design_points": [
+        {
+          "key": "billed_water_usage",
+          "value": 10.09,
+          "unit": "CCF",
+          "tier": "verified",
+          "source": {
+            "node": "revenue-rate/fort-worth-water-volume-rate-residential-2025.yml",
+            "span": "customer was billed 10.09 CCF (7,545 gallons) monthly on average for water usage",
+            "tier_span": "monthly on average for sewer volumes\" (p. 9) [verified]"
+          }
+        },
+        {
+          "key": "billed_sewer_volume",
+          "value": 6,
+          "unit": "CCF",
+          "tier": "verified",
+          "source": {
+            "node": "revenue-rate/fort-worth-water-volume-rate-residential-2025.yml",
+            "span": "6.00\n  CCF (4,485 gallons) monthly on average for sewer volumes\" (p. 9) [verified]"
+          }
+        }
+      ],
       "tier": "inference",
       "source": {
         "node": "revenue-rate/fort-worth-water-volume-rate-residential-2025.yml",
@@ -4322,12 +4357,82 @@
       "value": 0.6725,
       "unit": "USD/100 USD",
       "year_note": "Fiscal year 2025, the year ended September 30, 2025, as levied",
+      "design_points": [
+        {
+          "key": "general_operating",
+          "value": 0.525,
+          "unit": "USD/100 USD",
+          "year": "FY2025",
+          "tier": "verified",
+          "source": {
+            "node": "revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml",
+            "span": "into $0.5250 for general operating and $0.1475 for",
+            "tier_span": "debt service (p. 199) [verified]"
+          }
+        },
+        {
+          "key": "debt_service",
+          "value": 0.1475,
+          "unit": "USD/100 USD",
+          "year": "FY2025",
+          "tier": "verified",
+          "source": {
+            "node": "revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml",
+            "span": "into $0.5250 for general operating and $0.1475 for",
+            "tier_span": "debt service (p. 199) [verified]"
+          }
+        },
+        {
+          "key": "paygo",
+          "value": 0.0725,
+          "unit": "USD/100 USD",
+          "year": "FY2025",
+          "tier": "inference",
+          "source": {
+            "node": "revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml",
+            "span": "($0.0725 per $100 of assessed value)",
+            "tier_span": "is [inference] from \"remained\""
+          }
+        },
+        {
+          "key": "constitution_cap",
+          "value": 2.5,
+          "unit": "USD/100 USD",
+          "tier": "verified",
+          "source": {
+            "node": "revenue-instrument/fort-worth-property-tax.yml",
+            "span": "Constitution caps the rate at $2.50 per $100 of assessed value",
+            "tier_span": "$1.90, debt service included (p. 50) [verified]"
+          }
+        },
+        {
+          "key": "charter_cap",
+          "value": 1.9,
+          "unit": "USD/100 USD",
+          "tier": "verified",
+          "source": {
+            "node": "revenue-instrument/fort-worth-property-tax.yml",
+            "span": "$1.90, debt service included (p. 50) [verified]"
+          }
+        },
+        {
+          "key": "lane_miles_maintained",
+          "value": 8622,
+          "unit": "lane-mi",
+          "year": "FY2025",
+          "tier": "verified",
+          "source": {
+            "node": "revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml",
+            "span": "over the 8,622 lane-miles the city maintained in FY2025 (Table 30, p. 239) [verified]"
+          }
+        }
+      ],
       "tier": "verified",
       "source": {
         "node": "revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml",
         "span": "\"The property tax rate levied in fiscal year 2025 was $0.6725 per $100 of valuation\"",
         "tier_span": "fortworthtexas-gov-files.md) p. 50) [verified]",
-        "note": "$0.5250 general operating and $0.1475 debt service. The 7.25-cent PAYGo portion is not carried as a line."
+        "note": "$0.5250 general operating and $0.1475 debt service, and the 7.25-cent PAYGo portion, are carried as design points of this line, not as lines of their own."
       },
       "scope": {
         "node": "revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml",
