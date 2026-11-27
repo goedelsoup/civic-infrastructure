@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 5b6cee9162f4d70537872e8fc23013d7083876c43566724d528fd34990acb47e
+input_state: dc61e008f0e2bbcc9db894488c5db1b11544b4f53db91211d9db221c05317494
 input:
-  commit: 3ce26c94e3eb11b51be925799146aabf06fdaa62
+  commit: 69e0c141bf568b4cf7c025ff1137da26818636e6
   manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -507,7 +507,7 @@ input:
   - path: .yidam/corpus/revenue-instrument/README.md
     sha256: 9b8443eb1be5c715d2a051faa5298dd139f8d650ba5d0f48c23380dbaa6374b6
   - path: .yidam/corpus/revenue-instrument/fort-worth-property-tax.yml
-    sha256: a3f1960c9defb19167e491b4b6deb4a10b4893d14a8c461c57691d7e966dadd4
+    sha256: 08450720a02ce4b917a287b494aed8e3cc062fab398929736b75e9410efec231
   - path: .yidam/corpus/revenue-instrument/water-volumetric-user-charge.yml
     sha256: 04e87b17ad037ce3b7496a7820da5bf55c97c0d28c4fa2df0a1aa92b4869b45a
   - path: .yidam/corpus/revenue-rate/ACTIONS.md
@@ -530,6 +530,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 3411be6980a4376a85bb28ad481ba276a50f1650aba0ffe05d9a62766d251ddb
+  sha256: c5519a9b8ce6fa1180f2cd44f4f15d286e86cb194adde77817fc1e3baad2f92c
 - path: .yidam/computed/engine-pack.json
-  sha256: 1fd9dc1df9d0625bbcb1db84ca45adadd4b821156e5bcb1970a98480728e2087
+  sha256: 63ba0222fd87af98019e66fe2294e461cc4fd4498a8971a04e68d3790221f41e
