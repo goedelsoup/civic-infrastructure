@@ -12,6 +12,13 @@ description: |
   arithmetic on the restated equation. Thermal aging is one of several transformer failure
   pathways — lightning, moisture and animal contact are others — and its share of
   distribution transformer failures is [open].
+
+  No source held states how long an outage from a lost distribution transformer lasts, until
+  replacement or until service is restored around it, how many customers a 5–175 kVA
+  residential unit serves in general, or what share of its insulation life a unit has spent
+  when it fails [open]. Kissimmee's 2 to 3 homes on a 25 kVA unit is one utility's design
+  standard [inference]. So a unit is not taken here to fail at one normal life, and units lost
+  do not carry on to customer minutes.
 properties:
   consequence: Outage to all customers served by the unit until it is replaced; replacement cost of the unit [inference].
   drivers: Peak load above nameplate; high ambient temperature at peak; moisture and oxygen in the oil accelerating aging [inference].

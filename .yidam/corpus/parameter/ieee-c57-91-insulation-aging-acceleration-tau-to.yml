@@ -32,6 +32,10 @@ description: |
   - 175 kVA: C = 0.06 × 484.9 + 0.04 × 581.9 + 1.33 × 62.7 = 135.8 Wh/°C, Pr = (0.0112 + 0.0042)
     × 175,000 = 2,695 W, so Tr = 3.02 h, or 181 minutes.
   Rated oil time constant from 181 to 332 minutes across 5–175 kVA, from Zocholl and Guzman's Eq. 9 on Ross's Table 1 paired end for end. [inference]
+
+  Eq. 8's form is in the held paper and is not transcribed in its catalog entry, so the
+  scaling is not held here as an equation, and a stepped load runs on the rated constant until
+  it is extracted [open].
 properties:
   symbol: "τ_TO"
   unit: "min"

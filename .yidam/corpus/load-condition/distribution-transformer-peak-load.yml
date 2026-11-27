@@ -84,6 +84,13 @@ description: |
   paper does not settle which [inference]. Either way, a fifth to a quarter of KUA's single-phase
   units peaked above 80% of rating in 2020. Dominion's mode of 0.46 says nothing directly about
   its upper tail, so the two utilities cannot be ranked from what is held [inference].
+
+  **What loads a unit.** Dominion's modes by bank type, Kissimmee's 2 to 3 homes on a 25 kVA
+  unit and Central Hudson's sizing at 80% of nameplate are single utilities' figures and
+  practice, and none is held as representative [inference]. The slides read do not say what
+  makes a bank residential, mixed or commercial beyond its customers' classes, so the modes
+  stay in this node and are not exported [inference]. No hourly residential load shape per
+  unit of peak is held, from DOE's Virginia loads or elsewhere [open].
 properties:
   load_kind: electrical-demand
   magnitude: "[open] Peak loading as a fraction of nameplate varies by utility and feeder; no representative figure is held. DOE's rulemaking assumes, for liquid-immersed units, a first-year peak of 50–130% of nameplate with a median of 85% (DOE TSD 2021). One utility's 2018 meter data give peak kW / nameplate kVA with a mode of 0.46 across 60,725 banks (Mulkey 2020) [verified]. A second utility's 2020 AMI peaks put 2,104 of 7,858 single-phase units over 80% of rated kVA (Panton 2021) [verified]."
