@@ -1,5 +1,5 @@
 id: engine-pack
-summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, forty-nine lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025, ENR's CCI for 1990–2022 and FHWA's NHCCI quarterly for 2003 Q1–2025 Q2 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), HERS-ST's added-lane and re-alignment costs among them, each scoped as not the cost of a street where none was, FDOT's five urban new-construction models as the cost of one where none was, per mile and without right of way, and the Shamir–Howard model in two sets, the restated range of a and Kleiner and Rajani's 2002 time-only Ottawa-Carleton fit with its N(t0), the AASHTO 1993 model in two sets, NHI-05-037's equation with its two baseline subgrade moduli in psi and SUDAS 2019's terminal serviceability for city streets, HERS-ST's rule with its six Table 4-9 thicknesses in inches, and FHWA's 2016 re-estimate for five urban street classes beside the 2002 lines under a prefix of its own, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim; and no fixture is yet supported
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; units are mapped by spelling onto the schema's, a source's unprinted unit comes in as its node's [inference] reading or stays out where the node holds it [open], an observed range is carried as observed-range, forty-nine lifecycle costs are carried in their own price year's money with their scope quoted, values by key where the source gives a lookup and no deflator applied (CPI-U for 1990–2025, ENR's CCI for 1990–2022 and FHWA's NHCCI quarterly for 2003 Q1–2025 Q2 are exported in the schema's price_indices section as their publishers print them, a note on each value that needs one, for a reader to carry a line and applied to none), HERS-ST's added-lane and re-alignment costs among them, each scoped as not the cost of a street where none was, FDOT's five urban new-construction models as the cost of one where none was, per mile and without right of way, and the Shamir–Howard model in two sets, the restated range of a and Kleiner and Rajani's 2002 time-only Ottawa-Carleton fit with its N(t0), the AASHTO 1993 model in two sets, NHI-05-037's equation with its two baseline subgrade moduli in psi and SUDAS 2019's terminal serviceability for city streets, HERS-ST's rule with its six Table 4-9 thicknesses in inches, and FHWA's 2016 re-estimate for five urban street classes beside the 2002 lines under a prefix of its own, while per-project, per-installation, per-year and national-total costs stay out; Fort Worth's 2025 water service charge by meter size, its residential volume blocks with their bounds at inference, and fiscal 2025's property tax rate as a ratio with its year as a note are exported in the schema's revenues section, each scope its node's rate_basis verbatim and each carrying as design points the figures its node prints beside the rate (the rate's split, the PAYGo portion at inference, the Constitution's and the Charter's caps, the lane-miles maintained, a residential account's billed water and winter volumes, and the fixed revenue target); and no fixture is yet supported
 context: |
   city-engine runs a corpus's models only from an engine pack the corpus generates itself, every
   value quoted from a node (city-engine docs/corpus-contract.md, schema/engine-pack.schema.json,
@@ -972,6 +972,39 @@ decision: |
     pack, and its `check-spans` holds all 392 spans across 171 nodes.
   - **Not this pass.** When a street is designed again, and whether HERS's floor holds for a
     city street designed by the AASHTO equation for its own ESALs, are still unheld.
+
+  **On city-engine's prompt about its rate lines' design points** (read against `9db9476`,
+  re-read at `d8b44cf`; engine schema at `ca8bf504` for `design_points`). Each of the three
+  revenue lines had figures its node holds beside the rate, tagged, and no place for them in the
+  pack. The schema now gives a revenue line a list of design points, each a key, a value, a unit,
+  an optional year, its own tier and the span it rests on. This pass fills it.
+  - **Read, not typed.** Each point is curated as the figure its span prints, `$0.5250`, `8,622`,
+    `30 percent`. The value is parsed from that figure, the run stops if the figure is not in the
+    span, and the check holds every value to a number its span prints, thousands separators
+    included. A point's tier is its own and its tag must lie within reach, as for every span.
+  - **The property tax line** carries `general_operating` 0.5250 and `debt_service` 0.1475 in
+    `USD/100 USD`, year FY2025, at verified, from Table 6. It carries `paygo` 0.0725, year FY2025,
+    at inference, because the ACFR states the 7.25 cents for FY2026 and "remained" is the node's
+    reading back to FY2025. It carries `constitution_cap` 2.50 and `charter_cap` 1.90 at verified,
+    sourced to the instrument node, with no year, since the caps are not a year's. And it carries
+    `lane_miles_maintained` 8,622 `lane-mi`, year FY2025, at verified, from Table 30.
+  - **The residential volume line** carries `billed_water_usage` 10.09 and `billed_sewer_volume`
+    6.00 in `CCF` a month, at verified. They are billed volumes per account over three years, as
+    the node says, and not demand per dwelling. The sewer figure is the winter water use the
+    report reads as indoor use; that reading is the report's, held in the node.
+  - **The service charge line** carries `fixed_revenue_target` 30 `%`, at verified. It is the
+    utility's target, not the split it achieved.
+  - **Not carried.** The node's "at most about $10,000 a lane-mile a year" is an inference from
+    the portion and the lane-miles, both now points, and an upper bound under a condition the ACFR
+    does not state, so it is left to the reader to derive and not exported as a figure. The share
+    of the portion that goes to streets stays [open] in the node, and the FY2023 transfer and
+    street line stay in the node's prose, a different year's dollars under a different rate.
+    Commercial and industrial rates stay unheld as nodes.
+  - **At the run** (checked in a throwaway worktree before this revision was written): 5
+    models, 15 parameter sets, 140 parameters, 2 effects, 49 costs, 3 revenues carrying 9 design
+    points, and 3 price indices. city-engine's `pack-inspect`, as built in its checkout (HEAD
+    `ff10b3d8`, which holds `ca8bf504`), loads the pack, and its `check-spans` holds all 401
+    spans across 172 nodes.
 
 rationale: |
   - **The corpus publishes its own pack.** As a step, the pack is recomputed when what it reads

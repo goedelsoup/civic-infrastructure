@@ -403,9 +403,21 @@ PARTLY_LEFT_OUT = {PHL: "the 48-inch main's $6,000,000 a mile: one main, inside 
 
 RR = "revenue-rate/"
 REVENUE_UNIT = re.compile(r"^(USD(19|20)[0-9]{2}/(account\*month|CCF)|USD/100 USD)$")
+POINT_FIGURE = re.compile(r"[0-9][0-9,]*(?:\.[0-9]+)?")
 REVENUE_PER = {"fixed": "account*month", "volumetric": "CCF", "ad-valorem": "100 USD"}
 FW_RATES_CITE = "fortworthtexas-gov-files.md) p. 10) [verified]"
 FW_BLOCKS = "which is [inference] from"
+FT_INST = "revenue-instrument/fort-worth-property-tax.yml"
+FW_CAPS = "$1.90, debt service included (p. 50) [verified]"
+FW_USE_CITE = "monthly on average for sewer volumes\" (p. 9) [verified]"
+
+
+def point(key, printed, unit, tier, span, tier_span=None, node=None, year=None):
+    """A design point the source prints beside the rate. `printed` is the figure as the span
+    writes it; the value is read from it, never typed, and the check holds it to the span."""
+    return {"key": key, "printed": printed, "unit": unit, "tier": tier, "span": span,
+            "tier_span": tier_span, "node": node, "year": year}
+
 
 REVENUES = [
     {"node": RR + "fort-worth-water-service-charge-fixed-2025.yml", "unit": "USD2025/account*month", "tier": "verified",
@@ -413,18 +425,42 @@ REVENUES = [
      "tier_span": FW_RATES_CITE,
      "rows": ['5/8" x 3/4"', '3/4" x 3/4"', '1"', '1 1/2"', '2"', '3"', '4"', '6"', '8"', '10"'],
      "row_tier_span": FW_RATES_CITE,
-     "note": "The 2025 column of the report's table, by meter size; the 2026 recommendations in the same rows are not carried."},
+     "note": "The 2025 column of the report's table, by meter size; the 2026 recommendations in the same rows are not carried.",
+     "points": [
+         point("fixed_revenue_target", "30 percent", "%", "verified",
+               "The utility targets water revenue\n  \"30 percent fixed to 70 percent variable\" (p. 3) [verified]"),
+     ]},
     {"node": RR + "fort-worth-water-volume-rate-residential-2025.yml", "unit": "USD2025/CCF", "tier": "inference",
      "span": "CCF at $2.28, the next 12 at $3.19 — which is [inference] from",
      "blocks": [("first 6 CCF", 0, 6), (">6 to 18 CCF", 6, 18), (">18 to 30 CCF", 18, 30), (">30 CCF", 30, None)],
      "row_tier_span": FW_BLOCKS,
      "note": "Residential class only. The rates are the report's 2025 column [verified]; that each block applies to its "
-             "slice of a month's use is the node's reading [inference], and the line is held there."},
+             "slice of a month's use is the node's reading [inference], and the line is held there.",
+     "points": [
+         point("billed_water_usage", "10.09", "CCF", "verified",
+               "customer was billed 10.09 CCF (7,545 gallons) monthly on average for water usage", FW_USE_CITE),
+         point("billed_sewer_volume", "6.00", "CCF", "verified",
+               "6.00\n  CCF (4,485 gallons) monthly on average for sewer volumes\" (p. 9) [verified]"),
+     ]},
     {"node": RR + "fort-worth-property-tax-ad-valorem-2025.yml", "unit": "USD/100 USD", "tier": "verified",
      "year_note": "Fiscal year 2025, the year ended September 30, 2025, as levied",
      "span": "\"The property tax rate levied in fiscal year 2025 was $0.6725 per $100 of valuation\"",
      "tier_span": "fortworthtexas-gov-files.md) p. 50) [verified]",
-     "note": "$0.5250 general operating and $0.1475 debt service. The 7.25-cent PAYGo portion is not carried as a line."},
+     "note": "$0.5250 general operating and $0.1475 debt service, and the 7.25-cent PAYGo portion, are carried as "
+             "design points of this line, not as lines of their own.",
+     "points": [
+         point("general_operating", "$0.5250", "USD/100 USD", "verified",
+               "into $0.5250 for general operating and $0.1475 for", "debt service (p. 199) [verified]", year="FY2025"),
+         point("debt_service", "$0.1475", "USD/100 USD", "verified",
+               "into $0.5250 for general operating and $0.1475 for", "debt service (p. 199) [verified]", year="FY2025"),
+         point("paygo", "$0.0725", "USD/100 USD", "inference",
+               "($0.0725 per $100 of assessed value)", "is [inference] from \"remained\"", year="FY2025"),
+         point("constitution_cap", "$2.50", "USD/100 USD", "verified",
+               "Constitution caps the rate at $2.50 per $100 of assessed value", FW_CAPS, node=FT_INST),
+         point("charter_cap", "$1.90", "USD/100 USD", "verified", FW_CAPS, node=FT_INST),
+         point("lane_miles_maintained", "8,622", "lane-mi", "verified",
+               "over the 8,622 lane-miles the city maintained in FY2025 (Table 30, p. 239) [verified]", year="FY2025"),
+     ]},
 ]
 REVENUES_LEFT_OUT = {}
 
@@ -583,6 +619,8 @@ def cited(pack):
             yield f"revenue/{r['node']}/{k['key']}", k["source"], r["tier"]
         for b in r.get("blocks", []):
             yield f"revenue/{r['node']}/from {b['from']}", b["source"], r["tier"]
+        for d in r.get("design_points", []):
+            yield f"revenue/{r['node']}/point {d['key']}", d["source"], d["tier"]
     for i in pack.get("price_indices", []):
         yield f"price-index/{i['node']}", i["source"], i["tier"]
     for f in pack["fixtures"]:
@@ -955,6 +993,18 @@ def revenues(graph, omitted):
         entry["unit"] = c["unit"]
         if "year_note" in c:
             entry["year_note"] = c["year_note"]
+        if c.get("points"):
+            entry["design_points"] = []
+            for pt in c["points"]:
+                d = {"key": pt["key"], "value": number(float(POINT_FIGURE.search(pt["printed"]).group(0).replace(",", ""))),
+                     "unit": pt["unit"]}
+                if pt["year"] is not None:
+                    d["year"] = pt["year"]
+                d["tier"] = pt["tier"]
+                d["source"] = src(pt["node"] or path, pt["span"], pt["tier_span"])
+                if pt["printed"] not in pt["span"]:
+                    raise SystemExit(f"engine-pack: {path} point {pt['key']}: {pt['printed']!r} is not in its span")
+                entry["design_points"].append(d)
         entry["tier"] = c["tier"]
         entry["source"] = src(path, c["span"], c.get("tier_span"), c.get("note"))
         entry["scope"] = src(path, props["rate_basis"], c.get("scope_tier_span"), c.get("scope_note"))
@@ -1077,6 +1127,27 @@ def check_revenues(pack, graph):
                 bounds = [str(x) for x in (b["from"], b.get("to")) if x not in (None, 0)]
                 if not all(re.search(r"\b" + x + r"\b", b["source"]["span"]) for x in bounds):
                     problems.append(f"{where}: block from {b['from']} has bounds its row does not print")
+        points = r.get("design_points", [])
+        if "design_points" in r and not points:
+            problems.append(f"{where}: design_points is empty")
+        keys = [d["key"] for d in points]
+        if len(set(keys)) != len(keys):
+            problems.append(f"{where}: a design point's key appears twice")
+        for d in points:
+            at = f"{where} point {d['key']}"
+            if d["value"] < 0:
+                problems.append(f"{at}: below zero")
+            if d["tier"] not in ("verified", "inference"):
+                problems.append(f"{at}: tier {d['tier']!r} is not one a point may carry")
+            if REVENUE_UNIT.match(d["unit"]) and d["unit"] != r["unit"]:
+                problems.append(f"{at}: a rate unit other than the line's {r['unit']!r}")
+            if re.match(r"^(1000 )?USD(19|20)[0-9]{2}/", d["unit"]) and "year" in d:
+                problems.append(f"{at}: a year in its unit and again as year")
+            if "year" in d and not re.fullmatch(r"(FY)?(19|20)[0-9]{2}", d["year"]):
+                problems.append(f"{at}: year {d['year']!r} is not 2025 or FY2025")
+            printed = [number(float(f.replace(",", ""))) for f in POINT_FIGURE.findall(d["source"]["span"])]
+            if d["value"] not in printed:
+                problems.append(f"{at}: value {d['value']} is not a figure its span prints")
     nodes = [r["node"] for r in pack.get("revenues", [])]
     problems += [f"revenue {n} appears twice" for n in sorted(set(nodes)) if nodes.count(n) > 1]
     return problems
