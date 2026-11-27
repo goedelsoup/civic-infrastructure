@@ -36,6 +36,11 @@ description: |
   [Fort Worth's residential blocks](fort-worth-water-volume-rate-residential-2025.yml). Wastewater
   carries its own service charge, $7.50 a month on a 5/8" meter in 2025 (p. 11) [verified],
   not held as a node here.
+
+  No source held says which customer class a master-metered multifamily building is billed
+  under, residential or the commercial flat rate the volume rate node names, nor which meter
+  sizes such buildings take [open]. The share of the city's dwellings or accounts billed that
+  way stays [open] with it.
 properties:
   charge_component: fixed
   amount_low: 13.75

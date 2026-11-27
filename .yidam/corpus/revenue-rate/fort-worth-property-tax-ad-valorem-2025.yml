@@ -26,6 +26,12 @@ description: |
   The rate is per $100 of assessed value, a stock, and yields a flow only when multiplied by
   a taxable base. That base is land and buildings as appraised, and how a street or a main is
   capitalized into it is urban-land-markets' [inference].
+
+  No FY2025 budget is held, so the FY2025 PAYGo portion stays read back from FY2026's
+  "remained" [inference], until that budget is extracted. Whether Contract Street Maintenance
+  is the streets' whole draw on the FY2023 transfer or one street line among several is not
+  settled by the pages read, so neither a share nor a figure a lane-mile is held for any year
+  [open].
 properties:
   charge_component: ad-valorem
   amount_low: 0.6725
