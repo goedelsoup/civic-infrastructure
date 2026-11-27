@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 76497562349b1efd75f60fa74761e8418ed7bc73d1cb93c8da6c6e52a8232910
+input_state: 6d1a3fec755d177b2512383bed16f2148fa6a98572304c5c62ce3c3616b31491
 input:
-  commit: eefa4aa4ca2cef27d5903015a9f4ddf0cd41233c
+  commit: 3b94bbe441275c4e23891c52fcf1002ec1999a23
   manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -27,7 +27,7 @@ input:
   - .yidam/corpus/price-index/**
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: f992edd8331667c8f6885e437433f8d8dc99990b9b8882294d0b8df84c700e64
+    sha256: fd3a977477725ea5d0978757086124318feb55a671686dcac11d207e35dafeec
   - path: .yidam/corpus/failure-mode/flexible-pavement-serviceability-loss.yml
     sha256: e01b9107e01aa60947537fc45fb1c21483880892e0395fc61c06070c1c43c7b3
   - path: .yidam/corpus/failure-mode/transformer-insulation-thermal-aging.yml
@@ -221,7 +221,7 @@ input:
   - path: .yidam/corpus/model/aashto-1993-flexible-structural-number.yml
     sha256: 86f6fe545cce0005f17de6db8124398c5dadcfee6867f7845e433ecf474d3466
   - path: .yidam/corpus/model/design-esal-accumulation.yml
-    sha256: 6bf341c3e03a1e3531c6a6cc1d8d2d3e37697eeb05ba46be652babe24719e56f
+    sha256: 5ebf9ff48a4fae1398b816d073a9d01685a024173cd91cd77fe5fdda5518253f
   - path: .yidam/corpus/model/hers-pavement-improvement.yml
     sha256: cff07c3bd7dc52b26bc826a9c902ba08a920aff532a75f6a3935be1eecee37ce
   - path: .yidam/corpus/model/ieee-c57-91-insulation-aging-acceleration.yml
@@ -288,6 +288,36 @@ input:
     sha256: f9fe30f8b1110c557ff2a29aba9195dd1b771cc7512a78e8fd609aedaef8df41
   - path: .yidam/corpus/parameter/design-esal-accumulation-g-two-percent-fifty-years.yml
     sha256: 7fc40840c195bf34c75463f86d96ce0f737acb91fbe22605319d817a60697ef0
+  - path: .yidam/corpus/parameter/design-esal-accumulation-share-class-4-type-a-2019.yml
+    sha256: 075ac42b458191d22b877a9df85b6c47f6ef811bd13c0ea9114995b8e5d3d839
+  - path: .yidam/corpus/parameter/design-esal-accumulation-share-class-4-type-b-2019.yml
+    sha256: 881c9efa974371ee1da38f81582b4ed41b398f6608f7bc9cfea8b0651e8c3e00
+  - path: .yidam/corpus/parameter/design-esal-accumulation-share-class-4-type-c-2019.yml
+    sha256: d762ae448a71ddf4dd131a5e05c3929142cd7e53b6b2546e6755a186e22da7db
+  - path: .yidam/corpus/parameter/design-esal-accumulation-share-class-5-type-a-2019.yml
+    sha256: c43b01e84a7782a03983b35a847758bbb224397cb5b175cb4900061358013187
+  - path: .yidam/corpus/parameter/design-esal-accumulation-share-class-5-type-b-2019.yml
+    sha256: ffa09dd6370d3aa1a15b60079240e616a02d86cf7620d842af7a938e410e18fd
+  - path: .yidam/corpus/parameter/design-esal-accumulation-share-class-5-type-c-2019.yml
+    sha256: 10a25cc185811d020e35b9347046023d8aa667c32e69fe9ad204d33096f15544
+  - path: .yidam/corpus/parameter/design-esal-accumulation-share-class-6-type-a-2019.yml
+    sha256: e3c72873da1b58c376d3e382b062c153debca5000e0ea7f218ae1ce5e69909cf
+  - path: .yidam/corpus/parameter/design-esal-accumulation-share-class-6-type-b-2019.yml
+    sha256: 92dd4ad16875d60fc7867ebe595d688786e88b40279a0703feaff40ae2262013
+  - path: .yidam/corpus/parameter/design-esal-accumulation-share-class-6-type-c-2019.yml
+    sha256: 8ef4a66b685af73ac493751fd9fdd11f123cf6fc9005aba57beac9f6b6d7c78f
+  - path: .yidam/corpus/parameter/design-esal-accumulation-share-class-8-type-a-2019.yml
+    sha256: 58fa8fa58df9382a8145d5d9765189b22a322a0d10ad4b6d8a8d62af6e55dafc
+  - path: .yidam/corpus/parameter/design-esal-accumulation-share-class-8-type-b-2019.yml
+    sha256: 37f045ce54835e44f738ebca13e91918f6cbde85b072f3526767ce0763f53ce5
+  - path: .yidam/corpus/parameter/design-esal-accumulation-share-class-8-type-c-2019.yml
+    sha256: 5bbcf95562f0cb1c9f982027a0c4bc3c048545c0582a9d40621d5fa655505e00
+  - path: .yidam/corpus/parameter/design-esal-accumulation-share-class-9-type-a-2019.yml
+    sha256: 526705b51cefe7ca3c14fd8cca454724aecd55a81fc7cf2d10f3b90477d5d0f2
+  - path: .yidam/corpus/parameter/design-esal-accumulation-share-class-9-type-b-2019.yml
+    sha256: f11baa5e837a59aa770101f8425c0b5ad9568cbd080963eba4d4672a0254a3dc
+  - path: .yidam/corpus/parameter/design-esal-accumulation-share-class-9-type-c-2019.yml
+    sha256: 1ac8c93412bffa5e2929024ee7979f5afe1189873c73928e1bd2ef48808047c0
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-2-s1-2-1998.yml
     sha256: 0d8ffd163aad3bcfa9bae9c22d76a139ce0cb66524eff9cc644587c3b7683969
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-3-axle-single-unit-1998.yml
@@ -328,14 +358,24 @@ input:
     sha256: 129d50ffffcd567cac16abeb527346563f849b9a7bea7f9624ef263f556dcba5
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-4-2006.yml
     sha256: 2af0018e2d20b8aa0ffc038e5a5b2a99d150380ebdbc5ddab0de327f47b0f7f3
+  - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-4-2019.yml
+    sha256: 6b640073e318f3d23e4e0635147293b26586a45a3c49ac1031ec59a31a5e9468
+  - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-4-type-c-2019.yml
+    sha256: 06ad0863cf4a568204e2eb8b0bd0f804f8e045890c7580c6af489e75eaa08e5f
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-5-2001.yml
     sha256: cc4c7b65fa4c5b531c00c914b3d3017f90c0c83c908ba41badfe6ae3abc84f90
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-5-2006.yml
     sha256: cc071be886056614cdb187bffd9c7af0cbf5496056cd16f7015c9ebe76f0c771
+  - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-5-2019.yml
+    sha256: c98164d9e07a1331d02a5eeb8a33479931a5809992acf82a52ec2901e0195652
+  - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-5-type-c-2019.yml
+    sha256: fbefb081dbcc312a4c1dca619c0589f59f34cb7f952f527a2b1835a26e09cf76
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-6-2001.yml
     sha256: dc88ef882d49e2ce059902c1923c73b28869c33ae88f33d68b810d68ad3c388f
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-6-2006.yml
     sha256: adcbdbec0ff1c954523414937871a0c8a311a271455603f78fa695b7bdb83e21
+  - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-6-2019.yml
+    sha256: 39c090734dc4246ecf7d0f5aeeb09cd1ac9c086d3ff7ae886046e5a5b8f8f063
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-7-2001.yml
     sha256: 1db919775e828931302be4ccc39d0a8e2de80b2bd8602f4f7c32b727e36fd8b6
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-7-2006.yml
@@ -344,6 +384,8 @@ input:
     sha256: aae2c5180af71284b11635a40bc076fe2c2fef85f1498792300690e92a8c7d4e
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-8-2006.yml
     sha256: 0c76f2e08a76a5950f93c8c60794baa993c66a65d0350476c04db17a7a1f51ff
+  - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-8-2019.yml
+    sha256: 678a22233f0582c50ddbfabfe51c70b5b8b1c7285b6f6413ef4061cbf0d695d2
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-9-1993-sn-3.yml
     sha256: 039f3a77a9734701a4c2315b5e2bde5901498793dfa7ce95aa1694340a48d88d
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-9-1993-sn-5.yml
@@ -352,6 +394,8 @@ input:
     sha256: 058d0bd4e2194ddba88138f14d4dd5f8ad670295720d82f0b5b572092b08502a
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-9-2006.yml
     sha256: 955a587ec8aa340fd2d8741f9ce05c17183f317916d3d3d70aa5b197fd1a042a
+  - path: .yidam/corpus/parameter/design-esal-accumulation-tf-class-9-2019.yml
+    sha256: 309246406f016c8f18eba4a0849d8f70c5d93f26d952b3d9767538eeede46e54
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-light-vehicles-2006.yml
     sha256: 453a914fa28989d37cc19ff7d6e676cf996f5112591e9d941720ef610c8c9eb9
   - path: .yidam/corpus/parameter/design-esal-accumulation-tf-passenger-car-1993.yml
@@ -463,7 +507,7 @@ input:
   - path: .yidam/corpus/revenue-instrument/README.md
     sha256: 9b8443eb1be5c715d2a051faa5298dd139f8d650ba5d0f48c23380dbaa6374b6
   - path: .yidam/corpus/revenue-instrument/fort-worth-property-tax.yml
-    sha256: 2e7a62297dcfa9f54ff0002bcaf6bdc4c64ab67f81657f109472ffab300a3b8d
+    sha256: 5667b55aedb934e2b3217bdc2571e253fb69c839427bbd6387b60016bfa50c45
   - path: .yidam/corpus/revenue-instrument/water-volumetric-user-charge.yml
     sha256: 04e87b17ad037ce3b7496a7820da5bf55c97c0d28c4fa2df0a1aa92b4869b45a
   - path: .yidam/corpus/revenue-rate/ACTIONS.md
@@ -480,12 +524,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: 4b91985cbf8f2674d8eca9665cfd54af2b08c00ecf1d847bff89dd94dac3f39b
+  resolved_graph_sha256: 22b061c2fbe9d1564feb518e2cb84eacfad533fd8b75cc2ab33a86eb44a38eb1
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: c3f2eafe4f9763cdd75d382d05599b79b34f4d5129de8c2ff39820ca9bda59c3
+  sha256: ff814ff1fc6bd2aa3ae85737407e32fdc2ef5fb3ea1c306c94792051fe59c87a
 - path: .yidam/computed/engine-pack.json
-  sha256: 49fc2a9da9678d90fa8407ab6d9fa305623a07e4070837817024e9adcf882027
+  sha256: 76f47e615ffaf343c8b87995eb76119c5194a6f3488ee4a4103f75caadea2e92

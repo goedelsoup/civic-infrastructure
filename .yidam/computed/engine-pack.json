@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "eefa4aa4ca2cef27d5903015a9f4ddf0cd41233c",
+  "corpus_commit": "3b94bbe441275c4e23891c52fcf1002ec1999a23",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -395,6 +395,351 @@
         "span": "ESAL = ADT0 · T · Tf · G · D · L · 365 · Y [verified]"
       },
       "parameter_sets": [
+        {
+          "id": "sudas-2019-iowa-urban-truck-classes-flexible",
+          "label": "SUDAS 2019 Iowa urban truck classes, flexible (wayback-20250626082346-https-www-intrans-iastate-edu-wp)",
+          "parameters": [
+            {
+              "name": "share_class_4_type_a",
+              "symbol": "p_4",
+              "value": 10,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-share-class-4-type-a-2019.yml",
+                "span": "value: 10",
+                "tier_span": "10 percent of Type A trucks are class 4 busses. [verified]"
+              }
+            },
+            {
+              "name": "share_class_4_type_b",
+              "symbol": "p_4",
+              "value": 5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-share-class-4-type-b-2019.yml",
+                "span": "value: 5",
+                "tier_span": "5 percent of Type B trucks are class 4 busses. [verified]"
+              }
+            },
+            {
+              "name": "share_class_4_type_c",
+              "symbol": "p_4",
+              "value": 5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-share-class-4-type-c-2019.yml",
+                "span": "value: 5",
+                "tier_span": "5 percent of Type C trucks are class 4 busses. [verified]"
+              }
+            },
+            {
+              "name": "share_class_5_type_a",
+              "symbol": "p_5",
+              "value": 75,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-share-class-5-type-a-2019.yml",
+                "span": "value: 75",
+                "tier_span": "75 percent of Type A trucks are class 5 single units. [verified]"
+              }
+            },
+            {
+              "name": "share_class_5_type_b",
+              "symbol": "p_5",
+              "value": 55,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-share-class-5-type-b-2019.yml",
+                "span": "value: 55",
+                "tier_span": "55 percent of Type B trucks are class 5 single units. [verified]"
+              }
+            },
+            {
+              "name": "share_class_5_type_c",
+              "symbol": "p_5",
+              "value": 30,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-share-class-5-type-c-2019.yml",
+                "span": "value: 30",
+                "tier_span": "30 percent of Type C trucks are class 5 single units. [verified]"
+              }
+            },
+            {
+              "name": "share_class_6_type_a",
+              "symbol": "p_6",
+              "value": 5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-share-class-6-type-a-2019.yml",
+                "span": "value: 5",
+                "tier_span": "5 percent of Type A trucks are class 6 three-axle single units. [verified]"
+              }
+            },
+            {
+              "name": "share_class_6_type_b",
+              "symbol": "p_6",
+              "value": 10,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-share-class-6-type-b-2019.yml",
+                "span": "value: 10",
+                "tier_span": "10 percent of Type B trucks are class 6 three-axle single units. [verified]"
+              }
+            },
+            {
+              "name": "share_class_6_type_c",
+              "symbol": "p_6",
+              "value": 10,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-share-class-6-type-c-2019.yml",
+                "span": "value: 10",
+                "tier_span": "10 percent of Type C trucks are class 6 three-axle single units. [verified]"
+              }
+            },
+            {
+              "name": "share_class_8_type_a",
+              "symbol": "p_8",
+              "value": 5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-share-class-8-type-a-2019.yml",
+                "span": "value: 5",
+                "tier_span": "5 percent of Type A trucks are class 8 trailer trucks. [verified]"
+              }
+            },
+            {
+              "name": "share_class_8_type_b",
+              "symbol": "p_8",
+              "value": 5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-share-class-8-type-b-2019.yml",
+                "span": "value: 5",
+                "tier_span": "5 percent of Type B trucks are class 8 trailer trucks. [verified]"
+              }
+            },
+            {
+              "name": "share_class_8_type_c",
+              "symbol": "p_8",
+              "value": 10,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-share-class-8-type-c-2019.yml",
+                "span": "value: 10",
+                "tier_span": "10 percent of Type C trucks are class 8 trailer trucks. [verified]"
+              }
+            },
+            {
+              "name": "share_class_9_type_a",
+              "symbol": "p_9",
+              "value": 5,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-share-class-9-type-a-2019.yml",
+                "span": "value: 5",
+                "tier_span": "5 percent of Type A trucks are class 9 five-axle trailer trucks. [verified]"
+              }
+            },
+            {
+              "name": "share_class_9_type_b",
+              "symbol": "p_9",
+              "value": 25,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-share-class-9-type-b-2019.yml",
+                "span": "value: 25",
+                "tier_span": "25 percent of Type B trucks are class 9 five-axle trailer trucks. [verified]"
+              }
+            },
+            {
+              "name": "share_class_9_type_c",
+              "symbol": "p_9",
+              "value": 45,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-share-class-9-type-c-2019.yml",
+                "span": "value: 45",
+                "tier_span": "45 percent of Type C trucks are class 9 five-axle trailer trucks. [verified]"
+              }
+            },
+            {
+              "name": "tf_class_4",
+              "symbol": "T_f",
+              "value": 0.697,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-4-2019.yml",
+                "span": "value: 0.697",
+                "tier_span": "It is one class's factor, so T · Tf is the sum over classes of each class's share of trucks times its factor, the shares this set's share_class_4_type_* [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_4_type_c",
+              "symbol": "T_f",
+              "value": 0.715,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-4-type-c-2019.yml",
+                "span": "value: 0.715",
+                "tier_span": "It is one class's factor in the Type C mix only; the other types read tf_class_4 [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_5",
+              "symbol": "T_f",
+              "value": 0.344,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-5-2019.yml",
+                "span": "value: 0.344",
+                "tier_span": "It is one class's factor, so T · Tf is the sum over classes of each class's share of trucks times its factor, the shares this set's share_class_5_type_* [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_5_type_c",
+              "symbol": "T_f",
+              "value": 0.368,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-5-type-c-2019.yml",
+                "span": "value: 0.368",
+                "tier_span": "It is one class's factor in the Type C mix only; the other types read tf_class_5 [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_6",
+              "symbol": "T_f",
+              "value": 0.687,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-6-2019.yml",
+                "span": "value: 0.687",
+                "tier_span": "It is one class's factor, so T · Tf is the sum over classes of each class's share of trucks times its factor, the shares this set's share_class_6_type_* [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_8",
+              "symbol": "T_f",
+              "value": 1.315,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-8-2019.yml",
+                "span": "value: 1.315",
+                "tier_span": "It is one class's factor, so T · Tf is the sum over classes of each class's share of trucks times its factor, the shares this set's share_class_8_type_* [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "tf_class_9",
+              "symbol": "T_f",
+              "value": 1.273,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-tf-class-9-2019.yml",
+                "span": "value: 1.273",
+                "tier_span": "It is one class's factor, so T · Tf is the sum over classes of each class's share of trucks times its factor, the shares this set's share_class_9_type_* [inference]",
+                "note": "The source gives 18-kip ESALs per vehicle; the schema has no ESAL unit. Carried as dimensionless, a count of standard-axle passes per vehicle pass, which is the node's reading [inference]; the value itself is as its source prints it."
+              }
+            },
+            {
+              "name": "g_two_percent_fifty_years",
+              "symbol": "G",
+              "value": 1.692,
+              "unit": "1",
+              "tier": "inference",
+              "source": {
+                "node": "parameter/design-esal-accumulation-g-two-percent-fifty-years.yml",
+                "span": "value: 1.692",
+                "tier_span": "At another rate or period G changes, and [(1+r)^Y − 1]/(r·Y) gives it [inference]"
+              }
+            },
+            {
+              "name": "y_city_street_analysis_period",
+              "symbol": "Y",
+              "value": 50,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-city-street-analysis-period.yml",
+                "span": "value: 50",
+                "tier_span": "Y of 50 years, SUDAS's recommended analysis period for city streets. [verified]"
+              }
+            },
+            {
+              "name": "y_high_volume_urban",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 30,
+                "max": 50
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-high-volume-urban.yml",
+                "span": "lower: 30\n  upper: 50",
+                "tier_span": "Y from 30 to 50 years, AASHTO's analysis period for high-volume urban roads. [verified]"
+              }
+            },
+            {
+              "name": "y_initial_service_life_flexible",
+              "symbol": "Y",
+              "value": 15,
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-initial-service-life-flexible.yml",
+                "span": "value: 15",
+                "tier_span": "Y of 15 years, the typical initial service life of a flexible pavement. [verified]"
+              }
+            },
+            {
+              "name": "y_low_volume_paved",
+              "symbol": "Y",
+              "distribution": {
+                "kind": "observed-range",
+                "min": 15,
+                "max": 25
+              },
+              "unit": "yr",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/design-esal-accumulation-y-low-volume-paved.yml",
+                "span": "lower: 15\n  upper: 25",
+                "tier_span": "Y from 15 to 25 years, AASHTO's analysis period for low-volume paved roads. [verified]"
+              }
+            }
+          ]
+        },
         {
           "id": "ts-w-working-paper-3-pdf-1998-loaded-flexible",
           "label": "TS&W Working Paper 3 (PDF 1998), loaded, flexible (wayback-20260323184556-https-www-fhwa-dot-gov-reports)",
@@ -4474,6 +4819,50 @@
             "node": "revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml",
             "span": "over the 8,622 lane-miles the city maintained in FY2025 (Table 30, p. 239) [verified]"
           }
+        },
+        {
+          "key": "go_coupon_low",
+          "value": 2,
+          "unit": "%/yr",
+          "year": "FY2025",
+          "tier": "verified",
+          "source": {
+            "node": "revenue-instrument/fort-worth-property-tax.yml",
+            "span": "carry coupon ranges of 2.0–5.0% (p. 95)\n  [verified]"
+          }
+        },
+        {
+          "key": "go_coupon_high",
+          "value": 5,
+          "unit": "%/yr",
+          "year": "FY2025",
+          "tier": "verified",
+          "source": {
+            "node": "revenue-instrument/fort-worth-property-tax.yml",
+            "span": "carry coupon ranges of 2.0–5.0% (p. 95)\n  [verified]"
+          }
+        },
+        {
+          "key": "go_series_2025_coupon",
+          "value": 5,
+          "unit": "%/yr",
+          "year": "FY2025",
+          "tier": "verified",
+          "source": {
+            "node": "revenue-instrument/fort-worth-property-tax.yml",
+            "span": "\"a fixed interest rate of 5.00 percent\" and matures each March 1 from 2026 to 2045 (p. 98)\n  [verified]"
+          }
+        },
+        {
+          "key": "go_term",
+          "value": 20,
+          "unit": "yr",
+          "year": "FY2025",
+          "tier": "inference",
+          "source": {
+            "node": "revenue-instrument/fort-worth-property-tax.yml",
+            "span": "So the city's general-obligation term\n  is 20 years [inference]"
+          }
         }
       ],
       "tier": "verified",
@@ -4481,7 +4870,7 @@
         "node": "revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml",
         "span": "\"The property tax rate levied in fiscal year 2025 was $0.6725 per $100 of valuation\"",
         "tier_span": "fortworthtexas-gov-files.md) p. 50) [verified]",
-        "note": "$0.5250 general operating and $0.1475 debt service, and the 7.25-cent PAYGo portion, are carried as design points of this line, not as lines of their own."
+        "note": "$0.5250 general operating and $0.1475 debt service, and the 7.25-cent PAYGo portion, are carried as design points of this line, not as lines of their own. So are the coupons and term of the general-obligation debt the debt-service portion services, read from the instrument node."
       },
       "scope": {
         "node": "revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml",
