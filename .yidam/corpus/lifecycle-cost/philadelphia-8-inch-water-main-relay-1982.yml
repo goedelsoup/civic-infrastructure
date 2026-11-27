@@ -7,6 +7,11 @@ description: |
   bid prices were averaged by year, brought to 1982 dollars by Walski with the ENR index for
   Philadelphia, and averaged across years. Relays used ductile iron pipe exclusively
   [verified]. The 1982 basis is the source's own adjustment, not a conversion made here.
+  The ENR value Walski adjusted to is not printed in the pages read. "The ENR index for
+  Philadelphia" is ENR's city index, which no node here holds [inference]. The
+  [20-city series](../price-index/enr-construction-cost-index-20-city-annual-average.yml) held
+  begins at 1990, the first row its capture prints. So this line cannot be carried to another
+  year from what the corpus holds, and an ENR value for 1982 is [open].
 
   Across the city's seven Pitometer districts, 8-inch relays averaged $92 to $113 per foot,
   and none differed significantly from the mean [verified]. Done alongside a streets contract

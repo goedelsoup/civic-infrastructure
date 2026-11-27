@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "civic-infrastructure",
-  "corpus_commit": "4485de7e054842cf1fa05ba9201bba89f15dbca4",
+  "corpus_commit": "6d1757549fb16998e8e280e4f1f0480f982f246c",
   "produced_by": {
     "kind": "capability",
     "name": "civic-infrastructure/.yidam/capabilities/engine-pack.py",
@@ -2028,6 +2028,7 @@
     {
       "node": "lifecycle-cost/maryland-hot-mix-asphalt-in-place-unit-cost-2002.yml",
       "label": "Hot Mix Asphalt Concrete (12.5 mm PG 64-22) in Place, Typical Maryland Unit Price per Lane-Mile-Inch (MDSHA 2002)",
+      "component": "capital",
       "value": 14250,
       "unit": "USD2002/lane-mi*in",
       "tier": "inference",
@@ -2048,6 +2049,7 @@
     {
       "node": "lifecycle-cost/maryland-graded-aggregate-base-in-place-unit-cost-2002.yml",
       "label": "Graded Aggregate Base in Place, Typical Maryland Unit Price per Lane-Mile-Inch (MDSHA 2002)",
+      "component": "capital",
       "value": 8200,
       "unit": "USD2002/lane-mi*in",
       "tier": "inference",
@@ -2068,6 +2070,7 @@
     {
       "node": "lifecycle-cost/us-hers-urban-interstate-freeway-resurfacing-cost-2002.yml",
       "label": "Pavement Resurfacing Cost per Lane-Mile, Urban Interstate, Other Freeways and Expressways, HERS-ST National Average (2002 Dollars)",
+      "component": "renewal",
       "by_key": [
         {
           "key": "small urban",
@@ -2115,6 +2118,7 @@
     {
       "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-resurfacing-cost-2002.yml",
       "label": "Pavement Resurfacing Cost per Lane-Mile, Urban Other Principal Arterials, HERS-ST National Average (2002 Dollars)",
+      "component": "renewal",
       "by_key": [
         {
           "key": "small urban",
@@ -2162,6 +2166,7 @@
     {
       "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-resurfacing-cost-2002.yml",
       "label": "Pavement Resurfacing Cost per Lane-Mile, Urban Minor Arterials and Collectors, HERS-ST National Average (2002 Dollars)",
+      "component": "renewal",
       "by_key": [
         {
           "key": "small urban",
@@ -2209,6 +2214,7 @@
     {
       "node": "lifecycle-cost/us-hers-urban-interstate-freeway-reconstruction-cost-2002.yml",
       "label": "Pavement Reconstruction Cost per Lane-Mile, Urban Interstate, Other Freeways and Expressways, HERS-ST National Average (2002 Dollars)",
+      "component": "renewal",
       "by_key": [
         {
           "key": "small urban",
@@ -2256,6 +2262,7 @@
     {
       "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-reconstruction-cost-2002.yml",
       "label": "Pavement Reconstruction Cost per Lane-Mile, Urban Other Principal Arterials, HERS-ST National Average (2002 Dollars)",
+      "component": "renewal",
       "by_key": [
         {
           "key": "small urban",
@@ -2303,6 +2310,7 @@
     {
       "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-reconstruction-cost-2002.yml",
       "label": "Pavement Reconstruction Cost per Lane-Mile, Urban Minor Arterials and Collectors, HERS-ST National Average (2002 Dollars)",
+      "component": "renewal",
       "by_key": [
         {
           "key": "small urban",
@@ -2350,6 +2358,7 @@
     {
       "node": "lifecycle-cost/us-hers-urban-interstate-freeway-add-lane-cost-2002.yml",
       "label": "Added Lane Cost per Lane-Mile at Normal Cost, Urban Interstate, Other Freeways and Expressways, HERS-ST National Average (2002 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -2398,6 +2407,7 @@
     {
       "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-add-lane-cost-2002.yml",
       "label": "Added Lane Cost per Lane-Mile at Normal Cost, Urban Other Principal Arterials, HERS-ST National Average (2002 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -2446,6 +2456,7 @@
     {
       "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-add-lane-cost-2002.yml",
       "label": "Added Lane Cost per Lane-Mile at Normal Cost, Urban Minor Arterials and Collectors, HERS-ST National Average (2002 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -2494,6 +2505,7 @@
     {
       "node": "lifecycle-cost/us-hers-urban-interstate-freeway-realignment-cost-2002.yml",
       "label": "Re-Alignment Cost per Lane-Mile at Normal Cost, Urban Interstate, Other Freeways and Expressways, HERS-ST National Average (2002 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -2542,6 +2554,7 @@
     {
       "node": "lifecycle-cost/us-hers-urban-other-principal-arterial-realignment-cost-2002.yml",
       "label": "Re-Alignment Cost per Lane-Mile at Normal Cost, Urban Other Principal Arterials, HERS-ST National Average (2002 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -2590,6 +2603,7 @@
     {
       "node": "lifecycle-cost/us-hers-urban-minor-arterial-collector-realignment-cost-2002.yml",
       "label": "Re-Alignment Cost per Lane-Mile at Normal Cost, Urban Minor Arterials and Collectors, HERS-ST National Average (2002 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -2638,6 +2652,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-resurfacing-cost-2016.yml",
       "label": "Resurfacing Cost per Lane Mile, Urban Other Principal Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -2694,6 +2709,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-resurfacing-cost-2016.yml",
       "label": "Resurfacing Cost per Lane Mile, Urban Minor Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -2750,6 +2766,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-resurfacing-cost-2016.yml",
       "label": "Resurfacing Cost per Lane Mile, Urban Major Collector, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -2806,6 +2823,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-resurfacing-cost-2016.yml",
       "label": "Resurfacing Cost per Lane Mile, Urban Minor Collector, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -2862,6 +2880,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-local-resurfacing-cost-2016.yml",
       "label": "Resurfacing Cost per Lane Mile, Urban Local, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -2918,6 +2937,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-reconstruction-cost-2016.yml",
       "label": "Typical Reconstruction Cost per Lane Mile, Urban Other Principal Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -2974,6 +2994,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-reconstruction-cost-2016.yml",
       "label": "Typical Reconstruction Cost per Lane Mile, Urban Minor Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -3030,6 +3051,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-reconstruction-cost-2016.yml",
       "label": "Typical Reconstruction Cost per Lane Mile, Urban Major Collector, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -3086,6 +3108,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-reconstruction-cost-2016.yml",
       "label": "Typical Reconstruction Cost per Lane Mile, Urban Minor Collector, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -3142,6 +3165,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-local-reconstruction-cost-2016.yml",
       "label": "Typical Reconstruction Cost per Lane Mile, Urban Local, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -3198,6 +3222,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-add-lane-cost-2016.yml",
       "label": "Added-Lane Cost per Lane Mile at Normal Cost, Urban Other Principal Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -3255,6 +3280,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-add-lane-cost-2016.yml",
       "label": "Added-Lane Cost per Lane Mile at Normal Cost, Urban Minor Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -3312,6 +3338,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-add-lane-cost-2016.yml",
       "label": "Added-Lane Cost per Lane Mile at Normal Cost, Urban Major Collector, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -3369,6 +3396,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-add-lane-cost-2016.yml",
       "label": "Added-Lane Cost per Lane Mile at Normal Cost, Urban Minor Collector, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -3426,6 +3454,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-local-add-lane-cost-2016.yml",
       "label": "Added-Lane Cost per Lane Mile at Normal Cost, Urban Local, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -3483,6 +3512,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-other-principal-arterial-new-alignment-cost-2016.yml",
       "label": "New-Alignment Cost per Lane Mile at Normal Cost, Urban Other Principal Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -3540,6 +3570,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-minor-arterial-new-alignment-cost-2016.yml",
       "label": "New-Alignment Cost per Lane Mile at Normal Cost, Urban Minor Arterial, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -3597,6 +3628,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-major-collector-new-alignment-cost-2016.yml",
       "label": "New-Alignment Cost per Lane Mile at Normal Cost, Urban Major Collector, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -3654,6 +3686,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-minor-collector-new-alignment-cost-2016.yml",
       "label": "New-Alignment Cost per Lane Mile at Normal Cost, Urban Minor Collector, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -3711,6 +3744,7 @@
     {
       "node": "lifecycle-cost/us-cp24-hers-urban-local-new-alignment-cost-2016.yml",
       "label": "New-Alignment Cost per Lane Mile at Normal Cost, Urban Local, HERS National Average in the 24th C&P Report (2016 Dollars)",
+      "component": "capital",
       "by_key": [
         {
           "key": "small urban",
@@ -3768,6 +3802,7 @@
     {
       "node": "lifecycle-cost/florida-u18-urban-arterial-additional-lane-mill-resurface-estimate-2021.yml",
       "label": "Mill and Resurface One Additional Lane-Mile of Urban Arterial, FDOT Cost-Per-Mile Model U18 (October 2021)",
+      "component": "renewal",
       "value": 277126.24,
       "unit": "USD2021/lane-mi",
       "price_year_note": "October 2021, the model's \"October 2021 Update\"",
@@ -3788,6 +3823,7 @@
     {
       "node": "lifecycle-cost/florida-u01-urban-arterial-two-lane-undivided-new-construction-estimate-2021.yml",
       "label": "New Construction of One Mile of 2-lane undivided urban arterial with 4-ft bike lanes, FDOT Cost-Per-Mile Model U01 (October 2021)",
+      "component": "capital",
       "value": 4285161.73,
       "unit": "USD2021/mi",
       "price_year_note": "October 2021, the model's \"October 2021 Update\"",
@@ -3809,6 +3845,7 @@
     {
       "node": "lifecycle-cost/florida-u02-urban-arterial-three-lane-center-turn-new-construction-estimate-2021.yml",
       "label": "New Construction of One Mile of 3-lane undivided urban arterial, center lane and 4-ft bike lanes, FDOT Cost-Per-Mile Model U02 (October 2021)",
+      "component": "capital",
       "value": 4838900.28,
       "unit": "USD2021/mi",
       "price_year_note": "October 2021, the model's \"October 2021 Update\"",
@@ -3830,6 +3867,7 @@
     {
       "node": "lifecycle-cost/florida-u03-urban-arterial-four-lane-undivided-new-construction-estimate-2021.yml",
       "label": "New Construction of One Mile of 4-lane undivided urban arterial, 11-ft lanes and 4-ft bike lanes, FDOT Cost-Per-Mile Model U03 (October 2021)",
+      "component": "capital",
       "value": 5263198.95,
       "unit": "USD2021/mi",
       "price_year_note": "October 2021, the model's \"October 2021 Update\"",
@@ -3851,6 +3889,7 @@
     {
       "node": "lifecycle-cost/florida-u07-urban-arterial-five-lane-center-turn-new-construction-estimate-2021.yml",
       "label": "New Construction of One Mile of 5-lane undivided urban arterial, 11-ft lanes, 12-ft center turn lane and 4-ft bike lanes, FDOT Cost-Per-Mile Model U07 (October 2021)",
+      "component": "capital",
       "value": 6106970.11,
       "unit": "USD2021/mi",
       "price_year_note": "October 2021, the model's \"October 2021 Update\"",
@@ -3872,6 +3911,7 @@
     {
       "node": "lifecycle-cost/florida-u08-urban-arterial-six-lane-divided-new-construction-estimate-2021.yml",
       "label": "New Construction of One Mile of 6-lane divided urban arterial, 11-ft lanes, 22-ft median and 4-ft bike lanes, FDOT Cost-Per-Mile Model U08 (October 2021)",
+      "component": "capital",
       "value": 9009892.98,
       "unit": "USD2021/mi",
       "price_year_note": "October 2021, the model's \"October 2021 Update\"",
@@ -3893,6 +3933,7 @@
     {
       "node": "lifecycle-cost/lubbock-4-inch-water-main-aggregate-cost-2022.yml",
       "label": "4-Inch Water Main, Lubbock Aggregate Cost per Foot (December 2022)",
+      "component": "capital",
       "value": 45,
       "unit": "USD2022/ft",
       "price_year_note": "December 2022, the schedule's date of December 1, 2022",
@@ -3913,6 +3954,7 @@
     {
       "node": "lifecycle-cost/lubbock-6-inch-water-main-aggregate-cost-2022.yml",
       "label": "6-Inch Water Main, Lubbock Aggregate Cost per Foot (December 2022)",
+      "component": "capital",
       "value": 65,
       "unit": "USD2022/ft",
       "price_year_note": "December 2022, the schedule's date of December 1, 2022",
@@ -3933,6 +3975,7 @@
     {
       "node": "lifecycle-cost/lubbock-8-inch-water-main-aggregate-cost-2022.yml",
       "label": "8-Inch Water Main, Lubbock Aggregate Cost per Foot (December 2022)",
+      "component": "capital",
       "value": 89,
       "unit": "USD2022/ft",
       "price_year_note": "December 2022, the schedule's date of December 1, 2022",
@@ -3953,6 +3996,7 @@
     {
       "node": "lifecycle-cost/lubbock-10-inch-water-main-aggregate-cost-2022.yml",
       "label": "10-Inch Water Main, Lubbock Aggregate Cost per Foot (December 2022)",
+      "component": "capital",
       "value": 106,
       "unit": "USD2022/ft",
       "price_year_note": "December 2022, the schedule's date of December 1, 2022",
@@ -3973,6 +4017,7 @@
     {
       "node": "lifecycle-cost/lubbock-12-inch-water-main-aggregate-cost-2022.yml",
       "label": "12-Inch Water Main, Lubbock Aggregate Cost per Foot (December 2022)",
+      "component": "capital",
       "value": 128,
       "unit": "USD2022/ft",
       "price_year_note": "December 2022, the schedule's date of December 1, 2022",
@@ -3993,6 +4038,7 @@
     {
       "node": "lifecycle-cost/fort-worth-cast-iron-water-main-replacement-estimate-2023.yml",
       "label": "Cast Iron Water Main Replacement, Fort Worth Estimate per Foot (2023 dollars)",
+      "component": "renewal",
       "by_key": [
         {
           "key": "under 6 in",
@@ -4068,6 +4114,7 @@
     {
       "node": "lifecycle-cost/philadelphia-water-main-replacement-cost-per-mile-2018.yml",
       "label": "Philadelphia Water Main Replacement Cost per Mile, as Reported (July 2018)",
+      "component": "renewal",
       "by_key": [
         {
           "key": "distribution",
@@ -4107,6 +4154,7 @@
     {
       "node": "lifecycle-cost/philadelphia-8-inch-water-main-relay-1982.yml",
       "label": "8-Inch Water Main Relay, Philadelphia Mean Cost per Foot (1982 dollars)",
+      "component": "renewal",
       "value": 96.6,
       "unit": "USD1982/ft",
       "tier": "verified",
@@ -4126,6 +4174,7 @@
     {
       "node": "lifecycle-cost/philadelphia-12-inch-water-main-relay-1982.yml",
       "label": "12-Inch Water Main Relay, Philadelphia Mean Cost per Foot (1982 dollars)",
+      "component": "renewal",
       "value": 115.5,
       "unit": "USD1982/ft",
       "tier": "verified",

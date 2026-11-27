@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 320bd3cf62ae45af0f90ffbb8d0628fd0be8a392a781d01faf56dcb10d871300
+input_state: 860a0c9e2ee01c2b8e469e0ef84071b9f884597fd6cb27cbf94b50a6f0f6dea3
 input:
-  commit: 4485de7e054842cf1fa05ba9201bba89f15dbca4
+  commit: 6d1757549fb16998e8e280e4f1f0480f982f246c
   manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -27,7 +27,7 @@ input:
   - .yidam/corpus/price-index/**
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 1eaa5639b9036fa329332857f84bd9c5815be1f99b68e3ee277b41bf603a5051
+    sha256: f992edd8331667c8f6885e437433f8d8dc99990b9b8882294d0b8df84c700e64
   - path: .yidam/corpus/failure-mode/flexible-pavement-serviceability-loss.yml
     sha256: e01b9107e01aa60947537fc45fb1c21483880892e0395fc61c06070c1c43c7b3
   - path: .yidam/corpus/failure-mode/transformer-insulation-thermal-aging.yml
@@ -89,7 +89,7 @@ input:
   - path: .yidam/corpus/lifecycle-cost/florida-u18-urban-arterial-additional-lane-mill-resurface-estimate-2021.yml
     sha256: 1b90cbf810c7c91b52e4ec89a77bab984eec6ca94e4a27ec8b48848f58d49557
   - path: .yidam/corpus/lifecycle-cost/fort-worth-cast-iron-water-main-replacement-estimate-2023.yml
-    sha256: 4a3404211c04a573fd195138fe4d7a38db952ede723e879b2af75f2540f1863b
+    sha256: 0c54d7109897fa8b9f9228b440623c0c754367a3de7a595a1bd587087e3fda46
   - path: .yidam/corpus/lifecycle-cost/iowa-multilane-roundabout-expected-cost-2024.yml
     sha256: 67a5a27de53d3939cf7ecd180daec68994cf21632d97a82ac791a0d8f32deb28
   - path: .yidam/corpus/lifecycle-cost/iowa-single-lane-roundabout-expected-cost-2024.yml
@@ -129,9 +129,9 @@ input:
   - path: .yidam/corpus/lifecycle-cost/maryland-single-lane-roundabout-construction-2001.yml
     sha256: 2c1f5b2a30d88c58b5f50171b27ef9128064a56ef31d16d3ef8240846623d8aa
   - path: .yidam/corpus/lifecycle-cost/philadelphia-12-inch-water-main-relay-1982.yml
-    sha256: 7fa5c6a356d516597c3031d01f9f4a4e974f2f809ceb4b319b069e061ab199af
+    sha256: 38218e26fdfdc7fd5bc9c509440542f6f0f6336ec107becedf807b744ca2bc1b
   - path: .yidam/corpus/lifecycle-cost/philadelphia-8-inch-water-main-relay-1982.yml
-    sha256: d9d07d6ad28667c35e5c19b7fa96214406dd09241257de1ee0f65413c9fc0d56
+    sha256: c73039b12ff0d75ce784ef53783685f7a019fe734e4f8370d4c2bc08598e74a1
   - path: .yidam/corpus/lifecycle-cost/philadelphia-water-main-replacement-cost-per-mile-2018.yml
     sha256: 529f230dd103b60004465b0fdf2be0d0e3475385ba5b717fa38eb7b5b4155629
   - path: .yidam/corpus/lifecycle-cost/placer-county-roundabout-illumination-annual-2023.yml
@@ -486,6 +486,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: ea66a42faa508634d87712efe42bc84c11e3f690bb276fcb641ec38c920b7c9d
+  sha256: b7c99461f8ae7bf2d111e914bec0cd2712711d20ad3ad219979b1dc21024f9de
 - path: .yidam/computed/engine-pack.json
-  sha256: 4dea9e1c940718cc11abc70a4da3b59b2da5fbe7e92698cd549b32a99d24346c
+  sha256: 1bf84393185c8da129907b38b663809be85d8294591f7ef6bbc5833fd82084cc

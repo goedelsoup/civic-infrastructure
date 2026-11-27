@@ -908,6 +908,10 @@ def cost_rows(path, keys, tier_span):
     return out
 
 
+# The schema's cost-line `component` (city-engine 10ed2314): the node's cost_component, as held.
+COST_COMPONENTS = ("capital", "operation", "maintenance", "renewal", "debt-service")
+
+
 def costs(graph, omitted):
     out = []
     for c in COSTS:
@@ -919,7 +923,7 @@ def costs(graph, omitted):
         places = jurisdiction(path, node, graph)
         if len(places) != 1:
             raise SystemExit(f"engine-pack: {path} is measured-in {len(places)} jurisdictions in the input tree")
-        entry = {"node": path, "label": node["label"]}
+        entry = {"node": path, "label": node["label"], "component": props["cost_component"]}
         if "rows" in c:
             entry["by_key"] = cost_rows(path, c["rows"], c["row_tier_span"])
         elif "keyed" in c:
@@ -1208,6 +1212,10 @@ def check_costs(pack, graph):
             problems.append(f"{where}: unit year {year} is not the node's price_year {props.get('price_year')!r}")
         if c["scope"]["span"] != props.get("cost_basis"):
             problems.append(f"{where}: scope is not the node's cost_basis verbatim")
+        if c.get("component") != props.get("cost_component"):
+            problems.append(f"{where}: component is not the node's cost_component")
+        if c.get("component") not in COST_COMPONENTS:
+            problems.append(f"{where}: component {c.get('component')!r} is not one the schema's cost line takes")
         shapes = [k for k in ("value", "distribution", "by_key") if k in c]
         if len(shapes) != 1:
             problems.append(f"{where}: carries {shapes}, not exactly one of value, distribution, by_key")
