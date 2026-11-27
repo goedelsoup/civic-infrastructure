@@ -145,7 +145,7 @@ In the notes and in Tables 13–15, figures are in thousands of dollars unless m
   runs past 2045, and its interest is 74% of its principal, against 28% for the GO bonds.
 - **Special tax revenue debt, what the notes say of it (G.1–G.2, pp. 94–98).** Five series are
   outstanding. Series 2017B, 1.719–4.238%, matures in 2047 with $122,715K outstanding. Series
-  2023A, 5.0–5.25%, matures in 2053, and Series 2023B, 5.503–6.618%, in 2044. Two Series 2025
+  2023A, 5.0–5.25%, matures in 2053, and Series 2023B, 5.503–6.618%, in 2044 as printed (see *Defects*). Two Series 2025
   issues, both 5.0–5.50%, mature in 2055 (p. 95). The two 2025 issues were sold July 9, 2025 as
   "Texas Special Tax Revenue Bonds", one for the "Multipurpose Arena Venue Project" ($83,055K,
   partly a refunding) and one for the "Convention Center Venue Project" ($64,120K). The arena
@@ -224,6 +224,11 @@ In the notes and in Tables 13–15, figures are in thousands of dollars unless m
 - Table 18 changes its revenue basis at FY 2018, so the earlier and later years are not strictly comparable.
 - **Series 2022B Refunding's coupon (G.1, p. 95).** It is printed as "4,000.0" percent. That is
   a typesetting slip, likely 4.0, but it is not confirmed.
+- **Series 2023B's final maturity (G.1, p. 95).** It is printed as 2044. The bonds' official
+  statement gives March 1, 2053, with 2044 as the first sinking-fund date of the 2053 term bond
+  ([Series 2023A/B official statement](wayback-20250906045301-https-www-stephens-com-uploads.md),
+  printed iii, 7). The ACFR's $39,270,000 outstanding agrees with the statement's schedule, so 2044
+  is likely a misprint [inference].
 - **Table 15's FY 2025 net debt.** The net debt subject to limitation is $3,394M, up from $833M a
   year earlier. That does not follow from its own definition. Note G.1's tax-supported GO bonds,
   COs, tax notes and parking GO bonds total about $1,094M. What the table added is not

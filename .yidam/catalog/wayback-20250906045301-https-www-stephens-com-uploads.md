@@ -37,7 +37,8 @@ and 2023B to rebuild its Sheep and Swine Barn (cover).
 
 The text of PDF pages 1–70 as poppler extracts it from a repaired copy (see *Defects*). Printed
 page numbers are the PDF page less six from the introduction on. Read in full:
-- the cover and the 2023A maturity schedule (PDF 1–2, printed ii);
+- the cover and the 2023A and 2023B maturity schedules (PDF 1–3, printed ii–iii);
+- the mandatory sinking fund redemption of the 2023B term bonds (printed 7);
 - the summary's security paragraphs (printed 2, 4–5);
 - "Special Legislation and Venue Project Election" (printed 15–17);
 - "Security for the Series 2023 Bonds" through the flow-of-funds accounts (printed 17–28),
@@ -104,8 +105,39 @@ of Appendix B were seen and not read.
   from each to the Debt Service Fund's tax-exempt and taxable accounts.
 - **2023A's terms (printed ii).** Serial maturities each March 1, 2024–2039, at 5.000% (5.250% in
   2039), with initial yields of 3.89–4.67%; term bonds of 2043, 2048 and 2053 at 5.000%, priced to
-  yield 5.000–5.200%. Optional call at par from March 1, 2033. 2023B's schedule is on the next page
-  and was not read.
+  yield 5.000–5.200%. Optional call at par from March 1, 2033. The serial principal sums to the
+  printed $10,255,000 and, with the $18,830,000 of term bonds, to $29,085,000. The term bonds'
+  sinking-fund schedule was not read.
+- **2023B's terms (printed iii, 7).** Taxable, priced at par: each coupon equals its initial
+  yield. Serial bonds, $7,225,000, mature each March 1:
+
+  | March 1 | Principal | Coupon |
+  |---|---|---|
+  | 2024 | $610,000 | 5.727% |
+  | 2025 | 505,000 | 5.577% |
+  | 2026 | 535,000 | 5.503% |
+  | 2027 | 565,000 | 5.513% |
+  | 2028 | 595,000 | 5.613% |
+  | 2029 | 630,000 | 5.783% |
+  | 2030 | 670,000 | 5.883% |
+  | 2031 | 710,000 | 5.967% |
+  | 2032 | 755,000 | 6.017% |
+  | 2033 | 800,000 | 6.067% |
+  | 2034 | 850,000 | 6.167% |
+
+  Two term bonds, $33,160,000, follow: $10,765,000 at 6.518% due March 1, 2043, and $22,395,000 at
+  6.618% due March 1, 2053, each priced to yield its coupon. Mandatory sinking fund redemption
+  retires them each March 1 (printed 7):
+  - the 2043 term bond: $910,000 in 2035, $970,000, $1,035,000, $1,105,000, $1,180,000,
+    $1,260,000, $1,340,000 and $1,435,000 in 2036–42, and $1,530,000 at maturity in 2043;
+  - the 2053 term bond: $1,635,000 in 2044, $1,745,000, $1,865,000, $1,990,000, $2,125,000,
+    $2,275,000, $2,430,000, $2,595,000 and $2,775,000 in 2045–52, and $2,960,000 at maturity in
+    2053.
+
+  Each sinking-fund schedule sums to its term bond, and serials and term bonds sum to the printed
+  $40,385,000. So 2023B amortizes every year from 2024 to 2053, rising from $505,000 to
+  $2,960,000. Bonds maturing on and after March 1, 2034 are callable at par from March 1, 2033;
+  before that date, at a make-whole price defined in the text.
 
 ## What it does not establish
 
@@ -121,7 +153,7 @@ of Appendix B were seen and not read.
 
 ## What else it holds, unread
 
-- 2023B's maturity schedule and the redemption provisions;
+- the 2023A term bonds' sinking-fund schedule and the make-whole redemption price;
 - the investor considerations, the city's tax and debt sections, pensions and OPEB;
 - the rest of the flow of funds and the remedies (from printed 28);
 - Table 2, revenues from city hotel occupancy taxes, and Tables 1, 3, 4 and 9;
@@ -140,6 +172,12 @@ of Appendix B were seen and not read.
   an artifact of this entry.
 - **Page order is the repair's.** The repaired pages fall in the order their objects lie in the
   file. Within PDF 1–70 the printed folios run in sequence, so the reading above rests on them.
+
+- **The ACFR's final maturity for 2023B disagrees.** The FY2025 ACFR prints 2023B's final
+  maturity as 2044 (p. 95). This statement gives March 1, 2053 (printed iii, 7). The ACFR's
+  outstanding balance of $39,270,000 is the issue less the 2024 and 2025 serials, so nothing was
+  redeemed early. 2044 is the 2053 term bond's first sinking-fund date, so the ACFR likely printed
+  that instead of its maturity [inference].
 
 ## Access constraints
 
