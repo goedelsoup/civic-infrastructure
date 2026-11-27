@@ -28,7 +28,23 @@ description: |
   pay-go at a 7.8% water rate increase in FY2024 instead of 3.5% [verified].
 
   It is an estimate for budgeting, not a bid or outturn. What it includes (engineering,
-  paving, service reconnection) and what it is based on are not stated, and are [open].
+  paving, service reconnection) and what it is based on are not stated, and are [open]. No
+  source held here states them, and none is in hand to read; they stay [open] until one is
+  extracted. Philadelphia's relay inclusions are Walski's for 1973–82 and are not read across
+  to this estimate.
+
+  **Which renewal cost a city's distribution main reads.** This corpus does not prefer one
+  renewal cost a foot for a distribution main under a residential street. That could be this
+  node's 6–8 in. band, its inventory-weighted average, or
+  [Philadelphia's 2018 distribution rate](philadelphia-water-main-replacement-cost-per-mile-2018.yml),
+  and it declines to name one. They are different cities' and years' figures of different
+  kinds: a planning estimate by band, an average over one inventory, and a reported per-mile
+  figure whose price year is itself an inference. No node holds the diameter of a residential
+  street's main. The 6-inch floor in the
+  [Ten States Standards](../standard/ten-states-recommended-standards-water-works.yml) is a
+  least size for a main serving hydrants, not the size a street's main is. Which line fits a
+  given street is [open], and a reader's choice among them is a selection, not a claim made
+  here.
 
   This is renewal under built streets. The city's own estimate for 6–8 in. is about four times
   Lubbock's December 2022 schedule price of $89/ft for new 8-inch main
