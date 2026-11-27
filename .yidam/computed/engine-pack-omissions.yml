@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 7e966954ee619c39a5a5bf8251b00038ec3666ef
+input_commit: b445e10835fa790a9d6cdad2551db8a9265330a0
 exported:
   models: 5
   parameter_sets: 15
-  parameters: 132
+  parameters: 140
   scenarios: 0
   fixtures: 0
   effects: 2
@@ -24,22 +24,6 @@ models:
     sets: [kleiner-and-rajani-2002-ottawa-carleton-cast-and-ductile-iron-time-only-1973-98, shamir-and-howard-1979-and-tabesh-et-al-2009-restated-range]
 omitted_models: []
 omitted_parameters:
-  - node: parameter/aashto-1993-flexible-structural-number-m-r-silty-clay.yml
-    reason: "unit 'psi' has no engine unit"
-  - node: parameter/aashto-1993-flexible-structural-number-m-r-soft-clay.yml
-    reason: "unit 'psi' has no engine unit"
-  - node: parameter/hers-pavement-improvement-df-flexible-150000-esal.yml
-    reason: "unit 'in' has no engine unit"
-  - node: parameter/hers-pavement-improvement-df-flexible-2000000-esal.yml
-    reason: "unit 'in' has no engine unit"
-  - node: parameter/hers-pavement-improvement-df-flexible-50000-esal.yml
-    reason: "unit 'in' has no engine unit"
-  - node: parameter/hers-pavement-improvement-df-flexible-500000-esal.yml
-    reason: "unit 'in' has no engine unit"
-  - node: parameter/hers-pavement-improvement-df-flexible-7000000-esal.yml
-    reason: "unit 'in' has no engine unit"
-  - node: parameter/hers-pavement-improvement-df-flexible-over-7000000-esal.yml
-    reason: "unit 'in' has no engine unit"
   - node: parameter/shamir-howard-exponential-break-model-n-t0-folkman-2016-cast-iron.yml
     reason: "unit 'breaks/(100 mi·yr)' has no engine unit"
   - node: parameter/shamir-howard-exponential-break-model-n-t0-folkman-2016-ductile-iron.yml
