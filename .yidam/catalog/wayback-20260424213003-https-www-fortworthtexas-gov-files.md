@@ -116,8 +116,36 @@ In the notes and in Tables 13–15, figures are in thousands of dollars unless m
   | Total | $101,290K | $41,439K | $145,735K | $13,266K |
 
   Each principal column sums to the balance G.1 gives on p. 94. The tax notes are all repaid by
-  2035. The table names no maturity within 2031–2035, but G.1's series run to 2032. The table's
-  special tax revenue debt column, running to 2055, was seen and not read.
+  2035. The table names no maturity within 2031–2035, but G.1's series run to 2032.
+
+  The same table's special tax revenue debt, principal / interest:
+
+  | Fiscal year | Principal | Interest |
+  |---|---|---|
+  | 2026 | $7,205K | $17,436K |
+  | 2027 | $8,625K | $16,010K |
+  | 2028 | $9,010K | $15,625K |
+  | 2029 | $9,420K | $15,218K |
+  | 2030 | $9,850K | $14,785K |
+  | 2031–2035 | $56,700K | $66,479K |
+  | 2036–2040 | $71,190K | $51,368K |
+  | 2041–2045 | $77,830K | $32,367K |
+  | 2046–2050 | $51,290K | $15,807K |
+  | 2051–2055 | $36,200K | $4,259K |
+  | Total | $337,320K | $249,354K |
+
+  The principal sums to the $337,320K G.1 gives (p. 94). Of the four debts it is the only one that
+  runs past 2045, and its interest is 74% of its principal, against 28% for the GO bonds.
+- **Special tax revenue debt, what the notes say of it (G.1–G.2, pp. 94–98).** Five series are
+  outstanding. Series 2017B, 1.719–4.238%, matures in 2047 with $122,715K outstanding. Series
+  2023A, 5.0–5.25%, matures in 2053, and Series 2023B, 5.503–6.618%, in 2044. Two Series 2025
+  issues, both 5.0–5.50%, mature in 2055 (p. 95). The two 2025 issues were sold July 9, 2025 as
+  "Texas Special Tax Revenue Bonds", one for the "Multipurpose Arena Venue Project" ($83,055K,
+  partly a refunding) and one for the "Convention Center Venue Project" ($64,120K). The arena
+  issue's proceeds defeased Series 2017A ($74,580K) (p. 98). The Debt Service Fund pays this debt,
+  as it pays the GO bonds, COs and tax notes (p. 96). The pages read say debt is secured by ad
+  valorem taxes, by specific revenue streams or by both, but not which secures this debt, and they
+  name no special tax.
 
   All governmental bonded and contractual debt totals $1,427,868K in principal and $536,758K in
   interest. For 2026 that is $158,337K in principal and $59,433K in interest (p. 102).
