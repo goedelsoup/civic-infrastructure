@@ -38,6 +38,7 @@ and 2023B to rebuild its Sheep and Swine Barn (cover).
 The text of PDF pages 1–70 as poppler extracts it from a repaired copy (see *Defects*). Printed
 page numbers are the PDF page less six from the introduction on. Read in full:
 - the cover and the 2023A and 2023B maturity schedules (PDF 1–3, printed ii–iii);
+- the optional redemption of 2023B at the make-whole price (printed 5–6);
 - the mandatory sinking fund redemption of the 2023A and 2023B term bonds (printed 6–7);
 - the summary's security paragraphs (printed 2, 4–5);
 - "Special Legislation and Venue Project Election" (printed 15–17);
@@ -145,8 +146,28 @@ of Appendix B were seen and not read.
 
   Each sinking-fund schedule sums to its term bond, and serials and term bonds sum to the printed
   $40,385,000. So 2023B amortizes every year from 2024 to 2053, rising from $505,000 to
-  $2,960,000. Bonds maturing on and after March 1, 2034 are callable at par from March 1, 2033;
-  before that date, at a make-whole price defined in the text.
+  $2,960,000. Bonds maturing on and after March 1, 2034 are callable at par from March 1, 2033,
+  the "Initial 2023B Par Call Date" (printed 5).
+
+  Before that date the city may redeem any 2023B bond, in whole or in part, at the "Make-Whole
+  Redemption Price" (printed 5–6). That price is the greater of two amounts:
+  - 100% of the principal redeemed;
+  - the present value of the remaining principal and interest to maturity, not counting interest
+    accrued to the redemption date. It is discounted semiannually on a 30/360 basis at the
+    "Treasury Rate" plus a spread set by maturity:
+    - 10 basis points for bonds maturing 2024–2026;
+    - 12.5 for 2027 and 2028;
+    - 15 for 2029–2033;
+    - 20 for 2034;
+    - 25 for the 2043 and 2053 term bonds.
+
+  Accrued interest is paid on top in either case. The Treasury Rate is the H.15 constant-maturity
+  Treasury yield nearest the time left to the bond's maturity, as published between two business
+  days and 45 days before redemption. An independent accountant or municipal advisor the city
+  retains computes it, and that computation binds absent manifest error. The tiers name every
+  maturity the schedule has. Bonds maturing 2024–2033 are never callable at par, so for them the
+  make-whole is the only optional call [inference]. The statement prints a formula and no price:
+  what a call would cost depends on Treasury yields on the day.
 
 ## What it does not establish
 
@@ -162,7 +183,6 @@ of Appendix B were seen and not read.
 
 ## What else it holds, unread
 
-- the make-whole redemption price of 2023B;
 - the investor considerations, the city's tax and debt sections, pensions and OPEB;
 - the rest of the flow of funds and the remedies (from printed 28);
 - Table 2, revenues from city hotel occupancy taxes, and Tables 1, 3, 4 and 9;
