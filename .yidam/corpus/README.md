@@ -120,7 +120,7 @@ Sorted by: kind, then alphabetically.
 | [fire-flow-demand.yml](load-condition/fire-flow-demand.yml) | load-condition | Fire-Flow Demand on a Distribution Main | 5 | 5v / 2i / 0o | 1v / 1i / 0o | 39 |
 | [traffic-loading-esal.yml](load-condition/traffic-loading-esal.yml) | load-condition | Cumulative Traffic Loading in Equivalent Single-Axle Loads | 9 | 27v / 5i / 2o | 1v / 0i / 0o | 114 |
 | [aashto-1993-flexible-structural-number.yml](model/aashto-1993-flexible-structural-number.yml) | model | AASHTO 1993 Flexible Pavement Design Equation | 8 | 11v / 5i / 3o | 0v / 3i / 0o | 94 |
-| [design-esal-accumulation.yml](model/design-esal-accumulation.yml) | model | Design ESALs from Traffic Volume and Truck Factors | 6 | 10v / 8i / 4o | 0v / 1i / 0o | 83 |
+| [design-esal-accumulation.yml](model/design-esal-accumulation.yml) | model | Design ESALs from Traffic Volume and Truck Factors | 6 | 13v / 10i / 4o | 0v / 1i / 0o | 95 |
 | [hers-pavement-improvement.yml](model/hers-pavement-improvement.yml) | model | HERS Pavement Improvement Rule — Resurface or Reconstruct by PSR, and Its Effect on PSR and SN | 4 | 10v / 4i / 0o | 0v / 2i / 0o | 52 |
 | [ieee-c57-91-insulation-aging-acceleration.yml](model/ieee-c57-91-insulation-aging-acceleration.yml) | model | IEEE C57.91 Insulation Aging Acceleration Model | 6 | 3v / 4i / 0o | 0v / 2i / 0o | 52 |
 | [shamir-howard-exponential-break-model.yml](model/shamir-howard-exponential-break-model.yml) | model | Shamir–Howard Exponential Break-Rate Model | 8 | 5v / 4i / 1o | 0v / 4i / 0o | 62 |
@@ -235,7 +235,7 @@ Sorted by: kind, then alphabetically.
 | [bls-cpi-u-us-city-average-annual-average.yml](price-index/bls-cpi-u-us-city-average-annual-average.yml) | price-index | BLS CPI-U, U.S. City Average, All Items, Annual Average | 3 | 4v / 0i / 1o | 1v / 0i / 0o | 107 |
 | [enr-construction-cost-index-20-city-annual-average.yml](price-index/enr-construction-cost-index-20-city-annual-average.yml) | price-index | ENR Construction Cost Index, 20-City, Annual Average | 5 | 5v / 2i / 1o | 0v / 2i / 0o | 120 |
 | [fhwa-national-highway-construction-cost-index-quarterly.yml](price-index/fhwa-national-highway-construction-cost-index-quarterly.yml) | price-index | FHWA National Highway Construction Cost Index (NHCCI), Quarterly | 4 | 9v / 3i / 1o | 0v / 1i / 0o | 331 |
-| [fort-worth-property-tax.yml](revenue-instrument/fort-worth-property-tax.yml) | revenue-instrument | Fort Worth Property Tax | 4 | 9v / 4i / 4o | 1v / 0i / 0o | 52 |
+| [fort-worth-property-tax.yml](revenue-instrument/fort-worth-property-tax.yml) | revenue-instrument | Fort Worth Property Tax | 4 | 20v / 6i / 6o | 1v / 0i / 0o | 77 |
 | [water-volumetric-user-charge.yml](revenue-instrument/water-volumetric-user-charge.yml) | revenue-instrument | Water Utility User Charge | 46 | 69v / 48i / 9o | 0v / 1i / 0o | 143 |
 | [fort-worth-property-tax-ad-valorem-2025.yml](revenue-rate/fort-worth-property-tax-ad-valorem-2025.yml) | revenue-rate | Fort Worth Property Tax Rate per $100 of Assessed Value (FY2025) | 5 | 8v / 6i / 2o | 2v / 0i / 0o | 58 |
 | [fort-worth-water-service-charge-fixed-2025.yml](revenue-rate/fort-worth-water-service-charge-fixed-2025.yml) | revenue-rate | Fort Worth Water Monthly Service Charge by Meter Size (2025) | 5 | 8v / 1i / 3o | 1v / 1i / 0o | 66 |
