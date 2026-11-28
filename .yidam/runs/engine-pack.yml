@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 5d5522ac6835fd877bf6adb7b4b5e540e1822aacb06dd31a065a8368c3511ee2
+input_state: 27a562109b40fc7a727724b9d4b4dbf2c03ec0004f5763fd5b39790a17915585
 input:
-  commit: 74dd628acc9dd86f50e697265dc1a587ba0c242f
+  commit: 7aebe099bec39d4ad28db731f8cc4a87c775e7a5
   manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
   config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
   reads:
@@ -507,7 +507,7 @@ input:
   - path: .yidam/corpus/revenue-instrument/README.md
     sha256: 9b8443eb1be5c715d2a051faa5298dd139f8d650ba5d0f48c23380dbaa6374b6
   - path: .yidam/corpus/revenue-instrument/fort-worth-property-tax.yml
-    sha256: a4fbf59ff1ef9838137b9f231c3c490ffd33099c97376c5fce6eea1ab009b1a1
+    sha256: 9f5893f78b22322b9f6a2594b85a2fd47baf3683d5202527e8e0450c2f95bc4e
   - path: .yidam/corpus/revenue-instrument/water-volumetric-user-charge.yml
     sha256: 04e87b17ad037ce3b7496a7820da5bf55c97c0d28c4fa2df0a1aa92b4869b45a
   - path: .yidam/corpus/revenue-rate/ACTIONS.md
@@ -524,12 +524,12 @@ input:
     sha256: d873af6445d807dcb06588187aedabedf6d968c1934e1d016ef697c3a6d4eaeb
   - path: .yidam/corpus/service-level-measure/saidi.yml
     sha256: 47ce63b0ee7df62c066ba3ca676cd447c064b23e0a8fef3caaef360c05f25f29
-  resolved_graph_sha256: 9a4f43d0e36e6627027ba3b301b50d0355314cef2ce7645935eb6194bdc9cdff
+  resolved_graph_sha256: f5df8a0816b190f7bb563d8023fc9b1f0cea0709c0cb44f77a473296df86787d
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 2eb6f3e16cbd5920a4333e3a996c956780f496483a9d992a30c6713c834d8b57
+  sha256: b809f90030a27f84268e67a75358c233df0b4384391bcb8fd4236610aa5aebed
 - path: .yidam/computed/engine-pack.json
-  sha256: 1188bdbfe6e26dfdec4034cc48889af57feb7627104b409efcdeeaa58fca3eb0
+  sha256: 5ee56a3fb0f944f5a69c648da77270f9d851f9b4db90a646a457c23341ed0c68
