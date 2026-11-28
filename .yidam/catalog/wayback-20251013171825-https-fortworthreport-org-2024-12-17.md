@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20251013171825/https://fortworthreport.org/2024/12/17/fort-worth-stock-show-rodeo-unveils-refurbished-modernized-livestock-facilities-2/
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 1f4d1001f040ceb69f0312afd8c6cbb9f387f2625f18b26a942371f6aedc6555
+    bytes: 548489
+    media_type: text/html
+    retrieved: 2026-11-28
+    from: 0
 ---
 
 # wayback:20251013171825/https://fortworthreport.org/2024/12/17/fort-worth-stock-show-rodeo-unveils-refurbished-modernized-livestock-facilities-2/
