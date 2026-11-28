@@ -47,12 +47,15 @@ page numbers are the PDF page less six from the introduction on. Read in full:
 - "Defaults and Remedies" (printed 31–33);
 - "Investor Considerations", with the general-operations paragraph before it (printed 33–36);
 - Tables 3 and 4, hotel occupancy and the top ten hotels (printed 20–21);
-- Table 9, the city's investments (printed 39).
+- Table 9, the city's investments (printed 39);
+- Appendix A whole, "General Information Regarding the City", budgetary procedures and the
+  pension and OPEB discussion (A-1 to A-13).
 
 The WRMC description (printed 12) was read for how WRMC's deficits are met. The rest of the
-introduction and the opening of Appendix B were seen and not read. Appendix A (A-1 to A-13)
-was searched whole for a tax or debt section, and its budgetary procedures (A-8) and its pension
-and OPEB discussion (A-8 to A-13) were read.
+introduction and the opening of Appendix B were seen and not read. Appendix A's general
+information (A-1 to A-7) is the city's description of itself, "derived from various sources
+including the Texas Almanac, the Texas Municipal Advisory Council's Texas Municipal Reports, and
+U.S. Census data", for which "no representation is made as to the accuracy" (A-1).
 
 ## What it establishes
 
@@ -318,6 +321,49 @@ and OPEB discussion (A-8 to A-13) were read.
   funded; an OPEB trust, created in 2009, with net position of $88,368,000; a net OPEB liability of
   $864,008,000, $750,044,000 governmental and $113,964,000 business-type; and OPEB expense of
   $45,749,000. The figures do not reconcile (see *Defects*).
+- **The city's general information (A-1 to A-7).** As the statement gives it, for 2022 or the
+  date of the statement, and held as the issuer's description, not as measurement:
+  - *Extent.* The city "covers nearly 358 square miles" in five counties (A-1), and its
+    extraterritorial jurisdiction, reaching five miles beyond the city limits under State law,
+    "covers approximately 350 square miles of potential expansion area" (A-6). Within it no city
+    may be incorporated or expand, no land subdivided and no municipal utility district created
+    without Fort Worth's consent (A-6).
+  - *People.* Population 741,206 in 2010 and 935,508 in 2022 (A-1). The statement calls that 25%
+    growth; the two figures give 26.2% [verified]. Household income for Fort Worth: 25.90% under
+    $35,000, 12.00% $35,000–49,999, 62.10% $50,000 and over, beside Tarrant County, Texas and the
+    US, with no year printed (A-7).
+  - *Who furnishes the utilities.* "Water, sewer and solid waste services are furnished by the
+    City of Fort Worth"; natural gas by Atmos Energy; electricity, telephone and other utilities
+    "by various providers" (A-5).
+  - *Transport.* DFW Airport, owned jointly by Dallas and Fort Worth (A-7), and three municipal
+    airports: Meacham (since 1925, runways of 7,500 and 4,000 feet), Spinks (1988, 6,000 and 4,000
+    feet) and Alliance (1989, 11,000 feet, with CAT II/III ILS) (A-1, A-7). Interstates 20, 30, 35
+    and the encircling 820, six railroads, and local transit by Trinity Metro (A-1).
+  - *Building permits (A-6),* from the city's Planning and Development Department:
+
+    | Year | Residential | Commercial | Total | Value, residential | commercial | total |
+    |---|---|---|---|---|---|---|
+    | 2018 | 11,687 | 2,609 | 14,296 | $1.08 bn | $2.36 bn | $3.44 bn |
+    | 2019 | 11,523 | 2,599 | 14,122 | 1.04 | 3.03 | 4.07 |
+    | 2020 | 13,920 | 1,877 | 15,797 | 1.31 | 2.16 | 3.47 |
+    | 2021 | 15,552 | 2,279 | 17,831 | 1.44 | 2.30 | 3.74 |
+    | 2022 | 15,998 | 2,751 | 18,749 | 1.49 | 2.64 | 4.13 |
+
+    Every row sums [verified]. The values are nominal permit values, not construction cost.
+  - *What bears on the pledge.* Hotel occupancy fell "from around 70 percent the last few years
+    to 47 percent in 2020" and has "returned to pre-pandemic levels"; more than 1,400 downtown hotel
+    rooms are planned by 2025, among them at least 400 in the Omni's expansion, due fall 2026 (A-3).
+    The Convention Center offers over 185,000 square feet with a 14,000-seat arena (A-6). These are
+    the city's statements of a trend, not figures Table 3 can be checked against [inference].
+  - *Flood control.* "$403 million in federal funding was budgeted by the Army Corps of Engineers"
+    in early 2022 for the Central City Flood Control Project, with TIF 9 extended for its long-term
+    financing (A-4). No cost of the project as a whole is given.
+  - *Employees.* Municipal employees may not strike or bargain collectively under State law;
+    police "meet and confer" and firefighters "collectively bargain", by local election (A-7).
+
+  The rest is promotional narrative: history, government, schools, hospitals, the military base,
+  employers, development projects, libraries and culture (A-1 to A-6). It was read and is not
+  held, as it bears on nothing the corpus asks.
 - **2023A's terms (printed ii).** Serial maturities each March 1, 2024–2039, at 5.000% (5.250% in
   2039), with initial yields of 3.89–4.67%; term bonds of 2043, 2048 and 2053 at 5.000%, priced to
   yield 5.000–5.200%. Optional call at par from March 1, 2033. The serial principal sums to the
@@ -426,8 +472,7 @@ and OPEB discussion (A-8 to A-13) were read.
 ## What else it holds, unread
 
 - "Tax Matters", the bonds' federal income tax treatment for holders (printed 40–43), and the
-  legal, disclosure, advisory and underwriting sections after it (printed 43–48);
-- the rest of Appendix A's general information (A-1 to A-7).
+  legal, disclosure, advisory and underwriting sections after it (printed 43–48).
 
 ## Defects
 
@@ -467,6 +512,12 @@ and OPEB discussion (A-8 to A-13) were read.
   10.99% of $70,644,000 is about $7.8 million, not the trust. Nor is 10.99% the trust's share of
   net plus trust (9.28%) or of the net alone (10.23%) [verified]. Net plus trust would put the
   total near $952 million [inference]; which printed figure is wrong is [open] (A-13).
+- **Appendix A's general information contradicts itself in places.** It says the city's 2022
+  unemployment rate of 3.8% "was lower than the state unemployment rate of 3.6%" (A-2). It gives
+  a "ten-member, single-district council" and, a sentence later, an "eleven-member council" (A-1).
+  Its labor-force chart (A-3) does not survive in the text, only its source line. A library plan's
+  name is blank in the copy, and the paragraph sets "Service priorities for Fiscal Year 2017" in a
+  2023 statement (A-5). The US household-income shares sum to 101% (A-7) [verified].
 
 ## Access constraints
 
