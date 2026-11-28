@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20251201100842/https://www.fortworthtexas.gov/departments/water/rates
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 8cf4c90d930ab65efa26b5e6c6d438577c82f16ce25972207fe8682d23c903f8
+    bytes: 28756
+    media_type: text/html
+    retrieved: 2026-11-28
+    from: 0
 ---
 
 # wayback:20251201100842/https://www.fortworthtexas.gov/departments/water/rates
