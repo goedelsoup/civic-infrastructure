@@ -148,10 +148,19 @@ description: |
   reconcile with the bonds the notes list, about $1,094 million [inference]. So the margin's
   size, though not the limit, is [open]. Administratively, the Attorney General permits about
   two-thirds of the maximum tax rate for general-obligation debt service (p. 18) [verified].
-  The sentence does not say which maximum, the Constitution's $2.50 or the Charter's $1.90
-  [open]. Net bonded debt was 0.75% of assessed value
-  (Table 14, p. 212) [verified]. Whether the Charter states a lesser debt limit of its own is
-  not answered by any source held [open]. The street rental fees and the Solid Waste Fund's
+  The sentence does not say which maximum, the Constitution's $2.50 or the Charter's $1.90.
+  The city's FY2027 recommended budget states the limit as a figure instead: "the Texas
+  Attorney General administratively limits tax-supported debt to a maximum of $1.50 per $100"
+  ([Fort Worth FY2027 Recommended Budget](../../catalog/wayback-20261001025730-https-www-fortworthtexas-gov-files.md) p. 173) [verified]. That is neither two-thirds of
+  $2.50 (about $1.67) nor of $1.90 (about $1.27) [inference], so the two city documents do not
+  reconcile, and which maximum the rule is measured against stays [open]. Either way the
+  debt-service rate, $0.1475, is about a tenth of it [inference]. Net bonded debt was 0.75% of
+  assessed value (Table 14, p. 212) [verified]. Whether the Charter states a lesser debt limit
+  of its own is still not answered [open]: the FY2027 budget book cites the Charter for a
+  balanced budget and a capital budget ordinance but for no debt limit, and its own debt policy
+  sets no ceiling, only that the city "shall not assume more tax-supported general purpose debt
+  than it retires each year without conducting an objective analysis" (pp. 38–39) [verified].
+  The Charter itself is not held. The street rental fees and the Solid Waste Fund's
   payment stay figures in this node and are not held as instruments of their own: what is held
   is one year's payments, with no rate or base for either [inference].
 properties:
@@ -178,6 +187,8 @@ links:
   - target: ../../catalog/wayback-20240807111934-https-fortworthgov-legistar1-com.md
     relationship: cites
   - target: ../../catalog/wayback-20240808111052-https-fortworthgov-legistar1-com.md
+    relationship: cites
+  - target: ../../catalog/wayback-20261001025730-https-www-fortworthtexas-gov-files.md
     relationship: cites
   - target: ../revenue-instrument.ont.yml
     relationship: instance-of
