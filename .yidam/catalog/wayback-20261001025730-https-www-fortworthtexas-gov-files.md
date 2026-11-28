@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20261001025730/https://www.fortworthtexas.gov/files/assets/public/v/1/the-fwlab/documents/budget/fy2027/recommended-budget/fy2027-recommended-budget-book-digital.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: e08a1d3e9cb952b9408b79c2459fa9a183e400acfb10d60679ddba73a24dd9d4
+    bytes: 10244601
+    media_type: application/pdf
+    retrieved: 2026-11-28
+    from: 0
 ---
 
 # wayback:20261001025730/https://www.fortworthtexas.gov/files/assets/public/v/1/the-fwlab/documents/budget/fy2027/recommended-budget/fy2027-recommended-budget-book-digital.pdf
