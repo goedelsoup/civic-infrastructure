@@ -50,9 +50,9 @@ page numbers are the PDF page less six from the introduction on. Read in full:
 - Table 9, the city's investments (printed 39).
 
 The WRMC description (printed 12) was read for how WRMC's deficits are met. The rest of the
-introduction, the pension discussion and the opening of Appendix B were seen and not read.
-Appendix A (A-1 to A-13) was searched whole for a tax or debt section, and its budgetary
-procedures (A-8) and the tax-rate sentence of its pension discussion (A-9) were read.
+introduction and the opening of Appendix B were seen and not read. Appendix A (A-1 to A-13)
+was searched whole for a tax or debt section, and its budgetary procedures (A-8) and its pension
+and OPEB discussion (A-8 to A-13) were read.
 
 ## What it establishes
 
@@ -267,6 +267,57 @@ procedures (A-8) and the tax-rate sentence of its pension discussion (A-9) were 
   City's Enterprise Funds". The Charter maximum agrees with the FY2025 ACFR (p. 50) [verified].
   The budget is enacted by appropriation and tax-levying ordinances before September 30, for a
   fiscal year beginning October 1 (A-8).
+- **The city's pension plan (A-8 to A-12).** The figures are the city's, as the statement
+  reports them at or near September 30, 2022, from GRS Retirement Consulting's GASB 68
+  valuation. They are held here as what the statement says, beside the corpus's question rather
+  than inside it: a pension is a claim on the revenues that also run the city's infrastructure,
+  not a cost of a built element [inference].
+  - *Who stands behind it.* Article XVI, §66 of the Texas Constitution bars reducing accrued
+    benefits and makes the city "a functional guarantor of the Plan". Further funding "would
+    primarily come from property taxes within the General Fund and charges for service within the
+    City's Enterprise Funds". About 79.78% of the plan's assets and total pension liability is the
+    General Fund's and 10.75% the Water & Sewer Fund's (A-8).
+  - *Benefit changes.* From 2011 (general employees), 2012 (police) and 2014 (fire), new service
+    accrues at a 2.5% multiplier on a "High 5" base, with no overtime and no COLA for new general
+    employees. The 2018 changes, ratified by member vote in February 2019, ended COLA accrual for
+    service after July 19, 2019 and replaced it with a Variable COLA of up to 4%, payable only when
+    contributions met the actuarially determined contribution (ADC) in the two preceding years
+    (A-9 to A-10).
+  - *Contributions.* Fixed increases took the city's rate for police from 20.46% to 26.16% of
+    pay, and for all others from 19.74% to 25.44%, by the first paycheck of 2022. A risk-sharing
+    mechanism adds up to 4.0% of payroll more, split 60–40 between city and members, when the ADC
+    exceeds contributions two years running. On the December 31, 2020 valuation it began in 2022 at
+    2% and rises to 4% in 2023 "through 2061" (A-10 to A-11).
+  - *Funding.* Total pension liability $4,892,875, fiduciary net position $2,830,439, net pension
+    liability $2,062,436, 57.85% funded (A-11). No unit is printed. That the figures are thousands,
+    about $4.9 billion of liability, is a reading from the next table's "(in 000s)" [inference].
+    The net is the difference of the two, and the percentage their ratio [verified]. The discount
+    rate is 7.00%, the expected return. With risk sharing, the UAAL "is projected to be 37 years
+    as of December 31, 2021", which reads as the period to amortize it [inference].
+  - *Contributions against the ADC (A-12).* In thousands:
+
+    | Year ended Sept. 30 | ADC | Actual | Deficiency | Covered payroll | Actual / payroll |
+    |---|---|---|---|---|---|
+    | 2020 | $160,159 | $124,744 | $35,415 | $524,728 | 23.77% |
+    | 2021 | 165,707 | 128,046 | 37,661 | 523,064 | 24.48% |
+    | 2022 | 180,724 | 137,012 | 43,712 | 559,691 | 24.48% |
+
+    Each deficiency is ADC less actual, and each percentage is actual over payroll [verified].
+    The city paid 76–78% of the ADC in each year [verified], and the shortfall grew from $35.4
+    to $43.7 million.
+  - *Assumptions.* Entry age normal; level percent of payroll, 30-year closed from 2018, 27 years
+    remaining; five-year smoothed assets; 7.00% return, 2.50% inflation, 3.00% payroll growth.
+    They rest on an experience study for 2016–2018 and "do not reflect" COVID-19 (A-12).
+  - Membership: 6,626 active and 6,394 inactive, 4,906 of them receiving benefits (A-11).
+- **The city's other post-employment benefits (A-12 to A-13).** Retiree health insurance and a
+  $5,000 death benefit. The subsidy is closed: employees hired on or after January 1, 2009
+  "will pay the full premium rates", and the liability "should decrease to zero over time". The
+  benefits are paid as you go: $21.114 million for about 3,031 retirees and surviving spouses in
+  FY2022, against $18.625 million for about 3,184 the year before. The GASB 75 figures at
+  September 30, 2022 are a total OPEB liability of $70,644,000 at a 2.21% discount rate, 10.99%
+  funded; an OPEB trust, created in 2009, with net position of $88,368,000; a net OPEB liability of
+  $864,008,000, $750,044,000 governmental and $113,964,000 business-type; and OPEB expense of
+  $45,749,000. The figures do not reconcile (see *Defects*).
 - **2023A's terms (printed ii).** Serial maturities each March 1, 2024–2039, at 5.000% (5.250% in
   2039), with initial yields of 3.89–4.67%; term bonds of 2043, 2048 and 2053 at 5.000%, priced to
   yield 5.000–5.200%. Optional call at par from March 1, 2033. The serial principal sums to the
@@ -364,12 +415,16 @@ procedures (A-8) and the tax-rate sentence of its pension discussion (A-9) were 
   sections" as unread; there are none to read.
 - **How often the remedy has been used.** It describes the remedies and no default; whether any
   holder of these or the 2017 bonds has sought mandamus is not answered here.
+- **The city's pension and OPEB obligations now.** The figures are at or before September 30,
+  2022, and the statement points to the FY2022 ACFR (Notes I and J) for the rest. They are the
+  city's obligations against its General Fund and enterprise funds; nothing in the statement puts
+  them on the bonds' pledged revenues, and none of those revenues is said to pay them. What the
+  plan's funded ratio or the city's share of the ADC is after FY2022 is not answered here.
 - **The defined terms.** "Airport Shared Revenues", "City 2% Hotel Occupancy Tax Revenues" and
   "City 7% Hotel Occupancy Tax Revenues" are defined in Appendix C, which is in the part not held.
 
 ## What else it holds, unread
 
-- the pension and OPEB discussion (A-8 to A-13);
 - "Tax Matters", the bonds' federal income tax treatment for holders (printed 40–43), and the
   legal, disclosure, advisory and underwriting sections after it (printed 43–48);
 - the rest of Appendix A's general information (A-1 to A-7).
@@ -403,6 +458,15 @@ procedures (A-8) and the tax-rate sentence of its pension discussion (A-9) were 
   rows sum to, likely a rounding [inference]. Its FY2022 expansion tax, $7,960,000, is the one round
   figure in the table, and Table 8 repeats it, so it may be an estimate rather than a collection
   [inference]. The table does not say.
+- **The pension figures' dates disagree.** The net pension liability is given "as of September
+  30, 2022", beside a discount rate stated "as of September 30, 2020" and a "GASB 68 for FY ended
+  Sept 30, 2021" on a measurement date of September 30, 2020 (A-11). Which date the liability is
+  measured at is [open].
+- **The OPEB figures do not reconcile.** The trust's net position, $88,368,000, exceeds the stated
+  total OPEB liability, $70,644,000, yet a net OPEB liability of $864,008,000 is reported, and
+  10.99% of $70,644,000 is about $7.8 million, not the trust. Nor is 10.99% the trust's share of
+  net plus trust (9.28%) or of the net alone (10.23%) [verified]. Net plus trust would put the
+  total near $952 million [inference]; which printed figure is wrong is [open] (A-13).
 
 ## Access constraints
 
