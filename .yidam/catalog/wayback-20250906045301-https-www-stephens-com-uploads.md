@@ -49,7 +49,10 @@ page numbers are the PDF page less six from the introduction on. Read in full:
 - Tables 3 and 4, hotel occupancy and the top ten hotels (printed 20–21);
 - Table 9, the city's investments (printed 39);
 - Appendix A whole, "General Information Regarding the City", budgetary procedures and the
-  pension and OPEB discussion (A-1 to A-13).
+  pension and OPEB discussion (A-1 to A-13);
+- "Litigation" through "Authorization of the Official Statement": tax matters, legal investment,
+  legal matters, ratings, continuing disclosure, the auditor, the co-financial advisors,
+  underwriting, registration and the closing disclaimers (printed 40–48).
 
 The WRMC description (printed 12) was read for how WRMC's deficits are met. The rest of the
 introduction and the opening of Appendix B were seen and not read. Appendix A's general
@@ -442,6 +445,43 @@ U.S. Census data", for which "no representation is made as to the accuracy" (A-1
   The percentages are of market value, and the rows sum to both totals. The city lends securities
   to Citibank, N.A., and earned $1,033,033.23 from October 1, 2022 to July 31, 2023. It holds no
   derivatives. These are the city's funds as a whole, not the venue bonds' pledged revenues.
+- **The bonds' tax status (printed 41–43).** Co-bond counsel, McCall, Parkhurst & Horton and
+  Kelly Hart & Hallman, will opine that interest on 2023A is excludable from gross income and is
+  not an alternative minimum tax preference item, conditioned on the city's covenants on arbitrage
+  and the use of proceeds; a failure could make it taxable "retroactively to the date of
+  issuance", and no IRS ruling was sought. 2023B "are not obligations described in section
+  103(a)", so their interest is taxable to holders [verified]. That the taxable series carries
+  the higher coupons for that reason is [inference]; the statement does not say why the issue
+  was split.
+- **Ratings (printed 44).** Moody's A1 and Fitch AA for the Series 2023 bonds, "each without
+  regard to credit enhancement" [verified]. Texas public funds investing under the PFIA may need
+  a rating of at least "A" to hold them (printed 43).
+- **What the city must keep disclosing (printed 45–46).** For as long as the bonds are
+  outstanding: updates of Tables 1 through 9 and Appendix B within six months of each fiscal
+  year's end, that is by the end of March; the annual collections of the Chapter 334 venue
+  revenues; audited statements within twelve months; and notice within ten business days of
+  sixteen listed events, among them payment delinquencies, unscheduled reserve draws and rating
+  changes [verified]. Holders' one remedy for a breach is mandamus. These filings on EMMA are
+  where the pledged revenues after FY2023 would be found [inference].
+- **The city's disclosure record (printed 46).** Two Financial Obligation notices were filed
+  late: for the Tax Notes, Series 2021A and 2021B, closed January 21, 2021 and noticed February
+  9, 2021; and for the 2022 General Purpose Commercial Paper Notes, Series ECP, in effect
+  September 29, 2022 and noticed February 24, 2023 [verified]. Otherwise the city "believes it has
+  complied in all material respects" over five years. It is also an obligated person for
+  outstanding Tarrant Regional Water District revenue bonds "that benefit the City", and files
+  its water and sewer system's annual data under them [verified]. So part of the city's water
+  supply is financed through the District's debt, not the city's own [inference].
+- **Who was paid, and how (printed 44, 46–47).** Co-bond counsel, disclosure counsel (West &
+  Associates) and underwriters' counsel (Bracewell) are each paid contingent on the sale, as are
+  the co-financial advisors, PFM and Tijerina Galvan Lawrence. The underwriting discount is
+  $126,633.54 on 2023A and $178,580.28 on 2023B [verified], about $4.35 and $4.42 per $1,000 of
+  par [verified]. Other issuance costs are not given in the pages held.
+- **Litigation and audit (printed 40, 46).** The City Attorney and staff know of no pending
+  litigation with "a material adverse financial impact"; FORVIS, LLP, the auditor, performed no
+  procedures on the statement or since its FY2022 report.
+- **Authority (printed 47–48).** The bonds are exempt from registration under §3(a)(2) of the
+  Securities Act of 1933. The statement was approved by the City Council and signed by the City
+  Manager, David Cooke. The Investor Considerations are named as forward-looking statements.
 
 ## What it does not establish
 
@@ -471,16 +511,17 @@ U.S. Census data", for which "no representation is made as to the accuracy" (A-1
 
 ## What else it holds, unread
 
-- "Tax Matters", the bonds' federal income tax treatment for holders (printed 40–43), and the
-  legal, disclosure, advisory and underwriting sections after it (printed 43–48).
+Nothing in the surviving text (PDF 1–70) is left unread except the introduction's general
+descriptions and the opening of Appendix B; the lost pages are listed under *Defects*.
 
 ## Defects
 
 - **No Table 1 survives.** No page held prints a "Table 1", though the numbering starts at Table 2
   (printed 20). The one unnumbered table before it is "Annual Debt Service Requirements" for the
   Series 2023 and 2017 bonds (printed 3), whose body renders blank in the repaired copy: only its
-  heading and lead-in sentence survive. That this schedule is Table 1 is [inference], and its
-  contents are [open] in this copy.
+  heading and lead-in sentence survive. That a Table 1 exists is [verified]: the continuing
+  disclosure undertaking names "Tables numbered 1 through 9" (printed 45). That it is this
+  schedule is [inference], and its contents are [open] in this copy.
 
 - **Every capture is truncated.** The original is 7,960,933 bytes. The Wayback holds 1 MiB in its
   captures of 2023-12-07, 2024-06-23 and 2025-01-23, and 5,242,880 bytes (exactly 5 MiB) in this
@@ -512,6 +553,10 @@ U.S. Census data", for which "no representation is made as to the accuracy" (A-1
   10.99% of $70,644,000 is about $7.8 million, not the trust. Nor is 10.99% the trust's share of
   net plus trust (9.28%) or of the net alone (10.23%) [verified]. Net plus trust would put the
   total near $952 million [inference]; which printed figure is wrong is [open] (A-13).
+- **Co-bond counsel's review names Appendix C as "Selected Provisions of the Ordinance"**
+  (printed 44), where this entry has taken Appendix C for the definitions. The two may be one
+  appendix, the definitions within the ordinance's provisions [inference]; either way it is not
+  held.
 - **Appendix A's general information contradicts itself in places.** It says the city's 2022
   unemployment rate of 3.8% "was lower than the state unemployment rate of 3.6%" (A-2). It gives
   a "ten-member, single-district council" and, a sentence later, an "eleven-member council" (A-1).
