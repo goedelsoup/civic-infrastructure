@@ -52,10 +52,12 @@ page numbers are the PDF page less six from the introduction on. Read in full:
   pension and OPEB discussion (A-1 to A-13);
 - "Litigation" through "Authorization of the Official Statement": tax matters, legal investment,
   legal matters, ratings, continuing disclosure, the auditor, the co-financial advisors,
-  underwriting, registration and the closing disclaimers (printed 40–48).
+  underwriting, registration and the closing disclaimers (printed 40–48);
+- the opening of Appendix B, its title page (PDF 73), which is all of it that survives.
 
 The WRMC description (printed 12) was read for how WRMC's deficits are met. The rest of the
-introduction and the opening of Appendix B were seen and not read. Appendix A's general
+introduction was seen and not read, but for its paragraph describing the city and naming
+Appendix B (printed 1). Appendix A's general
 information (A-1 to A-7) is the city's description of itself, "derived from various sources
 including the Texas Almanac, the Texas Municipal Advisory Council's Texas Municipal Reports, and
 U.S. Census data", for which "no representation is made as to the accuracy" (A-1).
@@ -506,13 +508,19 @@ U.S. Census data", for which "no representation is made as to the accuracy" (A-1
   city's obligations against its General Fund and enterprise funds; nothing in the statement puts
   them on the bonds' pledged revenues, and none of those revenues is said to pay them. What the
   plan's funded ratio or the city's share of the ADC is after FY2022 is not answered here.
+- **The city's financial statements.** Appendix B's title page names "the City of Fort Worth,
+  Texas Audited Financial Statements for the Year Ended September 30, 2022" (PDF 73) [verified].
+  No page of them survives: PDF 74–89 of the repaired copy carry no text, and their image
+  streams do not decode. The FY2022 statements are not held here. The FY2025 ACFR the corpus
+  holds is three years later, and for the city's figures it is the source this corpus reads
+  [inference].
 - **The defined terms.** "Airport Shared Revenues", "City 2% Hotel Occupancy Tax Revenues" and
   "City 7% Hotel Occupancy Tax Revenues" are defined in Appendix C, which is in the part not held.
 
 ## What else it holds, unread
 
-Nothing in the surviving text (PDF 1–70) is left unread except the introduction's general
-descriptions and the opening of Appendix B; the lost pages are listed under *Defects*.
+Nothing in the surviving text is left unread except the introduction's general descriptions;
+the lost pages are listed under *Defects*.
 
 ## Defects
 
@@ -530,10 +538,12 @@ descriptions and the opening of Appendix B; the lost pages are listed under *Def
   empty user password, copying not permitted). The truncation lost the page tree and the main
   cross-reference table. A copy was repaired for reading only, by appending a page tree of every
   page object that survived and a new trailer, so that poppler reconstructs the rest. That copy has
-  89 pages, text on PDF 1–70; it is not recorded here and is not the document. Its sha256 is not
+  89 pages, 70 of them with text, through PDF 73; PDF 5, 8, 58, 72 and 74–89 carry none. It is not recorded here and is not the document. Its sha256 is not
   an artifact of this entry.
 - **Page order is the repair's.** The repaired pages fall in the order their objects lie in the
-  file. Within PDF 1–70 the printed folios run in sequence, so the reading above rests on them.
+  file. Through PDF 73 the printed folios run in sequence, so the reading above rests on them.
+  This entry earlier gave "text on PDF 1–70": that counted the pages with text, not their place
+  in the copy.
 
 - **The ACFR's final maturity for 2023B disagrees.** The FY2025 ACFR prints 2023B's final
   maturity as 2044 (p. 95). This statement gives March 1, 2053 (printed iii, 7). The ACFR's
@@ -553,6 +563,14 @@ descriptions and the opening of Appendix B; the lost pages are listed under *Def
   10.99% of $70,644,000 is about $7.8 million, not the trust. Nor is 10.99% the trust's share of
   net plus trust (9.28%) or of the net alone (10.23%) [verified]. Net plus trust would put the
   total near $952 million [inference]; which printed figure is wrong is [open] (A-13).
+- **Appendix B is described two ways.** The introduction attaches "Selected portions of the
+  City's Audited Financial Statements" (printed 1). Appendix B's title page says the appendix
+  "consists of the City of Fort Worth, Texas Audited Financial Statements" (PDF 73). Which it
+  is cannot be told from this copy [open].
+- **The city's population is given three ways.** The introduction gives 918,915 at the 2020
+  Census and an estimated 955,900 for 2023 (printed 1). Appendix A gives 935,508 for 2022 (A-1).
+  The figures are for different years and bases and need not conflict [inference], but the
+  statement does not reconcile them.
 - **Co-bond counsel's review names Appendix C as "Selected Provisions of the Ordinance"**
   (printed 44), where this entry has taken Appendix C for the definitions. The two may be one
   appendix, the definitions within the ordinance's provisions [inference]; either way it is not
