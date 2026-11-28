@@ -388,7 +388,10 @@ U.S. Census data", for which "no representation is made as to the accuracy" (A-1
   2023B's deposit matches the barn's estimate. 2023A's, $28,900,000, is $13,600,000 short of the
   general capital estimate [verified], and what funds the rest is not said [open]. The figures are
   estimates before construction, not outturn costs [verified]; what either project cost is not
-  answered here.
+  answered here. The barn's cost at completion is reported as about $40 million, shared with the
+  Stock Show
+  ([Fort Worth Report, December 17, 2024](wayback-20251013171825-https-fortworthreport-org-2024-12-17.md))
+  [verified], which is the estimate restated or confirmed, and which is [open].
 - **The Will Rogers Memorial Center (printed 11–12).** The statement describes it as follows
   [verified]:
   - **The site.** A 120-acre, 17-building complex.
