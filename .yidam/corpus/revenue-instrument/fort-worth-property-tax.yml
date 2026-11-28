@@ -110,7 +110,18 @@ description: |
   11–12) [verified], which opened on December 17, 2024 at a reported cost of about $40 million,
   shared with the Stock Show
   ([Fort Worth Report, December 17, 2024](../../catalog/wayback-20251013171825-https-fortworthreport-org-2024-12-17.md))
-  [verified]. What the barn cost to the dollar, and the city's share of it, are [open].
+  [verified]. That is the council's budget: Sedalco, Inc., the construction manager at risk,
+  gave a guaranteed maximum price of $34,216,084, and Change Order 1 set the project at
+  $40,000,000 with design, construction administration and $5,162,546 of administration and
+  contingency ([M&C 23-1025](../../catalog/wayback-20240807112123-https-fortworthgov-legistar1-com.md))
+  [verified]. No later change order went to council, and no closeout is held, so what the barn
+  cost to the dollar is [open]. The Stock Show repays half of 2023B's debt service as added rent,
+  capped at $45,676,636.08 over thirty years
+  ([M&C 23-1063](../../catalog/wayback-20240807111934-https-fortworthgov-legistar1-com.md))
+  [verified], exactly half of the series' scheduled principal and interest [inference]. A week earlier the city manager gave it as $47,010,165.06
+  ([IR 23-1777](../../catalog/wayback-20240808111052-https-fortworthgov-legistar1-com.md))
+  [verified], and the difference is [open]. So the city borrows the whole $40,000,000 and bears
+  half its repayment [inference].
   2023A amortizes each March 1 over the same years, serials to 2039 and sinking-fund redemption of
   its term bonds from 2040, its last payment $1,825,000 (printed pp. ii, 6) [verified], and the
   ACFR's 2053 for it agrees (p. 95) [verified]. The whole debt falls due as follows,
@@ -161,6 +172,12 @@ links:
   - target: ../../catalog/wayback-20250906045301-https-www-stephens-com-uploads.md
     relationship: cites
   - target: ../../catalog/wayback-20251013171825-https-fortworthreport-org-2024-12-17.md
+    relationship: cites
+  - target: ../../catalog/wayback-20240807112123-https-fortworthgov-legistar1-com.md
+    relationship: cites
+  - target: ../../catalog/wayback-20240807111934-https-fortworthgov-legistar1-com.md
+    relationship: cites
+  - target: ../../catalog/wayback-20240808111052-https-fortworthgov-legistar1-com.md
     relationship: cites
   - target: ../revenue-instrument.ont.yml
     relationship: instance-of

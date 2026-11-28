@@ -391,7 +391,12 @@ U.S. Census data", for which "no representation is made as to the accuracy" (A-1
   answered here. The barn's cost at completion is reported as about $40 million, shared with the
   Stock Show
   ([Fort Worth Report, December 17, 2024](wayback-20251013171825-https-fortworthreport-org-2024-12-17.md))
-  [verified], which is the estimate restated or confirmed, and which is [open].
+  [verified]. That is the council's $40,000,000 budget, set with the construction manager's
+  guaranteed maximum price of $34,216,084
+  ([M&C 23-1025](wayback-20240807112123-https-fortworthgov-legistar1-com.md)) [verified], and not
+  a closeout [inference]. The Stock Show's share is half of 2023B's debt service,
+  repaid as rent ([M&C 23-1063](wayback-20240807111934-https-fortworthgov-legistar1-com.md))
+  [verified].
 - **The Will Rogers Memorial Center (printed 11–12).** The statement describes it as follows
   [verified]:
   - **The site.** A 120-acre, 17-building complex.

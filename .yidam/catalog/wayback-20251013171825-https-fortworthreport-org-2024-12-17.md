@@ -58,13 +58,18 @@ donation blocks around it were not.
 
 - **An outturn in the strict sense.** "About $40 million" is rounded and unattributed. It equals
   the official statement's pre-construction estimate of about $40,000,000, so it may restate the
-  budget rather than report a final account [inference]. Whether the project closed at, under or
-  over $40 million is [open]. The council's records of the construction-manager contract and any
-  change orders were not obtained.
-- **The split.** Neither party's share is given [open]. The official statement funds the barn
-  from 2023B's $40,000,000 deposit alone, which leaves no room for a Stock Show share of the same
-  $40 million unless the deposit carried more than the city's part, or the total was larger
-  [inference]. Which reading holds is [open].
+  budget rather than report a final account [inference]. The council's own budget, set with
+  Sedalco's guaranteed maximum price in November 2023, is $40,000,000 to the dollar
+  ([M&C 23-1025](wayback-20240807112123-https-fortworthgov-legistar1-com.md)) [verified], so the
+  article's figure is that budget [inference]. Whether the project closed at,
+  under or over it is [open]; no later change order to the construction-manager contract went to
+  council.
+- **The split.** Neither party's share is given here. The council's records resolve it: the city
+  borrowed the whole $40,000,000 through 2023B, and the Stock Show repays half of 2023B's debt
+  service as added rent, capped at $45,676,636.08 over thirty years
+  ([M&C 23-1063](wayback-20240807111934-https-fortworthgov-legistar1-com.md)) [verified]. So
+  "shared" is shared repayment of the city's debt, not a Stock Show payment toward construction
+  [inference].
 - **That the scope is the statement's.** The statement describes one barn demolished but for its
   façade and rebuilt; this article describes renovating two barns and building an arena between
   them. Both may describe the same work in different words [inference], and nothing held says
@@ -91,5 +96,5 @@ Wayback copy is a reading copy.
 
 ## Currency
 
-The snapshot is fixed. A later account of the project's final cost, from the city's council
-records or capital reports, would supersede this figure.
+The snapshot is fixed. The council's budget, M&C 23-1025, supersedes its figure as a budget. A
+closeout of the project would supersede both as an outturn.
