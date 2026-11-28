@@ -53,11 +53,15 @@ page numbers are the PDF page less six from the introduction on. Read in full:
 - "Litigation" through "Authorization of the Official Statement": tax matters, legal investment,
   legal matters, ratings, continuing disclosure, the auditor, the co-financial advisors,
   underwriting, registration and the closing disclaimers (printed 40–48);
-- the opening of Appendix B, its title page (PDF 73), which is all of it that survives.
+- the opening of Appendix B, its title page (PDF 73), which is all of it that survives;
+- the front matter (printed iv, vi–vii), the introduction and plan of financing with the
+  sources and uses (printed 1–2), "The Bonds" (printed 3–9), "Registration, Transfer and
+  Exchange" with the book-entry system (printed 9–11) and "The Venue Project" with the WRMC
+  description (printed 11–12). Printed 13 carries only the title "Will Rogers Memorial Center", its image not surviving,
+  and printed 14 is blank.
 
-The WRMC description (printed 12) was read for how WRMC's deficits are met. The rest of the
-introduction was seen and not read, but for its paragraph describing the city and naming
-Appendix B (printed 1). Appendix A's general
+The book-entry, defeasance, amendment and paying-agent provisions are standard terms of the
+sale and are recorded only where they bear on what the bonds are. Appendix A's general
 information (A-1 to A-7) is the city's description of itself, "derived from various sources
 including the Texas Almanac, the Texas Municipal Advisory Council's Texas Municipal Reports, and
 U.S. Census data", for which "no representation is made as to the accuracy" (A-1).
@@ -369,6 +373,70 @@ U.S. Census data", for which "no representation is made as to the accuracy" (A-1
   The rest is promotional narrative: history, government, schools, hospitals, the military base,
   employers, development projects, libraries and culture (A-1 to A-6). It was read and is not
   held, as it bears on nothing the corpus asks.
+- **What the proceeds buy (printed 1–2, 11–12).** Of the $69,561,075.85 raised, par plus
+  2023A's $91,075.85 net premium, $68,900,000 is deposited to the Adjacent Support Facilities
+  Project Accounts: $28,900,000 from 2023A and $40,000,000 from 2023B. Costs of issuance are
+  $149,442.31 and $206,419.72, and the underwriters' discount $126,633.54 and $178,580.28
+  [verified]. The statement prices the two projects as follows (printed 11–12) [verified]:
+  - **The Sheep and Swine Barn**, about $40,000,000. It "was constructed in 1942 and has received
+    limited investment since that time". It is to be demolished except its historic front façade
+    and rebuilt on the same site, from February to December 2024.
+  - **WRMC general capital**, about $42,500,000: replacement of mechanical, electrical and
+    plumbing systems across the complex, and furniture, fixtures and equipment, from February
+    2024 to December 2028.
+
+  2023B's deposit matches the barn's estimate. 2023A's, $28,900,000, is $13,600,000 short of the
+  general capital estimate [verified], and what funds the rest is not said [open]. The figures are
+  estimates before construction, not outturn costs [verified]; what either project cost is not
+  answered here.
+- **The Will Rogers Memorial Center (printed 11–12).** The statement describes it as follows
+  [verified]:
+  - **The site.** A 120-acre, 17-building complex.
+  - **The original buildings.** The Coliseum, the Tower/Connector and the Auditorium were a
+    Works Project Administration project and opened in 1936.
+  - **What it holds.** The Coliseum has 5,652 permanent seats, the Auditorium 2,856 seats and the
+    Texas Room 100,000 sq. ft. There are two more performance arenas and indoor and covered
+    arenas joined by an underground tunnel system. It takes 2,500 horse stalls, more than 2,200
+    indoor cattle ties and more than 200 RVs.
+  - **Its use.** About 200 events a year, the Fort Worth Stock Show and Rodeo chief among them.
+  - **Who runs it.** The city owns it and its staff operate it. The city "is currently in
+    discussions" with Event Facilities Fort Worth, a supporting organization of the Rodeo, about
+    taking over its operations.
+  - **Why it needs capital.** "To maintain WRMC's competitive position", capital investment is
+    required.
+
+  Dickies Arena, completed in November 2019, seats about 14,000. Its garage has about 2,200
+  spaces on six levels. It is city-owned and "operated on a self-supporting, unsubsidized basis"
+  by Multipurpose Arena Fort Worth, dba Trail Drive Management, a 501(c)(3), under a long-term
+  lease (printed 2, 12) [verified].
+
+  The statement says the Venue Project is "financially self-sufficient, with no general fund
+  money used to fund operations or maintenance expenditures" (printed 12) [verified]. It also
+  says WRMC's operating deficits and pay-as-you-go capital are met from the 7% hotel tax after
+  venue debt service (printed 12). The two agree only because the hotel tax is not General Fund
+  money: WRMC runs a deficit, and a dedicated tax meets it [inference].
+- **The bonds' general terms (printed 3–9).** The statement sets them out as follows [verified]:
+  - **Denomination and interest.** $5,000 denominations, interest on a 30/360 basis each March 1
+    and September 1 from March 1, 2024.
+  - **Paying agent.** BOKF, NA, Dallas.
+  - **Authority.** Government Code Chapter 1371, Local Government Code Chapter 334, the Charter
+    and the November 4, 2014 election, with sale terms set by a pricing officer under a bond
+    purchase agreement of October 31, 2023.
+  - **Additional Bonds.** They are allowed on parity only for improvements to the Venue Project.
+    A refunding that saves gross debt service is exempt from the 1.50× test.
+  - **Defeasance.** By cash or by noncallable United States or AAA-rated agency obligations.
+  - **Amendments.** Amendments affecting holders need a majority of a series' principal, and
+    maturity, rate or principal cannot change without each holder affected.
+  - **Payment record.** "The City has never defaulted on any of its revenue obligations"
+    (printed 9).
+  - **Reserves and superior liens.** The 2017 bonds' reserve accounts are funded by surety
+    policies from Assured Guaranty Municipal Corp., and the 2023 bonds have no claim on them. The
+    city reserves the right to put a lien on Airport Shared Revenues ahead of these bonds, and
+    says it has no present intention to (printed 4).
+- **The front matter (printed iv, vi–vii).** It carries the disclaimers, the council and senior
+  staff, and the consultants: FORVIS as auditor, PFM and Tijerina Galvan Lawrence as co-financial
+  advisors, and West & Associates as disclosure counsel. It says the information "is not
+  guaranteed as to accuracy or completeness" by the advisors or underwriters.
 - **2023A's terms (printed ii).** Serial maturities each March 1, 2024–2039, at 5.000% (5.250% in
   2039), with initial yields of 3.89–4.67%; term bonds of 2043, 2048 and 2053 at 5.000%, priced to
   yield 5.000–5.200%. Optional call at par from March 1, 2033. The serial principal sums to the
@@ -477,7 +545,7 @@ U.S. Census data", for which "no representation is made as to the accuracy" (A-1
   Associates) and underwriters' counsel (Bracewell) are each paid contingent on the sale, as are
   the co-financial advisors, PFM and Tijerina Galvan Lawrence. The underwriting discount is
   $126,633.54 on 2023A and $178,580.28 on 2023B [verified], about $4.35 and $4.42 per $1,000 of
-  par [verified]. Other issuance costs are not given in the pages held.
+  par [verified]. Other costs of issuance are $149,442.31 and $206,419.72 (printed 2) [verified].
 - **Litigation and audit (printed 40, 46).** The City Attorney and staff know of no pending
   litigation with "a material adverse financial impact"; FORVIS, LLP, the auditor, performed no
   procedures on the statement or since its FY2022 report.
@@ -519,8 +587,7 @@ U.S. Census data", for which "no representation is made as to the accuracy" (A-1
 
 ## What else it holds, unread
 
-Nothing in the surviving text is left unread except the introduction's general descriptions;
-the lost pages are listed under *Defects*.
+Nothing in the surviving text is left unread; the lost pages are listed under *Defects*.
 
 ## Defects
 
@@ -571,10 +638,10 @@ the lost pages are listed under *Defects*.
   Census and an estimated 955,900 for 2023 (printed 1). Appendix A gives 935,508 for 2022 (A-1).
   The figures are for different years and bases and need not conflict [inference], but the
   statement does not reconcile them.
-- **Co-bond counsel's review names Appendix C as "Selected Provisions of the Ordinance"**
-  (printed 44), where this entry has taken Appendix C for the definitions. The two may be one
-  appendix, the definitions within the ordinance's provisions [inference]; either way it is not
-  held.
+- **Appendix C is "Selected Provisions of the Ordinance"** (printed 44). This entry earlier took
+  it for the definitions alone, and asked whether the two were one appendix. The introduction
+  settles it: the defined terms are in "SELECTED PROVISIONS OF THE ORDINANCE – Definitions"
+  attached as Appendix C (printed 1) [verified]. It is not held.
 - **Appendix A's general information contradicts itself in places.** It says the city's 2022
   unemployment rate of 3.8% "was lower than the state unemployment rate of 3.6%" (A-2). It gives
   a "ten-member, single-district council" and, a sentence later, an "eleven-member council" (A-1).
