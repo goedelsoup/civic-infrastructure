@@ -7,6 +7,12 @@ location:
   - kind: identifier
     value: wayback:20240807112123/https://fortworthgov.legistar1.com/fortworthgov/attachments/cb48043c-837e-43f3-8f17-219e43a707a8.pdf
     description: the identifier this entry was added by
+artifacts:
+  - sha256: 3b9964ddc9b97303e60623878753461a656b5ef216c1afcbac63e1e81f06a580
+    bytes: 96157
+    media_type: application/pdf
+    retrieved: 2026-11-28
+    from: 0
 ---
 
 # wayback:20240807112123/https://fortworthgov.legistar1.com/fortworthgov/attachments/cb48043c-837e-43f3-8f17-219e43a707a8.pdf
