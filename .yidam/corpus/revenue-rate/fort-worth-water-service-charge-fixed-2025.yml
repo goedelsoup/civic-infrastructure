@@ -22,7 +22,11 @@ description: |
   The report calls the three smallest "residential-sized meters" and recommends no change to
   them (p. 8) [verified]. The current column is 2025's: the report's benchmarking exhibit
   shows "both the actual 2025 and recommended 2026 rates" for Fort Worth (p. 16) [verified].
-  Whether the 2026 recommendations were adopted is not held [open].
+  The recommendations were adopted: "The City Council adopted the following rates for 2026 on
+  August 26, 2025. These rates take effect Jan. 1, 2026," and the utility's rates page prints
+  every inside-city charge in the right-hand column as 2026's
+  ([Fort Worth Water rates page, Dec 2025](../../catalog/wayback-20251201100842-https-www-fortworthtexas-gov.md)) [verified]. The ordinance itself is not held;
+  the adoption rests on the utility's statement of it.
 
   Which meter a residential account carries is not stated. That most single-family accounts
   sit on the 5/8" x 3/4" meter, and so pay $13.75, is [inference] from its being the smallest
@@ -61,6 +65,8 @@ links:
   - target: ../../catalog/wayback-20250819210541-https-www-fortworthtexas-gov-files.md
     relationship: cites
   - target: ../../catalog/wayback-20260424213003-https-www-fortworthtexas-gov-files.md
+    relationship: cites
+  - target: ../../catalog/wayback-20251201100842-https-www-fortworthtexas-gov.md
     relationship: cites
   - target: ../revenue-rate.ont.yml
     relationship: instance-of
