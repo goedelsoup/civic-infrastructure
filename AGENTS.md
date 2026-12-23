@@ -156,6 +156,17 @@ yidam neighbors .yidam/corpus/asset/cast-iron-water-main.yml   # one asset type 
 yidam pack 'failure-mode~"water main break" <-subject-to- asset -incurs-> lifecycle-cost' --budget 4000
 ```
 
+To read a node, use the command line rather than the file. `yidam show <class>/<slug>`
+prints its label, description and links, and `--select` narrows it to the fields you name,
+such as `properties.<name>` or `body`. `yidam claims --node <class>/<slug>` lists what it
+asserts and at which standing. Open the YAML to edit it.
+
+**Every session runs the loop, whatever agent runs the session.** Open with
+`yidam cycle --brief --record`: what moved since the last round, and the next act. Take the
+first `next` act of kind `tool`, verify with `yidam lint`, and close with
+`yidam cycle --since-last --record`. `.claude/settings.json` runs the loop's hooks, so Claude
+Code does the opening and closing steps for you.
+
 **When `query` comes back empty it says why**, derived from what the corpus states rather than
 guessed — *the class is not declared*, *it is declared and holds nothing*, *it holds instances
 and none carries that value (and here are the values it does carry)*, *nothing authors that
