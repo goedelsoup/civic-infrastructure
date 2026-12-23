@@ -1,0 +1,40 @@
+id: edge-bounds
+summary: The five edges the class contracts already describe as exactly one are bounded `one`, and a jurisdiction sits within at most one other and never within itself — so a cost with no place is reported, which no check did before
+context: |
+  The `ontology` decision made `lifecycle-cost -measured-in-> jurisdiction` an edge so that lint
+  could check the place half of the indexed-costs constraint, and AGENTS.md said lint carried
+  it. It did not. An edge declaration said where a `measured-in` link may land and nothing about
+  whether one exists. With the only `measured-in` link taken out of
+  `arkansas-conway-roundabout-construction-estimate-2020`, in a throwaway clone at cli/v0.34.0,
+  lint named no missing jurisdiction [verified].
+
+  Four classes already say the bound in prose: "Every cost carries one", "Every rate line has
+  one" and "Every rate line carries one", "Every series carries one", "Every parameter node has
+  one". yidam cli/v0.29.0 reads a `cardinality:` on an edge, and cli/v0.31.0 an `acyclic:`.
+
+  Counted over the 253 instances at 5b4d7d3, every carrier holds exactly one [verified]:
+    lifecycle-cost measured-in     69 of 69
+    revenue-rate measured-in        3 of 3
+    revenue-rate rate-of            3 of 3
+    price-index measured-in         3 of 3
+    parameter parameter-of        130 of 130
+    jurisdiction within            14 of 16, none with two; the other two are nations
+decision: |
+  `cardinality: one` on:
+    lifecycle-cost measured-in jurisdiction
+    revenue-rate measured-in jurisdiction
+    revenue-rate rate-of revenue-instrument
+    price-index measured-in jurisdiction
+    parameter parameter-of model
+  `cardinality: zero-or-one` and `acyclic: true` on jurisdiction within jurisdiction.
+  No other edge is bounded.
+rationale: |
+  The bounds are the contracts' own sentences, put where a check reads them. Nothing in the
+  corpus breaks one, so nothing is owed.
+  The two halves differ in force. A second link is an error and gates. A missing one is a
+  warning and does not, so a cost with no place still passes the exit code. That is upstream's
+  choice of severity, and AGENTS.md now says so where it claimed more.
+  Other edges also show at most one link today, such as asset part-of service-network and
+  finding evidences failure-mode. That is a count of what is written and not a rule: a finding
+  can bear on two pathways. Bounding them would refuse a true link.
+  `within` is containment, so a loop through it is false whatever the places are.

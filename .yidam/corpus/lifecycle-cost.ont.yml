@@ -42,6 +42,7 @@ edges:
   - relationship: measured-in
     target: jurisdiction
     direction: out
+    cardinality: one
     description: The jurisdiction the cost was measured in. Every cost carries one.
   - relationship: financed-by
     target: revenue-instrument

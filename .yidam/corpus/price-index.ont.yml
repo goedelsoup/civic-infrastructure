@@ -51,6 +51,7 @@ edges:
   - relationship: measured-in
     target: jurisdiction
     direction: out
+    cardinality: one
     description: The jurisdiction whose prices the index covers. Every series carries one.
   - relationship: restates
     target: lifecycle-cost

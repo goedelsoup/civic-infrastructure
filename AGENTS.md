@@ -224,6 +224,8 @@ yidam schema --settings   # the editor mapping to paste into .vscode/settings.js
 Read by `yaml-language-server` (the Red Hat YAML extension in VS Code; available to Neovim
 and Helix over LSP). Editors using none of these still get the check from `yidam lint`.
 
-No domain gates at genesis. The indexed-costs rule — no cost without jurisdiction and
-price-year — is enforced by the `lifecycle-cost` class contract (`price_year` is required, and
-`measured-in` must land on a `jurisdiction`), so `yidam lint` carries it.
+The indexed-costs rule — no cost without jurisdiction and price-year — is carried by the
+`lifecycle-cost` class contract. A missing `price_year` fails `yidam lint`, and so does a second
+`measured-in` link or one landing on anything but a `jurisdiction`. A cost with no `measured-in`
+link is a warning, `edge-cardinality-unmet`, and does not gate
+([edge-bounds](.yidam/decisions/edge-bounds.yml)): read the warnings, not only the exit code.

@@ -45,8 +45,10 @@ edges:
   - relationship: rate-of
     target: revenue-instrument
     direction: out
+    cardinality: one
     description: The instrument this is a rate line of. Every rate line has one.
   - relationship: measured-in
     target: jurisdiction
     direction: out
+    cardinality: one
     description: The jurisdiction the rate is levied in. Every rate line carries one.
