@@ -24,4 +24,6 @@ edges:
   - relationship: within
     target: jurisdiction
     direction: out
+    cardinality: zero-or-one
+    acyclic: true
     description: The jurisdiction this one sits inside (a municipality within a state, a state within a nation).

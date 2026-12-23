@@ -1,15 +1,15 @@
-format_version: 2
+format_version: 3
 step: engine-pack
 kind: calculator
 verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: abb8ea41d9eb94bad1610255385f0173775c4624ddaca93d894093f8c2ab809e
+input_state: 980467f1affec382d93d2015a293d5ceeb72877438f17f8d1bd65e84f81112f8
 input:
-  commit: 6024615042aef789d1757fed5fc590c35e980c2c
-  manifest_sha256: 1978d4ca5ad95942e7405e2a53d5def4ea544d8caecca43f17545d5bf652d939
-  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  commit: 549c0a1b5eb02a2daacb500a7aef493f2f82ebe6
+  manifest_sha256: 1fb1d8482ad54a60e1ceb148b22be9259d081e39f884567c5af52882d6c13b7b
+  config_sha256: 14a5b61218ca9765d2827e62f85e005d8585aac878fa9b1792841d7a457d2254
   reads:
   - .yidam/capabilities/engine-pack.py
   - .yidam/corpus/parameter/**
@@ -27,7 +27,7 @@ input:
   - .yidam/corpus/price-index/**
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: fd3a977477725ea5d0978757086124318feb55a671686dcac11d207e35dafeec
+    sha256: 01a52f413d3da0bd1504e27930bb2ee3a3f16ffaf94d3c7d8e779ac20b257c6b
   - path: .yidam/corpus/failure-mode/flexible-pavement-serviceability-loss.yml
     sha256: e01b9107e01aa60947537fc45fb1c21483880892e0395fc61c06070c1c43c7b3
   - path: .yidam/corpus/failure-mode/transformer-insulation-thermal-aging.yml
@@ -530,6 +530,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: f3900802400089b6cce4b96aac1a3f35061fa11442def22e84abd339503c5b61
+  sha256: 15f6295ff23a499022cdd52f6516435d2f67b832f18f84009d8df83665962c0d
 - path: .yidam/computed/engine-pack.json
-  sha256: 5fe583e88a7fe35c0d875b3b7fd9df827b8b2395747614dd5cc1a3d07163484d
+  sha256: f19cb0680cbab371462251a83e309ed674aa78f09cb387f974bb550985d3b2f8

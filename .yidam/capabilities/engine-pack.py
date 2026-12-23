@@ -1341,7 +1341,6 @@ def main():
     lines = [
         "# What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by",
         "# .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.",
-        f"input_commit: {commit}",
         "exported:",
         f"  models: {len(pack['models'])}",
         f"  parameter_sets: {sum(len(m['parameter_sets']) for m in pack['models'])}",

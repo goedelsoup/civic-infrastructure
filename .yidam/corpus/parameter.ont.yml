@@ -65,6 +65,7 @@ edges:
   - relationship: parameter-of
     target: model
     direction: out
+    cardinality: one
     description: The model this is a parameter of. Every parameter node has one.
   - relationship: estimated-by
     target: finding
