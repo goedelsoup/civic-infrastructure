@@ -1,0 +1,31 @@
+id: engine-pack-corpus-commit
+summary: engine-pack.json keeps `corpus_commit`, because city-engine's schema requires it, and is named under `stamps_input_commit`, so a re-run whose answer held lands no commit; the omissions file stops carrying `input_commit`, which nothing reads
+context: |
+  engine-pack writes the run's input commit into both of its outputs, so every run of it was
+  new bytes and `yidam doctor` warned `run-output-stamps-input-commit` for each. At 5b4d7d3,
+  55 commits touch `.yidam/computed/engine-pack.json` and 29 of them change `corpus_commit` and
+  nothing else [verified]. Each one is a pin city-engine has to move for no new claim
+  [inference].
+
+  The two files carry the commit for different reasons, read in city-engine on 2026-12-23:
+  - The pack carries it as `corpus_commit`. `schema/engine-pack.schema.json` lists that as
+    required, and `crates/pack/tests/load.rs` holds each `pack_commit` in `corpora.toml` equal
+    to it [verified].
+  - `engine-pack-omissions.yml` carries it as a header line, `input_commit:`. A search of
+    city-engine found no reader of that line [verified].
+
+  yidam cli/v0.28.0 lets a capability name an output whose consumer requires the commit, under
+  `stamps_input_commit`. traffic-design declared it for the same file.
+decision: |
+  - `[capability.engine-pack]` names `.yidam/computed/engine-pack.json` under
+    `stamps_input_commit`. The pack carries `corpus_commit` as before.
+  - The omissions file drops its `input_commit` line and is not declared. The receipt in
+    `.yidam/runs/` already names the commit.
+rationale: |
+  The consumer's schema decides what the pack carries, so the field stays. What changes is how
+  a re-run is judged: it is compared with the commit masked, and the committed pack keeps the
+  commit it already names, which is still true because the spans read the same.
+  Declaring the omissions file too was the other choice. The key is for an output whose consumer
+  needs the commit inside it, and this one has none.
+  Taken with the move to cli/v0.34.0, whose receipt format re-records every step once, so the
+  pack's commit moves once for both and not twice.
