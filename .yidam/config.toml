@@ -43,6 +43,12 @@
 # discharges it.
 # superseded_after = 14
 
+# Commits touching the corpus since anyone recorded a review of the ontology. Commits rather
+# than days: a class is strained by the instances written against it. A decision record marked
+# `reviews: ontology` discharges it, whether or not a class changed; an edit to a class does
+# not. The first is `.yidam/decisions/ontology-review-2026-12.yml`, which argues the 200.
+ontology_after = 200
+
 # Clocks this corpus examined and does not want, each naming the record that argues it.
 # Unset and declined are different states and only one of them was a choice: without this,
 # a corpus that considered a vector index and chose against it reports identically to one

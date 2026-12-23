@@ -1,0 +1,49 @@
+id: ontology-review-2026-12
+summary: Every class read against its instances — nothing coined and nothing strained; four declared edges and one property go unused and are kept, `edge_policy` stays unstated on twelve classes, and the next review is asked for after 200 commits
+reviews: ontology
+context: |
+  The first recorded review, 331 corpus commits after the first class file (2026-10-18).
+  `yidam fit` at 5b4d7d3 read 14 classes, 253 instances and 354 links between them [verified].
+  - No instance authors a relationship its class does not declare.
+  - Four declared edges are authored by nothing: finding evidences model, finding evidences
+    lifecycle-cost, lifecycle-cost financed-by revenue-instrument, and service-level-measure
+    defined-by standard.
+  - One declared property is carried by nothing: parameter `spread`.
+  - Twelve classes leave `edge_policy` unstated. price-index is exhaustive and parameter is
+    characteristic.
+decision: |
+  No class, property or edge is added, removed, split, merged or retired. The bounds taken
+  alongside this review are `edge-bounds`.
+  - **The four unused edges stay.**
+  - **`spread` stays.**
+  - **`edge_policy` stays unstated on the twelve.**
+  - `[due] ontology_after = 200` asks for the next review.
+rationale: |
+  Each unused edge marks something the corpus could say and does not yet:
+  - defined-by from a service-level measure is a gap in the corpus and not in the class. The
+    SAIDI node says it is "as defined in IEEE 1366" and the PCI node names ASTM D6433, and
+    neither standard is held as a node [verified]. Whether to hold them is [open], and wants
+    the standards read and not only named.
+  - financed-by is the join between the cost side and the revenue side, which this corpus holds
+    both halves of. One held cost line already states its funding and has no edge for it:
+    kentucky-london-roundabout-construction-contract-2014 was "Funded by a $1 million FHWA AID
+    Demonstration grant and HSIP funds" [verified]. The contract has a value for that,
+    intergovernmental-transfer, and no such instrument is held as a node. Whether to hold one
+    is [open]. A search of the 69 for funding terms found no other [inference].
+  - finding evidences model has a near neighbour in parameter estimated-by finding, which two
+    parameters author. That says a finding gave a value. This says a finding bears on the
+    model's form, which nothing held here yet tests [inference].
+  - finding evidences lifecycle-cost: cost lines cite their sources directly, and the two
+    findings held report breaks and interruptions, not costs [verified]. It is the weakest of
+    the four, and the first to retire if the next review finds it still empty.
+
+  `spread` is part of the parameter shape shared across the city-engine family, and
+  engine-pack.py reads it for a normal distribution. Every value held is a point or an observed
+  range [verified], so its absence is about the sources.
+
+  `edge_policy` absent makes an undeclared relationship a warning, which is seen and does not
+  gate. None has been written, so exhaustive would guard against nothing that has happened, and
+  characteristic would silence the warning. Either is worth deciding when a coinage arrives.
+
+  200 is upstream's own example and city-engine's choice. It counts commits because instances
+  strain a class and days do not.
