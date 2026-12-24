@@ -153,6 +153,7 @@ yidam query 'asset -incurs-> lifecycle-cost'          # which asset types have c
 yidam query 'lifecycle-cost -measured-in-> jurisdiction' # every cost with its place
 yidam query 'finding -evidences-> failure-mode'        # the evidence behind each failure pathway
 yidam neighbors .yidam/corpus/asset/cast-iron-water-main.yml   # one asset type and everything it touches
+yidam neighbors .yidam/corpus/model/shamir-howard-exponential-break-model.yml --in --rel parameter-of   # what rests on one model
 yidam pack 'failure-mode~"water main break" <-subject-to- asset -incurs-> lifecycle-cost' --budget 4000
 ```
 
@@ -191,6 +192,12 @@ Run the composite rather than its parts. Each catches something the others do no
 `graph-check` reads the graph and is blind to a stale REGEN block; `regen --check` reads
 generated content and is blind to a broken edge — and the set is held to CI's by a test
 upstream, so it stays right when a gate is added.
+
+**A merge conflict inside a REGEN block** is right on neither side. Resolve and `git add` any
+conflicted node first, then run `yidam regen --resolve`: it regenerates those blocks and lists
+every conflict it left for you. It stages nothing. **A conflict in `.yidam/lint-baseline.yml`**
+comes last, with every other file resolved and added: `yidam lint --resolve` keeps both sides'
+entries, each with its own `since`. Taking one side and blessing again restarts the other's clock.
 
 `yidam lint` gates against `.yidam/lint-baseline.yml`, not against zero. It asks whether
 *this change* made the corpus less clean, because a gate that fails on inherited debt gets
